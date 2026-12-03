@@ -1,0 +1,229 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_a93778ad",
+  "page": 6,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-26T08:45:59+00:00",
+  "base_signature_at_write": "c51ee2b9a79b2c02",
+  "signature": "3ee0c49842acc87b",
+  "chain_blocks": 4,
+  "annotated_blocks": 4,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p6.0003",
+      "at": "2026-10-26T08:45:42+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p6.0004",
+      "at": "2026-10-26T08:45:59+00:00",
+      "fields": [
+        "cross_page_text.continued_by_block_id"
+      ],
+      "note": "reciprocal of candidate.block.p7.0001",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p6.0001",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        246,
+        208,
+        1513,
+        1750
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        246.0,
+        208.0,
+        1513.0,
+        1750.0
+      ],
+      "bbox_normalized": [
+        0.14873035,
+        0.08892689,
+        0.91475212,
+        0.74818298
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0002",
+      "type": "text",
+      "text": "备注:其它下位机版本如 1101，1103，2401 等无 std 日志，排查 park 日志即可。",
+      "bbox_image_px": [
+        241,
+        1785,
+        1295,
+        1824
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        241.0,
+        1785.0,
+        1295.0,
+        1824.0
+      ],
+      "bbox_normalized": [
+        0.14570738,
+        0.76314664,
+        0.78295042,
+        0.77982044
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0003",
+      "type": "title",
+      "text": "4.云停车的支付不开闸问题定位",
+      "bbox_image_px": [
+        182,
+        1906,
+        734,
+        1953
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "level": 1,
+      "bbox_pdf_pt": [
+        182.0,
+        1906.0,
+        734.0,
+        1953.0
+      ],
+      "bbox_normalized": [
+        0.11003628,
+        0.81487815,
+        0.44377267,
+        0.83497221
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0004",
+      "type": "text",
+      "text": "1)一般是因为地感的问题，鉴权请求上来后马上上传了驶离通知，导致软件没有下发开闸指",
+      "bbox_image_px": [
+        245,
+        2037,
+        1408,
+        2077
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "cross_page_text": {
+        "continued_by_block_id": "candidate.block.p7.0001",
+        "status": "CHECK",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        245.0,
+        2037.0,
+        1408.0,
+        2077.0
+      ],
+      "bbox_normalized": [
+        0.14812576,
+        0.87088499,
+        0.85126965,
+        0.88798632
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p6.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

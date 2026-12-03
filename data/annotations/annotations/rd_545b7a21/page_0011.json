@@ -1,0 +1,594 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_545b7a21",
+  "page": 11,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-10-26T11:26:30+00:00",
+  "base_signature_at_write": "d15ad2806822e245",
+  "signature": "45569439aebb02e4",
+  "chain_blocks": 12,
+  "annotated_blocks": 12,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p11.0005",
+      "at": "2026-10-26T09:11:16+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p11.0005",
+      "at": "2026-10-26T09:11:17+00:00",
+      "fields": [
+        "cross_page_table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p11.0007",
+      "at": "2026-10-26T11:26:30+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p11.0001",
+      "type": "header",
+      "text": "PDF-XChange Viewer\n\nClick to buy NOW\n\nwww.docu-track.com",
+      "bbox_image_px": [
+        0,
+        0,
+        203,
+        203
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        0.0,
+        0.0,
+        203.0,
+        203.0
+      ],
+      "bbox_normalized": [
+        0.0,
+        0.0,
+        0.12273277,
+        0.08682635
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0002",
+      "type": "header",
+      "text": "PDF-XChange Viewer\n\nClick to buy NOW!\n\nwww.docu-track.com",
+      "bbox_image_px": [
+        1447,
+        2,
+        1652,
+        201
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1447.0,
+        2.0,
+        1652.0,
+        201.0
+      ],
+      "bbox_normalized": [
+        0.87484885,
+        0.00085543,
+        0.99879081,
+        0.08597092
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0003",
+      "type": "header",
+      "text": "AQ 1017—2005",
+      "bbox_image_px": [
+        1288,
+        201,
+        1494,
+        236
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        1288.0,
+        201.0,
+        1494.0,
+        236.0
+      ],
+      "bbox_normalized": [
+        0.77871826,
+        0.08597092,
+        0.90326481,
+        0.10094098
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0004",
+      "type": "table_caption",
+      "text": "表 2 (续)",
+      "bbox_image_px": [
+        799,
+        295,
+        920,
+        330
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "parent_id": "candidate.block.p11.0005",
+      "bbox_pdf_pt": [
+        799.0,
+        295.0,
+        920.0,
+        330.0
+      ],
+      "bbox_normalized": [
+        0.48307134,
+        0.12617622,
+        0.55622733,
+        0.14114628
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0005",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>编号</td><td>符号</td><td>名称</td><td>设置地点</td><td>说明</td></tr><tr><td>2-19</td><td></td><td>禁止井下随意拆卸矿灯</td><td>入井口、井下工作面</td><td></td></tr></table>",
+      "bbox_image_px": [
+        210,
+        346,
+        1500,
+        1019
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "html": "<table border=\"1\"><tr><td>编号</td><td>符号</td><td>名称</td><td>设置地点</td><td>说明</td></tr><tr><td>2-19</td><td></td><td>禁止井下随意拆卸矿灯</td><td>入井口、井下工作面</td><td></td></tr></table>",
+      "cross_page_table": {
+        "continues_block_id": "candidate.block.p10.0005",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        210.0,
+        346.0,
+        1500.0,
+        1019.0
+      ],
+      "bbox_normalized": [
+        0.12696493,
+        0.14798973,
+        0.90689238,
+        0.4358426
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0006",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        427,
+        510,
+        847,
+        931
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        427.0,
+        510.0,
+        847.0,
+        931.0
+      ],
+      "bbox_normalized": [
+        0.25816203,
+        0.21813516,
+        0.5120919,
+        0.39820359
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0007",
+      "type": "title",
+      "text": "5 警告标志",
+      "bbox_image_px": [
+        212,
+        1090,
+        372,
+        1125
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "level": 3,
+      "bbox_pdf_pt": [
+        212.0,
+        1090.0,
+        372.0,
+        1125.0
+      ],
+      "bbox_normalized": [
+        0.12817412,
+        0.46621044,
+        0.22490931,
+        0.4811805
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0008",
+      "type": "text",
+      "text": "5.1 警告标志的基本形状为等边三角形，顶角朝上，如图2所示。",
+      "bbox_image_px": [
+        210,
+        1141,
+        992,
+        1176
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        210.0,
+        1141.0,
+        992.0,
+        1176.0
+      ],
+      "bbox_normalized": [
+        0.12696493,
+        0.48802395,
+        0.59975816,
+        0.50299401
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0009",
+      "type": "image_caption",
+      "text": "图 2 警告标志的基本形状",
+      "bbox_image_px": [
+        686,
+        1744,
+        1024,
+        1782
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "parent_id": "candidate.block.p11.0010",
+      "bbox_pdf_pt": [
+        686.0,
+        1744.0,
+        1024.0,
+        1782.0
+      ],
+      "bbox_normalized": [
+        0.41475212,
+        0.7459367,
+        0.6191052,
+        0.76218991
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0010",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        620,
+        1232,
+        1088,
+        1718
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        620.0,
+        1232.0,
+        1088.0,
+        1718.0
+      ],
+      "bbox_normalized": [
+        0.37484885,
+        0.52694611,
+        0.65779927,
+        0.73481608
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0011",
+      "type": "text",
+      "text": "5.2 警告标志的颜色为黄底、黑边、黑图形符号。",
+      "bbox_image_px": [
+        213,
+        1840,
+        834,
+        1877
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        213.0,
+        1840.0,
+        834.0,
+        1877.0
+      ],
+      "bbox_normalized": [
+        0.12877872,
+        0.78699743,
+        0.50423216,
+        0.80282293
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0012",
+      "type": "page_number",
+      "text": "123",
+      "bbox_image_px": [
+        1441,
+        2181,
+        1482,
+        2207
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        1441.0,
+        2181.0,
+        1482.0,
+        2207.0
+      ],
+      "bbox_normalized": [
+        0.87122128,
+        0.93284859,
+        0.89600967,
+        0.9439692
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p11.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

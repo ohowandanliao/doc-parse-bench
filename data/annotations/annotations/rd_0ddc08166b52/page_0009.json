@@ -1,0 +1,455 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "标注_batch3",
+  "sample_id": "rd_0ddc08166b52",
+  "page": 9,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-21T08:12:35+00:00",
+  "base_signature_at_write": "f4c1500c07d63d7c",
+  "signature": "4b0ef94c181ac294",
+  "chain_blocks": 6,
+  "annotated_blocks": 6,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p9.0001",
+      "at": "2026-10-21T08:12:35+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p9.0000",
+      "type": "text",
+      "bbox_image_px": [
+        231.605,
+        176.32,
+        957.063,
+        212.522
+      ],
+      "reading_order": 0,
+      "source_refs": [
+        "pdf.line.p9.0000"
+      ],
+      "support_refs": [
+        "mineru.block.p9.0000",
+        "paddle.block.p9.0000"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "第三十六条　违反本条例规定，构成犯罪的，依法追究刑事责任。",
+      "bbox_pdf_pt": [
+        111.1002,
+        84.6306,
+        459.1002,
+        102.0069
+      ],
+      "bbox_normalized": [
+        0.18662772,
+        0.10052452,
+        0.77120306,
+        0.1211642
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0001",
+      "type": "title",
+      "bbox_image_px": [
+        520.641,
+        273.824,
+        720.768,
+        310.025
+      ],
+      "reading_order": 1,
+      "source_refs": [
+        "pdf.line.p9.0001"
+      ],
+      "support_refs": [
+        "mineru.block.p9.0001",
+        "paddle.block.p9.0001"
+      ],
+      "type_candidates": [
+        "title"
+      ],
+      "issues": [],
+      "text": "第七章　附　　则",
+      "level": 3,
+      "document_heading_sequence_evidence": {
+        "style": "zh_chapter",
+        "local_group": 1,
+        "items": [
+          {
+            "page": 1,
+            "block_id": "candidate.block.p1.0006",
+            "text": "第一章　总　　则",
+            "current_type": "unknown"
+          },
+          {
+            "page": 2,
+            "block_id": "candidate.block.p2.0008",
+            "text": "第二章　政府投资决策",
+            "current_type": "title"
+          },
+          {
+            "page": 5,
+            "block_id": "candidate.block.p5.0000",
+            "text": "第三章　政府投资年度计划",
+            "current_type": "title"
+          },
+          {
+            "page": 5,
+            "block_id": "candidate.block.p5.0010",
+            "text": "第四章　政府投资项目实施",
+            "current_type": "title"
+          },
+          {
+            "page": 7,
+            "block_id": "candidate.block.p7.0000",
+            "text": "第五章　监督管理",
+            "current_type": "title"
+          },
+          {
+            "page": 7,
+            "block_id": "candidate.block.p7.0007",
+            "text": "第六章　法律责任",
+            "current_type": "title"
+          },
+          {
+            "page": 9,
+            "block_id": "candidate.block.p9.0001",
+            "text": "第七章　附　　则",
+            "current_type": "title"
+          }
+        ]
+      },
+      "bbox_pdf_pt": [
+        249.7499,
+        131.4308,
+        345.7502,
+        148.8067
+      ],
+      "bbox_normalized": [
+        0.41953344,
+        0.15611403,
+        0.58079613,
+        0.17675314
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0002",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        371.327,
+        1053.036,
+        472.531
+      ],
+      "reading_order": 2,
+      "source_refs": [
+        "pdf.line.p9.0002",
+        "pdf.line.p9.0003"
+      ],
+      "support_refs": [
+        "mineru.block.p9.0002",
+        "paddle.block.p9.0002"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "第三十七条　国防科技工业领域政府投资的管理办法，由国务院国防科技\n工业管理部门根据本条例规定的原则另行制定。",
+      "bbox_pdf_pt": [
+        90.1,
+        178.2306,
+        505.1382,
+        226.8067
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.21170296,
+        0.84853828,
+        0.26940194
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0003",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        501.332,
+        1051.635,
+        602.536
+      ],
+      "reading_order": 3,
+      "source_refs": [
+        "pdf.line.p9.0004",
+        "pdf.line.p9.0005"
+      ],
+      "support_refs": [
+        "mineru.block.p9.0003",
+        "paddle.block.p9.0003"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "第三十八条　中国人民解放军和中国人民武装警察部队的固定资产投资管\n理，按照中央军事委员会的规定执行。",
+      "bbox_pdf_pt": [
+        90.1,
+        240.6307,
+        504.4661,
+        289.2069
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.28582212,
+        0.84740935,
+        0.34352109
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0004",
+      "type": "text",
+      "bbox_image_px": [
+        231.605,
+        631.337,
+        782.473,
+        667.538
+      ],
+      "reading_order": 4,
+      "source_refs": [
+        "pdf.line.p9.0006"
+      ],
+      "support_refs": [
+        "mineru.block.p9.0004",
+        "paddle.block.p9.0004"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "第三十九条　本条例自2019 年7 月1 日起施行。",
+      "bbox_pdf_pt": [
+        111.1002,
+        303.0309,
+        375.3499,
+        320.4067
+      ],
+      "bbox_normalized": [
+        0.18662772,
+        0.35994128,
+        0.63051813,
+        0.38058039
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0005",
+      "type": "text",
+      "bbox_image_px": [
+        231.605,
+        696.339,
+        456.747,
+        732.54
+      ],
+      "reading_order": 5,
+      "source_refs": [
+        "pdf.line.p9.0007"
+      ],
+      "support_refs": [
+        "mineru.block.p9.0005",
+        "paddle.block.p9.0005"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "（转自中国政府网）",
+      "bbox_pdf_pt": [
+        111.1002,
+        334.2307,
+        219.1002,
+        351.6066
+      ],
+      "bbox_normalized": [
+        0.18662772,
+        0.39700057,
+        0.36804754,
+        0.41763968
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p9.0000": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p9.0000",
+            "paddle.block.p9.0000"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p9.0000",
+          "evidence_refs": [
+            "pdf.line.p9.0000"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p9.0000"
+          ]
+        }
+      },
+      "candidate.block.p9.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p9.0001"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p9.0001"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p9.0002",
+            "paddle.block.p9.0002"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p9.0002",
+          "evidence_refs": [
+            "pdf.line.p9.0002",
+            "pdf.line.p9.0003"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p9.0002",
+            "pdf.line.p9.0003"
+          ]
+        }
+      },
+      "candidate.block.p9.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p9.0003",
+            "paddle.block.p9.0003"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p9.0003",
+          "evidence_refs": [
+            "pdf.line.p9.0004",
+            "pdf.line.p9.0005"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p9.0004",
+            "pdf.line.p9.0005"
+          ]
+        }
+      },
+      "candidate.block.p9.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p9.0004",
+            "paddle.block.p9.0004"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p9.0004",
+          "evidence_refs": [
+            "pdf.line.p9.0006"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p9.0006"
+          ]
+        }
+      },
+      "candidate.block.p9.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p9.0005",
+            "paddle.block.p9.0005"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p9.0005",
+          "evidence_refs": [
+            "pdf.line.p9.0007"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p9.0007"
+          ]
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

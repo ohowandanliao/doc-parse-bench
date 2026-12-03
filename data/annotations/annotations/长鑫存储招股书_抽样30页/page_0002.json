@@ -1,0 +1,321 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "长鑫存储招股书_抽样30页",
+  "page": 2,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-26T02:56:54+00:00",
+  "base_signature_at_write": "a7eedb95f2474472",
+  "signature": "a7eedb95f2474472",
+  "chain_blocks": 6,
+  "annotated_blocks": 6,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p2.0003",
+      "at": "2026-10-26T02:50:11+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "retype",
+      "block_id": "candidate.block.p2.0003",
+      "at": "2026-10-26T02:50:11+00:00",
+      "fields": [
+        "type",
+        "text→title"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0003",
+      "at": "2026-10-26T02:56:54+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "header",
+      "text": "长鑫科技集团股份有限公司",
+      "bbox_image_px": [
+        195,
+        119,
+        549,
+        154
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        195.0,
+        119.0,
+        549.0,
+        154.0
+      ],
+      "bbox_normalized": [
+        0.11789601,
+        0.05087644,
+        0.33192261,
+        0.0658401
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "header",
+      "text": "招股说明书",
+      "bbox_image_px": [
+        1297,
+        119,
+        1451,
+        154
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1297.0,
+        119.0,
+        1451.0,
+        154.0
+      ],
+      "bbox_normalized": [
+        0.78415961,
+        0.05087644,
+        0.87726723,
+        0.0658401
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0003",
+      "type": "title",
+      "text": "声明",
+      "bbox_image_px": [
+        776,
+        220,
+        875,
+        267
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "level": 2,
+      "bbox_pdf_pt": [
+        776.0,
+        220.0,
+        875.0,
+        267.0
+      ],
+      "bbox_normalized": [
+        0.46916566,
+        0.09405729,
+        0.52902056,
+        0.11415135
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0004",
+      "type": "text",
+      "text": "中国证监会、上海证券交易所对本次发行所作的任何决定或意见，均不表明其对发行人注册申请文件及所披露信息的真实性、准确性、完整性作出保证，也不表明其对发行人的盈利能力、投资价值或者对投资者的收益作出实质性判断或保证。任何与之相反的声明均属虚假不实陈述。",
+      "bbox_image_px": [
+        190,
+        320,
+        1460,
+        559
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        190.0,
+        320.0,
+        1460.0,
+        559.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.1368106,
+        0.88270859,
+        0.23899102
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0005",
+      "type": "text",
+      "text": "根据《证券法》的规定，股票依法发行后，发行人经营与收益的变化，由发行人自行负责；投资者自主判断发行人的投资价值，自主作出投资决策，自行承担股票依法发行后因发行人经营与收益变化或者股票价格变动引致的投资风险。",
+      "bbox_image_px": [
+        190,
+        596,
+        1464,
+        770
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        190.0,
+        596.0,
+        1464.0,
+        770.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.25480975,
+        0.88512696,
+        0.32920051
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0006",
+      "type": "page_number",
+      "text": "1-1-1",
+      "bbox_image_px": [
+        797,
+        2173,
+        857,
+        2201
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        797.0,
+        2173.0,
+        857.0,
+        2201.0
+      ],
+      "bbox_normalized": [
+        0.48186215,
+        0.9290295,
+        0.51813785,
+        0.94100043
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p2.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

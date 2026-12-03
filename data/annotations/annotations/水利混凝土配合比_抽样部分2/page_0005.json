@@ -1,0 +1,1203 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "水利混凝土配合比_抽样部分2",
+  "page": 5,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-26T12:23:44+00:00",
+  "base_signature_at_write": "109b7271af0b27ff",
+  "signature": "1d560d899be06ad3",
+  "chain_blocks": 27,
+  "annotated_blocks": 27,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p5.0020",
+      "at": "2026-10-26T12:23:37+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p5.0021",
+      "at": "2026-10-26T12:23:44+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p5.0001",
+      "type": "text",
+      "text": "每立方米混凝土中砂、石采用绝对体积法按下式计算",
+      "bbox_image_px": [
+        256,
+        157,
+        1030,
+        199
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        256.0,
+        157.0,
+        1030.0,
+        199.0
+      ],
+      "bbox_normalized": [
+        0.1547763,
+        0.0671227,
+        0.62273277,
+        0.08507909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0002",
+      "type": "formula",
+      "text": "$$ V_{s,g}=1-\\left[\\frac{m_{w}}{\\rho_{w}}+\\frac{m_{c}}{\\rho_{c}}+\\frac{m_{p}}{\\rho_{p}}+\\alpha\\right] $$",
+      "bbox_image_px": [
+        557,
+        232,
+        959,
+        323
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        557.0,
+        232.0,
+        959.0,
+        323.0
+      ],
+      "bbox_normalized": [
+        0.33675937,
+        0.09918769,
+        0.57980653,
+        0.1380932
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0003",
+      "type": "formula",
+      "text": "$$m_{s}=V_{s,g}S_{v}\\rho_{s}$$",
+      "bbox_image_px": [
+        657,
+        346,
+        829,
+        386
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        657.0,
+        346.0,
+        829.0,
+        386.0
+      ],
+      "bbox_normalized": [
+        0.39721886,
+        0.14792646,
+        0.50120919,
+        0.16502779
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0004",
+      "type": "formula",
+      "text": "$$m_{g}=V_{s,g}(1-S_{v})\\rho_{g}$$",
+      "bbox_image_px": [
+        658,
+        405,
+        877,
+        444
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        658.0,
+        405.0,
+        877.0,
+        444.0
+      ],
+      "bbox_normalized": [
+        0.39782346,
+        0.17315092,
+        0.53022975,
+        0.18982471
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0005",
+      "type": "text",
+      "text": "式中： $V_{s,g}$ —砂、石的绝对体积， $m^{3}$",
+      "bbox_image_px": [
+        255,
+        461,
+        791,
+        503
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        255.0,
+        461.0,
+        791.0,
+        503.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.19709277,
+        0.47823458,
+        0.21504917
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0006",
+      "type": "text",
+      "text": "$m _ { w }$ ——混凝土用水量，kg/ $m ^ { 3 }$ ；",
+      "bbox_image_px": [
+        255,
+        526,
+        680,
+        568
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        255.0,
+        526.0,
+        680.0,
+        568.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.22488243,
+        0.41112455,
+        0.24283882
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0007",
+      "type": "text",
+      "text": "$m_{c}$—混凝土水泥用量， $kg/m^{3}$;",
+      "bbox_image_px": [
+        255,
+        592,
+        706,
+        634
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        255.0,
+        592.0,
+        706.0,
+        634.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.25309962,
+        0.42684401,
+        0.27105601
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0008",
+      "type": "text",
+      "text": "$m_{p}$ — 混凝土掺合料用量， $kg/m^{3}$;",
+      "bbox_image_px": [
+        255,
+        655,
+        741,
+        697
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        255.0,
+        655.0,
+        741.0,
+        697.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.2800342,
+        0.44800484,
+        0.29799059
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0009",
+      "type": "text",
+      "text": "$m _ { s }$ — 混凝土砂料用量，kg/ m $^ { 3 }$",
+      "bbox_image_px": [
+        255,
+        720,
+        695,
+        763
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        255.0,
+        720.0,
+        695.0,
+        763.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.30782386,
+        0.42019347,
+        0.32620778
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0010",
+      "type": "text",
+      "text": "$m_{g}$—混凝土石料用量， $kg/m^{3}$",
+      "bbox_image_px": [
+        255,
+        786,
+        696,
+        828
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        255.0,
+        786.0,
+        696.0,
+        828.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.33604104,
+        0.42079807,
+        0.35399743
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0011",
+      "type": "text",
+      "text": "a—混凝土含气量，%。",
+      "bbox_image_px": [
+        255,
+        851,
+        599,
+        889
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        255.0,
+        851.0,
+        599.0,
+        889.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.3638307,
+        0.36215236,
+        0.38007696
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0012",
+      "type": "text",
+      "text": "Sv—体积砂率，%",
+      "bbox_image_px": [
+        255,
+        917,
+        536,
+        954
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        255.0,
+        917.0,
+        536.0,
+        954.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.39204788,
+        0.32406288,
+        0.40786661
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0013",
+      "type": "text",
+      "text": "$\\rho_{w}$ —水的密度 kg/m $^3$",
+      "bbox_image_px": [
+        253,
+        980,
+        559,
+        1022
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        253.0,
+        980.0,
+        559.0,
+        1022.0
+      ],
+      "bbox_normalized": [
+        0.15296252,
+        0.41898247,
+        0.33796856,
+        0.43693886
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0014",
+      "type": "text",
+      "text": "$\\rho_{c}$—水泥密度 kg/m $^{3}$",
+      "bbox_image_px": [
+        253,
+        1046,
+        554,
+        1088
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "bbox_pdf_pt": [
+        253.0,
+        1046.0,
+        554.0,
+        1088.0
+      ],
+      "bbox_normalized": [
+        0.15296252,
+        0.44719966,
+        0.33494559,
+        0.46515605
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0015",
+      "type": "text",
+      "text": "$\\rho_{p}$ — 掺合料密度  $kg/m^{3}$",
+      "bbox_image_px": [
+        253,
+        1109,
+        589,
+        1153
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "bbox_pdf_pt": [
+        253.0,
+        1109.0,
+        589.0,
+        1153.0
+      ],
+      "bbox_normalized": [
+        0.15296252,
+        0.47413425,
+        0.35610641,
+        0.4929457
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0016",
+      "type": "text",
+      "text": "$\\rho_{s}$—砂料饱和面干表观密度 kg/m $^{3}$",
+      "bbox_image_px": [
+        253,
+        1174,
+        753,
+        1219
+      ],
+      "source_refs": [],
+      "reading_order": 15,
+      "bbox_pdf_pt": [
+        253.0,
+        1174.0,
+        753.0,
+        1219.0
+      ],
+      "bbox_normalized": [
+        0.15296252,
+        0.5019239,
+        0.45525998,
+        0.52116289
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0017",
+      "type": "text",
+      "text": "$\\rho_{g}$—石料饱和面干表观密度 kg/m $^{3}$。",
+      "bbox_image_px": [
+        253,
+        1240,
+        769,
+        1282
+      ],
+      "source_refs": [],
+      "reading_order": 16,
+      "bbox_pdf_pt": [
+        253.0,
+        1240.0,
+        769.0,
+        1282.0
+      ],
+      "bbox_normalized": [
+        0.15296252,
+        0.53014109,
+        0.46493349,
+        0.54809748
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0018",
+      "type": "text",
+      "text": "各级石料用量按选定的级配比例计算。",
+      "bbox_image_px": [
+        255,
+        1303,
+        812,
+        1345
+      ],
+      "source_refs": [],
+      "reading_order": 17,
+      "bbox_pdf_pt": [
+        255.0,
+        1303.0,
+        812.0,
+        1345.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.55707567,
+        0.49093108,
+        0.57503206
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0019",
+      "type": "text",
+      "text": "（7）列出混凝土各组成材料的计算用量和比例",
+      "bbox_image_px": [
+        273,
+        1368,
+        948,
+        1408
+      ],
+      "source_refs": [],
+      "reading_order": 18,
+      "bbox_pdf_pt": [
+        273.0,
+        1368.0,
+        948.0,
+        1408.0
+      ],
+      "bbox_normalized": [
+        0.16505441,
+        0.58486533,
+        0.57315599,
+        0.60196665
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0020",
+      "type": "title",
+      "text": "2.2.7 混凝土配合比的试配、调整和确定",
+      "bbox_image_px": [
+        255,
+        1434,
+        868,
+        1474
+      ],
+      "source_refs": [],
+      "reading_order": 19,
+      "level": 1,
+      "bbox_pdf_pt": [
+        255.0,
+        1434.0,
+        868.0,
+        1474.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.61308251,
+        0.52478839,
+        0.63018384
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0021",
+      "type": "text",
+      "text": "（1）试配",
+      "bbox_image_px": [
+        273,
+        1499,
+        417,
+        1537
+      ],
+      "source_refs": [],
+      "reading_order": 20,
+      "bbox_pdf_pt": [
+        273.0,
+        1499.0,
+        417.0,
+        1537.0
+      ],
+      "bbox_normalized": [
+        0.16505441,
+        0.64087217,
+        0.25211608,
+        0.65711843
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0022",
+      "type": "text",
+      "text": "在混凝土配合比试配时，应采用工程中实际使用的原材料。",
+      "bbox_image_px": [
+        255,
+        1562,
+        1111,
+        1605
+      ],
+      "source_refs": [],
+      "reading_order": 21,
+      "bbox_pdf_pt": [
+        255.0,
+        1562.0,
+        1111.0,
+        1605.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.66780676,
+        0.67170496,
+        0.68619068
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0023",
+      "type": "text",
+      "text": "在混凝土试配时，每盘混凝土的最小拌和量应符合表2-18的规定，当采用机械拌和时，其拌和量不宜小于拌和机额定拌和量的 1/4。",
+      "bbox_image_px": [
+        187,
+        1628,
+        1472,
+        1733
+      ],
+      "source_refs": [],
+      "reading_order": 22,
+      "bbox_pdf_pt": [
+        187.0,
+        1628.0,
+        1472.0,
+        1733.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.69602394,
+        0.88996372,
+        0.74091492
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0024",
+      "type": "table_caption",
+      "text": "表 2-18 混凝土试配的最小拌和量",
+      "bbox_image_px": [
+        586,
+        1759,
+        1102,
+        1799
+      ],
+      "source_refs": [],
+      "reading_order": 23,
+      "parent_id": "candidate.block.p5.0025",
+      "bbox_pdf_pt": [
+        586.0,
+        1759.0,
+        1102.0,
+        1799.0
+      ],
+      "bbox_normalized": [
+        0.35429262,
+        0.75203078,
+        0.6662636,
+        0.76913211
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0025",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>骨料最大粒径 (mm)</td><td>拌和物数量 (L)</td></tr><tr><td>20</td><td>15</td></tr><tr><td>40</td><td>25</td></tr><tr><td>≥80</td><td>40</td></tr></table>",
+      "bbox_image_px": [
+        177,
+        1817,
+        1515,
+        1988
+      ],
+      "source_refs": [],
+      "reading_order": 24,
+      "html": "<table border=\"1\"><tr><td>骨料最大粒径 (mm)</td><td>拌和物数量 (L)</td></tr><tr><td>20</td><td>15</td></tr><tr><td>40</td><td>25</td></tr><tr><td>≥80</td><td>40</td></tr></table>",
+      "bbox_pdf_pt": [
+        177.0,
+        1817.0,
+        1515.0,
+        1988.0
+      ],
+      "bbox_normalized": [
+        0.1070133,
+        0.7768277,
+        0.91596131,
+        0.84993587
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0026",
+      "type": "text",
+      "text": "按计算的配合比进行试拌，根据坍落度、含气量、泌水、离析等情况判断混凝土拌和物的工作性，对初步确定的用水量、砂率、外加剂掺量等进行适当调整。用选定的水",
+      "bbox_image_px": [
+        187,
+        1988,
+        1465,
+        2093
+      ],
+      "source_refs": [],
+      "reading_order": 25,
+      "bbox_pdf_pt": [
+        187.0,
+        1988.0,
+        1465.0,
+        2093.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.84993587,
+        0.88573156,
+        0.89482685
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0027",
+      "type": "page_number",
+      "text": "- 34 -",
+      "bbox_image_px": [
+        804,
+        2171,
+        887,
+        2196
+      ],
+      "source_refs": [],
+      "reading_order": 26,
+      "bbox_pdf_pt": [
+        804.0,
+        2171.0,
+        887.0,
+        2196.0
+      ],
+      "bbox_normalized": [
+        0.48609432,
+        0.92817443,
+        0.5362757,
+        0.93886276
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p5.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0016": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0017": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0018": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0019": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0020": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0021": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0022": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0023": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0024": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0025": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0026": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0027": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

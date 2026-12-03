@@ -1,0 +1,1574 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_d3d0a5b4",
+  "page": 8,
+  "annotator": "anonymous",
+  "revision": 6,
+  "updated_at": "2026-10-27T11:16:19+00:00",
+  "base_signature_at_write": "a20c20de485a1bdd",
+  "signature": "e2e0f78ca2930ba7",
+  "chain_blocks": 35,
+  "annotated_blocks": 35,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p8.0005",
+      "at": "2026-10-26T08:33:09+00:00",
+      "fields": [
+        "type",
+        "text→formula"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p8.0013",
+      "at": "2026-10-26T08:33:21+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p8.0019",
+      "at": "2026-10-26T08:33:29+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p8.0023",
+      "at": "2026-10-26T08:33:32+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p8.0032",
+      "at": "2026-10-26T08:33:38+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p8.0033",
+      "at": "2026-10-27T11:16:19+00:00",
+      "fields": [
+        "cross_page_text.continued_by_block_id"
+      ],
+      "note": "reciprocal of candidate.block.p9.0003",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p8.0001",
+      "type": "header",
+      "text": "https://doi.org/10.1038/s42004-026-02188-z",
+      "bbox_image_px": [
+        106,
+        66,
+        551,
+        92
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        106.0,
+        66.0,
+        551.0,
+        92.0
+      ],
+      "bbox_normalized": [
+        0.06408706,
+        0.03004096,
+        0.3331318,
+        0.04187528
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0002",
+      "type": "header",
+      "text": "Article",
+      "bbox_image_px": [
+        1469,
+        62,
+        1561,
+        90
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1469.0,
+        62.0,
+        1561.0,
+        90.0
+      ],
+      "bbox_normalized": [
+        0.88814994,
+        0.0282203,
+        0.94377267,
+        0.04096495
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0003",
+      "type": "text",
+      "text": "In this case, the closed form conditional velocity simplifies to $u_t(x_t|x_1) = \\frac{x_1 - x_t}{1 - t}$ . The FM $u_t^\\theta(x_t)$ (parametrized by $\\theta$ ) models the conditional velocity, and it is trained to minimize the following loss",
+      "bbox_image_px": [
+        103,
+        130,
+        824,
+        222
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        103.0,
+        130.0,
+        824.0,
+        222.0
+      ],
+      "bbox_normalized": [
+        0.06227328,
+        0.0591716,
+        0.49818622,
+        0.10104688
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0004",
+      "type": "formula",
+      "text": "$${\\mathcal{L}}_{\\mathrm{{CFM}}}(\\theta)=\\mathbb{E}_{t,{x}_{t},{x}_{1}}\\parallel{u}_{t}^{\\theta}\\left({x}_{t}\\right)-{u}_{t}\\left({{x}_{t}|{x}_{1}}\\right)\\parallel^{2},\\tag{5}$$",
+      "bbox_image_px": [
+        255,
+        248,
+        820,
+        303
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        255.0,
+        248.0,
+        820.0,
+        303.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.1128812,
+        0.49576784,
+        0.13791534
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0005",
+      "type": "formula",
+      "text": "where $t \\sim U[0,1], x_t \\sim p_{t|1}(\\cdot|x_1), x_1 \\sim p_1$.",
+      "bbox_image_px": [
+        256,
+        297,
+        675,
+        327
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        256.0,
+        297.0,
+        675.0,
+        327.0
+      ],
+      "bbox_normalized": [
+        0.1547763,
+        0.13518434,
+        0.40810157,
+        0.14883933
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0006",
+      "type": "text",
+      "text": "FM is further extended to be capable of generating categorical data $^{52,53}$ , referred to as Discrete Flow Matching (DFM). It builds a probability flow by using Continuous Time Markov Chains (CTMCs) to describe jump activities among states. Combination of continuous and discrete flow facilitate the multimodal generative model for molecules.",
+      "bbox_image_px": [
+        103,
+        367,
+        824,
+        518
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        103.0,
+        367.0,
+        824.0,
+        518.0
+      ],
+      "bbox_normalized": [
+        0.06227328,
+        0.16704597,
+        0.49818622,
+        0.23577606
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0007",
+      "type": "text",
+      "text": "FM for 3D molecular design. In this work, we consider SemlaFlow $^{17}$ a state-of-the-art FM model for de novo generation of 3D molecules. Each molecule is represented as a tuple $z_{1} = (x_{1}, a_{1}, b_{1}, c_{1})$ of atomic coordinates $x_{1} \\in \\mathbb{R}^{3}$ , atomic types $a_{1} \\in \\mathcal{A}$ , bond types $b_{1} \\in \\mathcal{B}$ , and formal charges $c_{1} \\in \\mathcal{C}$ , respectively. $\\mathcal{A}, \\mathcal{B}$ , and $\\mathcal{C}$ are discrete sets defining the possible atom, bond, and charge types. Instead of predicting velocity field $u_{t}$ , the SemlaFlow model $f_{\\theta}$ is trained to directly predict data points $\\hat{z}_{1} = (\\hat{x}_{1}, \\hat{a}_{1}, \\hat{b}_{1}, \\hat{c}_{1}) = f_{\\theta}(z_{t})$ given $z_{t}$ . Note that $\\hat{a}_{1}, \\hat{b}_{1}$ , and $\\hat{c}_{1}$ are probability vectors. At inference time, the noise is first sampled from the scaled distribution $p_{noise}^{\\pi}(z_{0}|m)$ where $m > 0$ represents the number of atoms. For the coordinates, an Euler solver is used to integrate the ODE following:",
+      "bbox_image_px": [
+        103,
+        545,
+        825,
+        907
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        103.0,
+        545.0,
+        825.0,
+        907.0
+      ],
+      "bbox_normalized": [
+        0.06227328,
+        0.24806554,
+        0.49879081,
+        0.41283569
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0008",
+      "type": "formula",
+      "text": "$$x_{t+\\Delta t}=x_t+\\frac{\\hat{x}_1-x_t}{1-t}\\Delta t,\\tag{6}$$",
+      "bbox_image_px": [
+        334,
+        932,
+        822,
+        993
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        334.0,
+        932.0,
+        822.0,
+        993.0
+      ],
+      "bbox_normalized": [
+        0.2019347,
+        0.42421484,
+        0.49697703,
+        0.45197997
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0009",
+      "type": "text",
+      "text": "where  $\\Delta t$ is the step size. The categorical variables are sequentially sampled using the strategy described by Campbell et al. $^{52}$ which requires the current state (e.g.  $a_{t}$ ) and the predicted state (e.g.  $\\hat{a}_{1}$ ). The final loss function for training SemlaFlow can be written as:",
+      "bbox_image_px": [
+        103,
+        1024,
+        824,
+        1145
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        103.0,
+        1024.0,
+        824.0,
+        1145.0
+      ],
+      "bbox_normalized": [
+        0.06227328,
+        0.46609012,
+        0.49818622,
+        0.52116523
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0010",
+      "type": "formula",
+      "text": "$$\\mathcal{L}(\\theta)=\\lambda_x\\parallel\\hat{x}_1-x_1\\parallel^2+\\lambda_aa_1\\log(\\hat{a}_1)+\\lambda_bb_1\\log(\\hat{b}_1)+\\lambda_cc_1\\log(\\hat{c}_1)\\tag{7}$$",
+      "bbox_image_px": [
+        131,
+        1173,
+        822,
+        1246
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        131.0,
+        1173.0,
+        822.0,
+        1246.0
+      ],
+      "bbox_normalized": [
+        0.07920193,
+        0.53390988,
+        0.49697703,
+        0.56713701
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0011",
+      "type": "formula",
+      "text": "$${\\mathcal{L}}_{\\mathrm{{SemlaFlow}}}(\\theta)={\\mathbb{E}}_{t,{z}_{t},{z}_{1}}\\left[{\\mathcal{L}(\\theta)}\\right],\\tag{8}$$",
+      "bbox_image_px": [
+        316,
+        1274,
+        822,
+        1312
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        316.0,
+        1274.0,
+        822.0,
+        1312.0
+      ],
+      "bbox_normalized": [
+        0.191052,
+        0.57988166,
+        0.49697703,
+        0.59717797
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0012",
+      "type": "text",
+      "text": "where $t \\sim U[0, 1], z_t \\sim p_{t|1}(\\cdot |z_1), z_1 \\sim p_1$ . The loss function uses weighting factors of $\\lambda_x = 1.0, \\lambda_a = 0.2, \\lambda_b = 1.0$ , and $\\lambda_c = 1.0$ , matching the default values used in the original SemlaFlow work $^{17}$ .",
+      "bbox_image_px": [
+        103,
+        1349,
+        824,
+        1441
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        103.0,
+        1349.0,
+        824.0,
+        1441.0
+      ],
+      "bbox_normalized": [
+        0.06227328,
+        0.61401912,
+        0.49818622,
+        0.6558944
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0013",
+      "type": "text",
+      "text": "Reinforcement learning framework",
+      "bbox_image_px": [
+        103,
+        1470,
+        504,
+        1498
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        103.0,
+        1470.0,
+        504.0,
+        1498.0
+      ],
+      "bbox_normalized": [
+        0.06227328,
+        0.66909422,
+        0.30471584,
+        0.68183887
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0014",
+      "type": "text",
+      "text": "Given a trained SemlaFlow model, denoted as the prior  $f_{\\theta}$ , our goal is to fine-tune a copy of this model,  $f_{\\theta_{\\text{agent}}}$  (referred to as the agent), to generate molecules that satisfy a set of desired properties. These properties are represented by a reward function  $r(z_1) \\in [0, 1]$ , where values near 0 correspond to low scores and values near 1 to high scores. Within this reinforcement learning framework, the generative distribution is adjusted so that molecules with higher scores are assigned higher probabilities. Formally, given a reward function  $r(z_1)$  our goal is to re-weight the probability distribution of the agent as",
+      "bbox_image_px": [
+        103,
+        1498,
+        824,
+        1769
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "bbox_pdf_pt": [
+        103.0,
+        1498.0,
+        824.0,
+        1769.0
+      ],
+      "bbox_normalized": [
+        0.06227328,
+        0.68183887,
+        0.49818622,
+        0.80518889
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0015",
+      "type": "formula",
+      "text": "$$p_{\\mathrm{agent}}(z_1)=\\frac{r(z_1)p(z_1)}{\\int r(z_1)p(z_1)dz_1}\\tag{9}$$",
+      "bbox_image_px": [
+        318,
+        1795,
+        822,
+        1863
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "bbox_pdf_pt": [
+        318.0,
+        1795.0,
+        822.0,
+        1863.0
+      ],
+      "bbox_normalized": [
+        0.19226119,
+        0.81702321,
+        0.49697703,
+        0.84797451
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0016",
+      "type": "text",
+      "text": "for which we adapt the loss strategy of refs. 54 55, generalizing it (and proving it in Supplementary Information Section 1) to categorical variables, that is",
+      "bbox_image_px": [
+        103,
+        1885,
+        824,
+        1975
+      ],
+      "source_refs": [],
+      "reading_order": 15,
+      "bbox_pdf_pt": [
+        103.0,
+        1885.0,
+        824.0,
+        1975.0
+      ],
+      "bbox_normalized": [
+        0.06227328,
+        0.85798817,
+        0.49818622,
+        0.89895312
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0017",
+      "type": "formula",
+      "text": "$${\\mathcal{L}}_{\\mathrm{{RL}}}({\\theta}_{\\text{agent}})=\\mathbb{E}_{t,{z}_{1},{z}_{1}^{\\text{agent}}}\\left[r\\left({z}_{1}^{\\text{agent}}\\right)\\mathcal{L}\\left({\\theta}_{\\text{agent}}\\right)\\right],\\tag{10}$$",
+      "bbox_image_px": [
+        253,
+        2004,
+        822,
+        2056
+      ],
+      "source_refs": [],
+      "reading_order": 16,
+      "bbox_pdf_pt": [
+        253.0,
+        2004.0,
+        822.0,
+        2056.0
+      ],
+      "bbox_normalized": [
+        0.15296252,
+        0.91215294,
+        0.49697703,
+        0.93582157
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0018",
+      "type": "text",
+      "text": "where $z_{1}^{\\text{agent}}$ is generated by the agent, $f_{\\theta_{\\text{agent}}}$ and $\\mathcal{L}(\\theta_{\\text{agent}})$ is the loss defined in Eq. (7) but applied to the agent's weights.",
+      "bbox_image_px": [
+        844,
+        127,
+        1563,
+        193
+      ],
+      "source_refs": [],
+      "reading_order": 17,
+      "bbox_pdf_pt": [
+        844.0,
+        127.0,
+        1563.0,
+        193.0
+      ],
+      "bbox_normalized": [
+        0.51027811,
+        0.0578061,
+        0.94498186,
+        0.08784706
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0019",
+      "type": "text",
+      "text": "Adaptive molecular size",
+      "bbox_image_px": [
+        844,
+        220,
+        1120,
+        246
+      ],
+      "source_refs": [],
+      "reading_order": 18,
+      "bbox_pdf_pt": [
+        844.0,
+        220.0,
+        1120.0,
+        246.0
+      ],
+      "bbox_normalized": [
+        0.51027811,
+        0.10013655,
+        0.67714631,
+        0.11197087
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0020",
+      "type": "text",
+      "text": "The molecular generation process with SemlaFlow requires to specify the molecular size, i.e. the number of atoms m. The molecular size directly influences both novelty and quality of the generated ligands. To remove the bias introduced by manual selection, the molecular size is sampled from an adaptive probability distributions which is jointly learned with  $\\theta_{\\text{agent}}$ . Each size m is associated with an independent Beta distribution parameterized by ( $\\alpha, \\beta$ ). At the beginning of each epoch, we sample once from each of the m Beta distributions and m to the index corresponding to the largest sample (i.e., the argmax). After generation, the Beta distribution corresponding to the selected size m is updated based on the average reward  $\\bar{r}^{(i)}$  obtained in epoch i. Specifically, after each epoch, the parameters are updated as follows",
+      "bbox_image_px": [
+        840,
+        248,
+        1565,
+        609
+      ],
+      "source_refs": [],
+      "reading_order": 19,
+      "bbox_pdf_pt": [
+        840.0,
+        248.0,
+        1565.0,
+        609.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.1128812,
+        0.94619105,
+        0.27719618
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0021",
+      "type": "formula",
+      "text": "$${\\alpha}^{(i+1)}={\\alpha}^{(i)}+{\\bar{r}}^{(i)}\\quad{\\beta}^{(i+1)}={\\beta}^{(i)}+1-{\\bar{r}}^{(i)}.\\tag{11}$$",
+      "bbox_image_px": [
+        986,
+        635,
+        1561,
+        674
+      ],
+      "source_refs": [],
+      "reading_order": 20,
+      "bbox_pdf_pt": [
+        986.0,
+        635.0,
+        1561.0,
+        674.0
+      ],
+      "bbox_normalized": [
+        0.59613059,
+        0.2890305,
+        0.94377267,
+        0.30678198
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0022",
+      "type": "text",
+      "text": "This formulation increases the expected value of the Beta distribution for molecular sizes that consistently achieve higher rewards while preserving stochasticity in the selection process.",
+      "bbox_image_px": [
+        842,
+        694,
+        1563,
+        787
+      ],
+      "source_refs": [],
+      "reading_order": 21,
+      "bbox_pdf_pt": [
+        842.0,
+        694.0,
+        1563.0,
+        787.0
+      ],
+      "bbox_normalized": [
+        0.50906892,
+        0.3158853,
+        0.94498186,
+        0.35821575
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0023",
+      "type": "text",
+      "text": "General reward function settings",
+      "bbox_image_px": [
+        844,
+        815,
+        1219,
+        844
+      ],
+      "source_refs": [],
+      "reading_order": 22,
+      "bbox_pdf_pt": [
+        844.0,
+        815.0,
+        1219.0,
+        844.0
+      ],
+      "bbox_normalized": [
+        0.51027811,
+        0.3709604,
+        0.73700121,
+        0.38416022
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0024",
+      "type": "text",
+      "text": "Different molecular properties exhibit heterogeneously distributed scores; for example, the QED score lies in  $[0,1]$ , while dockinging scores span R. To ensure comparability, raw scores are normalized to  $(0,1)$  using a sigmoid, a reverse sigmoid, or a double sigmoid transformation. The sigmoid is used when higher scores above a threshold are desirable, the reverse sigmoid is applied when lower scores are preferable, and the double sigmoid is employed to reward scores falling within a specific range. The sigmoid function is defined as",
+      "bbox_image_px": [
+        840,
+        844,
+        1563,
+        1081
+      ],
+      "source_refs": [],
+      "reading_order": 23,
+      "bbox_pdf_pt": [
+        840.0,
+        844.0,
+        1563.0,
+        1081.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.38416022,
+        0.94498186,
+        0.49203459
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0025",
+      "type": "formula",
+      "text": "$$\\sigma\\left(s(z);{k}_{1},{b}_{1}\\right)=\\frac{1}{1+e^{-{k}_{1}\\left(s(z)-{b}_{1}\\right)}},\\tag{12}$$",
+      "bbox_image_px": [
+        1034,
+        1109,
+        1561,
+        1171
+      ],
+      "source_refs": [],
+      "reading_order": 24,
+      "bbox_pdf_pt": [
+        1034.0,
+        1109.0,
+        1561.0,
+        1171.0
+      ],
+      "bbox_normalized": [
+        0.62515115,
+        0.50477924,
+        0.94377267,
+        0.53299954
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0026",
+      "type": "text",
+      "text": "where $s(z)$ represents a raw score, $k_1$ and $b_1$ denote the slope and center of the sigmoid function, respectively. The reverse $\\sigma_r$ and double sigmoid $\\sigma_d$ are defined as",
+      "bbox_image_px": [
+        842,
+        1202,
+        1566,
+        1290
+      ],
+      "source_refs": [],
+      "reading_order": 25,
+      "bbox_pdf_pt": [
+        842.0,
+        1202.0,
+        1566.0,
+        1290.0
+      ],
+      "bbox_normalized": [
+        0.50906892,
+        0.5471097,
+        0.94679565,
+        0.58716431
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0027",
+      "type": "formula",
+      "text": "$$\\sigma_{r}(s(z);k_{2},b_{2})=1-\\sigma(s(z);k_{2},b_{2}),\\sigma_{d}(s(z);k_{1},k_{2},b_{1},b_{2})=\\sigma(s(z);k_{1},b_{1})-\\sigma(s(z);k_{2},b_{2}).$$",
+      "bbox_image_px": [
+        840,
+        1325,
+        1558,
+        1356
+      ],
+      "source_refs": [],
+      "reading_order": 26,
+      "bbox_pdf_pt": [
+        840.0,
+        1325.0,
+        1558.0,
+        1356.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.60309513,
+        0.94195889,
+        0.61720528
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0028",
+      "type": "text",
+      "text": "These parameters  $(k_{1}, k_{2}, b_{1}, and b_{2})$  directly control the steepness and shift of the mapping, thereby modulating sensitivity of the reward function. Their values are selected empirically, based on the prior distribution of molecular properties and desired training speed. For n scores components  $s_{1}, \\ldots, s_{n}$ , the total reward is defined as the weighted geometric averages of the all normalized scores",
+      "bbox_image_px": [
+        840,
+        1380,
+        1563,
+        1558
+      ],
+      "source_refs": [],
+      "reading_order": 27,
+      "bbox_pdf_pt": [
+        840.0,
+        1380.0,
+        1563.0,
+        1558.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.62812927,
+        0.94498186,
+        0.70914884
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0029",
+      "type": "formula",
+      "text": "$$r\\left(z\\right)=\\left[{{\\prod}_{i}{\\sigma}_{i}\\left({s}_{i}\\left(z\\right)\\right)}^{{\\omega}_{i}}\\right]^{1/\\mathop{\\sum}\\nolimits_{{i}}{\\omega}_{i}}\\tag{13}$$",
+      "bbox_image_px": [
+        1049,
+        1586,
+        1561,
+        1681
+      ],
+      "source_refs": [],
+      "reading_order": 28,
+      "bbox_pdf_pt": [
+        1049.0,
+        1586.0,
+        1561.0,
+        1681.0
+      ],
+      "bbox_normalized": [
+        0.63422007,
+        0.72189349,
+        0.94377267,
+        0.76513427
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0030",
+      "type": "text",
+      "text": "where $\\sigma_{i}$ denotes a type among sigmoid,reverse sigmoid, or double sigmoid, $\\omega_{i}>0$ denotes the weighting factor of corresponding component.",
+      "bbox_image_px": [
+        842,
+        1707,
+        1560,
+        1766
+      ],
+      "source_refs": [],
+      "reading_order": 29,
+      "bbox_pdf_pt": [
+        842.0,
+        1707.0,
+        1560.0,
+        1766.0
+      ],
+      "bbox_normalized": [
+        0.50906892,
+        0.77696859,
+        0.94316808,
+        0.8038234
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0031",
+      "type": "text",
+      "text": "We compute the average reward by subtracting the batch-averaged reward  $\\bar{r}(z)$  from each individual reward  $r(z)$  within the batch. The resulting centered rewards serve as weighting factors during RL training, effectively emphasizing relative performance within the batch rather than absolute values. Empirically, we observed that subtracting the mean improves convergence.",
+      "bbox_image_px": [
+        840,
+        1769,
+        1563,
+        1947
+      ],
+      "source_refs": [],
+      "reading_order": 30,
+      "bbox_pdf_pt": [
+        840.0,
+        1769.0,
+        1563.0,
+        1947.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.80518889,
+        0.94498186,
+        0.88620847
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0032",
+      "type": "text",
+      "text": "Regularization",
+      "bbox_image_px": [
+        844,
+        1975,
+        1014,
+        2004
+      ],
+      "source_refs": [],
+      "reading_order": 31,
+      "bbox_pdf_pt": [
+        844.0,
+        1975.0,
+        1014.0,
+        2004.0
+      ],
+      "bbox_normalized": [
+        0.51027811,
+        0.89895312,
+        0.61305925,
+        0.91215294
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0033",
+      "type": "text",
+      "text": "To mitigate the issue of policy collapse in online training, we introduced a regularization term to constrain the agent model's parameters proximal to",
+      "bbox_image_px": [
+        842,
+        2004,
+        1563,
+        2067
+      ],
+      "source_refs": [],
+      "reading_order": 32,
+      "cross_page_text": {
+        "continued_by_block_id": "candidate.block.p9.0003",
+        "status": "CHECK",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        842.0,
+        2004.0,
+        1563.0,
+        2067.0
+      ],
+      "bbox_normalized": [
+        0.50906892,
+        0.91215294,
+        0.94498186,
+        0.9408284
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0034",
+      "type": "footer",
+      "text": "Communications Chemistry | (2026)9:291",
+      "bbox_image_px": [
+        104,
+        2116,
+        521,
+        2144
+      ],
+      "source_refs": [],
+      "reading_order": 33,
+      "bbox_pdf_pt": [
+        104.0,
+        2116.0,
+        521.0,
+        2144.0
+      ],
+      "bbox_normalized": [
+        0.06287787,
+        0.96313154,
+        0.31499395,
+        0.97587619
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0035",
+      "type": "page_number",
+      "text": "8",
+      "bbox_image_px": [
+        1543,
+        2118,
+        1563,
+        2140
+      ],
+      "source_refs": [],
+      "reading_order": 34,
+      "bbox_pdf_pt": [
+        1543.0,
+        2118.0,
+        1563.0,
+        2140.0
+      ],
+      "bbox_normalized": [
+        0.93288996,
+        0.96404188,
+        0.94498186,
+        0.97405553
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p8.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0016": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0017": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0018": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0019": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0020": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0021": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0022": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0023": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0024": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0025": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0026": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0027": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0028": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0029": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0030": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0031": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0032": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0033": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0034": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0035": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

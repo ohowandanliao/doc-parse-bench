@@ -1,0 +1,705 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "水利混凝土配合比_抽样部分5",
+  "page": 2,
+  "annotator": "anonymous",
+  "revision": 4,
+  "updated_at": "2026-10-28T06:48:42+00:00",
+  "base_signature_at_write": "d8d1e9860b86695b",
+  "signature": "3aa92312999e7ce6",
+  "chain_blocks": 14,
+  "annotated_blocks": 14,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p2.0006",
+      "at": "2026-10-26T12:13:31+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p2.0005",
+      "at": "2026-10-26T12:48:38+00:00",
+      "fields": [
+        "type",
+        "footnote→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p2.0014",
+      "at": "2026-10-27T03:24:21+00:00",
+      "fields": [
+        "order 14→4"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p2.0003",
+      "at": "2026-10-28T06:48:42+00:00",
+      "fields": [
+        "type",
+        "image→chart"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "table_caption",
+      "text": "表 2-129 砂颗粒级配检验结果",
+      "bbox_image_px": [
+        604,
+        199,
+        1068,
+        236
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "parent_id": "candidate.block.p2.0002",
+      "bbox_pdf_pt": [
+        604.0,
+        199.0,
+        1068.0,
+        236.0
+      ],
+      "bbox_normalized": [
+        0.36517533,
+        0.08507909,
+        0.64570738,
+        0.10089782
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td rowspan=\"2\">筛孔尺寸</td><td colspan=\"2\">筛余量(g)</td><td colspan=\"2\">分计筛余百分 率</td><td colspan=\"2\">累积筛余百分 率</td><td>砂颗粒级配曲线图</td></tr><tr><td>1</td><td>2</td><td>1</td><td>2</td><td>1</td><td>2</td><td rowspan=\"9\"></td></tr><tr><td>5.0mm</td><td>15</td><td>14</td><td>3.0</td><td>2.8</td><td>3.0.</td><td>2.8</td></tr><tr><td>2.50mm</td><td>33</td><td>34</td><td>6.6</td><td>6.8</td><td>9.6</td><td>9.6</td></tr><tr><td>1.25mm</td><td>67</td><td>66</td><td>13.4</td><td>13.2</td><td>23.0</td><td>22.8</td></tr><tr><td>0.63mm</td><td>112</td><td>113</td><td>22.4</td><td>22.6</td><td>45.4</td><td>45.4</td></tr><tr><td>0.315mm</td><td>219</td><td>218</td><td>43.8</td><td>43.6</td><td>89.2</td><td>89.0</td></tr><tr><td>0.16mm</td><td>36</td><td>35</td><td>7.2</td><td>7.0</td><td>96.4</td><td>96.0</td></tr><tr><td>筛底</td><td>18</td><td>20</td><td>3.6</td><td>4.0</td><td>100</td><td>100</td></tr><tr><td>合计</td><td>500</td><td>500</td><td colspan=\"2\"></td><td colspan=\"2\"></td></tr><tr><td>细度模数</td><td colspan=\"6\">FM=2.56</td><td>级配区属 中砂区</td></tr></table>",
+      "bbox_image_px": [
+        177,
+        257,
+        1500,
+        739
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "html": "<table border=\"1\"><tr><td rowspan=\"2\">筛孔尺寸</td><td colspan=\"2\">筛余量(g)</td><td colspan=\"2\">分计筛余百分 率</td><td colspan=\"2\">累积筛余百分 率</td><td>砂颗粒级配曲线图</td></tr><tr><td>1</td><td>2</td><td>1</td><td>2</td><td>1</td><td>2</td><td rowspan=\"9\"></td></tr><tr><td>5.0mm</td><td>15</td><td>14</td><td>3.0</td><td>2.8</td><td>3.0.</td><td>2.8</td></tr><tr><td>2.50mm</td><td>33</td><td>34</td><td>6.6</td><td>6.8</td><td>9.6</td><td>9.6</td></tr><tr><td>1.25mm</td><td>67</td><td>66</td><td>13.4</td><td>13.2</td><td>23.0</td><td>22.8</td></tr><tr><td>0.63mm</td><td>112</td><td>113</td><td>22.4</td><td>22.6</td><td>45.4</td><td>45.4</td></tr><tr><td>0.315mm</td><td>219</td><td>218</td><td>43.8</td><td>43.6</td><td>89.2</td><td>89.0</td></tr><tr><td>0.16mm</td><td>36</td><td>35</td><td>7.2</td><td>7.0</td><td>96.4</td><td>96.0</td></tr><tr><td>筛底</td><td>18</td><td>20</td><td>3.6</td><td>4.0</td><td>100</td><td>100</td></tr><tr><td>合计</td><td>500</td><td>500</td><td colspan=\"2\"></td><td colspan=\"2\"></td></tr><tr><td>细度模数</td><td colspan=\"6\">FM=2.56</td><td>级配区属 中砂区</td></tr></table>",
+      "bbox_pdf_pt": [
+        177.0,
+        257.0,
+        1500.0,
+        739.0
+      ],
+      "bbox_normalized": [
+        0.1070133,
+        0.10987602,
+        0.90689238,
+        0.31594699
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0003",
+      "type": "chart",
+      "bbox_image_px": [
+        968,
+        351,
+        1464,
+        667
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        968.0,
+        351.0,
+        1464.0,
+        667.0
+      ],
+      "bbox_normalized": [
+        0.58524788,
+        0.15006413,
+        0.88512696,
+        0.2851646
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0014",
+      "type": "table_caption",
+      "text": "表 2-130 砂品质检验结果",
+      "bbox_image_px": [
+        638,
+        770,
+        1035,
+        809
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "parent_id": "candidate.block.p2.0004",
+      "bbox_pdf_pt": [
+        638.0,
+        770.0,
+        1035.0,
+        809.0
+      ],
+      "bbox_normalized": [
+        0.38573156,
+        0.32920051,
+        0.62575574,
+        0.34587431
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0004",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>项目</td><td>细度模数</td><td>含泥量(%)</td><td>吸水率(%)</td><td>坚固性(%)</td><td>表观密度(kg/m3)</td><td>堆积密度(kg/m3)</td><td>SO3(%)</td><td>有机质含量</td><td>云母含量(%)</td></tr><tr><td>测值</td><td>2.56</td><td>0.4</td><td>1.3</td><td>7</td><td>2630</td><td>1580</td><td>0.41</td><td>浅于标准色</td><td>0.4</td></tr><tr><td>DL/T5114-2001</td><td>2.2~3.0</td><td>≤3</td><td>-</td><td>≤8</td><td>≥2500</td><td>-</td><td>≤1</td><td>浅于标准色</td><td>≤2</td></tr></table>",
+      "bbox_image_px": [
+        177,
+        830,
+        1500,
+        1003
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "html": "<table border=\"1\"><tr><td>项目</td><td>细度模数</td><td>含泥量(%)</td><td>吸水率(%)</td><td>坚固性(%)</td><td>表观密度(kg/m3)</td><td>堆积密度(kg/m3)</td><td>SO3(%)</td><td>有机质含量</td><td>云母含量(%)</td></tr><tr><td>测值</td><td>2.56</td><td>0.4</td><td>1.3</td><td>7</td><td>2630</td><td>1580</td><td>0.41</td><td>浅于标准色</td><td>0.4</td></tr><tr><td>DL/T5114-2001</td><td>2.2~3.0</td><td>≤3</td><td>-</td><td>≤8</td><td>≥2500</td><td>-</td><td>≤1</td><td>浅于标准色</td><td>≤2</td></tr></table>",
+      "bbox_pdf_pt": [
+        177.0,
+        830.0,
+        1500.0,
+        1003.0
+      ],
+      "bbox_normalized": [
+        0.1070133,
+        0.3548525,
+        0.90689238,
+        0.42881573
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0005",
+      "type": "text",
+      "text": "根据表中检测结果，砂颗粒级配基本合理，属中砂。",
+      "bbox_image_px": [
+        255,
+        1003,
+        1011,
+        1041
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        255.0,
+        1003.0,
+        1011.0,
+        1041.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.42881573,
+        0.61124547,
+        0.44506199
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0006",
+      "type": "text",
+      "text": "②粗骨料",
+      "bbox_image_px": [
+        256,
+        1067,
+        399,
+        1104
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        256.0,
+        1067.0,
+        399.0,
+        1104.0
+      ],
+      "bbox_normalized": [
+        0.1547763,
+        0.45617785,
+        0.24123337,
+        0.47199658
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0007",
+      "type": "text",
+      "text": "粗骨料为葛洲坝集团公司生产加工的人工碎石，粗骨料品质检验结果见表2-131。",
+      "bbox_image_px": [
+        255,
+        1132,
+        1434,
+        1172
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        255.0,
+        1132.0,
+        1434.0,
+        1172.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.48396751,
+        0.86698912,
+        0.50106883
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0008",
+      "type": "table_caption",
+      "text": "表 2-131 粗骨料质量检验结果",
+      "bbox_image_px": [
+        604,
+        1198,
+        1068,
+        1237
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "parent_id": "candidate.block.p2.0009",
+      "bbox_pdf_pt": [
+        604.0,
+        1198.0,
+        1068.0,
+        1237.0
+      ],
+      "bbox_normalized": [
+        0.36517533,
+        0.51218469,
+        0.64570738,
+        0.52885849
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0009",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>粒径(mm)</td><td>表观 密度 (kg/m3)</td><td>堆积 密度 (kg/m3)</td><td>紧密 密度 (kg/m3)</td><td>空隙 率 (%)</td><td>针片状 (%)</td><td>吸水 率 (%)</td><td>超径 (%)</td><td>逊径 (%)</td><td>有机质 含量</td><td>坚固性 (%)</td><td>SO3 (%)</td></tr><tr><td>5~20</td><td>2720</td><td>1500</td><td>1560</td><td>43</td><td>6</td><td>0.25</td><td>0</td><td>0</td><td rowspan=\"3\">浅于标 准色</td><td rowspan=\"3\">2</td><td rowspan=\"3\">0.23</td></tr><tr><td>20~40</td><td>2710</td><td>1440</td><td>1540</td><td>43</td><td>4</td><td>0.25</td><td>0</td><td>0</td></tr><tr><td>40~80</td><td>2700</td><td>1400</td><td>1500</td><td>45</td><td>6</td><td>0.25</td><td>0</td><td>0</td></tr><tr><td>DL/T5144- 2001</td><td>≥2550</td><td>-</td><td>-</td><td>-</td><td>≤15</td><td>≤2.5</td><td>&lt;5</td><td>&lt;10</td><td>浅于标 准色</td><td>≤5</td><td>≤0.5</td></tr></table>",
+      "bbox_image_px": [
+        177,
+        1256,
+        1500,
+        1548
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "html": "<table border=\"1\"><tr><td>粒径(mm)</td><td>表观 密度 (kg/m3)</td><td>堆积 密度 (kg/m3)</td><td>紧密 密度 (kg/m3)</td><td>空隙 率 (%)</td><td>针片状 (%)</td><td>吸水 率 (%)</td><td>超径 (%)</td><td>逊径 (%)</td><td>有机质 含量</td><td>坚固性 (%)</td><td>SO3 (%)</td></tr><tr><td>5~20</td><td>2720</td><td>1500</td><td>1560</td><td>43</td><td>6</td><td>0.25</td><td>0</td><td>0</td><td rowspan=\"3\">浅于标 准色</td><td rowspan=\"3\">2</td><td rowspan=\"3\">0.23</td></tr><tr><td>20~40</td><td>2710</td><td>1440</td><td>1540</td><td>43</td><td>4</td><td>0.25</td><td>0</td><td>0</td></tr><tr><td>40~80</td><td>2700</td><td>1400</td><td>1500</td><td>45</td><td>6</td><td>0.25</td><td>0</td><td>0</td></tr><tr><td>DL/T5144- 2001</td><td>≥2550</td><td>-</td><td>-</td><td>-</td><td>≤15</td><td>≤2.5</td><td>&lt;5</td><td>&lt;10</td><td>浅于标 准色</td><td>≤5</td><td>≤0.5</td></tr></table>",
+      "bbox_pdf_pt": [
+        177.0,
+        1256.0,
+        1500.0,
+        1548.0
+      ],
+      "bbox_normalized": [
+        0.1070133,
+        0.53698162,
+        0.90689238,
+        0.66182129
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0010",
+      "type": "text",
+      "text": "根据设计要求，普通混凝土采用二级配和三级配，良好的骨料级配，可以减少孔隙率，增强密实性，节约胶凝材用量。骨料级配试验按不同比例配合均匀后检测振实密度，从中选择密度较大，空隙率较小的最优级配。骨料级配检验结果见表2-132。",
+      "bbox_image_px": [
+        187,
+        1548,
+        1477,
+        1717
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        187.0,
+        1548.0,
+        1477.0,
+        1717.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.66182129,
+        0.8929867,
+        0.73407439
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0011",
+      "type": "table_caption",
+      "text": "表 2-132 骨料级配检验结果",
+      "bbox_image_px": [
+        620,
+        1743,
+        1052,
+        1782
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "parent_id": "candidate.block.p2.0012",
+      "bbox_pdf_pt": [
+        620.0,
+        1743.0,
+        1052.0,
+        1782.0
+      ],
+      "bbox_normalized": [
+        0.37484885,
+        0.74519025,
+        0.63603386,
+        0.76186404
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0012",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>级配</td><td>小石</td><td>中石</td><td>大石</td><td>振实密度(kg/m3)</td><td>空隙率(%)</td><td>最优级配</td></tr><tr><td rowspan=\"3\">二级配</td><td>35</td><td>65</td><td>-</td><td>1773</td><td>34.8</td><td></td></tr><tr><td>40</td><td>60</td><td>-</td><td>1790</td><td>34.2</td><td>△</td></tr><tr><td>45</td><td>55</td><td>-</td><td>1782</td><td>34.5</td><td></td></tr><tr><td rowspan=\"3\">三级配</td><td>25</td><td>30</td><td>45</td><td>1855</td><td>31.8</td><td></td></tr><tr><td>30</td><td>30</td><td>40</td><td>1901</td><td>30.1</td><td>△</td></tr><tr><td>30</td><td>40</td><td>30</td><td>1879</td><td>30.9</td><td></td></tr></table>",
+      "bbox_image_px": [
+        177,
+        1801,
+        1500,
+        2093
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "html": "<table border=\"1\"><tr><td>级配</td><td>小石</td><td>中石</td><td>大石</td><td>振实密度(kg/m3)</td><td>空隙率(%)</td><td>最优级配</td></tr><tr><td rowspan=\"3\">二级配</td><td>35</td><td>65</td><td>-</td><td>1773</td><td>34.8</td><td></td></tr><tr><td>40</td><td>60</td><td>-</td><td>1790</td><td>34.2</td><td>△</td></tr><tr><td>45</td><td>55</td><td>-</td><td>1782</td><td>34.5</td><td></td></tr><tr><td rowspan=\"3\">三级配</td><td>25</td><td>30</td><td>45</td><td>1855</td><td>31.8</td><td></td></tr><tr><td>30</td><td>30</td><td>40</td><td>1901</td><td>30.1</td><td>△</td></tr><tr><td>30</td><td>40</td><td>30</td><td>1879</td><td>30.9</td><td></td></tr></table>",
+      "bbox_pdf_pt": [
+        177.0,
+        1801.0,
+        1500.0,
+        2093.0
+      ],
+      "bbox_normalized": [
+        0.1070133,
+        0.76998717,
+        0.90689238,
+        0.89482685
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0013",
+      "type": "page_number",
+      "text": "-113-",
+      "bbox_image_px": [
+        804,
+        2192,
+        872,
+        2217
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "bbox_pdf_pt": [
+        804.0,
+        2192.0,
+        872.0,
+        2217.0
+      ],
+      "bbox_normalized": [
+        0.48609432,
+        0.93715263,
+        0.52720677,
+        0.94784096
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p2.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

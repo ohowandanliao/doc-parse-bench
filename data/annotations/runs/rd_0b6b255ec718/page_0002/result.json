@@ -1,0 +1,332 @@
+{
+  "status": "PASS",
+  "sample_id": "rd_0b6b255ec718",
+  "page": 2,
+  "task_count": 1,
+  "trace_count": 1,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_0b6b255ec718",
+    "page": 2,
+    "revision": 1,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p2.0000",
+        "type": "text",
+        "bbox_image_px": [
+          150.303,
+          151.007,
+          1112.16,
+          899.734
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.line.p2.0000",
+          "pdf.line.p2.0001",
+          "pdf.line.p2.0002",
+          "pdf.line.p2.0003",
+          "pdf.line.p2.0004",
+          "pdf.line.p2.0005",
+          "pdf.line.p2.0006",
+          "pdf.line.p2.0007",
+          "pdf.line.p2.0008",
+          "pdf.line.p2.0009",
+          "pdf.line.p2.0010",
+          "pdf.line.p2.0011",
+          "pdf.line.p2.0012",
+          "pdf.line.p2.0013",
+          "pdf.line.p2.0014",
+          "pdf.line.p2.0015",
+          "pdf.line.p2.0016",
+          "pdf.line.p2.0017",
+          "pdf.line.p2.0018",
+          "pdf.line.p2.0019"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0000",
+          "paddle.block.p2.0000"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "衰之象。 濡脉：浮而细软，重按不显。主虚证、湿证。为气血不足或湿邪困阻之象。 \n散脉：浮散无根，至数不齐。主元气离散，为危重之候。 （二）沉脉类 沉脉：轻取\n不应，重按始得。主里证。沉而有力为里实，沉而无力为里虚。 伏脉：重按推筋着骨\n始得，甚则伏而不见。主邪闭、厥证、痛极。 牢脉：沉而实大弦长，坚牢不移。主阴\n寒内盛、疝气、癥积。 弱脉：沉而细软，应指无力。主气血不足、阳虚。 （三）迟\n脉类 迟脉：一息不足四至（每分钟少于60 次）。主寒证。迟而有力为实寒，迟而无\n力为虚寒。 缓脉：一息四至，脉来和缓。平人脉缓为正常；病脉之缓为湿证或脾虚。 \n涩脉：脉来艰涩，如轻刀刮竹。主气滞、血瘀、精伤、血少。 结脉：脉来缓慢，时有\n一止，止无定数。主阴盛气结、寒痰血瘀。 （四）数脉类 数脉：一息五至以上（每\n分钟超过90 次）。主热证。数而有力为实热，数而无力为虚热。 疾脉：一息七至以\n上（每分钟超过120 次）。主阳极阴竭、元气将脱之危候。 促脉：脉来急促，时有\n一止，止无定数。主阳盛实热、气滞血瘀。 动脉：脉短如豆，滑数有力。主痛证、惊\n软，似有似无。主阳气衰微。 细脉：脉细如线，应指明显。主气血两虚、湿邪内阻。 \n代脉：脉来一止，止有定数，良久方来。主脏气衰微、疼痛、惊恐。 短脉：首尾俱短，\n流利，如珠走盘。主痰饮、食积、实热、妊娠。 弦脉：端直以长，如按琴弦。主肝胆\n病、痛证、痰饮。 紧脉：绷急弹指，状如牵绳转索。主寒证、痛证、宿食。 长脉：\n首尾端直，超过本位。主阳热内盛。 大脉：脉体宽大，但无汹涌之势。主健康人或病\n进。",
+        "bbox_pdf_pt": [
+          72.0999,
+          72.4808,
+          533.4998,
+          431.8568
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.08609293,
+          0.8961805,
+          0.51296123
+        ],
+        "cross_page_text": {
+          "continues_block_id": "candidate.block.p1.0008",
+          "continued_by_block_id": null,
+          "confidence_basis": {
+            "edge_geometry": true,
+            "same_column": true,
+            "tail_open": true,
+            "head_not_new_section": true
+          },
+          "evidence_refs": [
+            "pdf.line.p1.0030",
+            "pdf.line.p1.0031",
+            "pdf.line.p2.0000",
+            "pdf.line.p2.0001",
+            "pdf.line.p2.0002",
+            "pdf.line.p2.0003",
+            "pdf.line.p2.0004",
+            "pdf.line.p2.0005",
+            "pdf.line.p2.0006",
+            "pdf.line.p2.0007",
+            "pdf.line.p2.0008",
+            "pdf.line.p2.0009",
+            "pdf.line.p2.0010",
+            "pdf.line.p2.0011",
+            "pdf.line.p2.0012",
+            "pdf.line.p2.0013",
+            "pdf.line.p2.0014",
+            "pdf.line.p2.0015",
+            "pdf.line.p2.0016",
+            "pdf.line.p2.0017",
+            "pdf.line.p2.0018",
+            "pdf.line.p2.0019"
+          ],
+          "status": "PASS",
+          "method": "model_cross_page_text_flow"
+        }
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p2.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p2.0000",
+              "paddle.block.p2.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0000",
+            "evidence_refs": [
+              "pdf.line.p2.0000",
+              "pdf.line.p2.0001",
+              "pdf.line.p2.0002",
+              "pdf.line.p2.0003",
+              "pdf.line.p2.0004",
+              "pdf.line.p2.0005",
+              "pdf.line.p2.0006",
+              "pdf.line.p2.0007",
+              "pdf.line.p2.0008",
+              "pdf.line.p2.0009",
+              "pdf.line.p2.0010",
+              "pdf.line.p2.0011",
+              "pdf.line.p2.0012",
+              "pdf.line.p2.0013",
+              "pdf.line.p2.0014",
+              "pdf.line.p2.0015",
+              "pdf.line.p2.0016",
+              "pdf.line.p2.0017",
+              "pdf.line.p2.0018",
+              "pdf.line.p2.0019"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0000",
+              "pdf.line.p2.0001",
+              "pdf.line.p2.0002",
+              "pdf.line.p2.0003",
+              "pdf.line.p2.0004",
+              "pdf.line.p2.0005",
+              "pdf.line.p2.0006",
+              "pdf.line.p2.0007",
+              "pdf.line.p2.0008",
+              "pdf.line.p2.0009",
+              "pdf.line.p2.0010",
+              "pdf.line.p2.0011",
+              "pdf.line.p2.0012",
+              "pdf.line.p2.0013",
+              "pdf.line.p2.0014",
+              "pdf.line.p2.0015",
+              "pdf.line.p2.0016",
+              "pdf.line.p2.0017",
+              "pdf.line.p2.0018",
+              "pdf.line.p2.0019"
+            ]
+          },
+          "cross_page_text": {
+            "status": "PASS",
+            "method": "model_cross_page_text_flow",
+            "evidence_refs": [
+              "pdf.line.p1.0030",
+              "pdf.line.p1.0031",
+              "pdf.line.p2.0000",
+              "pdf.line.p2.0001",
+              "pdf.line.p2.0002",
+              "pdf.line.p2.0003",
+              "pdf.line.p2.0004",
+              "pdf.line.p2.0005",
+              "pdf.line.p2.0006",
+              "pdf.line.p2.0007",
+              "pdf.line.p2.0008",
+              "pdf.line.p2.0009",
+              "pdf.line.p2.0010",
+              "pdf.line.p2.0011",
+              "pdf.line.p2.0012",
+              "pdf.line.p2.0013",
+              "pdf.line.p2.0014",
+              "pdf.line.p2.0015",
+              "pdf.line.p2.0016",
+              "pdf.line.p2.0017",
+              "pdf.line.p2.0018",
+              "pdf.line.p2.0019"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [],
+    "document_relations": [],
+    "cross_page_relations": [
+      {
+        "task_id": "rd_0b6b255ec718.p2.cross_page_text.1",
+        "page": 2,
+        "tail_block_id": "candidate.block.p1.0008",
+        "head_block_id": "candidate.block.p2.0000",
+        "relation": "continuous",
+        "status": "PASS",
+        "method": "model_cross_page_text_flow",
+        "evidence_refs": [
+          "pdf.line.p1.0030",
+          "pdf.line.p1.0031",
+          "pdf.line.p2.0000",
+          "pdf.line.p2.0001",
+          "pdf.line.p2.0002",
+          "pdf.line.p2.0003",
+          "pdf.line.p2.0004",
+          "pdf.line.p2.0005",
+          "pdf.line.p2.0006",
+          "pdf.line.p2.0007",
+          "pdf.line.p2.0008",
+          "pdf.line.p2.0009",
+          "pdf.line.p2.0010",
+          "pdf.line.p2.0011",
+          "pdf.line.p2.0012",
+          "pdf.line.p2.0013",
+          "pdf.line.p2.0014",
+          "pdf.line.p2.0015",
+          "pdf.line.p2.0016",
+          "pdf.line.p2.0017",
+          "pdf.line.p2.0018",
+          "pdf.line.p2.0019"
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "status": "PASS",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 0,
+    "unresolved_fields": [],
+    "required_evidence": 18,
+    "claimed_required_evidence": 18,
+    "errors": []
+  },
+  "input_sha256": "0b1e0528a6156b2a2fde1fd449adb037db3f7161e7ac4fd89af0bad1e8eb10bf",
+  "first_pass_title_context": {
+    "confirmed": [],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p2.0000",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "衰之象。 濡脉：浮而细软，重按不显。主虚证、湿证。为气血不足或湿邪困阻之象。 \n散脉：浮散无根，至数不齐。主元气离散，为危重之候。 （二）沉脉类 沉脉：轻取\n不应，重按始得。主里证。沉而有力为里实，沉而无力为里虚。 伏脉：重按推筋着骨\n始得，甚则伏而不见。主邪闭、厥证、痛极。 牢脉：沉而实大弦长，坚牢不移。主阴\n寒内盛、疝气、癥积。 弱脉：沉而细软，应指无力。主气血不足、阳虚。 （三）迟\n脉类 迟脉：一息不足四至（每分钟少于60 次）。主寒证。迟而有力为实寒，迟而无\n力为虚寒",
+      "text_tail": "有\n一止，止无定数。主阳盛实热、气滞血瘀。 动脉：脉短如豆，滑数有力。主痛证、惊\n软，似有似无。主阳气衰微。 细脉：脉细如线，应指明显。主气血两虚、湿邪内阻。 \n代脉：脉来一止，止有定数，良久方来。主脏气衰微、疼痛、惊恐。 短脉：首尾俱短，\n流利，如珠走盘。主痰饮、食积、实热、妊娠。 弦脉：端直以长，如按琴弦。主肝胆\n病、痛证、痰饮。 紧脉：绷急弹指，状如牵绳转索。主寒证、痛证、宿食。 长脉：\n首尾端直，超过本位。主阳热内盛。 大脉：脉体宽大，但无汹涌之势。主健康人或病\n进。",
+      "reading_order": 0,
+      "bbox_image_px": [
+        150.303,
+        151.007,
+        1112.16,
+        899.734
+      ],
+      "source_refs": [
+        "pdf.line.p2.0000",
+        "pdf.line.p2.0001",
+        "pdf.line.p2.0002",
+        "pdf.line.p2.0003",
+        "pdf.line.p2.0004",
+        "pdf.line.p2.0005",
+        "pdf.line.p2.0006",
+        "pdf.line.p2.0007",
+        "pdf.line.p2.0008",
+        "pdf.line.p2.0009",
+        "pdf.line.p2.0010",
+        "pdf.line.p2.0011",
+        "pdf.line.p2.0012",
+        "pdf.line.p2.0013",
+        "pdf.line.p2.0014",
+        "pdf.line.p2.0015",
+        "pdf.line.p2.0016",
+        "pdf.line.p2.0017",
+        "pdf.line.p2.0018",
+        "pdf.line.p2.0019"
+      ],
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p1.0008",
+        "continued_by_block_id": null,
+        "confidence_basis": {
+          "edge_geometry": true,
+          "same_column": true,
+          "tail_open": true,
+          "head_not_new_section": true
+        },
+        "evidence_refs": [
+          "pdf.line.p1.0030",
+          "pdf.line.p1.0031",
+          "pdf.line.p2.0000",
+          "pdf.line.p2.0001",
+          "pdf.line.p2.0002",
+          "pdf.line.p2.0003",
+          "pdf.line.p2.0004",
+          "pdf.line.p2.0005",
+          "pdf.line.p2.0006",
+          "pdf.line.p2.0007",
+          "pdf.line.p2.0008",
+          "pdf.line.p2.0009",
+          "pdf.line.p2.0010",
+          "pdf.line.p2.0011",
+          "pdf.line.p2.0012",
+          "pdf.line.p2.0013",
+          "pdf.line.p2.0014",
+          "pdf.line.p2.0015",
+          "pdf.line.p2.0016",
+          "pdf.line.p2.0017",
+          "pdf.line.p2.0018",
+          "pdf.line.p2.0019"
+        ],
+        "status": "PASS",
+        "method": "model_cross_page_text_flow"
+      }
+    }
+  ]
+}

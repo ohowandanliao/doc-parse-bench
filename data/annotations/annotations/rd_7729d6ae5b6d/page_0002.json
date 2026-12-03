@@ -1,0 +1,210 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "标注_batch2",
+  "sample_id": "rd_7729d6ae5b6d",
+  "page": 2,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-21T08:03:16+00:00",
+  "base_signature_at_write": "8328cde2ee81c3ee",
+  "signature": "266ed4b9b2936ba5",
+  "chain_blocks": 3,
+  "annotated_blocks": 3,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0000",
+      "at": "2026-10-21T08:03:16+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "image",
+      "bbox_image_px": [
+        187.618,
+        161,
+        1053.373,
+        405.174
+      ],
+      "reading_order": 0,
+      "source_refs": [
+        "pdf.image.p2.0000"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0000",
+        "paddle.block.p2.0000"
+      ],
+      "type_candidates": [
+        "image"
+      ],
+      "issues": [],
+      "bbox_pdf_pt": [
+        89.9998,
+        77.2772,
+        505.2998,
+        194.4765
+      ],
+      "bbox_normalized": [
+        0.15118292,
+        0.09179019,
+        0.84880983,
+        0.231
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "image",
+      "bbox_image_px": [
+        187.618,
+        421.892,
+        1053.373,
+        752.112
+      ],
+      "reading_order": 1,
+      "source_refs": [
+        "pdf.image.p2.0001"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0001",
+        "paddle.block.p2.0001"
+      ],
+      "type_candidates": [
+        "image"
+      ],
+      "issues": [],
+      "bbox_pdf_pt": [
+        89.9998,
+        202.5009,
+        505.2998,
+        361.0008
+      ],
+      "bbox_normalized": [
+        0.15118292,
+        0.24053136,
+        0.84880983,
+        0.42879818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0000",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        779.967,
+        1051.109,
+        844.144
+      ],
+      "reading_order": 2,
+      "source_refs": [
+        "pdf.line.p2.0000",
+        "pdf.line.p2.0001"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0002",
+        "paddle.block.p2.0002"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "3、现场配置设备连接IOT 地址时根据项目编号在运维平台联云参数中进行查看，设备服\n务端填写IOT 对应服务的地址即可。",
+      "cross_page_text": {
+        "status": "PASS",
+        "method": "manual_annotation_link",
+        "continues_block_id": null,
+        "continued_by_block_id": null
+      },
+      "bbox_pdf_pt": [
+        90.1,
+        374.3707,
+        504.2138,
+        405.1746
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.44467902,
+        0.8469855,
+        0.48126796
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p2.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.image.p2.0000"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.image.p2.0000"
+          ]
+        }
+      },
+      "candidate.block.p2.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "pdf_image_object",
+          "evidence_refs": [
+            "pdf.image.p2.0001",
+            "mineru.block.p2.0001",
+            "paddle.block.p2.0001"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "pdf_evidence_containment_union",
+          "evidence_refs": [
+            "pdf.image.p2.0001"
+          ]
+        }
+      },
+      "candidate.block.p2.0000": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0002",
+            "paddle.block.p2.0002"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0002",
+          "evidence_refs": [
+            "pdf.line.p2.0000",
+            "pdf.line.p2.0001"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0000",
+            "pdf.line.p2.0001"
+          ]
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

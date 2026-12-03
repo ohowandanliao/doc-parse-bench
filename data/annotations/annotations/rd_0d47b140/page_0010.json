@@ -1,0 +1,171 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_0d47b140",
+  "page": 10,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-22T15:40:42+00:00",
+  "base_signature_at_write": "463705a4925c3c63",
+  "signature": "733f4f481086961d",
+  "chain_blocks": 3,
+  "annotated_blocks": 3,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p10.0001",
+      "at": "2026-10-22T15:40:42+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p10.0001",
+      "type": "title",
+      "text": "1.6 方案经理手动新增方案（新增转产方案）",
+      "bbox_image_px": [
+        194,
+        192,
+        1059,
+        243
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "level": 3,
+      "bbox_pdf_pt": [
+        194.0,
+        192.0,
+        1059.0,
+        243.0
+      ],
+      "bbox_normalized": [
+        0.11729141,
+        0.08208636,
+        0.64026602,
+        0.10389055
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0002",
+      "type": "text",
+      "text": "点击产品ID-即可跳转到产品界面新增产品方案，也支持复制后修改",
+      "bbox_image_px": [
+        192,
+        285,
+        1097,
+        325
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        192.0,
+        285.0,
+        1097.0,
+        325.0
+      ],
+      "bbox_normalized": [
+        0.11608222,
+        0.12184694,
+        0.66324063,
+        0.13894827
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0003",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        192,
+        339,
+        1465,
+        1705
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        192.0,
+        339.0,
+        1465.0,
+        1705.0
+      ],
+      "bbox_normalized": [
+        0.11608222,
+        0.14493373,
+        0.88573156,
+        0.72894399
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p10.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

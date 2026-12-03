@@ -1,0 +1,230 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_27e7d6ca",
+  "page": 3,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-23T02:39:31+00:00",
+  "base_signature_at_write": "6973bd5aea821e28",
+  "signature": "4237eee60d8ba15d",
+  "chain_blocks": 4,
+  "annotated_blocks": 4,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0001",
+      "at": "2026-10-23T02:39:31+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0002",
+      "at": "2026-10-23T02:39:31+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p3.0001",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>Asset Turnover</td><td>$1.36</td><td>$1.27</td><td>-$0.09</td><td>-6.81%</td><td>$1.33</td><td>-$0.05</td></tr><tr><td>Equity Ratio</td><td>47.73%</td><td>53.04%</td><td>5.31%</td><td>11.13%</td><td>44.58%</td><td>8.46%</td></tr></table>",
+      "bbox_image_px": [
+        189,
+        194,
+        1496,
+        321
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "html": "\n<table>\n  <tr>\n    <td>Asset Turnover</td>\n    <td>$1.36</td>\n    <td>$1.27</td>\n    <td>-$0.09</td>\n    <td>-6.81%</td>\n    <td>$1.33</td>\n    <td>-$0.05</td>\n  </tr>\n  <tr>\n    <td>Equity Ratio</td>\n    <td>47.73%</td>\n    <td>53.04%</td>\n    <td>5.31%</td>\n    <td>11.13%</td>\n    <td>44.58%</td>\n    <td>8.46%</td>\n  </tr>\n</table>\n",
+      "bbox_pdf_pt": [
+        189.0,
+        194.0,
+        1496.0,
+        321.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.08818182,
+        0.88,
+        0.14590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0002",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td colspan=\"7\">CASH FLOW STATEMENT</td></tr><tr><td>Cash Flow from Operating Activities (CFO)</td><td>$22,000.00</td><td>$21,000.00</td><td>-$1,000.00</td><td>-4.55%</td><td>$20,000.00</td><td>$1,000.00</td></tr><tr><td>Cash Flow from Investing Activities (CFI)</td><td>-$5,000.00</td><td>-$7,000.00</td><td>-$2,000.00</td><td>40.00%</td><td>-$6,000.00</td><td>$1,000.00</td></tr><tr><td>Cash Flow from Financing Activities (CFF)</td><td>-$2,000.00</td><td>-$1,000.00</td><td>$1,000.00</td><td>-50.00%</td><td>-$1,500.00</td><td>$500.00</td></tr><tr><td>Net Cash Flow</td><td>$15,000.00</td><td>$13,000.00</td><td>-$2,000.00</td><td>-13.33%</td><td>$12,500.00</td><td>$500.00</td></tr><tr><td>Ending Cash Balance</td><td>$40,000.00</td><td>$41,000.00</td><td>$1,000.00</td><td>2.50%</td><td>$35,500.00</td><td>$5,500.00</td></tr></table>",
+      "bbox_image_px": [
+        189,
+        370,
+        1496,
+        1047
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "html": "\n<table>\n  <tr>\n    <th colspan=\"7\">CASH FLOW STATEMENT</th>\n  </tr>\n  <tr>\n    <td>Cash Flow from Operating Activities (CFO)</td>\n    <td>$22,000.00</td>\n    <td>$21,000.00</td>\n    <td>-$1,000.00</td>\n    <td>-4.55%</td>\n    <td>$20,000.00</td>\n    <td>$1,000.00</td>\n  </tr>\n  <tr>\n    <td>Cash Flow from Investing Activities (CFI)</td>\n    <td>-$5,000.00</td>\n    <td>-$7,000.00</td>\n    <td>-$2,000.00</td>\n    <td>40.00%</td>\n    <td>-$6,000.00</td>\n    <td>-$1,000.00</td>\n  </tr>\n  <tr>\n    <td>Cash Flow from Financing Activities (CFF)</td>\n    <td>-$2,000.00</td>\n    <td>-$1,000.00</td>\n    <td>$1,000.00</td>\n    <td>-50.00%</td>\n    <td>-$1,500.00</td>\n    <td>$500.00</td>\n  </tr>\n  <tr>\n    <td>Net Cash Flow</td>\n    <td>$15,000.00</td>\n    <td>$13,000.00</td>\n    <td>-$2,000.00</td>\n    <td>-13.33%</td>\n    <td>$12,500.00</td>\n    <td>$500.00</td>\n  </tr>\n  <tr>\n    <td>Ending Cash Balance</td>\n    <td>$40,000.00</td>\n    <td>$41,000.00</td>\n    <td>$1,000.00</td>\n    <td>2.50%</td>\n    <td>$35,500.00</td>\n    <td>$5,500.00</td>\n  </tr>\n</table>\n",
+      "bbox_pdf_pt": [
+        189.0,
+        370.0,
+        1496.0,
+        1047.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.16818182,
+        0.88,
+        0.47590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0003",
+      "type": "text",
+      "text": "This template is designed by Enerpize ERP software",
+      "bbox_image_px": [
+        82,
+        1124,
+        780,
+        1159
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        82.0,
+        1124.0,
+        780.0,
+        1159.0
+      ],
+      "bbox_normalized": [
+        0.04823529,
+        0.51090909,
+        0.45882353,
+        0.52681818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0004",
+      "type": "text",
+      "text": "Register for Free",
+      "bbox_image_px": [
+        85,
+        1162,
+        313,
+        1195
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        85.0,
+        1162.0,
+        313.0,
+        1195.0
+      ],
+      "bbox_normalized": [
+        0.05,
+        0.52818182,
+        0.18411765,
+        0.54318182
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p3.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

@@ -1,0 +1,396 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "标注_batch1",
+  "sample_id": "rd_4f888d6bfc80",
+  "page": 1,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-20T07:53:49+00:00",
+  "base_signature_at_write": "1fb260db3f2264b3",
+  "signature": "1fb260db3f2264b3",
+  "chain_blocks": 5,
+  "annotated_blocks": 5,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0003",
+      "at": "2026-10-20T07:53:49+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p1.0000",
+      "type": "title",
+      "bbox_image_px": [
+        187.827,
+        177.8,
+        980.828,
+        210.984
+      ],
+      "reading_order": 0,
+      "source_refs": [
+        "pdf.line.p1.0000"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0000",
+        "paddle.block.p1.0000"
+      ],
+      "type_candidates": [
+        "header",
+        "text",
+        "title"
+      ],
+      "issues": [],
+      "text": "《国家网络安全事件报告管理办法》发布可通过12387 热线报告网络安全事件",
+      "cross_page_role_evidence": {
+        "candidate_role": "header",
+        "repeat_count": 1,
+        "document_page_count": 1,
+        "at_expected_edge": true
+      },
+      "level": 1,
+      "bbox_pdf_pt": [
+        90.1,
+        85.3409,
+        470.5002,
+        101.2687
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.1013683,
+        0.79035294,
+        0.12028734
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0001",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        264.365,
+        669.097,
+        297.55
+      ],
+      "reading_order": 1,
+      "source_refs": [
+        "pdf.line.p1.0001"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0001",
+        "paddle.block.p1.0001"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "《人民日报》（2025 年09 月16 日第11 版） ",
+      "bbox_pdf_pt": [
+        90.1,
+        126.8906,
+        320.9638,
+        142.8189
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.15072121,
+        0.53915955,
+        0.16964082
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0002",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        350.931,
+        1050.872,
+        533.496
+      ],
+      "reading_order": 2,
+      "source_refs": [
+        "pdf.line.p1.0002",
+        "pdf.line.p1.0003",
+        "pdf.line.p1.0004"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0002",
+        "paddle.block.p1.0002"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "本报北京9 月15 日电 为规范网络安全事件报告管理,及时控制网络安全事件造成的损\n失和危害,国家互联网信息办公室发布《国家网络安全事件报告管理办法》,进一步规范\n和明确网络安全事件报告流程和要求。办法将于2025 年11 月1 日起施行。 ",
+      "bbox_pdf_pt": [
+        90.1,
+        168.4408,
+        504.1001,
+        256.0689
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.20007469,
+        0.84679452,
+        0.30415964
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0003",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        586.877,
+        1050.872,
+        769.442
+      ],
+      "reading_order": 3,
+      "source_refs": [
+        "pdf.line.p1.0005",
+        "pdf.line.p1.0006",
+        "pdf.line.p1.0007"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0003",
+        "paddle.block.p1.0003"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "国家网信办有关负责人表示,近年来,各类网络安全事件频发,影响范围和危害程度不断\n升级。从网络安全事件应急处置工作实践来看,发生网络安全事件后,及时向有关部门报\n告,有利于及时处置网络安全事件,防止危害扩大或产生不良社会影响。 ",
+      "cross_page_text": {
+        "status": "PASS",
+        "method": "manual_annotation_link",
+        "continues_block_id": null,
+        "continued_by_block_id": null
+      },
+      "bbox_pdf_pt": [
+        90.1,
+        281.6908,
+        504.1001,
+        369.3189
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.3345935,
+        0.84679452,
+        0.43867845
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0004",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        822.823,
+        1056.008,
+        1316.024
+      ],
+      "reading_order": 4,
+      "source_refs": [
+        "pdf.line.p1.0008",
+        "pdf.line.p1.0009",
+        "pdf.line.p1.0010",
+        "pdf.line.p1.0011",
+        "pdf.line.p1.0012",
+        "pdf.line.p1.0013",
+        "pdf.line.p1.0014"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0004",
+        "mineru.block.p1.0005",
+        "paddle.block.p1.0004"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "办法共14 条,主要对网络安全事件报告适用范围、监管职责、报告主体、报告流程、\n报告时限、报告内容等提出规范要求。办法明确,对迟报、漏报、谎报或者瞒报网络安\n全事件造成重大危害后果的运营者依法从重处罚;对采取合理必要的防护措施,有效降低\n网络安全事件影响和危害,并按照规定及时报告的运营者,可视情从轻或不予追究责任。 \n目前,网信部门已开通12387 网络安全事件报告热线、官网、微信公众号、微信小程\n序、邮件、传真等6 类网络安全事件报告渠道,网络运营者、社会组织和个人可通过上\n述渠道向网信部门报告网络安全事件。 ",
+      "bbox_pdf_pt": [
+        90.1,
+        394.9409,
+        506.5639,
+        631.6688
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.46911231,
+        0.85093312,
+        0.75029875
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p1.0000": {
+        "type": {
+          "status": "PASS",
+          "method": "semantic_task",
+          "evidence_refs": [
+            "pdf.line.p1.0000",
+            "mineru.block.p1.0000",
+            "paddle.block.p1.0000"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0000",
+          "evidence_refs": [
+            "pdf.line.p1.0000"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0000"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "document_heading_sequence",
+          "evidence_refs": [
+            "pdf.line.p1.0000",
+            "mineru.block.p1.0000",
+            "paddle.block.p1.0000"
+          ]
+        }
+      },
+      "candidate.block.p1.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0001",
+            "paddle.block.p1.0001"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0001",
+          "evidence_refs": [
+            "pdf.line.p1.0001"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0001"
+          ]
+        }
+      },
+      "candidate.block.p1.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0002",
+            "paddle.block.p1.0002"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0002",
+          "evidence_refs": [
+            "pdf.line.p1.0002",
+            "pdf.line.p1.0003",
+            "pdf.line.p1.0004"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0002",
+            "pdf.line.p1.0003",
+            "pdf.line.p1.0004"
+          ]
+        }
+      },
+      "candidate.block.p1.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0003",
+            "paddle.block.p1.0003"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0003",
+          "evidence_refs": [
+            "pdf.line.p1.0005",
+            "pdf.line.p1.0006",
+            "pdf.line.p1.0007"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0005",
+            "pdf.line.p1.0006",
+            "pdf.line.p1.0007"
+          ]
+        }
+      },
+      "candidate.block.p1.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0004",
+            "mineru.block.p1.0005",
+            "paddle.block.p1.0004"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "paddle.block.p1.0004",
+          "evidence_refs": [
+            "pdf.line.p1.0008",
+            "pdf.line.p1.0009",
+            "pdf.line.p1.0010",
+            "pdf.line.p1.0011",
+            "pdf.line.p1.0012",
+            "pdf.line.p1.0013",
+            "pdf.line.p1.0014"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0008",
+            "pdf.line.p1.0009",
+            "pdf.line.p1.0010",
+            "pdf.line.p1.0011",
+            "pdf.line.p1.0012",
+            "pdf.line.p1.0013",
+            "pdf.line.p1.0014"
+          ]
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

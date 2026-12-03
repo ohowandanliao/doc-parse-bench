@@ -1,0 +1,950 @@
+{
+  "status": "CHECK",
+  "sample_id": "rd_67c51d420056",
+  "page": 10,
+  "task_count": 2,
+  "trace_count": 2,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_67c51d420056",
+    "page": 10,
+    "revision": 2,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p10.0009",
+        "type": "image",
+        "bbox_image_px": [
+          187.618,
+          12.919,
+          1047.432,
+          161.153
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.image.p10.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p10.0008",
+          "mineru.block.p10.0009",
+          "mineru.block.p10.0010",
+          "mineru.block.p10.0011",
+          "paddle.block.p10.0000",
+          "paddle.block.p10.0001"
+        ],
+        "type_candidates": [
+          "image"
+        ],
+        "issues": [],
+        "bbox_pdf_pt": [
+          89.9998,
+          6.2009,
+          502.45,
+          77.3507
+        ],
+        "bbox_normalized": [
+          0.15118292,
+          0.00736545,
+          0.84402256,
+          0.09187742
+        ]
+      },
+      {
+        "block_id": "candidate.block.p10.0000",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          179.654,
+          362.937,
+          215.855
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p10.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p10.0000",
+          "paddle.block.p10.0002"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "未知木马问题。",
+        "bbox_pdf_pt": [
+          90.1,
+          86.2308,
+          174.0998,
+          103.6067
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.10242531,
+          0.29245528,
+          0.12306442
+        ],
+        "cross_page_text": {
+          "continues_block_id": "candidate.block.p9.0015",
+          "continued_by_block_id": null,
+          "confidence_basis": {
+            "edge_geometry": true,
+            "same_column": true,
+            "tail_open": true,
+            "head_not_new_section": true
+          },
+          "evidence_refs": [
+            "pdf.line.p9.0013",
+            "pdf.line.p10.0000"
+          ],
+          "status": "PASS",
+          "method": "model_cross_page_text_flow"
+        }
+      },
+      {
+        "block_id": "candidate.block.p10.0001",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          265.699,
+          1051.272,
+          403.779
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p10.0001",
+          "pdf.line.p10.0002"
+        ],
+        "support_refs": [
+          "mineru.block.p10.0001",
+          "paddle.block.p10.0003"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "病毒云：病毒云查杀功能，可第一时间拦截新病毒、未知病毒，并将病毒\n库扩充到20 亿。",
+        "bbox_pdf_pt": [
+          90.1,
+          127.5309,
+          504.292,
+          193.807
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.15148176,
+          0.84711684,
+          0.23020468
+        ]
+      },
+      {
+        "block_id": "candidate.block.p10.0002",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          453.622,
+          1053.269,
+          591.702
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.line.p10.0003",
+          "pdf.line.p10.0004"
+        ],
+        "support_refs": [
+          "mineru.block.p10.0002",
+          "paddle.block.p10.0004"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "URL 云：URL 云查询功能，可极大扩充本地URL 库，解决本地URL 库分\n类少，资源不足问题。",
+        "bbox_pdf_pt": [
+          90.1,
+          217.7307,
+          505.25,
+          284.0068
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.25862144,
+          0.84872603,
+          0.33734436
+        ]
+      },
+      {
+        "block_id": "candidate.block.p10.0003",
+        "type": "text",
+        "bbox_image_px": [
+          237.858,
+          641.545,
+          337.922,
+          677.747
+        ],
+        "reading_order": 4,
+        "source_refs": [
+          "pdf.line.p10.0005"
+        ],
+        "support_refs": [
+          "mineru.block.p10.0003",
+          "paddle.block.p10.0005"
+        ],
+        "type_candidates": [
+          "text",
+          "title"
+        ],
+        "issues": [],
+        "text": "两大联动",
+        "bbox_pdf_pt": [
+          114.0998,
+          307.9305,
+          162.1002,
+          325.3069
+        ],
+        "bbox_normalized": [
+          0.1916664,
+          0.36576112,
+          0.27229815,
+          0.3864008
+        ]
+      },
+      {
+        "block_id": "candidate.block.p10.0004",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          727.59,
+          1053.465,
+          1069.427
+        ],
+        "reading_order": 5,
+        "source_refs": [
+          "pdf.line.p10.0006",
+          "pdf.line.p10.0007",
+          "pdf.line.p10.0008",
+          "pdf.line.p10.0009"
+        ],
+        "support_refs": [
+          "mineru.block.p10.0004",
+          "paddle.block.p10.0006"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "情报威胁：防火墙可以接收来自奇安信安全云的威胁情报，根据情报生成\n动态策略，以此确认未知数据是正常数据还是恶意数据，并根据结果进行下一\n步的阻断或者放行处理。防范以多种形态出现的新恶意软件和DDoS 攻击，以\n及APT、0-day 等攻击所带来的日益增长的威胁。",
+        "bbox_pdf_pt": [
+          90.1,
+          349.2307,
+          505.344,
+          513.3065
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.41481756,
+          0.84888396,
+          0.60970753
+        ]
+      },
+      {
+        "block_id": "candidate.block.p10.0005",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          1119.271,
+          1051.289,
+          1257.351
+        ],
+        "reading_order": 6,
+        "source_refs": [
+          "pdf.line.p10.0010",
+          "pdf.line.p10.0011"
+        ],
+        "support_refs": [
+          "mineru.block.p10.0005",
+          "paddle.block.p10.0007"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "终端协同：通过与奇安信天擎终端安全管理平台联动，防火墙可以实现应\n用识别的增强，更加精准的完成对应用的限流、阻断、过滤功能。",
+        "bbox_pdf_pt": [
+          90.1,
+          537.2308,
+          504.3002,
+          603.5068
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.63812486,
+          0.84713054,
+          0.71684778
+        ]
+      },
+      {
+        "block_id": "candidate.block.p10.0006",
+        "type": "title",
+        "bbox_image_px": [
+          187.827,
+          1302.757,
+          513.032,
+          1348.758
+        ],
+        "reading_order": 7,
+        "source_refs": [
+          "pdf.line.p10.0012"
+        ],
+        "support_refs": [
+          "mineru.block.p10.0006",
+          "paddle.block.p10.0008"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "● 安全隔离的虚拟系统",
+        "level": 3,
+        "bbox_pdf_pt": [
+          90.1,
+          625.3009,
+          246.0999,
+          647.3806
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.74273489,
+          0.4134021,
+          0.76896123
+        ]
+      },
+      {
+        "block_id": "candidate.block.p10.0007",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          1397.719,
+          1052.106,
+          1535.798
+        ],
+        "reading_order": 8,
+        "source_refs": [
+          "pdf.line.p10.0013",
+          "pdf.line.p10.0014"
+        ],
+        "support_refs": [
+          "mineru.block.p10.0007",
+          "paddle.block.p10.0009"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "虚拟系统功能可以将奇安信新一代智慧防火墙系列虚拟成多个相互隔离并\n独立运行的虚拟系统，每一个虚拟系统都可以为用户提供定制化的安全防护功",
+        "bbox_pdf_pt": [
+          90.1,
+          670.881,
+          504.6921,
+          737.1566
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.79687514,
+          0.84778888,
+          0.87559749
+        ],
+        "cross_page_text": {
+          "continues_block_id": null,
+          "continued_by_block_id": "candidate.block.p11.0000",
+          "status": "PASS",
+          "method": "document_cross_page_text_flow_reverse"
+        }
+      },
+      {
+        "block_id": "candidate.block.p10.0008",
+        "type": "footer",
+        "bbox_image_px": [
+          388.996,
+          1618.206,
+          852.401,
+          1645.356
+        ],
+        "reading_order": 9,
+        "source_refs": [
+          "pdf.line.p10.0015"
+        ],
+        "support_refs": [
+          "mineru.block.p10.0012",
+          "paddle.block.p10.0010"
+        ],
+        "type_candidates": [
+          "footer"
+        ],
+        "issues": [],
+        "text": "© 奇安信集团 股票简称：奇安信 股票代码：688561",
+        "bbox_pdf_pt": [
+          186.6002,
+          776.711,
+          408.8942,
+          789.7425
+        ],
+        "bbox_normalized": [
+          0.31345367,
+          0.92258039,
+          0.68686624,
+          0.93805929
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "footer",
+          "repeat_count": 19,
+          "document_page_count": 19,
+          "at_expected_edge": true
+        }
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p10.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p10.0000",
+              "paddle.block.p10.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p10.0000",
+            "evidence_refs": [
+              "pdf.line.p10.0000"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p10.0000"
+            ]
+          },
+          "cross_page_text": {
+            "status": "PASS",
+            "method": "model_cross_page_text_flow",
+            "evidence_refs": [
+              "pdf.line.p9.0013",
+              "pdf.line.p10.0000"
+            ]
+          }
+        },
+        "candidate.block.p10.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p10.0001",
+              "paddle.block.p10.0003"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p10.0001",
+            "evidence_refs": [
+              "pdf.line.p10.0001",
+              "pdf.line.p10.0002"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p10.0001",
+              "pdf.line.p10.0002"
+            ]
+          }
+        },
+        "candidate.block.p10.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p10.0002",
+              "paddle.block.p10.0004"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p10.0002",
+            "evidence_refs": [
+              "pdf.line.p10.0003",
+              "pdf.line.p10.0004"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p10.0003",
+              "pdf.line.p10.0004"
+            ]
+          }
+        },
+        "candidate.block.p10.0003": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p10.0005",
+              "mineru.block.p10.0003",
+              "paddle.block.p10.0005"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p10.0003",
+            "evidence_refs": [
+              "pdf.line.p10.0005"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p10.0005"
+            ]
+          }
+        },
+        "candidate.block.p10.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p10.0004",
+              "paddle.block.p10.0006"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p10.0004",
+            "evidence_refs": [
+              "pdf.line.p10.0006",
+              "pdf.line.p10.0007",
+              "pdf.line.p10.0008",
+              "pdf.line.p10.0009"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p10.0006",
+              "pdf.line.p10.0007",
+              "pdf.line.p10.0008",
+              "pdf.line.p10.0009"
+            ]
+          }
+        },
+        "candidate.block.p10.0005": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p10.0005",
+              "paddle.block.p10.0007"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p10.0005",
+            "evidence_refs": [
+              "pdf.line.p10.0010",
+              "pdf.line.p10.0011"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p10.0010",
+              "pdf.line.p10.0011"
+            ]
+          }
+        },
+        "candidate.block.p10.0006": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_alignment_review",
+            "evidence_refs": [
+              "pdf.line.p10.0012",
+              "mineru.block.p10.0006",
+              "paddle.block.p10.0008"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p10.0006",
+            "evidence_refs": [
+              "pdf.line.p10.0012"
+            ]
+          },
+          "text": {
+            "status": "CHECK",
+            "method": "pdf_text_unusable_model_text_kept",
+            "evidence_refs": [
+              "pdf.line.p10.0012"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_alignment_review",
+            "evidence_refs": [
+              "pdf.line.p10.0012",
+              "mineru.block.p10.0006",
+              "paddle.block.p10.0008"
+            ]
+          }
+        },
+        "candidate.block.p10.0007": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p10.0007",
+              "paddle.block.p10.0009"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p10.0007",
+            "evidence_refs": [
+              "pdf.line.p10.0013",
+              "pdf.line.p10.0014"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p10.0013",
+              "pdf.line.p10.0014"
+            ]
+          },
+          "cross_page_text": {
+            "status": "PASS",
+            "method": "document_cross_page_text_flow_reverse",
+            "evidence_refs": []
+          }
+        },
+        "candidate.block.p10.0008": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": [
+              "mineru.block.p10.0012",
+              "paddle.block.p10.0010"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p10.0012",
+            "evidence_refs": [
+              "pdf.line.p10.0015"
+            ]
+          },
+          "text": {
+            "status": "CHECK",
+            "method": "pdf_text_unusable_model_text_kept",
+            "evidence_refs": [
+              "pdf.line.p10.0015"
+            ]
+          }
+        },
+        "candidate.block.p10.0009": {
+          "type": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p10.0000",
+              "mineru.block.p10.0008",
+              "mineru.block.p10.0009",
+              "mineru.block.p10.0010",
+              "mineru.block.p10.0011",
+              "paddle.block.p10.0000",
+              "paddle.block.p10.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p10.0000",
+              "mineru.block.p10.0008",
+              "mineru.block.p10.0009",
+              "mineru.block.p10.0010",
+              "mineru.block.p10.0011",
+              "paddle.block.p10.0000",
+              "paddle.block.p10.0001"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [
+      {
+        "task_id": "rd_67c51d420056.p10.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p10.0003",
+            "type": "text",
+            "evidence_refs": [
+              "pdf.line.p10.0005",
+              "mineru.block.p10.0003",
+              "paddle.block.p10.0005"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p10.0006",
+            "type": "title",
+            "level": 3,
+            "evidence_refs": [
+              "mineru.block.p10.0006",
+              "paddle.block.p10.0008"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [],
+    "cross_page_relations": [
+      {
+        "task_id": "rd_67c51d420056.p10.cross_page_text.1",
+        "page": 10,
+        "tail_block_id": "candidate.block.p9.0015",
+        "head_block_id": "candidate.block.p10.0000",
+        "relation": "continuous",
+        "status": "PASS",
+        "method": "model_cross_page_text_flow",
+        "evidence_refs": [
+          "pdf.line.p9.0013",
+          "pdf.line.p10.0000"
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "status": "CHECK",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 2,
+    "unresolved_fields": [
+      {
+        "block_id": "candidate.block.p10.0006",
+        "field": "text",
+        "status": "CHECK"
+      },
+      {
+        "block_id": "candidate.block.p10.0008",
+        "field": "text",
+        "status": "CHECK"
+      }
+    ],
+    "required_evidence": 15,
+    "claimed_required_evidence": 15,
+    "errors": []
+  },
+  "input_sha256": "a309022e4870782cc91dcbaa80c15508208efc3f6c8d6e904446f815b4063aa6",
+  "first_pass_title_context": {
+    "confirmed": [
+      {
+        "block_id": "candidate.block.p10.0006",
+        "page": 10,
+        "text": "● 安全隔离的虚拟系统",
+        "level": 3,
+        "status": "provisional_model_decision"
+      }
+    ],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p10.0001",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "病毒云：病毒云查杀功能，可第一时间拦截新病毒、未知病毒，并将病毒\n库扩充到20 亿。",
+      "text_tail": "病毒云：病毒云查杀功能，可第一时间拦截新病毒、未知病毒，并将病毒\n库扩充到20 亿。",
+      "reading_order": 2,
+      "bbox_image_px": [
+        187.827,
+        265.699,
+        1051.272,
+        403.779
+      ],
+      "source_refs": [
+        "pdf.line.p10.0001",
+        "pdf.line.p10.0002"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0002",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "URL 云：URL 云查询功能，可极大扩充本地URL 库，解决本地URL 库分\n类少，资源不足问题。",
+      "text_tail": "URL 云：URL 云查询功能，可极大扩充本地URL 库，解决本地URL 库分\n类少，资源不足问题。",
+      "reading_order": 3,
+      "bbox_image_px": [
+        187.827,
+        453.622,
+        1053.269,
+        591.702
+      ],
+      "source_refs": [
+        "pdf.line.p10.0003",
+        "pdf.line.p10.0004"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0003",
+      "type": "text",
+      "type_candidates": [
+        "text",
+        "title"
+      ],
+      "level": null,
+      "text": "两大联动",
+      "text_tail": "两大联动",
+      "reading_order": 4,
+      "bbox_image_px": [
+        237.858,
+        641.545,
+        337.922,
+        677.747
+      ],
+      "source_refs": [
+        "pdf.line.p10.0005"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0004",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "情报威胁：防火墙可以接收来自奇安信安全云的威胁情报，根据情报生成\n动态策略，以此确认未知数据是正常数据还是恶意数据，并根据结果进行下一\n步的阻断或者放行处理。防范以多种形态出现的新恶意软件和DDoS 攻击，以\n及APT、0-day 等攻击所带来的日益增长的威胁。",
+      "text_tail": "情报威胁：防火墙可以接收来自奇安信安全云的威胁情报，根据情报生成\n动态策略，以此确认未知数据是正常数据还是恶意数据，并根据结果进行下一\n步的阻断或者放行处理。防范以多种形态出现的新恶意软件和DDoS 攻击，以\n及APT、0-day 等攻击所带来的日益增长的威胁。",
+      "reading_order": 5,
+      "bbox_image_px": [
+        187.827,
+        727.59,
+        1053.465,
+        1069.427
+      ],
+      "source_refs": [
+        "pdf.line.p10.0006",
+        "pdf.line.p10.0007",
+        "pdf.line.p10.0008",
+        "pdf.line.p10.0009"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0005",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "终端协同：通过与奇安信天擎终端安全管理平台联动，防火墙可以实现应\n用识别的增强，更加精准的完成对应用的限流、阻断、过滤功能。",
+      "text_tail": "终端协同：通过与奇安信天擎终端安全管理平台联动，防火墙可以实现应\n用识别的增强，更加精准的完成对应用的限流、阻断、过滤功能。",
+      "reading_order": 6,
+      "bbox_image_px": [
+        187.827,
+        1119.271,
+        1051.289,
+        1257.351
+      ],
+      "source_refs": [
+        "pdf.line.p10.0010",
+        "pdf.line.p10.0011"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0006",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 3,
+      "text": "● 安全隔离的虚拟系统",
+      "text_tail": "● 安全隔离的虚拟系统",
+      "reading_order": 7,
+      "bbox_image_px": [
+        187.827,
+        1302.757,
+        513.032,
+        1348.758
+      ],
+      "source_refs": [
+        "pdf.line.p10.0012"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0007",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "虚拟系统功能可以将奇安信新一代智慧防火墙系列虚拟成多个相互隔离并\n独立运行的虚拟系统，每一个虚拟系统都可以为用户提供定制化的安全防护功",
+      "text_tail": "虚拟系统功能可以将奇安信新一代智慧防火墙系列虚拟成多个相互隔离并\n独立运行的虚拟系统，每一个虚拟系统都可以为用户提供定制化的安全防护功",
+      "reading_order": 8,
+      "bbox_image_px": [
+        187.827,
+        1397.719,
+        1052.106,
+        1535.798
+      ],
+      "source_refs": [
+        "pdf.line.p10.0013",
+        "pdf.line.p10.0014"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0008",
+      "type": "footer",
+      "type_candidates": [
+        "footer"
+      ],
+      "level": null,
+      "text": "© 奇安信集团 股票简称：奇安信 股票代码：688561",
+      "text_tail": "© 奇安信集团 股票简称：奇安信 股票代码：688561",
+      "reading_order": 9,
+      "bbox_image_px": [
+        388.996,
+        1618.206,
+        852.401,
+        1645.356
+      ],
+      "source_refs": [
+        "pdf.line.p10.0015"
+      ]
+    }
+  ]
+}

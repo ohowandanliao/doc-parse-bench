@@ -1,0 +1,719 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "标注_batch3",
+  "sample_id": "rd_0ddc08166b52",
+  "page": 2,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-21T08:11:31+00:00",
+  "base_signature_at_write": "a12736360e4573f9",
+  "signature": "e2e20bc9a4178dbb",
+  "chain_blocks": 10,
+  "annotated_blocks": 10,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0008",
+      "at": "2026-10-21T08:11:31+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p2.0000",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        176.32,
+        1051.005,
+        277.524
+      ],
+      "reading_order": 0,
+      "source_refs": [
+        "pdf.line.p2.0000",
+        "pdf.line.p2.0001"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0000",
+        "paddle.block.p2.0000"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "第四条　政府投资应当遵循科学决策、规范管理、注重绩效、公开透明的\n原则。",
+      "bbox_pdf_pt": [
+        90.1,
+        84.6306,
+        504.1639,
+        133.2067
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.10052452,
+        0.84690169,
+        0.15822349
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "text",
+      "bbox_image_px": [
+        231.605,
+        306.325,
+        982.078,
+        342.526
+      ],
+      "reading_order": 1,
+      "source_refs": [
+        "pdf.line.p2.0002"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0001",
+        "paddle.block.p2.0001"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "第五条　政府投资应当与经济社会发展水平和财政收支状况相适应。",
+      "bbox_pdf_pt": [
+        111.1002,
+        147.0307,
+        471.0999,
+        164.4066
+      ],
+      "bbox_normalized": [
+        0.18662772,
+        0.17464367,
+        0.79136019,
+        0.19528278
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        371.327,
+        1050.721,
+        472.531
+      ],
+      "reading_order": 2,
+      "source_refs": [
+        "pdf.line.p2.0003",
+        "pdf.line.p2.0004"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0002",
+        "paddle.block.p2.0002"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "国家加强对政府投资资金的预算约束。政府及其有关部门不得违法违规举\n借债务筹措政府投资资金。",
+      "bbox_pdf_pt": [
+        90.1,
+        178.2306,
+        504.0277,
+        226.8067
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.21170296,
+        0.84667284,
+        0.26940194
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0003",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        501.332,
+        1051.572,
+        667.538
+      ],
+      "reading_order": 3,
+      "source_refs": [
+        "pdf.line.p2.0005",
+        "pdf.line.p2.0006",
+        "pdf.line.p2.0007"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0003",
+        "paddle.block.p2.0003"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "第六条　政府投资资金按项目安排，以直接投资方式为主；对确需支持的\n经营性项目，主要采取资本金注入方式，也可以适当采取投资补助、贷款贴息\n等方式。",
+      "bbox_pdf_pt": [
+        90.1,
+        240.6307,
+        504.4359,
+        320.4067
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.28582212,
+        0.84735858,
+        0.38058039
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0004",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        696.339,
+        1050.721,
+        797.543
+      ],
+      "reading_order": 4,
+      "source_refs": [
+        "pdf.line.p2.0008",
+        "pdf.line.p2.0009"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0004",
+        "paddle.block.p2.0004"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "安排政府投资资金，应当符合推进中央与地方财政事权和支出责任划分改\n革的有关要求，并平等对待各类投资主体，不得设置歧视性条件。",
+      "bbox_pdf_pt": [
+        90.1,
+        334.2307,
+        504.0277,
+        382.8069
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.39700057,
+        0.84667284,
+        0.45469954
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0005",
+      "type": "text",
+      "bbox_image_px": [
+        231.605,
+        826.344,
+        982.078,
+        862.545
+      ],
+      "reading_order": 5,
+      "source_refs": [
+        "pdf.line.p2.0010"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0005",
+        "paddle.block.p2.0005"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "国家通过建立项目库等方式，加强对使用政府投资资金项目的储备。",
+      "bbox_pdf_pt": [
+        111.1002,
+        396.6309,
+        471.0999,
+        414.0067
+      ],
+      "bbox_normalized": [
+        0.18662772,
+        0.47111973,
+        0.79136019,
+        0.49175884
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0006",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        891.346,
+        1051.572,
+        1057.552
+      ],
+      "reading_order": 6,
+      "source_refs": [
+        "pdf.line.p2.0011",
+        "pdf.line.p2.0012",
+        "pdf.line.p2.0013"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0006",
+        "paddle.block.p2.0006"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "第七条　国务院投资主管部门依照本条例和国务院的规定，履行政府投资\n综合管理职责。国务院其他有关部门依照本条例和国务院规定的职责分工，履\n行相应的政府投资管理职责。",
+      "bbox_pdf_pt": [
+        90.1,
+        427.8307,
+        504.4359,
+        507.6067
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.50817902,
+        0.84735858,
+        0.60293729
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0007",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        1086.353,
+        1050.721,
+        1187.557
+      ],
+      "reading_order": 7,
+      "source_refs": [
+        "pdf.line.p2.0014",
+        "pdf.line.p2.0015"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0007",
+        "paddle.block.p2.0007"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "县级以上地方人民政府投资主管部门和其他有关部门依照本条例和本级人\n民政府规定的职责分工，履行相应的政府投资管理职责。",
+      "bbox_pdf_pt": [
+        90.1,
+        521.4307,
+        504.0277,
+        570.0069
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.61935747,
+        0.84667284,
+        0.67705644
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0008",
+      "type": "title",
+      "bbox_image_px": [
+        495.625,
+        1248.859,
+        745.783,
+        1285.06
+      ],
+      "reading_order": 8,
+      "source_refs": [
+        "pdf.line.p2.0016"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0008",
+        "paddle.block.p2.0008"
+      ],
+      "type_candidates": [
+        "title"
+      ],
+      "issues": [],
+      "text": "第二章　政府投资决策",
+      "level": 3,
+      "document_heading_sequence_evidence": {
+        "style": "zh_chapter",
+        "local_group": 1,
+        "items": [
+          {
+            "page": 1,
+            "block_id": "candidate.block.p1.0006",
+            "text": "第一章　总　　则",
+            "current_type": "unknown"
+          },
+          {
+            "page": 2,
+            "block_id": "candidate.block.p2.0008",
+            "text": "第二章　政府投资决策",
+            "current_type": "title"
+          },
+          {
+            "page": 5,
+            "block_id": "candidate.block.p5.0000",
+            "text": "第三章　政府投资年度计划",
+            "current_type": "title"
+          },
+          {
+            "page": 5,
+            "block_id": "candidate.block.p5.0010",
+            "text": "第四章　政府投资项目实施",
+            "current_type": "title"
+          },
+          {
+            "page": 7,
+            "block_id": "candidate.block.p7.0000",
+            "text": "第五章　监督管理",
+            "current_type": "title"
+          },
+          {
+            "page": 7,
+            "block_id": "candidate.block.p7.0007",
+            "text": "第六章　法律责任",
+            "current_type": "title"
+          },
+          {
+            "page": 9,
+            "block_id": "candidate.block.p9.0001",
+            "text": "第七章　附　　则",
+            "current_type": "title"
+          }
+        ]
+      },
+      "bbox_pdf_pt": [
+        237.7498,
+        599.4308,
+        357.7499,
+        616.8067
+      ],
+      "bbox_normalized": [
+        0.3993755,
+        0.71200627,
+        0.60095326,
+        0.73264538
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0009",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        1346.362,
+        1051.939,
+        1512.568
+      ],
+      "reading_order": 9,
+      "source_refs": [
+        "pdf.line.p2.0017",
+        "pdf.line.p2.0018",
+        "pdf.line.p2.0019"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0009",
+        "paddle.block.p2.0009"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "第八条　县级以上人民政府应当根据国民经济和社会发展规划、中期财政\n规划和国家宏观调控政策，结合财政收支状况，统筹安排使用政府投资资金的\n项目，规范使用各类政府投资资金。",
+      "bbox_pdf_pt": [
+        90.1,
+        646.2306,
+        504.612,
+        726.0066
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.76759521,
+        0.84765431,
+        0.86235348
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p2.0000": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0000",
+            "paddle.block.p2.0000"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0000",
+          "evidence_refs": [
+            "pdf.line.p2.0000",
+            "pdf.line.p2.0001"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0000",
+            "pdf.line.p2.0001"
+          ]
+        }
+      },
+      "candidate.block.p2.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0001",
+            "paddle.block.p2.0001"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0001",
+          "evidence_refs": [
+            "pdf.line.p2.0002"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0002"
+          ]
+        }
+      },
+      "candidate.block.p2.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0002",
+            "paddle.block.p2.0002"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0002",
+          "evidence_refs": [
+            "pdf.line.p2.0003",
+            "pdf.line.p2.0004"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0003",
+            "pdf.line.p2.0004"
+          ]
+        }
+      },
+      "candidate.block.p2.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0003",
+            "paddle.block.p2.0003"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0003",
+          "evidence_refs": [
+            "pdf.line.p2.0005",
+            "pdf.line.p2.0006",
+            "pdf.line.p2.0007"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0005",
+            "pdf.line.p2.0006",
+            "pdf.line.p2.0007"
+          ]
+        }
+      },
+      "candidate.block.p2.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0004",
+            "paddle.block.p2.0004"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0004",
+          "evidence_refs": [
+            "pdf.line.p2.0008",
+            "pdf.line.p2.0009"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0008",
+            "pdf.line.p2.0009"
+          ]
+        }
+      },
+      "candidate.block.p2.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0005",
+            "paddle.block.p2.0005"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0005",
+          "evidence_refs": [
+            "pdf.line.p2.0010"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0010"
+          ]
+        }
+      },
+      "candidate.block.p2.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0006",
+            "paddle.block.p2.0006"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0006",
+          "evidence_refs": [
+            "pdf.line.p2.0011",
+            "pdf.line.p2.0012",
+            "pdf.line.p2.0013"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0011",
+            "pdf.line.p2.0012",
+            "pdf.line.p2.0013"
+          ]
+        }
+      },
+      "candidate.block.p2.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0007",
+            "paddle.block.p2.0007"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0007",
+          "evidence_refs": [
+            "pdf.line.p2.0014",
+            "pdf.line.p2.0015"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0014",
+            "pdf.line.p2.0015"
+          ]
+        }
+      },
+      "candidate.block.p2.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0016"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0016"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0009",
+            "paddle.block.p2.0009"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0009",
+          "evidence_refs": [
+            "pdf.line.p2.0017",
+            "pdf.line.p2.0018",
+            "pdf.line.p2.0019"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0017",
+            "pdf.line.p2.0018",
+            "pdf.line.p2.0019"
+          ]
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

@@ -1,0 +1,621 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "标注_batch3",
+  "sample_id": "rd_0ddc08166b52",
+  "page": 3,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-21T08:11:40+00:00",
+  "base_signature_at_write": "543e4cbf1241929c",
+  "signature": "543e4cbf1241929c",
+  "chain_blocks": 9,
+  "annotated_blocks": 9,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0002",
+      "at": "2026-10-21T08:11:40+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p3.0000",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        176.32,
+        1078.598,
+        342.526
+      ],
+      "reading_order": 0,
+      "source_refs": [
+        "pdf.line.p3.0000",
+        "pdf.line.p3.0001",
+        "pdf.line.p3.0002"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0000",
+        "paddle.block.p3.0000"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "第九条　政府采取直接投资方式、资本金注入方式投资的项目（以下统称\n政府投资项目），项目单位应当编制项目建议书、可行性研究报告、初步设计，\n按照政府投资管理权限和规定的程序，报投资主管部门或者其他有关部门审批。",
+      "bbox_pdf_pt": [
+        90.1,
+        84.6306,
+        517.4002,
+        164.4066
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.10052452,
+        0.86913618,
+        0.19528278
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0001",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        371.327,
+        1052.123,
+        537.533
+      ],
+      "reading_order": 1,
+      "source_refs": [
+        "pdf.line.p3.0003",
+        "pdf.line.p3.0004",
+        "pdf.line.p3.0005"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0001",
+        "paddle.block.p3.0001"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "项目单位应当加强政府投资项目的前期工作，保证前期工作的深度达到规\n定的要求，并对项目建议书、可行性研究报告、初步设计以及依法应当附具的\n其他文件的真实性负责。",
+      "bbox_pdf_pt": [
+        90.1,
+        178.2306,
+        504.7002,
+        258.0066
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.21170296,
+        0.84780258,
+        0.30646123
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0002",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        566.334,
+        1052.106,
+        732.54
+      ],
+      "reading_order": 2,
+      "source_refs": [
+        "pdf.line.p3.0006",
+        "pdf.line.p3.0007",
+        "pdf.line.p3.0008"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0002",
+        "paddle.block.p3.0002"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "第十条　除涉及国家秘密的项目外，投资主管部门和其他有关部门应当通\n过投资项目在线审批监管平台（以下简称在线平台），使用在线平台生成的项\n目代码办理政府投资项目审批手续。",
+      "cross_page_text": {
+        "status": "PASS",
+        "method": "manual_annotation_link",
+        "continues_block_id": null,
+        "continued_by_block_id": null
+      },
+      "bbox_pdf_pt": [
+        90.1,
+        271.8306,
+        504.6921,
+        351.6066
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.32288141,
+        0.84778888,
+        0.41763968
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0003",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        761.341,
+        1052.039,
+        927.547
+      ],
+      "reading_order": 3,
+      "source_refs": [
+        "pdf.line.p3.0009",
+        "pdf.line.p3.0010",
+        "pdf.line.p3.0011"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0003",
+        "paddle.block.p3.0003"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "投资主管部门和其他有关部门应当通过在线平台列明与政府投资有关的规\n划、产业政策等，公开政府投资项目审批的办理流程、办理时限等，并为项目\n单位提供相关咨询服务。",
+      "bbox_pdf_pt": [
+        90.1,
+        365.4306,
+        504.6599,
+        445.2066
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.43405986,
+        0.84773489,
+        0.52881813
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0004",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        956.348,
+        1078.598,
+        1122.554
+      ],
+      "reading_order": 4,
+      "source_refs": [
+        "pdf.line.p3.0012",
+        "pdf.line.p3.0013",
+        "pdf.line.p3.0014"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0004",
+        "paddle.block.p3.0004"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "第十一条　投资主管部门或者其他有关部门应当根据国民经济和社会发展\n规划、相关领域专项规划、产业政策等，从下列方面对政府投资项目进行审查，\n作出是否批准的决定：",
+      "bbox_pdf_pt": [
+        90.1,
+        459.0306,
+        517.4002,
+        538.8066
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.54523831,
+        0.86913618,
+        0.63999658
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0005",
+      "type": "text",
+      "bbox_image_px": [
+        231.605,
+        1151.356,
+        731.92,
+        1187.557
+      ],
+      "reading_order": 5,
+      "source_refs": [
+        "pdf.line.p3.0015"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0005.item000",
+        "paddle.block.p3.0005"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "（一）项目建议书提出的项目建设的必要性；",
+      "bbox_pdf_pt": [
+        111.1002,
+        552.631,
+        351.0998,
+        570.0069
+      ],
+      "bbox_normalized": [
+        0.18662772,
+        0.65641733,
+        0.58978243,
+        0.67705644
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0006",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        1216.358,
+        1051.022,
+        1317.561
+      ],
+      "reading_order": 6,
+      "source_refs": [
+        "pdf.line.p3.0016",
+        "pdf.line.p3.0017"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0005.item001",
+        "paddle.block.p3.0006"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "（二）可行性研究报告分析的项目的技术经济可行性、社会效益以及项目\n资金等主要建设条件的落实情况；",
+      "bbox_pdf_pt": [
+        90.1,
+        583.8309,
+        504.1721,
+        632.4066
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.69347662,
+        0.84691539,
+        0.75117503
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0007",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        1346.362,
+        1051.447,
+        1447.566
+      ],
+      "reading_order": 7,
+      "source_refs": [
+        "pdf.line.p3.0018",
+        "pdf.line.p3.0019"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0005.item002",
+        "paddle.block.p3.0007"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "（三）初步设计及其提出的投资概算是否符合可行性研究报告批复以及国\n家有关标准和规范的要求；",
+      "bbox_pdf_pt": [
+        90.1,
+        646.2306,
+        504.376,
+        694.8067
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.76759521,
+        0.84725786,
+        0.82529418
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0008",
+      "type": "text",
+      "bbox_image_px": [
+        231.605,
+        1476.367,
+        957.063,
+        1512.568
+      ],
+      "reading_order": 8,
+      "source_refs": [
+        "pdf.line.p3.0020"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0005.item003",
+        "paddle.block.p3.0008"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "（四）依照法律、行政法规和国家有关规定应当审查的其他事项。",
+      "bbox_pdf_pt": [
+        111.1002,
+        708.6307,
+        459.1002,
+        726.0066
+      ],
+      "bbox_normalized": [
+        0.18662772,
+        0.84171437,
+        0.77120306,
+        0.86235348
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p3.0000": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p3.0000",
+            "paddle.block.p3.0000"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0000",
+          "evidence_refs": [
+            "pdf.line.p3.0000",
+            "pdf.line.p3.0001",
+            "pdf.line.p3.0002"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0000",
+            "pdf.line.p3.0001",
+            "pdf.line.p3.0002"
+          ]
+        }
+      },
+      "candidate.block.p3.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p3.0001",
+            "paddle.block.p3.0001"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0001",
+          "evidence_refs": [
+            "pdf.line.p3.0003",
+            "pdf.line.p3.0004",
+            "pdf.line.p3.0005"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0003",
+            "pdf.line.p3.0004",
+            "pdf.line.p3.0005"
+          ]
+        }
+      },
+      "candidate.block.p3.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p3.0002",
+            "paddle.block.p3.0002"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0002",
+          "evidence_refs": [
+            "pdf.line.p3.0006",
+            "pdf.line.p3.0007",
+            "pdf.line.p3.0008"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0006",
+            "pdf.line.p3.0007",
+            "pdf.line.p3.0008"
+          ]
+        }
+      },
+      "candidate.block.p3.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p3.0003",
+            "paddle.block.p3.0003"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0003",
+          "evidence_refs": [
+            "pdf.line.p3.0009",
+            "pdf.line.p3.0010",
+            "pdf.line.p3.0011"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0009",
+            "pdf.line.p3.0010",
+            "pdf.line.p3.0011"
+          ]
+        }
+      },
+      "candidate.block.p3.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p3.0004",
+            "paddle.block.p3.0004"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0004",
+          "evidence_refs": [
+            "pdf.line.p3.0012",
+            "pdf.line.p3.0013",
+            "pdf.line.p3.0014"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0012",
+            "pdf.line.p3.0013",
+            "pdf.line.p3.0014"
+          ]
+        }
+      },
+      "candidate.block.p3.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p3.0005.item000",
+            "paddle.block.p3.0005"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0005.item000",
+          "evidence_refs": [
+            "pdf.line.p3.0015"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0015"
+          ]
+        }
+      },
+      "candidate.block.p3.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p3.0005.item001",
+            "paddle.block.p3.0006"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0005.item001",
+          "evidence_refs": [
+            "pdf.line.p3.0016",
+            "pdf.line.p3.0017"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0016",
+            "pdf.line.p3.0017"
+          ]
+        }
+      },
+      "candidate.block.p3.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p3.0005.item002",
+            "paddle.block.p3.0007"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0005.item002",
+          "evidence_refs": [
+            "pdf.line.p3.0018",
+            "pdf.line.p3.0019"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0018",
+            "pdf.line.p3.0019"
+          ]
+        }
+      },
+      "candidate.block.p3.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p3.0005.item003",
+            "paddle.block.p3.0008"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0005.item003",
+          "evidence_refs": [
+            "pdf.line.p3.0020"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0020"
+          ]
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

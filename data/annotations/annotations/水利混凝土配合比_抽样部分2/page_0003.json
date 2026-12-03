@@ -1,0 +1,993 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "水利混凝土配合比_抽样部分2",
+  "page": 3,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-26T12:23:18+00:00",
+  "base_signature_at_write": "acb96a28531897e3",
+  "signature": "aa022bb2f5ca4127",
+  "chain_blocks": 22,
+  "annotated_blocks": 22,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0020",
+      "at": "2026-10-26T12:23:18+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p3.0001",
+      "type": "text",
+      "text": "（9）混凝土设计抗压强度系指按照标准方法制作和养护的边长为 150mm 的立方体试件，在设计龄期用标准试验方法测得的具有设计保证率的抗压强度，以 MPa 计。",
+      "bbox_image_px": [
+        189,
+        159,
+        1469,
+        264
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        189.0,
+        159.0,
+        1469.0,
+        264.0
+      ],
+      "bbox_normalized": [
+        0.11426844,
+        0.06797777,
+        0.88814994,
+        0.11286875
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0002",
+      "type": "text",
+      "text": "混凝土配制强度计算公式：",
+      "bbox_image_px": [
+        256,
+        288,
+        645,
+        327
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        256.0,
+        288.0,
+        645.0,
+        327.0
+      ],
+      "bbox_normalized": [
+        0.1547763,
+        0.12312954,
+        0.38996372,
+        0.13980333
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0003",
+      "type": "formula",
+      "text": "$$f_{cu,o}=f_{cu},k+t\\sigma$$",
+      "bbox_image_px": [
+        683,
+        356,
+        878,
+        395
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        683.0,
+        356.0,
+        878.0,
+        395.0
+      ],
+      "bbox_normalized": [
+        0.41293833,
+        0.1522018,
+        0.53083434,
+        0.16887559
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0004",
+      "type": "text",
+      "text": "$f_{cu,o}$ ——混凝土配制强度，MPa",
+      "bbox_image_px": [
+        250,
+        419,
+        711,
+        461
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        250.0,
+        419.0,
+        711.0,
+        461.0
+      ],
+      "bbox_normalized": [
+        0.15114873,
+        0.17913638,
+        0.42986699,
+        0.19709277
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0005",
+      "type": "text",
+      "text": "$f_{cu,k}$ ——混凝土设计龄期的设计抗压强度，MPa",
+      "bbox_image_px": [
+        248,
+        482,
+        943,
+        524
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        248.0,
+        482.0,
+        943.0,
+        524.0
+      ],
+      "bbox_normalized": [
+        0.14993954,
+        0.20607097,
+        0.57013301,
+        0.22402736
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0006",
+      "type": "text",
+      "text": "$t$ ——保证率系数，由给定的保证率 P选定， $P {=} {8 0 \\% }$ 时， $t {=} {0. 8 4 0}$ ; $P {=} {9 5 \\% }$ 时， $t {=} {1. 6 4 5}$ ; $\\sigma$ ——混凝土强度标准差， MPa",
+      "bbox_image_px": [
+        187,
+        547,
+        1497,
+        650
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        187.0,
+        547.0,
+        1497.0,
+        650.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.23386062,
+        0.9050786,
+        0.27789654
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0007",
+      "type": "table_caption",
+      "text": "表 2-16 保证率和概率度系数关系",
+      "bbox_image_px": [
+        587,
+        678,
+        1102,
+        718
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "parent_id": "candidate.block.p3.0008",
+      "bbox_pdf_pt": [
+        587.0,
+        678.0,
+        1102.0,
+        718.0
+      ],
+      "bbox_normalized": [
+        0.35489722,
+        0.28986746,
+        0.6662636,
+        0.30696879
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0008",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>保证率 P(%)</td><td>70.0</td><td>75.0</td><td>80.0</td><td>84.1</td><td>85.0</td><td>90.0</td><td>95.0</td><td>97.7</td><td>99.9</td></tr><tr><td>概率度系数 t</td><td>0.525</td><td>0.675</td><td>0.840</td><td>1.000</td><td>1.040</td><td>1.280</td><td>1.645</td><td>2.000</td><td>3.000</td></tr></table>",
+      "bbox_image_px": [
+        179,
+        737,
+        1517,
+        849
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "html": "<table border=\"1\"><tr><td>保证率 P(%)</td><td>70.0</td><td>75.0</td><td>80.0</td><td>84.1</td><td>85.0</td><td>90.0</td><td>95.0</td><td>97.7</td><td>99.9</td></tr><tr><td>概率度系数 t</td><td>0.525</td><td>0.675</td><td>0.840</td><td>1.000</td><td>1.040</td><td>1.280</td><td>1.645</td><td>2.000</td><td>3.000</td></tr></table>",
+      "bbox_pdf_pt": [
+        179.0,
+        737.0,
+        1517.0,
+        849.0
+      ],
+      "bbox_normalized": [
+        0.10822249,
+        0.31509192,
+        0.9171705,
+        0.36297563
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0009",
+      "type": "text",
+      "text": "（10）混凝土抗压强度标准差 $(\\sigma)$ ，宜按同品种混凝土抗压强度统计资料确定。",
+      "bbox_image_px": [
+        271,
+        863,
+        1388,
+        903
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        271.0,
+        863.0,
+        1388.0,
+        903.0
+      ],
+      "bbox_normalized": [
+        0.16384522,
+        0.36896109,
+        0.83917775,
+        0.38606242
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0010",
+      "type": "text",
+      "text": "统计时，混凝土抗压强度试件总数应不少于30组。",
+      "bbox_image_px": [
+        255,
+        929,
+        992,
+        968
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        255.0,
+        929.0,
+        992.0,
+        968.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.39717828,
+        0.59975816,
+        0.41385207
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0011",
+      "type": "text",
+      "text": "根据近期相同抗压强度、生产工艺和配合比基本相同的混凝土抗压强度资料，混凝土抗压强度标准差 $\\sigma$ 应按式计算：",
+      "bbox_image_px": [
+        189,
+        992,
+        1465,
+        1097
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        189.0,
+        992.0,
+        1465.0,
+        1097.0
+      ],
+      "bbox_normalized": [
+        0.11426844,
+        0.42411287,
+        0.88573156,
+        0.46900385
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0012",
+      "type": "formula",
+      "text": "$$\\sigma=\\sqrt{\\frac{\\sum_{i=1}^{n}f^{2}_{cu,i}-nm^{2}_{fcu}}{n-1}}$$",
+      "bbox_image_px": [
+        581,
+        1125,
+        898,
+        1263
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        581.0,
+        1125.0,
+        898.0,
+        1263.0
+      ],
+      "bbox_normalized": [
+        0.35126965,
+        0.48097478,
+        0.54292624,
+        0.53997435
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0013",
+      "type": "text",
+      "text": "$f_{cu,i}$ —第i组试件抗压强度，MPa；",
+      "bbox_image_px": [
+        256,
+        1286,
+        749,
+        1329
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        256.0,
+        1286.0,
+        749.0,
+        1329.0
+      ],
+      "bbox_normalized": [
+        0.1547763,
+        0.54980761,
+        0.4528416,
+        0.56819153
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0014",
+      "type": "text",
+      "text": "$m_{f}cu$ —n组试件的抗压强度平均值，MPa；",
+      "bbox_image_px": [
+        255,
+        1352,
+        849,
+        1392
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "bbox_pdf_pt": [
+        255.0,
+        1352.0,
+        849.0,
+        1392.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.5780248,
+        0.51330109,
+        0.59512612
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0015",
+      "type": "text",
+      "text": "n—试件组数。",
+      "bbox_image_px": [
+        255,
+        1417,
+        465,
+        1455
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "bbox_pdf_pt": [
+        255.0,
+        1417.0,
+        465.0,
+        1455.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.60581445,
+        0.28113664,
+        0.62206071
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0016",
+      "type": "text",
+      "text": "当混凝土设计龄期立方体抗压强度标准值不大于 25MPa ，其抗压强度标准差 $\\sigma$ 计算值小于 2.5MPa时，计算配制强度用的标准差应取不小于 2.5MPa；当混凝土设计龄期立方体抗压强度标准值不小于 30MPa ，其抗压强度标准差计算值小于 3.0MPa时，计算配制强度用的标准差应取不小于 3.0MPa。",
+      "bbox_image_px": [
+        187,
+        1481,
+        1490,
+        1717
+      ],
+      "source_refs": [],
+      "reading_order": 15,
+      "bbox_pdf_pt": [
+        187.0,
+        1481.0,
+        1490.0,
+        1717.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.63317657,
+        0.90084643,
+        0.73407439
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0017",
+      "type": "text",
+      "text": "（11）当无近期同品种混凝土抗压强度统计资料时， $\\sigma$ 值可按表2-17选用。施工中应根据现场施工时段强度的统计结果调整 $\\sigma$ 值。",
+      "bbox_image_px": [
+        187,
+        1740,
+        1490,
+        1845
+      ],
+      "source_refs": [],
+      "reading_order": 16,
+      "bbox_pdf_pt": [
+        187.0,
+        1740.0,
+        1490.0,
+        1845.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.74390765,
+        0.90084643,
+        0.78879863
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0018",
+      "type": "table_caption",
+      "text": "表 2-17 标准差 $\\sigma$ 选用值",
+      "bbox_image_px": [
+        662,
+        1869,
+        1027,
+        1909
+      ],
+      "source_refs": [],
+      "reading_order": 17,
+      "parent_id": "candidate.block.p3.0019",
+      "bbox_pdf_pt": [
+        662.0,
+        1869.0,
+        1027.0,
+        1909.0
+      ],
+      "bbox_normalized": [
+        0.40024184,
+        0.79905943,
+        0.62091898,
+        0.81616075
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0019",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>设计龄期混凝土抗压强度标准值 fcu,k(MPa)</td><td>≤15</td><td>20、25</td><td>30、35</td><td>40、45</td><td>≥50</td></tr><tr><td>混凝土抗压强度标准差σ(MPa)</td><td>3.5</td><td>4.0</td><td>4.5</td><td>5.0</td><td>5.5</td></tr></table>",
+      "bbox_image_px": [
+        179,
+        1930,
+        1515,
+        2019
+      ],
+      "source_refs": [],
+      "reading_order": 18,
+      "html": "<table border=\"1\"><tr><td>设计龄期混凝土抗压强度标准值 fcu,k(MPa)</td><td>≤15</td><td>20、25</td><td>30、35</td><td>40、45</td><td>≥50</td></tr><tr><td>混凝土抗压强度标准差σ(MPa)</td><td>3.5</td><td>4.0</td><td>4.5</td><td>5.0</td><td>5.5</td></tr></table>",
+      "bbox_pdf_pt": [
+        179.0,
+        1930.0,
+        1515.0,
+        2019.0
+      ],
+      "bbox_normalized": [
+        0.10822249,
+        0.82513895,
+        0.91596131,
+        0.8631894
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0020",
+      "type": "title",
+      "text": "2.2.6 混凝土配合比的计算",
+      "bbox_image_px": [
+        255,
+        2019,
+        670,
+        2058
+      ],
+      "source_refs": [],
+      "reading_order": 19,
+      "level": 1,
+      "bbox_pdf_pt": [
+        255.0,
+        2019.0,
+        670.0,
+        2058.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.8631894,
+        0.4050786,
+        0.87986319
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0021",
+      "type": "text",
+      "text": "（1）混凝土配合比计算应以饱和面干状态骨料为基准。",
+      "bbox_image_px": [
+        271,
+        2082,
+        1064,
+        2121
+      ],
+      "source_refs": [],
+      "reading_order": 20,
+      "bbox_pdf_pt": [
+        271.0,
+        2082.0,
+        1064.0,
+        2121.0
+      ],
+      "bbox_normalized": [
+        0.16384522,
+        0.89012398,
+        0.643289,
+        0.90679778
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0022",
+      "type": "page_number",
+      "text": "- 32 -",
+      "bbox_image_px": [
+        804,
+        2171,
+        887,
+        2199
+      ],
+      "source_refs": [],
+      "reading_order": 21,
+      "bbox_pdf_pt": [
+        804.0,
+        2171.0,
+        887.0,
+        2199.0
+      ],
+      "bbox_normalized": [
+        0.48609432,
+        0.92817443,
+        0.5362757,
+        0.94014536
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p3.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0016": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0017": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0018": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0019": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0020": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0021": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0022": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

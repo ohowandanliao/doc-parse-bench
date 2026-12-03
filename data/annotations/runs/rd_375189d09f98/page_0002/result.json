@@ -1,0 +1,1272 @@
+{
+  "status": "PASS",
+  "sample_id": "rd_375189d09f98",
+  "page": 2,
+  "task_count": 2,
+  "trace_count": 2,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_375189d09f98",
+    "page": 2,
+    "revision": 2,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p2.0000",
+        "type": "text",
+        "bbox_image_px": [
+          209.716,
+          162.445,
+          1053.236,
+          242.873
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.line.p2.0000",
+          "pdf.line.p2.0001"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0000",
+          "paddle.block.p2.0000"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "（2）参加百度智能云团队产品及成果汇报会，学习人工智能、Agent 产品发展方向以\n及启发性思路。",
+        "bbox_pdf_pt": [
+          100.6001,
+          77.9708,
+          505.2341,
+          116.5749
+        ],
+        "bbox_normalized": [
+          0.16898952,
+          0.09261403,
+          0.84869944,
+          0.13846807
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0001",
+        "type": "title",
+        "bbox_image_px": [
+          187.827,
+          304.742,
+          346.573,
+          336.418
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p2.0002"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0001",
+          "paddle.block.p2.0001"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "4.公司ISO 认证",
+        "level": 3,
+        "bbox_pdf_pt": [
+          90.1,
+          146.2709,
+          166.25,
+          161.4748
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.17374116,
+          0.27926914,
+          0.19180046
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0002",
+        "type": "text",
+        "bbox_image_px": [
+          231.605,
+          353.077,
+          845.742,
+          384.753
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p2.0003"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0002",
+          "paddle.block.p2.0002"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "（1）协助薛晨晨编写认证所需的智慧廉政系统Bug 记录文档。",
+        "bbox_pdf_pt": [
+          111.1002,
+          169.4709,
+          405.6999,
+          184.6748
+        ],
+        "bbox_normalized": [
+          0.18662772,
+          0.20129818,
+          0.6815004,
+          0.21935747
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0003",
+        "type": "title",
+        "bbox_image_px": [
+          187.827,
+          460.497,
+          412.969,
+          496.699
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.line.p2.0004"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0003",
+          "paddle.block.p2.0003"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "二、下周工作计划：",
+        "level": 2,
+        "bbox_pdf_pt": [
+          90.1,
+          221.0306,
+          198.1,
+          238.407
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.26254105,
+          0.33277115,
+          0.28318073
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0004",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          529.75,
+          1069.321,
+          561.426
+        ],
+        "reading_order": 4,
+        "source_refs": [
+          "pdf.line.p2.0005"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0004.item000",
+          "paddle.block.p2.0004"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "1. 班组考勤：继续处理建分和市域炎黄班组考勤的问题；和炎黄讨论考勤机数据上传方案；",
+        "bbox_pdf_pt": [
+          90.1,
+          254.2709,
+          512.9501,
+          269.4748
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.30202395,
+          0.86166076,
+          0.32008324
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0005",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          578.085,
+          1051.914,
+          658.513
+        ],
+        "reading_order": 5,
+        "source_refs": [
+          "pdf.line.p2.0006",
+          "pdf.line.p2.0007"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0004.item001",
+          "paddle.block.p2.0005"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "2. 智慧廉政：等待并修复测试人员持续反馈的bug，完成系统最终测试上线；和健明对接\n有关项目交付所需的流程，包含：交付文档、代码等；",
+        "bbox_pdf_pt": [
+          90.1,
+          277.4708,
+          504.6,
+          316.0749
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.32958096,
+          0.84763417,
+          0.37543501
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0006",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          675.172,
+          1052.756,
+          755.6
+        ],
+        "reading_order": 6,
+        "source_refs": [
+          "pdf.line.p2.0008",
+          "pdf.line.p2.0009"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0004.item002",
+          "paddle.block.p2.0006"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "3. AI Agent 项目：继续学习langGraph 开发框架，研读agent 设计论文的开山之作\nReAct 框架并学习agent 设计思路。",
+        "bbox_pdf_pt": [
+          90.1,
+          324.0709,
+          505.0039,
+          362.675
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.38493273,
+          0.84831265,
+          0.43078677
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0007",
+        "type": "title",
+        "bbox_image_px": [
+          187.827,
+          831.344,
+          412.969,
+          867.545
+        ],
+        "reading_order": 7,
+        "source_refs": [
+          "pdf.line.p2.0010"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0005",
+          "paddle.block.p2.0007"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "三、本周工作总结：",
+        "level": 2,
+        "bbox_pdf_pt": [
+          90.1,
+          399.0308,
+          198.1,
+          416.4066
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.47397035,
+          0.33277115,
+          0.49460946
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0008",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          900.596,
+          647.284,
+          932.273
+        ],
+        "reading_order": 8,
+        "source_refs": [
+          "pdf.line.p2.0011"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0006.item000",
+          "paddle.block.p2.0008"
+        ],
+        "type_candidates": [
+          "text",
+          "title"
+        ],
+        "issues": [
+          "geometric_heading_peer_review"
+        ],
+        "text": "1.炎黄考勤系统：解决业主方提出的问题4 项。",
+        "bbox_pdf_pt": [
+          90.1,
+          432.2706,
+          310.5002,
+          447.475
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.51345268,
+          0.52158259,
+          0.53151254
+        ],
+        "geometric_heading_peer_evidence": {
+          "peer_block_ids": [
+            "candidate.block.p1.0001",
+            "candidate.block.p1.0003",
+            "candidate.block.p1.0016",
+            "candidate.block.p2.0001",
+            "candidate.block.p2.0003",
+            "candidate.block.p2.0007",
+            "candidate.block.p2.0012"
+          ],
+          "following_block_id": "candidate.block.p2.0009",
+          "same_left_edge_tolerance": 14.892,
+          "peer_shape": "plain"
+        }
+      },
+      {
+        "block_id": "candidate.block.p2.0009",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          948.931,
+          909.949,
+          980.608
+        ],
+        "reading_order": 9,
+        "source_refs": [
+          "pdf.line.p2.0012"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0006.item001",
+          "paddle.block.p2.0009"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "2.智慧廉政系统：解决上线前反馈的5 个问题，完成正式环境第一版发版。",
+        "bbox_pdf_pt": [
+          90.1,
+          455.4705,
+          436.4998,
+          470.6749
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.54100969,
+          0.73323852,
+          0.55906956
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0010",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          997.267,
+          1052.356,
+          1077.694
+        ],
+        "reading_order": 10,
+        "source_refs": [
+          "pdf.line.p2.0013",
+          "pdf.line.p2.0014"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0006.item002",
+          "paddle.block.p2.0010"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "3.AI Agent 项目：持续学习langGraph 开发框架文档中的核心概念，参加百度智能云团\n队产品及成果汇报会。",
+        "bbox_pdf_pt": [
+          90.1,
+          478.671,
+          504.812,
+          517.2745
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.56856727,
+          0.84799033,
+          0.61442075
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0011",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          1094.353,
+          740.572,
+          1126.03
+        ],
+        "reading_order": 11,
+        "source_refs": [
+          "pdf.line.p2.0015"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0006.item003",
+          "paddle.block.p2.0011"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "4.公司ISO 认证：协助薛晨晨编写资质认证所需的资料。",
+        "bbox_pdf_pt": [
+          90.1,
+          525.2706,
+          355.2502,
+          540.475
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.62391847,
+          0.59675423,
+          0.64197834
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0012",
+        "type": "title",
+        "bbox_image_px": [
+          187.827,
+          1201.774,
+          412.969,
+          1237.975
+        ],
+        "reading_order": 12,
+        "source_refs": [
+          "pdf.line.p2.0016"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0007",
+          "paddle.block.p2.0012"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "四、需协调与帮助：",
+        "level": 2,
+        "bbox_pdf_pt": [
+          90.1,
+          576.8308,
+          198.1,
+          594.2067
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.68516192,
+          0.33277115,
+          0.70580103
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0013",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          1271.026,
+          209.716,
+          1302.702
+        ],
+        "reading_order": 13,
+        "source_refs": [
+          "pdf.line.p2.0017"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0008",
+          "paddle.block.p2.0013"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "无",
+        "bbox_pdf_pt": [
+          90.1,
+          610.0706,
+          100.6001,
+          625.2745
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.72464424,
+          0.16898952,
+          0.74270353
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0014",
+        "type": "page_number",
+        "bbox_image_px": [
+          470.505,
+          1628.827,
+          489.067,
+          1662.749
+        ],
+        "reading_order": 14,
+        "source_refs": [
+          "pdf.line.p2.0018"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0009",
+          "paddle.block.p2.0014"
+        ],
+        "type_candidates": [
+          "page_number"
+        ],
+        "issues": [],
+        "text": "2",
+        "bbox_pdf_pt": [
+          225.6998,
+          781.8089,
+          234.604,
+          798.0909
+        ],
+        "bbox_normalized": [
+          0.37913376,
+          0.92863569,
+          0.39409106,
+          0.94797548
+        ]
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p2.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p2.0000",
+              "paddle.block.p2.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0000",
+            "evidence_refs": [
+              "pdf.line.p2.0000",
+              "pdf.line.p2.0001"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0000",
+              "pdf.line.p2.0001"
+            ]
+          }
+        },
+        "candidate.block.p2.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p2.0002",
+              "mineru.block.p2.0001",
+              "paddle.block.p2.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0001",
+            "evidence_refs": [
+              "pdf.line.p2.0002"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0002"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p2.0002",
+              "mineru.block.p2.0001",
+              "paddle.block.p2.0001"
+            ]
+          }
+        },
+        "candidate.block.p2.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p2.0002",
+              "paddle.block.p2.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0002",
+            "evidence_refs": [
+              "pdf.line.p2.0003"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0003"
+            ]
+          }
+        },
+        "candidate.block.p2.0003": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p2.0004",
+              "mineru.block.p2.0003",
+              "paddle.block.p2.0003"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0003",
+            "evidence_refs": [
+              "pdf.line.p2.0004"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0004"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p2.0004",
+              "mineru.block.p2.0003",
+              "paddle.block.p2.0003"
+            ]
+          }
+        },
+        "candidate.block.p2.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p2.0004.item000",
+              "paddle.block.p2.0004"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0004.item000",
+            "evidence_refs": [
+              "pdf.line.p2.0005"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0005"
+            ]
+          }
+        },
+        "candidate.block.p2.0005": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p2.0004.item001",
+              "paddle.block.p2.0005"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0004.item001",
+            "evidence_refs": [
+              "pdf.line.p2.0006",
+              "pdf.line.p2.0007"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0006",
+              "pdf.line.p2.0007"
+            ]
+          }
+        },
+        "candidate.block.p2.0006": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p2.0004.item002",
+              "paddle.block.p2.0006"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0004.item002",
+            "evidence_refs": [
+              "pdf.line.p2.0008",
+              "pdf.line.p2.0009"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0008",
+              "pdf.line.p2.0009"
+            ]
+          }
+        },
+        "candidate.block.p2.0007": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p2.0010",
+              "mineru.block.p2.0005",
+              "paddle.block.p2.0007"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0005",
+            "evidence_refs": [
+              "pdf.line.p2.0010"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0010"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p2.0010",
+              "mineru.block.p2.0005",
+              "paddle.block.p2.0007"
+            ]
+          }
+        },
+        "candidate.block.p2.0008": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p2.0011",
+              "mineru.block.p2.0006.item000",
+              "paddle.block.p2.0008"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0006.item000",
+            "evidence_refs": [
+              "pdf.line.p2.0011"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0011"
+            ]
+          }
+        },
+        "candidate.block.p2.0009": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p2.0006.item001",
+              "paddle.block.p2.0009"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0006.item001",
+            "evidence_refs": [
+              "pdf.line.p2.0012"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0012"
+            ]
+          }
+        },
+        "candidate.block.p2.0010": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p2.0006.item002",
+              "paddle.block.p2.0010"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0006.item002",
+            "evidence_refs": [
+              "pdf.line.p2.0013",
+              "pdf.line.p2.0014"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0013",
+              "pdf.line.p2.0014"
+            ]
+          }
+        },
+        "candidate.block.p2.0011": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p2.0006.item003",
+              "paddle.block.p2.0011"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0006.item003",
+            "evidence_refs": [
+              "pdf.line.p2.0015"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0015"
+            ]
+          }
+        },
+        "candidate.block.p2.0012": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p2.0016",
+              "mineru.block.p2.0007",
+              "paddle.block.p2.0012"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0007",
+            "evidence_refs": [
+              "pdf.line.p2.0016"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0016"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p2.0016",
+              "mineru.block.p2.0007",
+              "paddle.block.p2.0012"
+            ]
+          }
+        },
+        "candidate.block.p2.0013": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p2.0008",
+              "paddle.block.p2.0013"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0008",
+            "evidence_refs": [
+              "pdf.line.p2.0017"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0017"
+            ]
+          }
+        },
+        "candidate.block.p2.0014": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_page_number_consensus",
+            "evidence_refs": [
+              "mineru.block.p2.0009",
+              "paddle.block.p2.0014"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "cross_model_page_number_consensus",
+            "evidence_refs": [
+              "mineru.block.p2.0009",
+              "paddle.block.p2.0014"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "cross_model_page_number_consensus",
+            "evidence_refs": [
+              "mineru.block.p2.0009",
+              "paddle.block.p2.0014"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [
+      {
+        "task_id": "rd_375189d09f98.p2.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p2.0001",
+            "type": "title",
+            "level": 3,
+            "evidence_refs": [
+              "pdf.line.p2.0002",
+              "mineru.block.p2.0001",
+              "paddle.block.p2.0001"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p2.0003",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p2.0004",
+              "mineru.block.p2.0003",
+              "paddle.block.p2.0003"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p2.0007",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p2.0010",
+              "mineru.block.p2.0005",
+              "paddle.block.p2.0007"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p2.0008",
+            "type": "text",
+            "evidence_refs": [
+              "pdf.line.p2.0011",
+              "mineru.block.p2.0006.item000",
+              "paddle.block.p2.0008"
+            ]
+          }
+        ],
+        "unresolved": []
+      },
+      {
+        "task_id": "rd_375189d09f98.p2.semantic.2",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p2.0012",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p2.0016",
+              "mineru.block.p2.0007",
+              "paddle.block.p2.0012"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "PASS",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 0,
+    "unresolved_fields": [],
+    "required_evidence": 18,
+    "claimed_required_evidence": 18,
+    "errors": []
+  },
+  "input_sha256": "aa3698f4f76ee7c543f60186f3efc4eedb6b4d8f5b89205b58a125998ae2c032",
+  "first_pass_title_context": {
+    "confirmed": [
+      {
+        "block_id": "candidate.block.p2.0001",
+        "page": 2,
+        "text": "4.公司ISO 认证",
+        "level": 3,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p2.0003",
+        "page": 2,
+        "text": "二、下周工作计划：",
+        "level": 2,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p2.0007",
+        "page": 2,
+        "text": "三、本周工作总结：",
+        "level": 2,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p2.0012",
+        "page": 2,
+        "text": "四、需协调与帮助：",
+        "level": 2,
+        "status": "provisional_model_decision"
+      }
+    ],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p2.0007",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 2,
+      "text": "三、本周工作总结：",
+      "text_tail": "三、本周工作总结：",
+      "reading_order": 7,
+      "bbox_image_px": [
+        187.827,
+        831.344,
+        412.969,
+        867.545
+      ],
+      "source_refs": [
+        "pdf.line.p2.0010"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0008",
+      "type": "text",
+      "type_candidates": [
+        "text",
+        "title"
+      ],
+      "level": null,
+      "text": "1.炎黄考勤系统：解决业主方提出的问题4 项。",
+      "text_tail": "1.炎黄考勤系统：解决业主方提出的问题4 项。",
+      "reading_order": 8,
+      "bbox_image_px": [
+        187.827,
+        900.596,
+        647.284,
+        932.273
+      ],
+      "source_refs": [
+        "pdf.line.p2.0011"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0009",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "2.智慧廉政系统：解决上线前反馈的5 个问题，完成正式环境第一版发版。",
+      "text_tail": "2.智慧廉政系统：解决上线前反馈的5 个问题，完成正式环境第一版发版。",
+      "reading_order": 9,
+      "bbox_image_px": [
+        187.827,
+        948.931,
+        909.949,
+        980.608
+      ],
+      "source_refs": [
+        "pdf.line.p2.0012"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0010",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "3.AI Agent 项目：持续学习langGraph 开发框架文档中的核心概念，参加百度智能云团\n队产品及成果汇报会。",
+      "text_tail": "3.AI Agent 项目：持续学习langGraph 开发框架文档中的核心概念，参加百度智能云团\n队产品及成果汇报会。",
+      "reading_order": 10,
+      "bbox_image_px": [
+        187.827,
+        997.267,
+        1052.356,
+        1077.694
+      ],
+      "source_refs": [
+        "pdf.line.p2.0013",
+        "pdf.line.p2.0014"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0011",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "4.公司ISO 认证：协助薛晨晨编写资质认证所需的资料。",
+      "text_tail": "4.公司ISO 认证：协助薛晨晨编写资质认证所需的资料。",
+      "reading_order": 11,
+      "bbox_image_px": [
+        187.827,
+        1094.353,
+        740.572,
+        1126.03
+      ],
+      "source_refs": [
+        "pdf.line.p2.0015"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0012",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 2,
+      "text": "四、需协调与帮助：",
+      "text_tail": "四、需协调与帮助：",
+      "reading_order": 12,
+      "bbox_image_px": [
+        187.827,
+        1201.774,
+        412.969,
+        1237.975
+      ],
+      "source_refs": [
+        "pdf.line.p2.0016"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0013",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "无",
+      "text_tail": "无",
+      "reading_order": 13,
+      "bbox_image_px": [
+        187.827,
+        1271.026,
+        209.716,
+        1302.702
+      ],
+      "source_refs": [
+        "pdf.line.p2.0017"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0014",
+      "type": "page_number",
+      "type_candidates": [
+        "page_number"
+      ],
+      "level": null,
+      "text": "2",
+      "text_tail": "2",
+      "reading_order": 14,
+      "bbox_image_px": [
+        470.505,
+        1628.827,
+        489.067,
+        1662.749
+      ],
+      "source_refs": [
+        "pdf.line.p2.0018"
+      ]
+    }
+  ]
+}

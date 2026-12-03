@@ -1,0 +1,177 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_8233a7da",
+  "page": 14,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-25T16:46:55+00:00",
+  "base_signature_at_write": "58a56cc265550ad1",
+  "signature": "58a56cc265550ad1",
+  "chain_blocks": 3,
+  "annotated_blocks": 3,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p14.0002",
+      "at": "2026-10-25T16:46:55+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p14.0001",
+      "type": "title",
+      "text": "工业反哺农业 助力乡村振兴",
+      "bbox_image_px": [
+        832,
+        220,
+        2577,
+        367
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "level": 2,
+      "bbox_pdf_pt": [
+        832.0,
+        220.0,
+        2577.0,
+        367.0
+      ],
+      "bbox_normalized": [
+        0.24798808,
+        0.09598604,
+        0.7681073,
+        0.16012216
+      ]
+    },
+    {
+      "block_id": "candidate.block.p14.0002",
+      "type": "text",
+      "text": "仲景宛西制药践行“药材好·药才好”制药理念，在河南、安徽、四川三省六地分别建立山茱萸、地黄、山药、丹皮、茯苓、泽泻六大道地药材种植基地。企业发挥产业优势，工业反哺农业，在生态保护、产业帮扶、捐资助教等方面深耕细作，助力乡村振兴，山更青，水更绿，农民笑容更灿烂。",
+      "bbox_image_px": [
+        738,
+        449,
+        2640,
+        532
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "cross_page_text": {
+        "status": "PASS",
+        "method": "manual_annotation_link",
+        "continues_block_id": null,
+        "continued_by_block_id": null
+      },
+      "bbox_pdf_pt": [
+        738.0,
+        449.0,
+        2640.0,
+        532.0
+      ],
+      "bbox_normalized": [
+        0.21997019,
+        0.19589878,
+        0.78688525,
+        0.23211169
+      ]
+    },
+    {
+      "block_id": "candidate.block.p14.0003",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        124,
+        603,
+        3224,
+        2290
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        124.0,
+        603.0,
+        3224.0,
+        2290.0
+      ],
+      "bbox_normalized": [
+        0.03695976,
+        0.26308901,
+        0.9609538,
+        0.9991274
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p14.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p14.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p14.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

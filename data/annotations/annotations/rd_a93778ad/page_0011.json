@@ -1,0 +1,541 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_a93778ad",
+  "page": 11,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-10-26T08:47:04+00:00",
+  "base_signature_at_write": "ce1270ead51f5358",
+  "signature": "2103e10f3def7fef",
+  "chain_blocks": 11,
+  "annotated_blocks": 11,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p11.0001",
+      "at": "2026-10-26T08:46:32+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p11.0002",
+      "at": "2026-10-26T08:46:53+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p11.0003",
+      "at": "2026-10-26T08:47:04+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p11.0001",
+      "type": "title",
+      "text": "10、云停车，老设备接入对应版本程序",
+      "bbox_image_px": [
+        184,
+        220,
+        865,
+        267
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "level": 1,
+      "bbox_pdf_pt": [
+        184.0,
+        220.0,
+        865.0,
+        267.0
+      ],
+      "bbox_normalized": [
+        0.11124547,
+        0.09405729,
+        0.52297461,
+        0.11415135
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0002",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>JSTC2802</td><td rowspan=\"3\">JSTC2802V1.4.2</td><td>支持</td><td rowspan=\"8\">均接入云停车第五套</td></tr><tr><td>JSTC2804</td><td>支持</td></tr><tr><td>JSTC2805</td><td>支持</td></tr><tr><td>JSTC2801</td><td rowspan=\"2\" colspan=\"2\">2801 和 2803 不可直接上云,若需直接上云要把主板寄回公司烧录 2802 的程序</td></tr><tr><td>JSTC2803</td></tr><tr><td>JSTC2401</td><td rowspan=\"3\">控制机:JSTC2401V2.1.0-4662626-20241107144901算法:用 1.10.7 标准版本的算法包</td><td rowspan=\"3\">支持</td></tr><tr><td>JSTC2403</td></tr><tr><td>JSTC2201</td></tr></table>",
+      "bbox_image_px": [
+        230,
+        320,
+        1393,
+        1081
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "html": "<table border=\"1\"><tr><td>JSTC2802</td><td rowspan=\"3\">JSTC2802V1.4.2</td><td>支持</td><td rowspan=\"8\">均接入云停车第五套</td></tr><tr><td>JSTC2804</td><td>支持</td></tr><tr><td>JSTC2805</td><td>支持</td></tr><tr><td>JSTC2801</td><td rowspan=\"2\" colspan=\"2\">2801 和 2803 不可直接上云,若需直接上云要把主板寄回公司烧录 2802 的程序</td></tr><tr><td>JSTC2803</td></tr><tr><td>JSTC2401</td><td rowspan=\"3\">控制机:JSTC2401V2.1.0-4662626-20241107144901算法:用 1.10.7 标准版本的算法包</td><td rowspan=\"3\">支持</td></tr><tr><td>JSTC2403</td></tr><tr><td>JSTC2201</td></tr></table>",
+      "bbox_pdf_pt": [
+        230.0,
+        320.0,
+        1393.0,
+        1081.0
+      ],
+      "bbox_normalized": [
+        0.13905683,
+        0.1368106,
+        0.84220073,
+        0.46216332
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0003",
+      "type": "title",
+      "text": "11、云停车项目，设备换绑以后，不会推送到新项目车道去，无法绑定",
+      "bbox_image_px": [
+        241,
+        1134,
+        1391,
+        1268
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "level": 1,
+      "bbox_pdf_pt": [
+        241.0,
+        1134.0,
+        1391.0,
+        1268.0
+      ],
+      "bbox_normalized": [
+        0.14570738,
+        0.48482257,
+        0.84099154,
+        0.54211201
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0004",
+      "type": "text",
+      "text": "原因：一般这种情况都是由于没有在旧项目车道里面解绑控制机，存在旧项目绑定关系，就不会推送给新项目车道，旧项目车道还在且知道具体绑在那个车道，直接解绑，然后重启控制即可，如果不清楚只能通过以下语句在天启集中管控库确认。",
+      "bbox_image_px": [
+        299,
+        1343,
+        1409,
+        1520
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        299.0,
+        1343.0,
+        1409.0,
+        1520.0
+      ],
+      "bbox_normalized": [
+        0.18077388,
+        0.574177,
+        0.85187424,
+        0.64985036
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0005",
+      "type": "text",
+      "text": "查设备通道绑定关系（天启集中管控库）",
+      "bbox_image_px": [
+        301,
+        1572,
+        849,
+        1612
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        301.0,
+        1572.0,
+        849.0,
+        1612.0
+      ],
+      "bbox_normalized": [
+        0.18198307,
+        0.67208209,
+        0.51330109,
+        0.68918341
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0006",
+      "type": "text",
+      "text": "-- 1. 先查设备存不存在 dev_type_code 控制机 0207 超眸 0035",
+      "bbox_image_px": [
+        301,
+        1647,
+        1295,
+        1691
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        301.0,
+        1647.0,
+        1295.0,
+        1691.0
+      ],
+      "bbox_normalized": [
+        0.18198307,
+        0.70414707,
+        0.78295042,
+        0.72295853
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0007",
+      "type": "text",
+      "text": "select id,code,name,item_id,dev_type_code,status,parent_id from",
+      "bbox_image_px": [
+        299,
+        1740,
+        1308,
+        1785
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        299.0,
+        1740.0,
+        1308.0,
+        1785.0
+      ],
+      "bbox_normalized": [
+        0.18077388,
+        0.74390765,
+        0.79081016,
+        0.76314664
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0008",
+      "type": "text",
+      "text": "np_bas_device where subsystem_code = \"p250580944\" and item_id like",
+      "bbox_image_px": [
+        299,
+        1827,
+        1408,
+        1871
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        299.0,
+        1827.0,
+        1408.0,
+        1871.0
+      ],
+      "bbox_normalized": [
+        0.18077388,
+        0.78110304,
+        0.85126965,
+        0.79991449
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0009",
+      "type": "text",
+      "text": "\"220100A5B4C3A4CDF39975B2%\";",
+      "bbox_image_px": [
+        301,
+        1916,
+        903,
+        1955
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        301.0,
+        1916.0,
+        903.0,
+        1955.0
+      ],
+      "bbox_normalized": [
+        0.18198307,
+        0.81915348,
+        0.54594921,
+        0.83582728
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0010",
+      "type": "text",
+      "text": "注意：",
+      "bbox_image_px": [
+        301,
+        1988,
+        384,
+        2026
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        301.0,
+        1988.0,
+        384.0,
+        2026.0
+      ],
+      "bbox_normalized": [
+        0.18198307,
+        0.84993587,
+        0.23216445,
+        0.86618213
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0011",
+      "type": "text",
+      "text": "sql查到后确认 status,dev_type_code都是对的且控制机和超眸的 parent_id",
+      "bbox_image_px": [
+        299,
+        2061,
+        1408,
+        2107
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        299.0,
+        2061.0,
+        1408.0,
+        2107.0
+      ],
+      "bbox_normalized": [
+        0.18077388,
+        0.88114579,
+        0.85126965,
+        0.90081231
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p11.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

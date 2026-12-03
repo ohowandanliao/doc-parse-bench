@@ -1,0 +1,932 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_4d1cec1e",
+  "page": 7,
+  "annotator": "anonymous",
+  "revision": 4,
+  "updated_at": "2026-10-27T11:36:18+00:00",
+  "base_signature_at_write": "910557e78f2fe270",
+  "signature": "3c436abe69e25635",
+  "chain_blocks": 20,
+  "annotated_blocks": 19,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "delete",
+      "block_id": "candidate.block.p7.0020",
+      "at": "2026-10-26T09:38:35+00:00",
+      "fields": [
+        "deleted"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p7.0003",
+      "at": "2026-10-27T09:57:13+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p7.0017",
+      "at": "2026-10-27T11:36:13+00:00",
+      "fields": [
+        "order 17→15"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p7.0018",
+      "at": "2026-10-27T11:36:18+00:00",
+      "fields": [
+        "order 18→16"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p7.0001",
+      "type": "header",
+      "text": "中华血液学杂志2025年10月第46卷第10期 Chin J Hematol, October 2025, Vol. 46, No. 10",
+      "bbox_image_px": [
+        228,
+        205,
+        1112,
+        236
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        228.0,
+        205.0,
+        1112.0,
+        236.0
+      ],
+      "bbox_normalized": [
+        0.12694878,
+        0.08591785,
+        0.61915367,
+        0.09891031
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0002",
+      "type": "page_number",
+      "text": "·887·",
+      "bbox_image_px": [
+        1510,
+        208,
+        1566,
+        231
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1510.0,
+        208.0,
+        1566.0,
+        231.0
+      ],
+      "bbox_normalized": [
+        0.84075724,
+        0.08717519,
+        0.87193764,
+        0.09681475
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0003",
+      "type": "text",
+      "text": "CD20双抗等 $^{[31]}$ ，值得期待。",
+      "bbox_image_px": [
+        219,
+        270,
+        564,
+        305
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p6.0022",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        219.0,
+        270.0,
+        564.0,
+        305.0
+      ],
+      "bbox_normalized": [
+        0.12193764,
+        0.1131601,
+        0.31403118,
+        0.127829
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0004",
+      "type": "title",
+      "text": "六、组织学转化",
+      "bbox_image_px": [
+        278,
+        315,
+        483,
+        351
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "level": 2,
+      "bbox_pdf_pt": [
+        278.0,
+        315.0,
+        483.0,
+        351.0
+      ],
+      "bbox_normalized": [
+        0.15478842,
+        0.13202012,
+        0.26893096,
+        0.14710813
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0005",
+      "type": "text",
+      "text": "MZL具有向侵袭性淋巴瘤转化的风险，发生率为4%~8% $^{[46-48]}$ ，其中SMZL（15.7%）和NMZL（17.8%）发生率较其他亚型更高 $^{[47]}$ 。临床工作中，复发的MZL均需要考虑转化可能，有研究显示初始治疗未达CR、LDH水平升高（>正常值2倍）、4处或以上淋巴结病灶 $^{[49]}$ 、多处黏膜组织病灶和表达CD5 $^{[50]}$ 为发生转化的高危因素。在SMZL中的研究显示复杂核型 $^{[51]}$ 、TP53异常、TNAIFP3突变、CDKN2A/B缺失、6p获得是发生转化的高危因素 $^{[52]}$ 。",
+      "bbox_image_px": [
+        217,
+        358,
+        873,
+        744
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        217.0,
+        358.0,
+        873.0,
+        744.0
+      ],
+      "bbox_normalized": [
+        0.12082405,
+        0.15004191,
+        0.48608018,
+        0.31181894
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0006",
+      "type": "text",
+      "text": "是否发生转化需要组织病理证实，在PET-CT高代谢部位进行活检阳性率高。MZL转化后病理类型绝大多数为弥漫大B细胞淋巴瘤（DLBCL），多数为非生发中心亚型 $^{[46]}$ ，部分患者可出现TdT表达，但不能仅凭此诊断为淋巴母细胞淋巴瘤。转化后的治疗同DLBCL，治疗后发生转化患者预后较差，而未治疗发生转化患者整体预后与初治DLBCL类似。EMZL I/Ⅱ期（Lugano改良的分期标准）发生转化的患者预后相对较好，Ⅲ/Ⅳ期发生转化患者预后较差 $^{[46]}$ 。",
+      "bbox_image_px": [
+        217,
+        752,
+        875,
+        1181
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        217.0,
+        752.0,
+        875.0,
+        1181.0
+      ],
+      "bbox_normalized": [
+        0.12082405,
+        0.31517184,
+        0.48719376,
+        0.49497066
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0007",
+      "type": "title",
+      "text": "七、特殊亚型",
+      "bbox_image_px": [
+        280,
+        1191,
+        451,
+        1224
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "level": 2,
+      "bbox_pdf_pt": [
+        280.0,
+        1191.0,
+        451.0,
+        1224.0
+      ],
+      "bbox_normalized": [
+        0.155902,
+        0.49916178,
+        0.25111359,
+        0.51299246
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0008",
+      "type": "text",
+      "text": "PNMZL: 是一类高发于青少年的NMZL，中位发病年龄为16岁，男性为主，绝大多数局限于头颈部，一般不伴有免疫缺陷和EB病毒感染。治疗上以观察随诊为主，需要治疗者可选局部手术切除、局部放疗、免疫治疗或系统化疗，通常获得治愈 $^{[53]}$ 。",
+      "bbox_image_px": [
+        219,
+        1234,
+        875,
+        1446
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        219.0,
+        1234.0,
+        875.0,
+        1446.0
+      ],
+      "bbox_normalized": [
+        0.12193764,
+        0.51718357,
+        0.48719376,
+        0.60603521
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0009",
+      "type": "text",
+      "text": "PCMZL：占原发皮肤B细胞淋巴瘤30%~40%，好发于50~60岁的男性，常见四肢和躯干皮肤，皮肤外侵犯罕见。其发病可能与刺身颜料、疫苗接种慢性刺激有关，在欧洲与伯氏疏螺旋体感染相关。需要排除其他系统性淋巴瘤侵犯皮肤。局限病灶以局部治疗为主，如手术切除、小剂量放疗（4 Gy）、局部抹剂氯倍他索、氮芥、咪喹莫特乳膏或局部冷冻疗法，二线治疗考虑利妥昔单抗单药或",
+      "bbox_image_px": [
+        217,
+        1453,
+        875,
+        1797
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        217.0,
+        1453.0,
+        875.0,
+        1797.0
+      ],
+      "bbox_normalized": [
+        0.12082405,
+        0.60896899,
+        0.48719376,
+        0.75314334
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0010",
+      "type": "text",
+      "text": "IFN- $\\alpha$ ，通常预后良好 $^{[54]}$ 。",
+      "bbox_image_px": [
+        918,
+        270,
+        1236,
+        308
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        918.0,
+        270.0,
+        1236.0,
+        308.0
+      ],
+      "bbox_normalized": [
+        0.51113586,
+        0.1131601,
+        0.68819599,
+        0.12908634
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0011",
+      "type": "text",
+      "text": "CBL-MZ: 近年来研究发现有一类免疫表型与MZL类似，但仅侵犯外周血和骨髓，而无其他组织器官侵犯的亚型，被定义为 CBL-MZ $^{[6]}$ ，类似于单克隆性B淋巴细胞增多症(MBL)，但没有单克隆淋巴细胞绝对计数的限制，患者一般无淋巴瘤相关症状，仅 15%~20%的患者最终发展为临床显著的淋巴瘤，一般为 SMZL $^{[28]}$ 。",
+      "bbox_image_px": [
+        916,
+        315,
+        1572,
+        613
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        916.0,
+        315.0,
+        1572.0,
+        613.0
+      ],
+      "bbox_normalized": [
+        0.51002227,
+        0.13202012,
+        0.8752784,
+        0.25691534
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0012",
+      "type": "title",
+      "text": "八、疗效评价",
+      "bbox_image_px": [
+        979,
+        623,
+        1149,
+        656
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "level": 2,
+      "bbox_pdf_pt": [
+        979.0,
+        623.0,
+        1149.0,
+        656.0
+      ],
+      "bbox_normalized": [
+        0.54510022,
+        0.26110645,
+        0.63975501,
+        0.27493713
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0013",
+      "type": "text",
+      "text": "MZL的疗效评价总体上遵循2014年 Lugano淋巴瘤评价标准 $^{[55]}$ ，但需要依据不同部位进行适当调整，对于特殊部位，需要参考特定标准，如胃、皮肤、球结膜、脾 $^{[56]}$ 。其中胃MALT淋巴瘤参照GELA分级标准 （表5） $^{[28, 57]}$ ，SMZL具有自己的独立疗效评价标准 （表6） $^{[28, 58]}$ 。",
+      "bbox_image_px": [
+        916,
+        666,
+        1572,
+        921
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        916.0,
+        666.0,
+        1572.0,
+        921.0
+      ],
+      "bbox_normalized": [
+        0.51002227,
+        0.27912825,
+        0.8752784,
+        0.38600168
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0014",
+      "type": "text",
+      "text": "MZL疗效评价方式应采取与疾病诊断时相同的检测方式，主要的影像学方法为增强CT和MRI，如诊断时采用PET-CT，也可通过前后PET-CT进行评估。",
+      "bbox_image_px": [
+        916,
+        928,
+        1570,
+        1095
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "bbox_pdf_pt": [
+        916.0,
+        928.0,
+        1570.0,
+        1095.0
+      ],
+      "bbox_normalized": [
+        0.51002227,
+        0.38893546,
+        0.87416481,
+        0.45892707
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0017",
+      "type": "table_caption",
+      "text": "表5 胃黏膜相关淋巴组织结外边缘区淋巴瘤GELA组织学分级标准",
+      "bbox_image_px": [
+        521,
+        1840,
+        1270,
+        1871
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "parent_id": "candidate.block.p7.0018",
+      "bbox_pdf_pt": [
+        521.0,
+        1840.0,
+        1270.0,
+        1871.0
+      ],
+      "bbox_normalized": [
+        0.29008909,
+        0.77116513,
+        0.70712695,
+        0.78415759
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0018",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>疗效</td><td>淋巴细胞浸润</td><td>淋巴上皮病变</td><td>基质改变</td></tr><tr><td>完全组织学缓解</td><td>固有层无或散在浆细胞和小淋巴样细胞</td><td>无</td><td>固有层正常或无淋巴细胞浸润和(或)纤维化</td></tr><tr><td>有微小残留病</td><td>固有层/黏膜肌层和(或)黏膜下层可见淋巴 细胞聚集或淋巴结节样结构</td><td>无</td><td>固有层无淋巴细胞浸润和(或)纤维化</td></tr><tr><td>有反应性残留病</td><td>固有层内可见密集、弥漫或结节状淋巴细胞 浸润,围绕腺体延伸</td><td>局灶性或消失</td><td>固有层局灶性淋巴细胞浸润消退和(或)纤维 化</td></tr><tr><td>无变化</td><td>密集、弥漫或结节样浸润</td><td>存在,也可能消失</td><td>无变化</td></tr></table>",
+      "bbox_image_px": [
+        223,
+        1878,
+        1572,
+        2164
+      ],
+      "source_refs": [],
+      "reading_order": 15,
+      "html": "<table><tr><td></td></tr></table>",
+      "bbox_pdf_pt": [
+        223.0,
+        1878.0,
+        1572.0,
+        2164.0
+      ],
+      "bbox_normalized": [
+        0.12416481,
+        0.78709137,
+        0.8752784,
+        0.90695725
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0015",
+      "type": "table_caption",
+      "text": "表6 脾边缘区淋巴瘤疗效评价标准",
+      "bbox_image_px": [
+        1045,
+        1148,
+        1444,
+        1179
+      ],
+      "source_refs": [],
+      "reading_order": 16,
+      "parent_id": "candidate.block.p7.0016",
+      "bbox_pdf_pt": [
+        1045.0,
+        1148.0,
+        1444.0,
+        1179.0
+      ],
+      "bbox_normalized": [
+        0.58184855,
+        0.48113998,
+        0.80400891,
+        0.49413244
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0016",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>疗效</td><td>具体标准</td></tr><tr><td>完全缓解</td><td>器官肿大消失(脾最大长径&lt;13cm);血细胞水平正常(HGB&gt;120g/L,PLT&gt;100×109/L,淋巴细胞绝对计数&gt;1.5×109/L);外周血中没有克隆性B淋巴细胞;骨髓免疫组化示没有骨髓受侵;直接抗人球蛋白试验或PET-CT阴性(若治疗前阳性)</td></tr><tr><td>部分缓解</td><td>可测量病灶缩小≥50%;临床表现改善&gt;50%;血细胞减少改善≥50%;无新发病灶或症状;骨髓中淋巴瘤细胞侵犯减少,造血储备增加</td></tr><tr><td>无效</td><td>疾病改善&lt;10%</td></tr><tr><td>复发进展</td><td>与最佳反应点相比,可测量病灶增加&gt;50%;出现新发病灶或症状</td></tr></table>",
+      "bbox_image_px": [
+        921,
+        1186,
+        1572,
+        1780
+      ],
+      "source_refs": [],
+      "reading_order": 17,
+      "html": "<table><tr><td></td></tr></table>",
+      "bbox_pdf_pt": [
+        921.0,
+        1186.0,
+        1572.0,
+        1780.0
+      ],
+      "bbox_normalized": [
+        0.51280624,
+        0.49706622,
+        0.8752784,
+        0.74601844
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0019",
+      "type": "footer",
+      "text": "中梁器零令杂志社\nChinese Medical Association Publishing House",
+      "bbox_image_px": [
+        199,
+        2205,
+        472,
+        2274
+      ],
+      "source_refs": [],
+      "reading_order": 18,
+      "bbox_pdf_pt": [
+        199.0,
+        2205.0,
+        472.0,
+        2274.0
+      ],
+      "bbox_normalized": [
+        0.11080178,
+        0.92414082,
+        0.26280624,
+        0.95305951
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p7.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0017": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0018": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0016": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0019": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 2,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": [
+      {
+        "code": "empty_table_html",
+        "message": "table html has 1 cell(s) but no text content",
+        "block_ids": [
+          "candidate.block.p7.0018"
+        ]
+      },
+      {
+        "code": "empty_table_html",
+        "message": "table html has 1 cell(s) but no text content",
+        "block_ids": [
+          "candidate.block.p7.0016"
+        ]
+      }
+    ]
+  }
+}

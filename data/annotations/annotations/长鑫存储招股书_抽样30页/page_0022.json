@@ -1,0 +1,479 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "长鑫存储招股书_抽样30页",
+  "page": 22,
+  "annotator": "anonymous",
+  "revision": 4,
+  "updated_at": "2026-10-27T11:18:57+00:00",
+  "base_signature_at_write": "3968bff8602abb92",
+  "signature": "174a84864d9d20c0",
+  "chain_blocks": 9,
+  "annotated_blocks": 9,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p22.0004",
+      "at": "2026-10-26T01:54:14+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p22.0008",
+      "at": "2026-10-26T01:54:14+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p22.0004",
+      "at": "2026-10-26T03:00:44+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p22.0007",
+      "at": "2026-10-26T03:00:47+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p22.0003",
+      "at": "2026-10-27T11:18:57+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p22.0001",
+      "type": "header",
+      "text": "长鑫科技集团股份有限公司",
+      "bbox_image_px": [
+        197,
+        119,
+        551,
+        154
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        197.0,
+        119.0,
+        551.0,
+        154.0
+      ],
+      "bbox_normalized": [
+        0.1191052,
+        0.05087644,
+        0.3331318,
+        0.0658401
+      ]
+    },
+    {
+      "block_id": "candidate.block.p22.0002",
+      "type": "header",
+      "text": "招股说明书",
+      "bbox_image_px": [
+        1297,
+        119,
+        1451,
+        154
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1297.0,
+        119.0,
+        1451.0,
+        154.0
+      ],
+      "bbox_normalized": [
+        0.78415961,
+        0.05087644,
+        0.87726723,
+        0.0658401
+      ]
+    },
+    {
+      "block_id": "candidate.block.p22.0003",
+      "type": "text",
+      "text": "体承诺事项请参见本招股说明书“第十二节 附件”之“五、与投资者保护相关的承诺”和“六、发行人及其他责任主体作出的与发行人本次发行上市相关的其他承诺事项”。",
+      "bbox_image_px": [
+        190,
+        201,
+        1442,
+        306
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p21.0012",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        190.0,
+        201.0,
+        1442.0,
+        306.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.08593416,
+        0.87182588,
+        0.13082514
+      ]
+    },
+    {
+      "block_id": "candidate.block.p22.0004",
+      "type": "text",
+      "text": "（四）本次发行前滚存利润的分配安排、发行后股利分配政策",
+      "bbox_image_px": [
+        210,
+        346,
+        1103,
+        391
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        210.0,
+        346.0,
+        1103.0,
+        391.0
+      ],
+      "bbox_normalized": [
+        0.12696493,
+        0.14792646,
+        0.6668682,
+        0.16716546
+      ]
+    },
+    {
+      "block_id": "candidate.block.p22.0005",
+      "type": "text",
+      "text": "经公司上市相关股东会决议通过：公司本次发行上市前可根据股东会决议进行利润分配，留存的滚存未分配利润（累计未弥补亏损）全部由公司本次发行上市后的新老股东按上市后的持股比例共同享有（承担）。",
+      "bbox_image_px": [
+        192,
+        428,
+        1459,
+        601
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        192.0,
+        428.0,
+        1459.0,
+        601.0
+      ],
+      "bbox_normalized": [
+        0.11608222,
+        0.18298418,
+        0.88210399,
+        0.25694741
+      ]
+    },
+    {
+      "block_id": "candidate.block.p22.0006",
+      "type": "text",
+      "text": "公司提示投资者关注公司本次发行上市后的股利分配政策、上市后三年分红回报规划，具体内容参见本招股说明书“第九节 投资者保护”之“二、发行人股利分配政策”。",
+      "bbox_image_px": [
+        192,
+        639,
+        1459,
+        746
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        192.0,
+        639.0,
+        1459.0,
+        746.0
+      ],
+      "bbox_normalized": [
+        0.11608222,
+        0.27319367,
+        0.88210399,
+        0.31893972
+      ]
+    },
+    {
+      "block_id": "candidate.block.p22.0007",
+      "type": "title",
+      "text": "二、发行人及中介机构情况",
+      "bbox_image_px": [
+        194,
+        786,
+        670,
+        835
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "level": 3,
+      "bbox_pdf_pt": [
+        194.0,
+        786.0,
+        670.0,
+        835.0
+      ],
+      "bbox_normalized": [
+        0.11729141,
+        0.33604104,
+        0.4050786,
+        0.35699017
+      ]
+    },
+    {
+      "block_id": "candidate.block.p22.0008",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td colspan=\"4\">（一）发行人基本情况</td><td></td></tr><tr><td>发行人名称</td><td>长鑫科技集团股份有限公司</td><td>成立日期</td><td>2016年6月13日</td><td></td></tr><tr><td>注册资本</td><td>6,019,279.7469万元人民币</td><td>法定代表人</td><td>赵纶</td><td></td></tr><tr><td>注册地址</td><td>安徽省合肥市经济技术开发区空港工业园兴业大道388号</td><td>主要生产经营地址</td><td>安徽省合肥市经济技术开发区空港工业园兴业大道388号</td><td></td></tr><tr><td>控股股东</td><td>无</td><td>实际控制人</td><td>无</td><td></td></tr><tr><td>行业分类</td><td>计算机、通信和其他电子设备制造业（C39）</td><td>在其他交易场所（申请）挂牌或上市的情况</td><td>无</td><td></td></tr><tr><td colspan=\"4\">（二）本次发行的有关中介机构</td><td></td></tr><tr><td>保荐人</td><td colspan=\"3\">中国国际金融股份有限公司、中信建投证券股份有限公司</td><td></td></tr><tr><td>主承销商</td><td>中国国际金融股份有限公司、中信建投证券股份有限公司</td><td>发行人律师</td><td>上海市锦天城律师事务所</td><td></td></tr><tr><td>审计机构</td><td>德勤华永会计师事务所（特殊普通合伙）</td><td>资产评估机构</td><td>中水致远资产评估有限公司</td><td></td></tr><tr><td>保荐人律师</td><td>上海市通力律师事务所、北京市通商律师事务所</td><td>保荐人会计师</td><td>容诚会计师事务所（特殊普通合伙）</td><td></td></tr><tr><td colspan=\"2\">发行人与本次发行有关的保荐人、承销机构、证券服务机构及其负责人、高级管理人员、经办人员之间存在的直接或间接的股权关系或其他利益关系</td><td colspan=\"3\">1、截至2025年6月30日，保荐人中金公司的全资子公司中金资本运营有限公司是中金共赢的执行事务合伙人，而中金共赢直接持有发行人19,041.98万股股份，占发行人股份总数的0.32%；中金资本运营有限公司是中金启融（厦门）股权投资基金合伙企业（有限合伙）的执行事务合伙人，中金启融（厦门）股权投资基金合伙企业（有限合伙）是北京君联的有限合伙人，持有其1.99%的合伙份额，而北京君联直接持有发行人11,774.27万股股份，占发行人股份总数的0.20%；中金公司及其下属企业间接持有发行人股东华芯科泰合伙企业份额，逐层穿透后间接持有的发行人股份比例合计不超过0.001%。2、截至2025年6月30日，保荐人中信建投的全资子</td></tr></table>",
+      "bbox_image_px": [
+        190,
+        858,
+        1462,
+        2128
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "html": "<table border=\"1\"><tr><td colspan=\"4\">（一）发行人基本情况</td><td></td></tr><tr><td>发行人名称</td><td>长鑫科技集团股份有限公司</td><td>成立日期</td><td>2016年6月13日</td><td></td></tr><tr><td>注册资本</td><td>6,019,279.7469万元人民币</td><td>法定代表人</td><td>赵纶</td><td></td></tr><tr><td>注册地址</td><td>安徽省合肥市经济技术开发区空港工业园兴业大道388号</td><td>主要生产经营地址</td><td>安徽省合肥市经济技术开发区空港工业园兴业大道388号</td><td></td></tr><tr><td>控股股东</td><td>无</td><td>实际控制人</td><td>无</td><td></td></tr><tr><td>行业分类</td><td>计算机、通信和其他电子设备制造业（C39）</td><td>在其他交易场所（申请）挂牌或上市的情况</td><td>无</td><td></td></tr><tr><td colspan=\"4\">（二）本次发行的有关中介机构</td><td></td></tr><tr><td>保荐人</td><td colspan=\"3\">中国国际金融股份有限公司、中信建投证券股份有限公司</td><td></td></tr><tr><td>主承销商</td><td>中国国际金融股份有限公司、中信建投证券股份有限公司</td><td>发行人律师</td><td>上海市锦天城律师事务所</td><td></td></tr><tr><td>审计机构</td><td>德勤华永会计师事务所（特殊普通合伙）</td><td>资产评估机构</td><td>中水致远资产评估有限公司</td><td></td></tr><tr><td>保荐人律师</td><td>上海市通力律师事务所、北京市通商律师事务所</td><td>保荐人会计师</td><td>容诚会计师事务所（特殊普通合伙）</td><td></td></tr><tr><td colspan=\"2\">发行人与本次发行有关的保荐人、承销机构、证券服务机构及其负责人、高级管理人员、经办人员之间存在的直接或间接的股权关系或其他利益关系</td><td colspan=\"3\">1、截至2025年6月30日，保荐人中金公司的全资子公司中金资本运营有限公司是中金共赢的执行事务合伙人，而中金共赢直接持有发行人19,041.98万股股份，占发行人股份总数的0.32%；中金资本运营有限公司是中金启融（厦门）股权投资基金合伙企业（有限合伙）的执行事务合伙人，中金启融（厦门）股权投资基金合伙企业（有限合伙）是北京君联的有限合伙人，持有其1.99%的合伙份额，而北京君联直接持有发行人11,774.27万股股份，占发行人股份总数的0.20%；中金公司及其下属企业间接持有发行人股东华芯科泰合伙企业份额，逐层穿透后间接持有的发行人股份比例合计不超过0.001%。2、截至2025年6月30日，保荐人中信建投的全资子</td></tr></table>\n",
+      "bbox_pdf_pt": [
+        190.0,
+        858.0,
+        1462.0,
+        2128.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.36682343,
+        0.88391778,
+        0.90979051
+      ]
+    },
+    {
+      "block_id": "candidate.block.p22.0009",
+      "type": "page_number",
+      "text": "1-1-21",
+      "bbox_image_px": [
+        792,
+        2173,
+        860,
+        2199
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        792.0,
+        2173.0,
+        860.0,
+        2199.0
+      ],
+      "bbox_normalized": [
+        0.47883918,
+        0.9290295,
+        0.51995163,
+        0.94014536
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p22.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p22.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p22.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p22.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p22.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p22.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p22.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p22.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p22.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

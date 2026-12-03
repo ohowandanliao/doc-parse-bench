@@ -1,0 +1,212 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_ce66f547",
+  "page": 22,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-26T12:29:20+00:00",
+  "base_signature_at_write": "d1e3ed8ffdc586ab",
+  "signature": "d1e3ed8ffdc586ab",
+  "chain_blocks": 4,
+  "annotated_blocks": 4,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p22.0001",
+      "at": "2026-10-26T12:29:20+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p22.0001",
+      "type": "text",
+      "text": "络建设需求，且完全兼容科技大楼10楼以上无线wifi接入网络，并充分考虑技术扩展性。",
+      "bbox_image_px": [
+        147,
+        580,
+        4570,
+        1046
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p21.0023",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        147.0,
+        580.0,
+        4570.0,
+        1046.0
+      ],
+      "bbox_normalized": [
+        0.0270519,
+        0.06599158,
+        0.8410011,
+        0.1190124
+      ]
+    },
+    {
+      "block_id": "candidate.block.p22.0002",
+      "type": "text",
+      "text": "（三）乙方须针对贵州农信科技大楼2-9楼无线wifi接入网络及配套认证设备提供原厂三年维保服务，并提供原产品厂商售后服务承诺书原件。",
+      "bbox_image_px": [
+        147,
+        1160,
+        4554,
+        1793
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        147.0,
+        1160.0,
+        4554.0,
+        1793.0
+      ],
+      "bbox_normalized": [
+        0.0270519,
+        0.13198316,
+        0.83805668,
+        0.20400501
+      ]
+    },
+    {
+      "block_id": "candidate.block.p22.0003",
+      "type": "text",
+      "text": "（四）乙方须针对科技部10楼以上无线wifi接入网络提供三年维保服务（备清单见附件三），包含故障处理、故障设备更换、设备定期巡检、设备版本免费升级等服务。",
+      "bbox_image_px": [
+        174,
+        1731,
+        4527,
+        2452
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        174.0,
+        1731.0,
+        4527.0,
+        2452.0
+      ],
+      "bbox_normalized": [
+        0.03202061,
+        0.19695073,
+        0.83308796,
+        0.2789851
+      ]
+    },
+    {
+      "block_id": "candidate.block.p22.0004",
+      "type": "page_number",
+      "text": "21/22",
+      "bbox_image_px": [
+        2239,
+        8016,
+        2576,
+        8165
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        2239.0,
+        8016.0,
+        2576.0,
+        8165.0
+      ],
+      "bbox_normalized": [
+        0.41203533,
+        0.91204915,
+        0.47405226,
+        0.92900216
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p22.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p22.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p22.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p22.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

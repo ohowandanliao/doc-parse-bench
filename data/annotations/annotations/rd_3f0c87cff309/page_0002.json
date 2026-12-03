@@ -1,0 +1,399 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "标注_batch3",
+  "sample_id": "rd_3f0c87cff309",
+  "page": 2,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-21T09:17:29+00:00",
+  "base_signature_at_write": "ca2685321255ccff",
+  "signature": "706ef661c9d48211",
+  "chain_blocks": 5,
+  "annotated_blocks": 5,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p2.0001",
+      "at": "2026-10-21T09:17:24+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p2.0003",
+      "at": "2026-10-21T09:17:29+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p2.0000",
+      "type": "text",
+      "bbox_image_px": [
+        150.303,
+        149.965,
+        1073.803,
+        222.418
+      ],
+      "reading_order": 0,
+      "source_refs": [
+        "pdf.line.p2.0000",
+        "pdf.line.p2.0001"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0000",
+        "paddle.block.p2.0000"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "关联模型；建立\"血瘀证\"与血液流变学指标（如全血黏度、血浆黏度）、凝血功能指\n标的关联模型。这些模型有助于揭示证候的生物学内涵，促进中西医的融通。",
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p1.0011",
+        "continued_by_block_id": null,
+        "confidence_basis": {
+          "edge_geometry": true,
+          "same_column": true,
+          "tail_open": true,
+          "head_not_new_section": true
+        },
+        "evidence_refs": [
+          "pdf.line.p1.0030",
+          "pdf.line.p1.0031",
+          "pdf.line.p2.0000",
+          "pdf.line.p2.0001"
+        ],
+        "status": "PASS",
+        "method": "model_cross_page_text_flow"
+      },
+      "bbox_pdf_pt": [
+        72.0999,
+        71.9806,
+        515.1001,
+        106.7568
+      ],
+      "bbox_normalized": [
+        0.12111442,
+        0.08549886,
+        0.86527236,
+        0.12680616
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "text",
+      "bbox_image_px": [
+        150.303,
+        248.51,
+        571.819,
+        284.712
+      ],
+      "reading_order": 1,
+      "source_refs": [
+        "pdf.line.p2.0002"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0001",
+        "paddle.block.p2.0001"
+      ],
+      "type_candidates": [
+        "title"
+      ],
+      "issues": [],
+      "text": "Q：如何利用证候模型进行疗效预测？",
+      "bbox_pdf_pt": [
+        72.0999,
+        119.2805,
+        274.2998,
+        136.6569
+      ],
+      "bbox_normalized": [
+        0.12111442,
+        0.14168187,
+        0.46077276,
+        0.16232155
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "text",
+      "bbox_image_px": [
+        150.303,
+        295.179,
+        1083.392,
+        476.385
+      ],
+      "reading_order": 2,
+      "source_refs": [
+        "pdf.line.p2.0003",
+        "pdf.line.p2.0004",
+        "pdf.line.p2.0005",
+        "pdf.line.p2.0006",
+        "pdf.line.p2.0007"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0002",
+        "paddle.block.p2.0002"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "A：利用证候模型进行疗效预测的方法包括：（1）证候-疗效关联分析：基于历\n史数据，分析不同证候对特定治疗方案的响应率，建立证候-疗效预测模型；（2）证\n候演变预测：根据治疗前后的证候变化规律，预测继续治疗后的证候转归；（3）多\n因素预后模型：将证候、体质、年龄、病情等因素纳入预后模型（如Cox 回归、生存\n分析），预测患者的远期疗效。",
+      "bbox_pdf_pt": [
+        72.0999,
+        141.6808,
+        519.6999,
+        228.6566
+      ],
+      "bbox_normalized": [
+        0.12111442,
+        0.16828905,
+        0.87299919,
+        0.2715992
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0003",
+      "type": "text",
+      "bbox_image_px": [
+        150.303,
+        502.478,
+        596.835,
+        538.679
+      ],
+      "reading_order": 3,
+      "source_refs": [
+        "pdf.line.p2.0008"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0003",
+        "paddle.block.p2.0003"
+      ],
+      "type_candidates": [
+        "title"
+      ],
+      "issues": [],
+      "text": "Q：证候模型在精准医学中有什么作用？",
+      "bbox_pdf_pt": [
+        72.0999,
+        241.1808,
+        286.2999,
+        258.5566
+      ],
+      "bbox_normalized": [
+        0.12111442,
+        0.28647548,
+        0.4809307,
+        0.3071146
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0004",
+      "type": "text",
+      "bbox_image_px": [
+        150.303,
+        549.146,
+        1111.222,
+        730.353
+      ],
+      "reading_order": 4,
+      "source_refs": [
+        "pdf.line.p2.0009",
+        "pdf.line.p2.0010",
+        "pdf.line.p2.0011",
+        "pdf.line.p2.0012",
+        "pdf.line.p2.0013"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0004",
+        "paddle.block.p2.0004"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "A：证候模型在精准医学中的作用包括：（1）个体化分型：根据患者的证候特征，\n将患者分为不同的中医亚型，实现同病异治的精准化；（2）治疗响应预测：预测不\n同证候亚型对特定治疗方案的响应，指导个体化用药；（3）预后风险评估：根据证\n候的严重程度和复杂性，评估患者的预后风险；（4）动态监测：通过证候的量化评\n估，动态监测病情变化，及时调整治疗方案。",
+      "bbox_pdf_pt": [
+        72.0999,
+        263.5806,
+        533.0498,
+        350.5569
+      ],
+      "bbox_normalized": [
+        0.12111442,
+        0.3130821,
+        0.89542466,
+        0.41639282
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p2.0000": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0000",
+            "paddle.block.p2.0000"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0000",
+          "evidence_refs": [
+            "pdf.line.p2.0000",
+            "pdf.line.p2.0001"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0000",
+            "pdf.line.p2.0001"
+          ]
+        },
+        "cross_page_text": {
+          "status": "PASS",
+          "method": "model_cross_page_text_flow",
+          "evidence_refs": [
+            "pdf.line.p1.0030",
+            "pdf.line.p1.0031",
+            "pdf.line.p2.0000",
+            "pdf.line.p2.0001"
+          ]
+        }
+      },
+      "candidate.block.p2.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0002"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0002"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0002",
+            "paddle.block.p2.0002"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0002",
+          "evidence_refs": [
+            "pdf.line.p2.0003",
+            "pdf.line.p2.0004",
+            "pdf.line.p2.0005",
+            "pdf.line.p2.0006",
+            "pdf.line.p2.0007"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0003",
+            "pdf.line.p2.0004",
+            "pdf.line.p2.0005",
+            "pdf.line.p2.0006",
+            "pdf.line.p2.0007"
+          ]
+        }
+      },
+      "candidate.block.p2.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0008"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0008"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0004",
+            "paddle.block.p2.0004"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0004",
+          "evidence_refs": [
+            "pdf.line.p2.0009",
+            "pdf.line.p2.0010",
+            "pdf.line.p2.0011",
+            "pdf.line.p2.0012",
+            "pdf.line.p2.0013"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0009",
+            "pdf.line.p2.0010",
+            "pdf.line.p2.0011",
+            "pdf.line.p2.0012",
+            "pdf.line.p2.0013"
+          ]
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

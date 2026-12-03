@@ -1,0 +1,122 @@
+{
+  "status": "PASS",
+  "sample_id": "rd_cc0e19ff3960",
+  "page": 3,
+  "task_count": 0,
+  "trace_count": 0,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_cc0e19ff3960",
+    "page": 3,
+    "revision": 0,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p3.0000",
+        "type": "text",
+        "bbox_image_px": [
+          148.901,
+          200.854,
+          557.956,
+          227.004
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.line.p3.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p3.0000",
+          "paddle.block.p3.0000"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "本文件为公司内部文件，请勿外传。",
+        "bbox_pdf_pt": [
+          71.4725,
+          96.4099,
+          267.8189,
+          108.9619
+        ],
+        "bbox_normalized": [
+          0.1167851,
+          0.1217297,
+          0.43761255,
+          0.13757818
+        ]
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p3.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p3.0000",
+              "paddle.block.p3.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p3.0000",
+            "evidence_refs": [
+              "pdf.line.p3.0000"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p3.0000"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "PASS",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 0,
+    "unresolved_fields": [],
+    "required_evidence": 1,
+    "claimed_required_evidence": 1,
+    "errors": []
+  },
+  "input_sha256": "e2f85f95133d7cc638f6362c91106e0265eeac9fc475ad3952c5e602637bd3fe",
+  "first_pass_title_context": {
+    "confirmed": [],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p3.0000",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "本文件为公司内部文件，请勿外传。",
+      "text_tail": "本文件为公司内部文件，请勿外传。",
+      "reading_order": 0,
+      "bbox_image_px": [
+        148.901,
+        200.854,
+        557.956,
+        227.004
+      ],
+      "source_refs": [
+        "pdf.line.p3.0000"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,564 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_e3930ee6",
+  "page": 9,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-27T06:10:59+00:00",
+  "base_signature_at_write": "222de6b413144ff4",
+  "signature": "222de6b413144ff4",
+  "chain_blocks": 12,
+  "annotated_blocks": 12,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p9.0001",
+      "at": "2026-10-27T06:10:00+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p9.0011",
+      "at": "2026-10-27T06:10:59+00:00",
+      "fields": [
+        "cross_page_text.continued_by_block_id"
+      ],
+      "note": "reciprocal of candidate.block.p10.0001",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p9.0001",
+      "type": "text",
+      "text": "定的地点。",
+      "bbox_image_px": [
+        215,
+        306,
+        418,
+        356
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p8.0009",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        215.0,
+        306.0,
+        418.0,
+        356.0
+      ],
+      "bbox_normalized": [
+        0.12998791,
+        0.13082514,
+        0.25272068,
+        0.1522018
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0002",
+      "type": "text",
+      "text": "第三十五条 开标由招标人主持，邀请所有投标人参加。",
+      "bbox_image_px": [
+        298,
+        386,
+        1384,
+        437
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        298.0,
+        386.0,
+        1384.0,
+        437.0
+      ],
+      "bbox_normalized": [
+        0.18016929,
+        0.16502779,
+        0.83675937,
+        0.18683198
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0003",
+      "type": "text",
+      "text": "第三十六条 开标时，由投标人或者其推选的代表检查投标文件的密封情况，也可以由招标人委托的公证机构检查并公证经确认无误后，由工作人员当众拆封，宣读投标人名称、投标价格和投标文件的其他主要内容。",
+      "bbox_image_px": [
+        212,
+        465,
+        1454,
+        758
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        212.0,
+        465.0,
+        1454.0,
+        758.0
+      ],
+      "bbox_normalized": [
+        0.12817412,
+        0.19880291,
+        0.87908102,
+        0.32407012
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0004",
+      "type": "text",
+      "text": "招标人在招标文件要求提交投标文件的截止时间前收到的所有投标文件，开标时都应当当众予以拆封、宣读。",
+      "bbox_image_px": [
+        213,
+        788,
+        1449,
+        919
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        213.0,
+        788.0,
+        1449.0,
+        919.0
+      ],
+      "bbox_normalized": [
+        0.12877872,
+        0.33689611,
+        0.87605804,
+        0.39290295
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0005",
+      "type": "text",
+      "text": "开标过程应当记录，并存档备查。",
+      "bbox_image_px": [
+        299,
+        950,
+        944,
+        1001
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        299.0,
+        950.0,
+        944.0,
+        1001.0
+      ],
+      "bbox_normalized": [
+        0.18077388,
+        0.40615648,
+        0.57073761,
+        0.42796067
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0006",
+      "type": "text",
+      "text": "第三十七条 评标由招标人依法组建的评标委员会负责。",
+      "bbox_image_px": [
+        298,
+        1029,
+        1384,
+        1081
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        298.0,
+        1029.0,
+        1384.0,
+        1081.0
+      ],
+      "bbox_normalized": [
+        0.18016929,
+        0.43993159,
+        0.83675937,
+        0.46216332
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0007",
+      "type": "text",
+      "text": "依法必须进行招标的项目，其评标委员会由招标人的代表和有关技术、经济等方面的专家组成，成员人数为五人以上单数，其中技术、经济等方面的专家不得少于成员总数的三分之二。",
+      "bbox_image_px": [
+        212,
+        1109,
+        1449,
+        1326
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        212.0,
+        1109.0,
+        1449.0,
+        1326.0
+      ],
+      "bbox_normalized": [
+        0.12817412,
+        0.47413425,
+        0.87605804,
+        0.56690894
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0008",
+      "type": "text",
+      "text": "前款专家应当从事相关领域工作满八年并具有高级职称或者具有同等专业水平，由招标人从国务院有关部门或者省、自治区、直辖市人民政府有关部门提供的专家名册或者招标代理机构的专家库内的相关专业的专家名单中确定：一般招标项目可以采取随机抽取方式，特殊招标项目可以由招标人直接确定。",
+      "bbox_image_px": [
+        212,
+        1350,
+        1454,
+        1726
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        212.0,
+        1350.0,
+        1454.0,
+        1726.0
+      ],
+      "bbox_normalized": [
+        0.12817412,
+        0.57716973,
+        0.87908102,
+        0.73792219
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0009",
+      "type": "text",
+      "text": "与投标人有利害关系的人不得进入相关项目的评标委员会；已经进入的应当更换。",
+      "bbox_image_px": [
+        215,
+        1752,
+        1429,
+        1885
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        215.0,
+        1752.0,
+        1429.0,
+        1885.0
+      ],
+      "bbox_normalized": [
+        0.12998791,
+        0.74903805,
+        0.86396614,
+        0.80589996
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0010",
+      "type": "text",
+      "text": "评标委员会成员的名单在中标结果确定前应当保密。",
+      "bbox_image_px": [
+        299,
+        1913,
+        1295,
+        1965
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        299.0,
+        1913.0,
+        1295.0,
+        1965.0
+      ],
+      "bbox_normalized": [
+        0.18077388,
+        0.81787088,
+        0.78295042,
+        0.84010261
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0011",
+      "type": "text",
+      "text": "第三十八条 招标人应当采取必要的措施，保证评标在严格",
+      "bbox_image_px": [
+        298,
+        1995,
+        1447,
+        2044
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "cross_page_text": {
+        "continued_by_block_id": "candidate.block.p10.0001",
+        "status": "CHECK",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        298.0,
+        1995.0,
+        1447.0,
+        2044.0
+      ],
+      "bbox_normalized": [
+        0.18016929,
+        0.8529286,
+        0.87484885,
+        0.87387773
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0012",
+      "type": "page_number",
+      "text": "-9-",
+      "bbox_image_px": [
+        1313,
+        2089,
+        1408,
+        2126
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        1313.0,
+        2089.0,
+        1408.0,
+        2126.0
+      ],
+      "bbox_normalized": [
+        0.79383313,
+        0.89311672,
+        0.85126965,
+        0.90893544
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p9.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

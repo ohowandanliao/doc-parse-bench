@@ -1,0 +1,796 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_567fbc16",
+  "page": 27,
+  "annotator": "anonymous",
+  "revision": 6,
+  "updated_at": "2026-10-24T07:12:15+00:00",
+  "base_signature_at_write": "1a7f4e682fb78a6e",
+  "signature": "17c38a252998ca66",
+  "chain_blocks": 15,
+  "annotated_blocks": 15,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p27.0002",
+      "at": "2026-10-24T07:11:34+00:00",
+      "fields": [
+        "type",
+        "text→table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p27.0002",
+      "at": "2026-10-24T07:11:34+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p27.0002",
+      "at": "2026-10-24T07:11:35+00:00",
+      "fields": [
+        "cross_page_table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p27.0004",
+      "at": "2026-10-24T07:11:50+00:00",
+      "fields": [
+        "type",
+        "table_caption→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "retype",
+      "block_id": "candidate.block.p27.0007",
+      "at": "2026-10-24T07:11:50+00:00",
+      "fields": [
+        "type",
+        "table_caption→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00003",
+      "kind": "retype",
+      "block_id": "candidate.block.p27.0013",
+      "at": "2026-10-24T07:11:50+00:00",
+      "fields": [
+        "type",
+        "table_caption→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p27.0005",
+      "at": "2026-10-24T07:11:59+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p27.0008",
+      "at": "2026-10-24T07:12:08+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p27.0014",
+      "at": "2026-10-24T07:12:15+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p27.0001",
+      "type": "header",
+      "text": "INNER MONGOLIA YILI INDUSTRIAL GROUP CO.,LTD.",
+      "bbox_image_px": [
+        78,
+        29,
+        794,
+        62
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        78.0,
+        29.0,
+        794.0,
+        62.0
+      ],
+      "bbox_normalized": [
+        0.04588235,
+        0.01318182,
+        0.46705882,
+        0.02818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p27.0002",
+      "type": "table",
+      "bbox_image_px": [
+        76,
+        143,
+        1022,
+        178
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "html": "<table border=\"1\"><tr><td>合 计</td><td>1,465,065.62</td><td>6,364,555.93</td></tr></table>\n",
+      "cross_page_table": {
+        "continues_block_id": "candidate.block.p26.0015",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        76.0,
+        143.0,
+        1022.0,
+        178.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.065,
+        0.60117647,
+        0.08090909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p27.0003",
+      "type": "text",
+      "text": "较去年同期增长3.34倍，原因是股权投资收益增长幅度大。",
+      "bbox_image_px": [
+        76,
+        189,
+        790,
+        224
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        76.0,
+        189.0,
+        790.0,
+        224.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.08590909,
+        0.46470588,
+        0.10181818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p27.0004",
+      "type": "text",
+      "text": "4、主营业务收入",
+      "bbox_image_px": [
+        76,
+        277,
+        294,
+        312
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        76.0,
+        277.0,
+        294.0,
+        312.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.12590909,
+        0.17294118,
+        0.14181818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p27.0005",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>类别</td><td>去年同期数</td><td>本年数</td></tr><tr><td>乳制品系列</td><td>944,081,288.50</td><td>1,084,354,262.12</td></tr><tr><td>速冻食品、面食</td><td></td><td></td></tr><tr><td>等系列食品</td><td>38,393,128.38</td><td>28,664,930.29</td></tr><tr><td>其它类</td><td>28,553,963.80</td><td>51,904,279.17</td></tr><tr><td>合计</td><td>1,011,028,380.68</td><td>1,164,923,471.58</td></tr></table>",
+      "bbox_image_px": [
+        76,
+        319,
+        1142,
+        579
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "html": "<table border=\"1\"><tr><td>类 别</td><td>去年同期数</td><td>本年数</td></tr><tr><td>乳制品系列</td><td>944,081,288.50</td><td>1,084,354,262.12</td></tr><tr><td>速冻食品、面食等系列食品</td><td>38,393,128.38</td><td>28,664,930.29</td></tr><tr><td>其它类</td><td>28,553,963.80</td><td>51,904,279.17</td></tr><tr><td>合 计</td><td>1,011,028,380.68</td><td>1,164,923,471.58</td></tr></table>\n",
+      "bbox_pdf_pt": [
+        76.0,
+        319.0,
+        1142.0,
+        579.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.145,
+        0.67176471,
+        0.26318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p27.0006",
+      "type": "footnote",
+      "text": "较去年同期增长15.22%。",
+      "bbox_image_px": [
+        78,
+        590,
+        372,
+        623
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        78.0,
+        590.0,
+        372.0,
+        623.0
+      ],
+      "bbox_normalized": [
+        0.04588235,
+        0.26818182,
+        0.21882353,
+        0.28318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p27.0007",
+      "type": "text",
+      "text": "5、主营业务成本",
+      "bbox_image_px": [
+        76,
+        678,
+        294,
+        713
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        76.0,
+        678.0,
+        294.0,
+        713.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.30818182,
+        0.17294118,
+        0.32409091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p27.0008",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>类别</td><td>去年同期数</td><td>本年数</td></tr><tr><td>乳制品系列</td><td>691,335,022.21</td><td>797,040,108.51</td></tr><tr><td>速冻食品、面食</td><td></td><td></td></tr><tr><td>等系列食品</td><td>32,593,481.31</td><td>23,390,033.23</td></tr><tr><td>其它类</td><td>26,323,187.17</td><td>48,347,016.42</td></tr><tr><td>合计</td><td>750,251,690.69</td><td>868,777,158.16</td></tr></table>",
+      "bbox_image_px": [
+        76,
+        719,
+        1074,
+        979
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "html": "<table border=\"1\"><tr><td>类 别</td><td>去年同期数</td><td>本年数</td></tr><tr><td>乳制品系列</td><td>691,335,022.21</td><td>797,040,108.51</td></tr><tr><td>速冻食品、面食等系列食品</td><td>32,593,481.31</td><td>23,390,033.23</td></tr><tr><td>其它类</td><td>26,323,187.17</td><td>48,347,016.42</td></tr><tr><td>合 计</td><td>750,251,690.69</td><td>868,777,158.16</td></tr></table>\n",
+      "bbox_pdf_pt": [
+        76.0,
+        719.0,
+        1074.0,
+        979.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.32681818,
+        0.63176471,
+        0.445
+      ]
+    },
+    {
+      "block_id": "candidate.block.p27.0009",
+      "type": "footnote",
+      "text": "较去年同期增长15.80%。",
+      "bbox_image_px": [
+        78,
+        990,
+        372,
+        1023
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        78.0,
+        990.0,
+        372.0,
+        1023.0
+      ],
+      "bbox_normalized": [
+        0.04588235,
+        0.45,
+        0.21882353,
+        0.465
+      ]
+    },
+    {
+      "block_id": "candidate.block.p27.0010",
+      "type": "title",
+      "text": "八、分行业资料",
+      "bbox_image_px": [
+        76,
+        1076,
+        280,
+        1113
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "level": 2,
+      "bbox_pdf_pt": [
+        76.0,
+        1076.0,
+        280.0,
+        1113.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.48909091,
+        0.16470588,
+        0.50590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p27.0011",
+      "type": "text",
+      "text": "公司经营虽涉及不同行业的业务，但其收入占主营业务收入10%以下。",
+      "bbox_image_px": [
+        119,
+        1122,
+        955,
+        1157
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        119.0,
+        1122.0,
+        955.0,
+        1157.0
+      ],
+      "bbox_normalized": [
+        0.07,
+        0.51,
+        0.56176471,
+        0.52590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p27.0012",
+      "type": "title",
+      "text": "九、关联方关系及其交易",
+      "bbox_image_px": [
+        76,
+        1210,
+        393,
+        1245
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "level": 2,
+      "bbox_pdf_pt": [
+        76.0,
+        1210.0,
+        393.0,
+        1245.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.55,
+        0.23117647,
+        0.56590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p27.0013",
+      "type": "text",
+      "text": "1、存在控制关系关联方：",
+      "bbox_image_px": [
+        119,
+        1254,
+        437,
+        1289
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        119.0,
+        1254.0,
+        437.0,
+        1289.0
+      ],
+      "bbox_normalized": [
+        0.07,
+        0.57,
+        0.25705882,
+        0.58590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p27.0014",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>子公司全称伊利房地产开发</td><td>注册地</td><td>法人代表</td><td>经营范围</td><td>注册资本</td><td>原持股比例</td><td>现持股比例</td><td></td></tr><tr><td>有限责任公司伊利集团青山乳业</td><td>呼市</td><td>郑俊怀</td><td>房地产开发</td><td>500万元</td><td></td><td>95%</td><td>95%</td></tr><tr><td>有限责任公司伊利矿泉饮料</td><td>呼市</td><td>郑俊怀</td><td>奶粉生产</td><td>832万元</td><td>61.43%</td><td>74.97%</td><td></td></tr><tr><td>有限责任公司伊利企业发展</td><td>呼市</td><td>温润月</td><td>矿泉水产销</td><td>670万元</td><td>67%</td><td>67%</td><td></td></tr><tr><td>有限责任公司上海伊利冷冻食品</td><td>呼市</td><td>郑俊怀</td><td>咨询服务业</td><td>500万元</td><td>85%</td><td>85%</td><td></td></tr><tr><td>有限责任公司扎兰屯伊利</td><td>上海</td><td>郭天俊</td><td>冷饮产销</td><td>98万元</td><td>89.8%</td><td>89.8%</td><td></td></tr><tr><td>乳业有限公司</td><td>扎兰屯</td><td>陈彦</td><td>奶粉生产</td><td>705万元</td><td></td><td>56.34%</td><td></td></tr></table>",
+      "bbox_image_px": [
+        76,
+        1296,
+        1436,
+        1914
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "html": "<table border=\"1\"><tr><td>子公司全称</td><td>注册地</td><td>法人代表</td><td>经营范围</td><td>注册资本</td><td>原持股比例</td><td>现持股比例</td></tr><tr><td>伊利房地产开发有限责任公司</td><td>呼市</td><td>郑俊怀</td><td>房地产开发</td><td>500万元</td><td>95%</td><td>95%</td></tr><tr><td>伊利集团青山乳业有限责任公司</td><td>呼市</td><td>郑俊怀</td><td>奶粉生产</td><td>832万元</td><td>61.43%</td><td>74.97%</td></tr><tr><td>伊利矿泉饮料有限责任公司</td><td>呼市</td><td>温润月</td><td>矿泉水产销</td><td>670万元</td><td>67%</td><td>67%</td></tr><tr><td>伊利企业发展有限责任公司</td><td>呼市</td><td>郑俊怀</td><td>咨询服务业</td><td>500万元</td><td>85%</td><td>85%</td></tr><tr><td>上海伊利冷冻食品有限责任公司</td><td>上海</td><td>郭天俊</td><td>冷饮产销</td><td>98万元</td><td>89.8%</td><td>89.8%</td></tr><tr><td>扎兰屯伊利乳业有限公司</td><td>扎兰屯</td><td>陈 彦</td><td>奶粉生产</td><td>705万元</td><td></td><td>56.34%</td></tr></table>\n",
+      "bbox_pdf_pt": [
+        76.0,
+        1296.0,
+        1436.0,
+        1914.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.58909091,
+        0.84470588,
+        0.87
+      ]
+    },
+    {
+      "block_id": "candidate.block.p27.0015",
+      "type": "page_number",
+      "text": "[27]",
+      "bbox_image_px": [
+        818,
+        2147,
+        869,
+        2180
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "bbox_pdf_pt": [
+        818.0,
+        2147.0,
+        869.0,
+        2180.0
+      ],
+      "bbox_normalized": [
+        0.48117647,
+        0.97590909,
+        0.51117647,
+        0.99090909
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p27.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p27.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p27.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p27.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p27.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p27.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p27.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p27.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p27.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p27.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p27.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p27.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p27.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p27.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p27.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

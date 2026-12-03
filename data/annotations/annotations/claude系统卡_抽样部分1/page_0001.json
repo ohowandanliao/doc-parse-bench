@@ -1,0 +1,225 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "claude系统卡_抽样部分1",
+  "page": 1,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-22T15:09:26+00:00",
+  "base_signature_at_write": "b6ee4de515bd3f87",
+  "signature": "561b0f7a6d90daee",
+  "chain_blocks": 4,
+  "annotated_blocks": 4,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p1.0001",
+      "at": "2026-10-22T15:09:13+00:00",
+      "fields": [
+        "type",
+        "text→header"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0002",
+      "at": "2026-10-22T15:09:26+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p1.0001",
+      "type": "header",
+      "text": "ANTHROP\\C",
+      "bbox_image_px": [
+        221,
+        376,
+        717,
+        451
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        221.0,
+        376.0,
+        717.0,
+        451.0
+      ],
+      "bbox_normalized": [
+        0.13,
+        0.17090909,
+        0.42176471,
+        0.205
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0002",
+      "type": "title",
+      "text": "System Card: Claude Mythos Preview",
+      "bbox_image_px": [
+        221,
+        836,
+        1311,
+        1342
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "level": 1,
+      "bbox_pdf_pt": [
+        221.0,
+        836.0,
+        1311.0,
+        1342.0
+      ],
+      "bbox_normalized": [
+        0.13,
+        0.38,
+        0.77117647,
+        0.61
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0003",
+      "type": "text",
+      "text": "April 7, 2026",
+      "bbox_image_px": [
+        192,
+        1747,
+        456,
+        1802
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        192.0,
+        1747.0,
+        456.0,
+        1802.0
+      ],
+      "bbox_normalized": [
+        0.11294118,
+        0.79409091,
+        0.26823529,
+        0.81909091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0004",
+      "type": "footer",
+      "text": "anthropic.com",
+      "bbox_image_px": [
+        194,
+        1954,
+        418,
+        1991
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        194.0,
+        1954.0,
+        418.0,
+        1991.0
+      ],
+      "bbox_normalized": [
+        0.11411765,
+        0.88818182,
+        0.24588235,
+        0.905
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p1.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

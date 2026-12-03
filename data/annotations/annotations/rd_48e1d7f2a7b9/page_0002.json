@@ -1,0 +1,763 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "标注_batch1",
+  "sample_id": "rd_48e1d7f2a7b9",
+  "page": 2,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-19T15:12:03+00:00",
+  "base_signature_at_write": "54e91c6abd8db78c",
+  "signature": "54e91c6abd8db78c",
+  "chain_blocks": 10,
+  "annotated_blocks": 10,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0002",
+      "at": "2026-10-19T15:12:03+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p2.0000",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        169.987,
+        287.89,
+        218.255
+      ],
+      "reading_order": 0,
+      "source_refs": [
+        "pdf.line.p2.0000"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0000",
+        "paddle.block.p2.0000"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "关系。",
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p1.0009",
+        "continued_by_block_id": null,
+        "confidence_basis": {
+          "edge_geometry": true,
+          "same_column": true,
+          "tail_open": true,
+          "head_not_new_section": true
+        },
+        "evidence_refs": [
+          "pdf.line.p1.0016",
+          "pdf.line.p1.0017",
+          "pdf.line.p1.0018",
+          "pdf.line.p1.0019",
+          "pdf.line.p1.0020",
+          "pdf.line.p2.0000"
+        ],
+        "status": "PASS",
+        "method": "model_cross_page_text_flow"
+      },
+      "bbox_pdf_pt": [
+        90.1,
+        81.5908,
+        138.1,
+        104.7586
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.09691391,
+        0.23198227,
+        0.12443273
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "title",
+      "bbox_image_px": [
+        254.536,
+        228.322,
+        454.662,
+        276.591
+      ],
+      "reading_order": 1,
+      "source_refs": [
+        "pdf.line.p2.0001"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0001",
+        "paddle.block.p2.0001"
+      ],
+      "type_candidates": [
+        "title"
+      ],
+      "issues": [],
+      "text": "二、合作目标",
+      "level": 2,
+      "bbox_pdf_pt": [
+        122.1002,
+        109.5906,
+        218.1,
+        132.7589
+      ],
+      "bbox_normalized": [
+        0.20510556,
+        0.13017218,
+        0.36636745,
+        0.15769156
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        286.658,
+        1053.561,
+        684.939
+      ],
+      "reading_order": 2,
+      "source_refs": [
+        "pdf.line.p2.0002",
+        "pdf.line.p2.0003",
+        "pdf.line.p2.0004",
+        "pdf.line.p2.0005",
+        "pdf.line.p2.0006",
+        "pdf.line.p2.0007",
+        "pdf.line.p2.0008"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0002",
+        "paddle.block.p2.0002"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "依托甲方在专业群建设、师资队伍、产教融合及职教\n本科领域的先进经验，结合乙方服务云南省“3815”战略\n及面向南亚东南亚辐射中心的区位优势，在专业群内涵建\n设、高本贯通培养、师资能力提升、实训基地共建共享、\n科研与社会服务等领域开展深度合作。着力提升乙方关键\n办学能力和核心竞争力，探索构建“东部引领、西部特\n色、职普融通、辐射两亚”的职业教育东西协作新模式。",
+      "cross_page_text": {
+        "status": "PASS",
+        "method": "manual_annotation_link",
+        "continues_block_id": null,
+        "continued_by_block_id": null
+      },
+      "bbox_pdf_pt": [
+        90.1,
+        137.5909,
+        505.39,
+        328.7589
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.16343101,
+        0.84896132,
+        0.39050114
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0003",
+      "type": "title",
+      "bbox_image_px": [
+        254.536,
+        695.006,
+        454.662,
+        743.274
+      ],
+      "reading_order": 3,
+      "source_refs": [
+        "pdf.line.p2.0009"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0003",
+        "paddle.block.p2.0003"
+      ],
+      "type_candidates": [
+        "title"
+      ],
+      "issues": [],
+      "text": "三、合作内容",
+      "level": 2,
+      "bbox_pdf_pt": [
+        122.1002,
+        333.5909,
+        218.1,
+        356.7587
+      ],
+      "bbox_normalized": [
+        0.20510556,
+        0.39624059,
+        0.36636745,
+        0.42375941
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0004",
+      "type": "title",
+      "bbox_image_px": [
+        254.536,
+        753.341,
+        521.371,
+        801.61
+      ],
+      "reading_order": 4,
+      "source_refs": [
+        "pdf.line.p2.0010"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0004",
+        "paddle.block.p2.0004"
+      ],
+      "type_candidates": [
+        "title"
+      ],
+      "issues": [],
+      "text": "（一）专业群建设",
+      "level": 3,
+      "bbox_pdf_pt": [
+        122.1002,
+        361.5907,
+        250.1001,
+        384.759
+      ],
+      "bbox_normalized": [
+        0.20510556,
+        0.42949886,
+        0.42012168,
+        0.45701824
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0005",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        811.677,
+        1053.478,
+        918.28
+      ],
+      "reading_order": 5,
+      "source_refs": [
+        "pdf.line.p2.0011",
+        "pdf.line.p2.0012"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0005.item000",
+        "paddle.block.p2.0005"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "1.甲方发挥国家“双高”专业群建设经验，指导乙方优\n化电气自动化技术等高水平专业群建设规划。",
+      "bbox_pdf_pt": [
+        90.1,
+        389.591,
+        505.3502,
+        440.7586
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.4627577,
+        0.84889444,
+        0.52353478
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0006",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        928.347,
+        1053.478,
+        1151.622
+      ],
+      "reading_order": 6,
+      "source_refs": [
+        "pdf.line.p2.0013",
+        "pdf.line.p2.0014",
+        "pdf.line.p2.0015",
+        "pdf.line.p2.0016"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0005.item001",
+        "paddle.block.p2.0006"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "2.双方围绕电气自动化技术、工业机器人技术、新能源\n汽车技术等专业，共同研究制定适应产业数字化升级的人\n才培养方案、课程标准及教学大纲，推进“岗课赛证”综\n合育人模式落地。",
+      "bbox_pdf_pt": [
+        90.1,
+        445.5906,
+        505.3502,
+        552.7587
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.52927423,
+        0.84889444,
+        0.65656899
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0007",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        1161.689,
+        1053.478,
+        1326.628
+      ],
+      "reading_order": 7,
+      "source_refs": [
+        "pdf.line.p2.0017",
+        "pdf.line.p2.0018",
+        "pdf.line.p2.0019"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0005.item002",
+        "paddle.block.p2.0007"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "3.甲方指导乙方借鉴“中职—高职—本科”贯通培养经\n验，结合甲方机械设计制造及自动化等职教本科专业优\n势，协助乙方设计高本贯通人才培养路径。",
+      "bbox_pdf_pt": [
+        90.1,
+        557.5907,
+        505.3502,
+        636.7586
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.66230844,
+        0.84889444,
+        0.75634436
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0008",
+      "type": "title",
+      "bbox_image_px": [
+        254.536,
+        1336.695,
+        621.434,
+        1384.964
+      ],
+      "reading_order": 8,
+      "source_refs": [
+        "pdf.line.p2.0020"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0006",
+        "paddle.block.p2.0008"
+      ],
+      "type_candidates": [
+        "title"
+      ],
+      "issues": [],
+      "text": "（二）师资队伍能力提升",
+      "level": 3,
+      "bbox_pdf_pt": [
+        122.1002,
+        641.5906,
+        298.1,
+        664.7589
+      ],
+      "bbox_normalized": [
+        0.20510556,
+        0.76208381,
+        0.50075262,
+        0.78960319
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0009",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        1395.031,
+        1053.478,
+        1559.97
+      ],
+      "reading_order": 9,
+      "source_refs": [
+        "pdf.line.p2.0021",
+        "pdf.line.p2.0022",
+        "pdf.line.p2.0023"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0007",
+        "paddle.block.p2.0009"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "1.双方共建教师教学发展平台。甲方依托国家级教师教\n学创新团队及“双师型”教师培养基地，为乙方制定骨干\n教师、专业带头人培养计划。",
+      "bbox_pdf_pt": [
+        90.1,
+        669.5908,
+        505.3502,
+        748.7587
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.79534265,
+        0.84889444,
+        0.88937856
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p2.0000": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0000",
+            "paddle.block.p2.0000"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0000",
+          "evidence_refs": [
+            "pdf.line.p2.0000"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0000"
+          ]
+        },
+        "cross_page_text": {
+          "status": "PASS",
+          "method": "model_cross_page_text_flow",
+          "evidence_refs": [
+            "pdf.line.p1.0016",
+            "pdf.line.p1.0017",
+            "pdf.line.p1.0018",
+            "pdf.line.p1.0019",
+            "pdf.line.p1.0020",
+            "pdf.line.p2.0000"
+          ]
+        }
+      },
+      "candidate.block.p2.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p2.0001",
+            "mineru.block.p2.0001",
+            "paddle.block.p2.0001"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0001",
+          "evidence_refs": [
+            "pdf.line.p2.0001"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0001"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p2.0001",
+            "mineru.block.p2.0001",
+            "paddle.block.p2.0001"
+          ]
+        }
+      },
+      "candidate.block.p2.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0002",
+            "paddle.block.p2.0002"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0002",
+          "evidence_refs": [
+            "pdf.line.p2.0002",
+            "pdf.line.p2.0003",
+            "pdf.line.p2.0004",
+            "pdf.line.p2.0005",
+            "pdf.line.p2.0006",
+            "pdf.line.p2.0007",
+            "pdf.line.p2.0008"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0002",
+            "pdf.line.p2.0003",
+            "pdf.line.p2.0004",
+            "pdf.line.p2.0005",
+            "pdf.line.p2.0006",
+            "pdf.line.p2.0007",
+            "pdf.line.p2.0008"
+          ]
+        }
+      },
+      "candidate.block.p2.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p2.0009",
+            "mineru.block.p2.0003",
+            "paddle.block.p2.0003"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0003",
+          "evidence_refs": [
+            "pdf.line.p2.0009"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0009"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p2.0009",
+            "mineru.block.p2.0003",
+            "paddle.block.p2.0003"
+          ]
+        }
+      },
+      "candidate.block.p2.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p2.0010",
+            "mineru.block.p2.0004",
+            "paddle.block.p2.0004"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0004",
+          "evidence_refs": [
+            "pdf.line.p2.0010"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0010"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p2.0010",
+            "mineru.block.p2.0004",
+            "paddle.block.p2.0004"
+          ]
+        }
+      },
+      "candidate.block.p2.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p2.0005.item000",
+            "paddle.block.p2.0005"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0005.item000",
+          "evidence_refs": [
+            "pdf.line.p2.0011",
+            "pdf.line.p2.0012"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0011",
+            "pdf.line.p2.0012"
+          ]
+        }
+      },
+      "candidate.block.p2.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p2.0005.item001",
+            "paddle.block.p2.0006"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0005.item001",
+          "evidence_refs": [
+            "pdf.line.p2.0013",
+            "pdf.line.p2.0014",
+            "pdf.line.p2.0015",
+            "pdf.line.p2.0016"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0013",
+            "pdf.line.p2.0014",
+            "pdf.line.p2.0015",
+            "pdf.line.p2.0016"
+          ]
+        }
+      },
+      "candidate.block.p2.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p2.0005.item002",
+            "paddle.block.p2.0007"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0005.item002",
+          "evidence_refs": [
+            "pdf.line.p2.0017",
+            "pdf.line.p2.0018",
+            "pdf.line.p2.0019"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0017",
+            "pdf.line.p2.0018",
+            "pdf.line.p2.0019"
+          ]
+        }
+      },
+      "candidate.block.p2.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p2.0020",
+            "mineru.block.p2.0006",
+            "paddle.block.p2.0008"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0006",
+          "evidence_refs": [
+            "pdf.line.p2.0020"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0020"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p2.0020",
+            "mineru.block.p2.0006",
+            "paddle.block.p2.0008"
+          ]
+        }
+      },
+      "candidate.block.p2.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0007",
+            "paddle.block.p2.0009"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0007",
+          "evidence_refs": [
+            "pdf.line.p2.0021",
+            "pdf.line.p2.0022",
+            "pdf.line.p2.0023"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0021",
+            "pdf.line.p2.0022",
+            "pdf.line.p2.0023"
+          ]
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

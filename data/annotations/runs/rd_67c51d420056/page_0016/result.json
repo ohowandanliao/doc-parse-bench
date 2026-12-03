@@ -1,0 +1,842 @@
+{
+  "status": "CHECK",
+  "sample_id": "rd_67c51d420056",
+  "page": 16,
+  "task_count": 3,
+  "trace_count": 1,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_67c51d420056",
+    "page": 16,
+    "revision": 3,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p16.0004",
+        "type": "image",
+        "bbox_image_px": [
+          187.618,
+          12.919,
+          1047.432,
+          161.153
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.image.p16.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p16.0002",
+          "mineru.block.p16.0003",
+          "mineru.block.p16.0004",
+          "mineru.block.p16.0005",
+          "mineru.block.p16.0006",
+          "mineru.block.p16.0007",
+          "mineru.block.p16.0008",
+          "mineru.block.p16.0009",
+          "paddle.block.p16.0000",
+          "paddle.block.p16.0001"
+        ],
+        "type_candidates": [
+          "image"
+        ],
+        "issues": [],
+        "bbox_pdf_pt": [
+          89.9998,
+          6.2009,
+          502.45,
+          77.3507
+        ],
+        "bbox_normalized": [
+          0.15118292,
+          0.00736545,
+          0.84402256,
+          0.09187742
+        ]
+      },
+      {
+        "block_id": "candidate.block.p16.0000",
+        "type": "title",
+        "bbox_image_px": [
+          187.827,
+          173.633,
+          465.085,
+          221.901
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p16.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p16.0000",
+          "paddle.block.p16.0002"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "4. 产品型号与指标",
+        "level": 2,
+        "bbox_pdf_pt": [
+          90.1,
+          83.3408,
+          223.0999,
+          106.5087
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.09899259,
+          0.37476632,
+          0.1265114
+        ]
+      },
+      {
+        "block_id": "candidate.block.p16.0001",
+        "type": "table_caption",
+        "bbox_image_px": [
+          510.843,
+          269.532,
+          730.565,
+          301.208
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p16.0001"
+        ],
+        "support_refs": [
+          "paddle.block.p16.0003"
+        ],
+        "type_candidates": [
+          "image_caption",
+          "table_caption",
+          "text",
+          "title"
+        ],
+        "issues": [],
+        "text": "表2 产品型号与指标表",
+        "bbox_pdf_pt": [
+          245.0498,
+          129.3707,
+          350.4498,
+          144.5746
+        ],
+        "bbox_normalized": [
+          0.4116382,
+          0.15366705,
+          0.58869057,
+          0.17172634
+        ],
+        "parent_id": "candidate.block.p16.0002"
+      },
+      {
+        "block_id": "candidate.block.p16.0002",
+        "type": "table",
+        "bbox_image_px": [
+          174.0,
+          309.0,
+          1066.0,
+          1592.0
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.line.p16.0002",
+          "pdf.line.p16.0003",
+          "pdf.line.p16.0004",
+          "pdf.line.p16.0005",
+          "pdf.line.p16.0006",
+          "pdf.line.p16.0007",
+          "pdf.line.p16.0008",
+          "pdf.line.p16.0009",
+          "pdf.line.p16.0010",
+          "pdf.line.p16.0011",
+          "pdf.line.p16.0012",
+          "pdf.line.p16.0013",
+          "pdf.line.p16.0014",
+          "pdf.line.p16.0015",
+          "pdf.line.p16.0016",
+          "pdf.line.p16.0017",
+          "pdf.line.p16.0018",
+          "pdf.line.p16.0019",
+          "pdf.line.p16.0020",
+          "pdf.line.p16.0021",
+          "pdf.line.p16.0022",
+          "pdf.line.p16.0023",
+          "pdf.line.p16.0024",
+          "pdf.line.p16.0025",
+          "pdf.line.p16.0026",
+          "pdf.line.p16.0027",
+          "pdf.line.p16.0028",
+          "pdf.line.p16.0029",
+          "pdf.line.p16.0030",
+          "pdf.line.p16.0031",
+          "pdf.line.p16.0032",
+          "pdf.line.p16.0033",
+          "pdf.line.p16.0034",
+          "pdf.line.p16.0035",
+          "pdf.line.p16.0036",
+          "pdf.line.p16.0037",
+          "pdf.line.p16.0038",
+          "pdf.line.p16.0039",
+          "pdf.line.p16.0040",
+          "pdf.line.p16.0041",
+          "pdf.line.p16.0042",
+          "pdf.line.p16.0043",
+          "pdf.line.p16.0044",
+          "pdf.line.p16.0045",
+          "pdf.line.p16.0046"
+        ],
+        "support_refs": [
+          "mineru.block.p16.0001",
+          "paddle.block.p16.0004",
+          "word.table.0002"
+        ],
+        "type_candidates": [
+          "table"
+        ],
+        "issues": [],
+        "html": "<table><tr><td>产品名称</td><td>网神 SecGate 3600 防火墙系统 v3.6.6.0</td></tr><tr><td>产品型号</td><td>NSG2000-TE05PW</td></tr><tr><td>防火墙吞吐 (bps)</td><td>800Mbps</td></tr><tr><td>标配并发连接数</td><td>≥18 万</td></tr><tr><td>每秒新建连接数</td><td>1.2 万</td></tr><tr><td>标配 SSL VPN 在线用户数</td><td>16</td></tr><tr><td>最大 SSL VPN 在线用户数</td><td>100</td></tr><tr><td>标配 IPsec VPN 隧道数</td><td>16</td></tr><tr><td>最大 IPsec VPN 隧道数</td><td>100</td></tr><tr><td>标配 PPTP VPN 隧道数</td><td>4</td></tr><tr><td>标配 L2TP VPN 隧道数</td><td>4</td></tr><tr><td>MTBF (小时)</td><td>100,000</td></tr><tr><td>延时</td><td>50 $ \\mu $s</td></tr><tr><td>板载电口 10/100/1000Base-T 个数</td><td>6</td></tr><tr><td>扩展槽个数</td><td>无</td></tr><tr><td>板载 SFP 千兆光口插槽个数</td><td>2</td></tr><tr><td>无线网络传输标准</td><td>802.11b/g/n</td></tr><tr><td>最大无线用户数</td><td>22</td></tr><tr><td>异步串行管理接口</td><td>1</td></tr><tr><td>USB 接口</td><td>1</td></tr><tr><td>机箱规格&amp;尺寸</td><td>桌面型\n182mm (宽) ×240mm (深) ×28mm (高)</td></tr><tr><td>机架规格</td><td>NA</td></tr></table>",
+        "text": "产品名称\n网神 SecGate 3600 防火墙系统 v3.6.6.0\n产品型号\nNSG2000-TE05PW\n防火墙吞吐（bps）\n800Mbps\n标配并发连接数\n≥18 万\n每秒新建连接数\n1.2 万\n标配SSL VPN 在线用户数\n16\n最大SSL VPN 在线用户数\n100\n标配IPsec VPN 隧道数\n16\n最大IPsec VPN 隧道数\n100\n标配PPTP VPN 隧道数\n4\n标配 L2TP VPN 隧道数\n4\nMTBF（小时）\n100,000\n延时\n50μs\n板载电口10/100/1000Base-T 个数\n6\n扩展槽个数\n无\n板载SFP 千兆光口插槽个数\n2\n无线网络传输标准\n802.11b/g/n\n最大无线用户数\n22\n异步串行管理接口\n1\nUSB 接口\n1\n机箱规格&尺寸\n桌面型\n182mm（宽）×240mm（深）×28mm（高）\n机架规格\nNA",
+        "bbox_pdf_pt": [
+          83.4673,
+          148.3147,
+          511.357,
+          764.1326
+        ],
+        "bbox_normalized": [
+          0.14020951,
+          0.17616876,
+          0.85898469,
+          0.90763968
+        ],
+        "word_table_ref": "word.table.0002",
+        "word_table_match_score": 1.0,
+        "word_table_shape": [
+          25,
+          2
+        ],
+        "word_table_binding_scope": "table_fragment",
+        "word_row_range": [
+          0,
+          21
+        ],
+        "word_row_match_score": 1.0,
+        "cross_page_table": {
+          "document_table_identity": "rd_67c51d420056.table.candidate.block.p16.0002",
+          "continues_block_id": null,
+          "continued_by_block_id": "candidate.block.p17.0000",
+          "truncated_at_page_end": true,
+          "truncated_at_page_start": false,
+          "repeated_header": null,
+          "has_closing_rule": false,
+          "status": "PASS",
+          "method": "word_table_row_coverage_page_state",
+          "evidence_refs": [
+            "pdf.drawing.p16.0000",
+            "pdf.drawing.p16.0001",
+            "pdf.drawing.p16.0002",
+            "pdf.drawing.p16.0003",
+            "pdf.drawing.p16.0004",
+            "pdf.drawing.p16.0005",
+            "pdf.drawing.p16.0006",
+            "pdf.drawing.p16.0007",
+            "pdf.drawing.p16.0008",
+            "pdf.drawing.p16.0009",
+            "pdf.drawing.p16.0010",
+            "pdf.drawing.p16.0011"
+          ],
+          "part_index": 1,
+          "part_count": 2
+        }
+      },
+      {
+        "block_id": "candidate.block.p16.0003",
+        "type": "footer",
+        "bbox_image_px": [
+          388.996,
+          1618.206,
+          852.401,
+          1645.356
+        ],
+        "reading_order": 4,
+        "source_refs": [
+          "pdf.line.p16.0047"
+        ],
+        "support_refs": [
+          "mineru.block.p16.0010",
+          "paddle.block.p16.0005"
+        ],
+        "type_candidates": [
+          "footer"
+        ],
+        "issues": [],
+        "text": "© 奇安信集团 股票简称：奇安信 股票代码：688561",
+        "bbox_pdf_pt": [
+          186.6002,
+          776.711,
+          408.8942,
+          789.7425
+        ],
+        "bbox_normalized": [
+          0.31345367,
+          0.92258039,
+          0.68686624,
+          0.93805929
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "footer",
+          "repeat_count": 19,
+          "document_page_count": 19,
+          "at_expected_edge": true
+        }
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p16.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p16.0000",
+              "mineru.block.p16.0000",
+              "paddle.block.p16.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p16.0000",
+            "evidence_refs": [
+              "pdf.line.p16.0000"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p16.0000"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p16.0000",
+              "mineru.block.p16.0000",
+              "paddle.block.p16.0002"
+            ]
+          }
+        },
+        "candidate.block.p16.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p16.0001",
+              "paddle.block.p16.0003"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "paddle.block.p16.0003",
+            "evidence_refs": [
+              "pdf.line.p16.0001"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p16.0001"
+            ]
+          },
+          "parent_id": {
+            "status": "PASS",
+            "method": "caption_neighbour_binding",
+            "evidence_refs": [
+              "pdf.line.p16.0001",
+              "paddle.block.p16.0003"
+            ]
+          }
+        },
+        "candidate.block.p16.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p16.0001",
+              "paddle.block.p16.0004"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "paddle.block.p16.0004",
+            "evidence_refs": [
+              "pdf.line.p16.0002",
+              "pdf.line.p16.0003",
+              "pdf.line.p16.0004",
+              "pdf.line.p16.0005",
+              "pdf.line.p16.0006",
+              "pdf.line.p16.0007",
+              "pdf.line.p16.0008",
+              "pdf.line.p16.0009",
+              "pdf.line.p16.0010",
+              "pdf.line.p16.0011",
+              "pdf.line.p16.0012",
+              "pdf.line.p16.0013",
+              "pdf.line.p16.0014",
+              "pdf.line.p16.0015",
+              "pdf.line.p16.0016",
+              "pdf.line.p16.0017",
+              "pdf.line.p16.0018",
+              "pdf.line.p16.0019",
+              "pdf.line.p16.0020",
+              "pdf.line.p16.0021",
+              "pdf.line.p16.0022",
+              "pdf.line.p16.0023",
+              "pdf.line.p16.0024",
+              "pdf.line.p16.0025",
+              "pdf.line.p16.0026",
+              "pdf.line.p16.0027",
+              "pdf.line.p16.0028",
+              "pdf.line.p16.0029",
+              "pdf.line.p16.0030",
+              "pdf.line.p16.0031",
+              "pdf.line.p16.0032",
+              "pdf.line.p16.0033",
+              "pdf.line.p16.0034",
+              "pdf.line.p16.0035",
+              "pdf.line.p16.0036",
+              "pdf.line.p16.0037",
+              "pdf.line.p16.0038",
+              "pdf.line.p16.0039",
+              "pdf.line.p16.0040",
+              "pdf.line.p16.0041",
+              "pdf.line.p16.0042",
+              "pdf.line.p16.0043",
+              "pdf.line.p16.0044",
+              "pdf.line.p16.0045",
+              "pdf.line.p16.0046"
+            ]
+          },
+          "html": {
+            "status": "CHECK",
+            "method": "model_html_candidate",
+            "evidence_refs": [
+              "mineru.block.p16.0001",
+              "paddle.block.p16.0004"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p16.0002",
+              "pdf.line.p16.0003",
+              "pdf.line.p16.0004",
+              "pdf.line.p16.0005",
+              "pdf.line.p16.0006",
+              "pdf.line.p16.0007",
+              "pdf.line.p16.0008",
+              "pdf.line.p16.0009",
+              "pdf.line.p16.0010",
+              "pdf.line.p16.0011",
+              "pdf.line.p16.0012",
+              "pdf.line.p16.0013",
+              "pdf.line.p16.0014",
+              "pdf.line.p16.0015",
+              "pdf.line.p16.0016",
+              "pdf.line.p16.0017",
+              "pdf.line.p16.0018",
+              "pdf.line.p16.0019",
+              "pdf.line.p16.0020",
+              "pdf.line.p16.0021",
+              "pdf.line.p16.0022",
+              "pdf.line.p16.0023",
+              "pdf.line.p16.0024",
+              "pdf.line.p16.0025",
+              "pdf.line.p16.0026",
+              "pdf.line.p16.0027",
+              "pdf.line.p16.0028",
+              "pdf.line.p16.0029",
+              "pdf.line.p16.0030",
+              "pdf.line.p16.0031",
+              "pdf.line.p16.0032",
+              "pdf.line.p16.0033",
+              "pdf.line.p16.0034",
+              "pdf.line.p16.0035",
+              "pdf.line.p16.0036",
+              "pdf.line.p16.0037",
+              "pdf.line.p16.0038",
+              "pdf.line.p16.0039",
+              "pdf.line.p16.0040",
+              "pdf.line.p16.0041",
+              "pdf.line.p16.0042",
+              "pdf.line.p16.0043",
+              "pdf.line.p16.0044",
+              "pdf.line.p16.0045",
+              "pdf.line.p16.0046"
+            ]
+          },
+          "cross_page_table": {
+            "status": "PASS",
+            "method": "word_table_row_coverage_page_state",
+            "evidence_refs": [
+              "pdf.drawing.p16.0000",
+              "pdf.drawing.p16.0001",
+              "pdf.drawing.p16.0002",
+              "pdf.drawing.p16.0003",
+              "pdf.drawing.p16.0004",
+              "pdf.drawing.p16.0005",
+              "pdf.drawing.p16.0006",
+              "pdf.drawing.p16.0007",
+              "pdf.drawing.p16.0008",
+              "pdf.drawing.p16.0009",
+              "pdf.drawing.p16.0010",
+              "pdf.drawing.p16.0011"
+            ]
+          }
+        },
+        "candidate.block.p16.0003": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": [
+              "mineru.block.p16.0010",
+              "paddle.block.p16.0005"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p16.0010",
+            "evidence_refs": [
+              "pdf.line.p16.0047"
+            ]
+          },
+          "text": {
+            "status": "CHECK",
+            "method": "pdf_text_unusable_model_text_kept",
+            "evidence_refs": [
+              "pdf.line.p16.0047"
+            ]
+          }
+        },
+        "candidate.block.p16.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p16.0000",
+              "mineru.block.p16.0002",
+              "mineru.block.p16.0003",
+              "mineru.block.p16.0004",
+              "mineru.block.p16.0005",
+              "mineru.block.p16.0006",
+              "mineru.block.p16.0007",
+              "mineru.block.p16.0008",
+              "mineru.block.p16.0009",
+              "paddle.block.p16.0000",
+              "paddle.block.p16.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p16.0000",
+              "mineru.block.p16.0002",
+              "mineru.block.p16.0003",
+              "mineru.block.p16.0004",
+              "mineru.block.p16.0005",
+              "mineru.block.p16.0006",
+              "mineru.block.p16.0007",
+              "mineru.block.p16.0008",
+              "mineru.block.p16.0009",
+              "paddle.block.p16.0000",
+              "paddle.block.p16.0001"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [
+      {
+        "field": "document_relation",
+        "issue": "document_relation returned no valid decision after 3 attempts: document relation response has invalid boundary_before [json:invalid_content:None:514chars; plain:invalid_content:None:468chars; plain_compact_no_reasoning:invalid_content:None:432chars]",
+        "target": null,
+        "task_id": "rd_67c51d420056.p16.document_relation.1",
+        "evidence_refs": []
+      },
+      {
+        "field": "html",
+        "issue": "table HTML requires verified PDF grid or table reconstruction tool",
+        "target": "candidate.block.p16.0002",
+        "task_id": "rd_67c51d420056.p16.candidate.block.p16.0002.table",
+        "evidence_refs": [
+          "mineru.block.p16.0001",
+          "paddle.block.p16.0004",
+          "word.table.0002"
+        ]
+      }
+    ],
+    "operation_log": [
+      {
+        "task_id": "rd_67c51d420056.p16.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p16.0000",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p16.0000",
+              "mineru.block.p16.0000",
+              "paddle.block.p16.0002"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p16.0001",
+            "type": "table_caption",
+            "parent_id": "candidate.block.p16.0002",
+            "evidence_refs": [
+              "pdf.line.p16.0001",
+              "paddle.block.p16.0003"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "CHECK",
+    "error_count": 0,
+    "review_count": 1,
+    "resolved_review_count": 1,
+    "unresolved_field_count": 2,
+    "unresolved_fields": [
+      {
+        "block_id": "candidate.block.p16.0002",
+        "field": "html",
+        "status": "CHECK"
+      },
+      {
+        "block_id": "candidate.block.p16.0003",
+        "field": "text",
+        "status": "CHECK"
+      }
+    ],
+    "required_evidence": 48,
+    "claimed_required_evidence": 48,
+    "errors": []
+  },
+  "input_sha256": "9d1074f73545dbba7a681b160bee45559bddc47ffa52d032e79e1af20ce10d2e",
+  "first_pass_title_context": {
+    "confirmed": [
+      {
+        "block_id": "candidate.block.p16.0000",
+        "page": 16,
+        "text": "4. 产品型号与指标",
+        "level": 2,
+        "status": "provisional_model_decision"
+      }
+    ],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p16.0004",
+      "type": "image",
+      "type_candidates": [
+        "image"
+      ],
+      "level": null,
+      "text": "",
+      "text_tail": "",
+      "reading_order": 0,
+      "bbox_image_px": [
+        187.618,
+        12.919,
+        1047.432,
+        161.153
+      ],
+      "source_refs": [
+        "pdf.image.p16.0000"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0000",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 2,
+      "text": "4. 产品型号与指标",
+      "text_tail": "4. 产品型号与指标",
+      "reading_order": 1,
+      "bbox_image_px": [
+        187.827,
+        173.633,
+        465.085,
+        221.901
+      ],
+      "source_refs": [
+        "pdf.line.p16.0000"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0001",
+      "type": "table_caption",
+      "type_candidates": [
+        "image_caption",
+        "table_caption",
+        "text",
+        "title"
+      ],
+      "level": null,
+      "text": "表2 产品型号与指标表",
+      "text_tail": "表2 产品型号与指标表",
+      "reading_order": 2,
+      "bbox_image_px": [
+        510.843,
+        269.532,
+        730.565,
+        301.208
+      ],
+      "source_refs": [
+        "pdf.line.p16.0001"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0002",
+      "type": "table",
+      "type_candidates": [
+        "table"
+      ],
+      "level": null,
+      "text": "产品名称\n网神 SecGate 3600 防火墙系统 v3.6.6.0\n产品型号\nNSG2000-TE05PW\n防火墙吞吐（bps）\n800Mbps\n标配并发连接数\n≥18 万\n每秒新建连接数\n1.2 万\n标配SSL VPN 在线用户数\n16\n最大SSL VPN 在线用户数\n100\n标配IPsec VPN 隧道数\n16\n最大IPsec VPN 隧道数\n100\n标配PPTP VPN 隧道数\n4\n标配 L2TP VPN 隧道数\n4\nMTBF（小时）\n100,000\n延时\n50μs",
+      "text_tail": "VPN 隧道数\n16\n最大IPsec VPN 隧道数\n100\n标配PPTP VPN 隧道数\n4\n标配 L2TP VPN 隧道数\n4\nMTBF（小时）\n100,000\n延时\n50μs\n板载电口10/100/1000Base-T 个数\n6\n扩展槽个数\n无\n板载SFP 千兆光口插槽个数\n2\n无线网络传输标准\n802.11b/g/n\n最大无线用户数\n22\n异步串行管理接口\n1\nUSB 接口\n1\n机箱规格&尺寸\n桌面型\n182mm（宽）×240mm（深）×28mm（高）\n机架规格\nNA",
+      "reading_order": 3,
+      "bbox_image_px": [
+        174.0,
+        309.0,
+        1066.0,
+        1592.0
+      ],
+      "source_refs": [
+        "pdf.line.p16.0002",
+        "pdf.line.p16.0003",
+        "pdf.line.p16.0004",
+        "pdf.line.p16.0005",
+        "pdf.line.p16.0006",
+        "pdf.line.p16.0007",
+        "pdf.line.p16.0008",
+        "pdf.line.p16.0009",
+        "pdf.line.p16.0010",
+        "pdf.line.p16.0011",
+        "pdf.line.p16.0012",
+        "pdf.line.p16.0013",
+        "pdf.line.p16.0014",
+        "pdf.line.p16.0015",
+        "pdf.line.p16.0016",
+        "pdf.line.p16.0017",
+        "pdf.line.p16.0018",
+        "pdf.line.p16.0019",
+        "pdf.line.p16.0020",
+        "pdf.line.p16.0021",
+        "pdf.line.p16.0022",
+        "pdf.line.p16.0023",
+        "pdf.line.p16.0024",
+        "pdf.line.p16.0025",
+        "pdf.line.p16.0026",
+        "pdf.line.p16.0027",
+        "pdf.line.p16.0028",
+        "pdf.line.p16.0029",
+        "pdf.line.p16.0030",
+        "pdf.line.p16.0031",
+        "pdf.line.p16.0032",
+        "pdf.line.p16.0033",
+        "pdf.line.p16.0034",
+        "pdf.line.p16.0035",
+        "pdf.line.p16.0036",
+        "pdf.line.p16.0037",
+        "pdf.line.p16.0038",
+        "pdf.line.p16.0039",
+        "pdf.line.p16.0040",
+        "pdf.line.p16.0041",
+        "pdf.line.p16.0042",
+        "pdf.line.p16.0043",
+        "pdf.line.p16.0044",
+        "pdf.line.p16.0045",
+        "pdf.line.p16.0046"
+      ],
+      "cross_page_table": {
+        "document_table_identity": null,
+        "continues_block_id": null,
+        "continued_by_block_id": null,
+        "truncated_at_page_end": true,
+        "truncated_at_page_start": false,
+        "repeated_header": null,
+        "has_closing_rule": false,
+        "status": "PASS",
+        "method": "word_table_row_coverage_page_state",
+        "evidence_refs": [
+          "pdf.drawing.p16.0000",
+          "pdf.drawing.p16.0001",
+          "pdf.drawing.p16.0002",
+          "pdf.drawing.p16.0003",
+          "pdf.drawing.p16.0004",
+          "pdf.drawing.p16.0005",
+          "pdf.drawing.p16.0006",
+          "pdf.drawing.p16.0007",
+          "pdf.drawing.p16.0008",
+          "pdf.drawing.p16.0009",
+          "pdf.drawing.p16.0010",
+          "pdf.drawing.p16.0011"
+        ]
+      },
+      "word_table_ref": "word.table.0002",
+      "word_row_range": [
+        0,
+        21
+      ],
+      "word_table_shape": [
+        25,
+        2
+      ],
+      "table_content": [
+        "<table><tr><td>产品名称</td><td>网神SecGate 3600防火墙系统v3.6.6.0</td></tr><tr><td>产品型号</td><td>NSG2000-TE05PW</td></tr><tr><td>防火墙吞吐(bps)</td><td>800Mbps</td></tr><tr><td>标配并发连接数</td><td>≥18万</td></tr><tr><td>每秒新建连接数</td><td>1.2万</td></tr><tr><td>标配SSL VPN在线用户数</td><td>16</td></tr><tr><td>最大SSL VPN在线用户数</td><td>100</td></tr><tr><td>标配IPsec VPN隧道数</td><td>16</td></tr><tr><td>最大IPsec VPN隧道数</td><td>100</td></tr><tr><td>标配PPTP VPN隧道数</td><td>4</td></tr><tr><td>标配L2TP VPN隧道数</td><td>4</td></tr><tr><td>MTBF(小时)</td><td>100,000</td></tr><tr><td>延时</td><td>50μs</td></tr><tr><td>板载电口10/100/1000Base-T个数</td><td>6</td></tr><tr><td>扩展槽个数</td><td>无</td></tr><tr><td>板载SFP千兆光口插槽个数</td><td>2</td></tr><tr><td>无线网络传输标准</td><td>802.11b/g/n</td></tr><tr><td>最大无线用户数</td><td>22</td></tr><tr><td>异步串行管理接口</td><td>1</td></tr><tr><td>USB接口</td><td>1</td></tr><tr><td>机箱规格&amp;尺寸</td><td>桌面型182mm(宽)×240mm(深)×28mm(高)</td></tr><tr><td>机架规格</td><td>NA</td></tr><tr><td>温度和湿度</td><td>工作温度:0~40°C,存储温度:-25~70°C,相对湿度:5~90%不凝结</td></tr><tr><td>电源</td><td>单电源,输入电压:100-240VAC,最大输出功率:30W</td></tr><tr><td>可选模块</td><td>VPN 模块IPS/APP/AV/URL/IOC</td></tr></table>",
+        "<table><tr><td>产品名称</td><td>网神 SecGate 3600 防火墙系统 v3.6.6.0</td></tr><tr><td>产品型号</td><td>NSG2000-TE05PW</td></tr><tr><td>防火墙吞吐 (bps)</td><td>800Mbps</td></tr><tr><td>标配并发连接数</td><td>≥18 万</td></tr><tr><td>每秒新建连接数</td><td>1.2 万</td></tr><tr><td>标配 SSL VPN 在线用户数</td><td>16</td></tr><tr><td>最大 SSL VPN 在线用户数</td><td>100</td></tr><tr><td>标配 IPsec VPN 隧道数</td><td>16</td></tr><tr><td>最大 IPsec VPN 隧道数</td><td>100</td></tr><tr><td>标配 PPTP VPN 隧道数</td><td>4</td></tr><tr><td>标配 L2TP VPN 隧道数</td><td>4</td></tr><tr><td>MTBF (小时)</td><td>100,000</td></tr><tr><td>延时</td><td>50 $ \\mu $s</td></tr><tr><td>板载电口 10/100/1000Base-T 个数</td><td>6</td></tr><tr><td>扩展槽个数</td><td>无</td></tr><tr><td>板载 SFP 千兆光口插槽个数</td><td>2</td></tr><tr><td>无线网络传输标准</td><td>802.11b/g/n</td></tr><tr><td>最大无线用户数</td><td>22</td></tr><tr><td>异步串行管理接口</td><td>1</td></tr><tr><td>USB 接口</td><td>1</td></tr><tr><td>机箱规格&amp;尺寸</td><td>桌面型\n182mm (宽) ×240mm (深) ×28mm (高)</td></tr><tr><td>机架规格</td><td>NA</td></tr></table>"
+      ],
+      "column_boundaries": [
+        177.4,
+        505.5,
+        1063.8
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0003",
+      "type": "footer",
+      "type_candidates": [
+        "footer"
+      ],
+      "level": null,
+      "text": "© 奇安信集团 股票简称：奇安信 股票代码：688561",
+      "text_tail": "© 奇安信集团 股票简称：奇安信 股票代码：688561",
+      "reading_order": 4,
+      "bbox_image_px": [
+        388.996,
+        1618.206,
+        852.401,
+        1645.356
+      ],
+      "source_refs": [
+        "pdf.line.p16.0047"
+      ]
+    }
+  ]
+}

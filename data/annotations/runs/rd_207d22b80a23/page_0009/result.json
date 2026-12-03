@@ -1,0 +1,992 @@
+{
+  "status": "PASS",
+  "sample_id": "rd_207d22b80a23",
+  "page": 9,
+  "task_count": 1,
+  "trace_count": 1,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_207d22b80a23",
+    "page": 9,
+    "revision": 1,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p9.0000",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          176.32,
+          1043.992,
+          277.524
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.line.p9.0000",
+          "pdf.line.p9.0001"
+        ],
+        "support_refs": [
+          "mineru.block.p9.0000",
+          "paddle.block.p9.0000"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "第四十八条 银行业金融机构应当充分运用大数据技术，实现业务创新、产\n品创新和服务创新。",
+        "bbox_pdf_pt": [
+          90.1,
+          84.6306,
+          500.7998,
+          133.2067
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.10052452,
+          0.8412506,
+          0.15822349
+        ]
+      },
+      {
+        "block_id": "candidate.block.p9.0001",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          329.763,
+          1043.992,
+          495.969
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p9.0002",
+          "pdf.line.p9.0003",
+          "pdf.line.p9.0004"
+        ],
+        "support_refs": [
+          "mineru.block.p9.0001",
+          "paddle.block.p9.0001"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "第四十九条 银行业金融机构应当按照可量化导向，完善内部控制评价制度\n和内部控制评价质量控制机制，前瞻性识别内部控制流程的缺陷，评估影响程\n度并及时处理，持续提升内部控制的有效性。",
+        "bbox_pdf_pt": [
+          90.1,
+          158.2806,
+          500.7998,
+          238.0566
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.18800627,
+          0.8412506,
+          0.28276454
+        ]
+      },
+      {
+        "block_id": "candidate.block.p9.0002",
+        "type": "title",
+        "bbox_image_px": [
+          527.521,
+          548.209,
+          713.888,
+          584.41
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p9.0005"
+        ],
+        "support_refs": [
+          "mineru.block.p9.0002",
+          "paddle.block.p9.0002"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "第六章  监督管理",
+        "level": 2,
+        "bbox_pdf_pt": [
+          253.0502,
+          263.1309,
+          342.4499,
+          280.5067
+        ],
+        "bbox_normalized": [
+          0.42507736,
+          0.31254789,
+          0.57525222,
+          0.333187
+        ],
+        "document_heading_sequence_evidence": {
+          "style": "zh_chapter",
+          "local_group": 1,
+          "items": [
+            {
+              "page": 1,
+              "block_id": "candidate.block.p1.0001",
+              "text": "第一章  总则",
+              "current_type": "unknown"
+            },
+            {
+              "page": 2,
+              "block_id": "candidate.block.p2.0006",
+              "text": "第二章  数据治理架构",
+              "current_type": "title"
+            },
+            {
+              "page": 4,
+              "block_id": "candidate.block.p4.0001",
+              "text": "第三章  数据管理",
+              "current_type": "title"
+            },
+            {
+              "page": 6,
+              "block_id": "candidate.block.p6.0002",
+              "text": "第四章  数据质量控制",
+              "current_type": "title"
+            },
+            {
+              "page": 7,
+              "block_id": "candidate.block.p7.0003",
+              "text": "第五章  数据价值实现",
+              "current_type": "title"
+            },
+            {
+              "page": 9,
+              "block_id": "candidate.block.p9.0002",
+              "text": "第六章  监督管理",
+              "current_type": "title"
+            },
+            {
+              "page": 9,
+              "block_id": "candidate.block.p9.0009",
+              "text": "第七章  附则",
+              "current_type": "title"
+            }
+          ]
+        }
+      },
+      {
+        "block_id": "candidate.block.p9.0003",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          636.649,
+          1043.992,
+          737.853
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.line.p9.0006",
+          "pdf.line.p9.0007"
+        ],
+        "support_refs": [
+          "mineru.block.p9.0003",
+          "paddle.block.p9.0003"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "第五十条 银行业监督管理机构应当通过非现场监管和现场检查对银行业金\n融机构数据治理情况进行持续监管。",
+        "bbox_pdf_pt": [
+          90.1,
+          305.5805,
+          500.7998,
+          354.1567
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.36296978,
+          0.8412506,
+          0.42066876
+        ]
+      },
+      {
+        "block_id": "candidate.block.p9.0004",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          790.092,
+          1043.992,
+          956.298
+        ],
+        "reading_order": 4,
+        "source_refs": [
+          "pdf.line.p9.0008",
+          "pdf.line.p9.0009",
+          "pdf.line.p9.0010"
+        ],
+        "support_refs": [
+          "mineru.block.p9.0004",
+          "paddle.block.p9.0004"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "第五十一条 银行业监督管理机构可根据需要，要求银行业金融机构通过内\n部审计机构或委托外部审计机构对其数据治理情况进行审计，并及时报送审计\n报告。",
+        "bbox_pdf_pt": [
+          90.1,
+          379.2305,
+          500.7998,
+          459.0066
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.45045154,
+          0.8412506,
+          0.54520981
+        ]
+      },
+      {
+        "block_id": "candidate.block.p9.0005",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          1008.538,
+          1043.992,
+          1174.744
+        ],
+        "reading_order": 5,
+        "source_refs": [
+          "pdf.line.p9.0011",
+          "pdf.line.p9.0012",
+          "pdf.line.p9.0013"
+        ],
+        "support_refs": [
+          "mineru.block.p9.0005",
+          "paddle.block.p9.0005"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "第五十二条 对数据治理不满足《中华人民共和国银行业监督管理法》等法\n律法规及国务院银行业监督管理机构审慎经营规则要求的银行业金融机构，银\n行业监督管理机构可采取相应措施：",
+        "bbox_pdf_pt": [
+          90.1,
+          484.0809,
+          500.7998,
+          563.8569
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.57499316,
+          0.8412506,
+          0.66975143
+        ]
+      },
+      {
+        "block_id": "candidate.block.p9.0006",
+        "type": "text",
+        "bbox_image_px": [
+          237.858,
+          1226.983,
+          738.174,
+          1263.184
+        ],
+        "reading_order": 6,
+        "source_refs": [
+          "pdf.line.p9.0014"
+        ],
+        "support_refs": [
+          "mineru.block.p9.0006.item000",
+          "paddle.block.p9.0006"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "（一）要求其制定整改方案，责令限期改正；",
+        "bbox_pdf_pt": [
+          114.0998,
+          588.9307,
+          354.0998,
+          606.3065
+        ],
+        "bbox_normalized": [
+          0.1916664,
+          0.69953421,
+          0.59482192,
+          0.72017332
+        ]
+      },
+      {
+        "block_id": "candidate.block.p9.0007",
+        "type": "text",
+        "bbox_image_px": [
+          237.858,
+          1315.424,
+          738.174,
+          1351.625
+        ],
+        "reading_order": 7,
+        "source_refs": [
+          "pdf.line.p9.0015"
+        ],
+        "support_refs": [
+          "mineru.block.p9.0006.item001",
+          "paddle.block.p9.0007"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "（二）与公司治理评价结果或监管评级挂钩；",
+        "bbox_pdf_pt": [
+          114.0998,
+          631.3808,
+          354.0998,
+          648.7567
+        ],
+        "bbox_normalized": [
+          0.1916664,
+          0.74995667,
+          0.59482192,
+          0.77059578
+        ]
+      },
+      {
+        "block_id": "candidate.block.p9.0008",
+        "type": "text",
+        "bbox_image_px": [
+          237.858,
+          1403.864,
+          713.159,
+          1440.066
+        ],
+        "reading_order": 8,
+        "source_refs": [
+          "pdf.line.p9.0016"
+        ],
+        "support_refs": [
+          "mineru.block.p9.0006.item002",
+          "paddle.block.p9.0008"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "（三）依法采取监管措施及实施行政处罚。",
+        "bbox_pdf_pt": [
+          114.0998,
+          673.8305,
+          342.1002,
+          691.2069
+        ],
+        "bbox_normalized": [
+          0.1916664,
+          0.80037856,
+          0.57466479,
+          0.82101824
+        ]
+      },
+      {
+        "block_id": "candidate.block.p9.0009",
+        "type": "title",
+        "bbox_image_px": [
+          552.536,
+          1492.305,
+          688.872,
+          1528.506
+        ],
+        "reading_order": 9,
+        "source_refs": [
+          "pdf.line.p9.0017"
+        ],
+        "support_refs": [
+          "mineru.block.p9.0007",
+          "paddle.block.p9.0009"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "第七章  附则",
+        "level": 2,
+        "bbox_pdf_pt": [
+          265.0499,
+          716.2807,
+          330.4498,
+          733.6565
+        ],
+        "bbox_normalized": [
+          0.44523449,
+          0.85080103,
+          0.55509428,
+          0.87144014
+        ],
+        "document_heading_sequence_evidence": {
+          "style": "zh_chapter",
+          "local_group": 1,
+          "items": [
+            {
+              "page": 1,
+              "block_id": "candidate.block.p1.0001",
+              "text": "第一章  总则",
+              "current_type": "unknown"
+            },
+            {
+              "page": 2,
+              "block_id": "candidate.block.p2.0006",
+              "text": "第二章  数据治理架构",
+              "current_type": "title"
+            },
+            {
+              "page": 4,
+              "block_id": "candidate.block.p4.0001",
+              "text": "第三章  数据管理",
+              "current_type": "title"
+            },
+            {
+              "page": 6,
+              "block_id": "candidate.block.p6.0002",
+              "text": "第四章  数据质量控制",
+              "current_type": "title"
+            },
+            {
+              "page": 7,
+              "block_id": "candidate.block.p7.0003",
+              "text": "第五章  数据价值实现",
+              "current_type": "title"
+            },
+            {
+              "page": 9,
+              "block_id": "candidate.block.p9.0002",
+              "text": "第六章  监督管理",
+              "current_type": "title"
+            },
+            {
+              "page": 9,
+              "block_id": "candidate.block.p9.0009",
+              "text": "第七章  附则",
+              "current_type": "title"
+            }
+          ]
+        }
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p9.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p9.0000",
+              "paddle.block.p9.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p9.0000",
+            "evidence_refs": [
+              "pdf.line.p9.0000",
+              "pdf.line.p9.0001"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p9.0000",
+              "pdf.line.p9.0001"
+            ]
+          }
+        },
+        "candidate.block.p9.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p9.0001",
+              "paddle.block.p9.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p9.0001",
+            "evidence_refs": [
+              "pdf.line.p9.0002",
+              "pdf.line.p9.0003",
+              "pdf.line.p9.0004"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p9.0002",
+              "pdf.line.p9.0003",
+              "pdf.line.p9.0004"
+            ]
+          }
+        },
+        "candidate.block.p9.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p9.0005",
+              "mineru.block.p9.0002",
+              "paddle.block.p9.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p9.0002",
+            "evidence_refs": [
+              "pdf.line.p9.0005"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p9.0005"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_heading_sequence",
+            "evidence_refs": [
+              "pdf.line.p9.0005",
+              "mineru.block.p9.0002",
+              "paddle.block.p9.0002"
+            ]
+          }
+        },
+        "candidate.block.p9.0003": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p9.0003",
+              "paddle.block.p9.0003"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p9.0003",
+            "evidence_refs": [
+              "pdf.line.p9.0006",
+              "pdf.line.p9.0007"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p9.0006",
+              "pdf.line.p9.0007"
+            ]
+          }
+        },
+        "candidate.block.p9.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p9.0004",
+              "paddle.block.p9.0004"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p9.0004",
+            "evidence_refs": [
+              "pdf.line.p9.0008",
+              "pdf.line.p9.0009",
+              "pdf.line.p9.0010"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p9.0008",
+              "pdf.line.p9.0009",
+              "pdf.line.p9.0010"
+            ]
+          }
+        },
+        "candidate.block.p9.0005": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p9.0005",
+              "paddle.block.p9.0005"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p9.0005",
+            "evidence_refs": [
+              "pdf.line.p9.0011",
+              "pdf.line.p9.0012",
+              "pdf.line.p9.0013"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p9.0011",
+              "pdf.line.p9.0012",
+              "pdf.line.p9.0013"
+            ]
+          }
+        },
+        "candidate.block.p9.0006": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p9.0006.item000",
+              "paddle.block.p9.0006"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p9.0006.item000",
+            "evidence_refs": [
+              "pdf.line.p9.0014"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p9.0014"
+            ]
+          }
+        },
+        "candidate.block.p9.0007": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p9.0006.item001",
+              "paddle.block.p9.0007"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p9.0006.item001",
+            "evidence_refs": [
+              "pdf.line.p9.0015"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p9.0015"
+            ]
+          }
+        },
+        "candidate.block.p9.0008": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p9.0006.item002",
+              "paddle.block.p9.0008"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p9.0006.item002",
+            "evidence_refs": [
+              "pdf.line.p9.0016"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p9.0016"
+            ]
+          }
+        },
+        "candidate.block.p9.0009": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p9.0017",
+              "mineru.block.p9.0007",
+              "paddle.block.p9.0009"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p9.0007",
+            "evidence_refs": [
+              "pdf.line.p9.0017"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p9.0017"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_heading_sequence",
+            "evidence_refs": [
+              "pdf.line.p9.0017",
+              "mineru.block.p9.0007",
+              "paddle.block.p9.0009"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [
+      {
+        "task_id": "rd_207d22b80a23.p9.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p9.0002",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p9.0005",
+              "mineru.block.p9.0002",
+              "paddle.block.p9.0002"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p9.0009",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p9.0017",
+              "mineru.block.p9.0007",
+              "paddle.block.p9.0009"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "PASS",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 0,
+    "unresolved_fields": [],
+    "required_evidence": 18,
+    "claimed_required_evidence": 18,
+    "errors": []
+  },
+  "input_sha256": "3e1b89e87b908255370d89886070b60819cc450c50829bac74869a182a42f63a",
+  "first_pass_title_context": {
+    "confirmed": [
+      {
+        "block_id": "candidate.block.p9.0002",
+        "page": 9,
+        "text": "第六章  监督管理",
+        "level": 2,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p9.0009",
+        "page": 9,
+        "text": "第七章  附则",
+        "level": 2,
+        "status": "provisional_model_decision"
+      }
+    ],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p9.0002",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 2,
+      "text": "第六章  监督管理",
+      "text_tail": "第六章  监督管理",
+      "reading_order": 2,
+      "bbox_image_px": [
+        527.521,
+        548.209,
+        713.888,
+        584.41
+      ],
+      "source_refs": [
+        "pdf.line.p9.0005"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0003",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "第五十条 银行业监督管理机构应当通过非现场监管和现场检查对银行业金\n融机构数据治理情况进行持续监管。",
+      "text_tail": "第五十条 银行业监督管理机构应当通过非现场监管和现场检查对银行业金\n融机构数据治理情况进行持续监管。",
+      "reading_order": 3,
+      "bbox_image_px": [
+        187.827,
+        636.649,
+        1043.992,
+        737.853
+      ],
+      "source_refs": [
+        "pdf.line.p9.0006",
+        "pdf.line.p9.0007"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0004",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "第五十一条 银行业监督管理机构可根据需要，要求银行业金融机构通过内\n部审计机构或委托外部审计机构对其数据治理情况进行审计，并及时报送审计\n报告。",
+      "text_tail": "第五十一条 银行业监督管理机构可根据需要，要求银行业金融机构通过内\n部审计机构或委托外部审计机构对其数据治理情况进行审计，并及时报送审计\n报告。",
+      "reading_order": 4,
+      "bbox_image_px": [
+        187.827,
+        790.092,
+        1043.992,
+        956.298
+      ],
+      "source_refs": [
+        "pdf.line.p9.0008",
+        "pdf.line.p9.0009",
+        "pdf.line.p9.0010"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0005",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "第五十二条 对数据治理不满足《中华人民共和国银行业监督管理法》等法\n律法规及国务院银行业监督管理机构审慎经营规则要求的银行业金融机构，银\n行业监督管理机构可采取相应措施：",
+      "text_tail": "第五十二条 对数据治理不满足《中华人民共和国银行业监督管理法》等法\n律法规及国务院银行业监督管理机构审慎经营规则要求的银行业金融机构，银\n行业监督管理机构可采取相应措施：",
+      "reading_order": 5,
+      "bbox_image_px": [
+        187.827,
+        1008.538,
+        1043.992,
+        1174.744
+      ],
+      "source_refs": [
+        "pdf.line.p9.0011",
+        "pdf.line.p9.0012",
+        "pdf.line.p9.0013"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0006",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "（一）要求其制定整改方案，责令限期改正；",
+      "text_tail": "（一）要求其制定整改方案，责令限期改正；",
+      "reading_order": 6,
+      "bbox_image_px": [
+        237.858,
+        1226.983,
+        738.174,
+        1263.184
+      ],
+      "source_refs": [
+        "pdf.line.p9.0014"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0007",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "（二）与公司治理评价结果或监管评级挂钩；",
+      "text_tail": "（二）与公司治理评价结果或监管评级挂钩；",
+      "reading_order": 7,
+      "bbox_image_px": [
+        237.858,
+        1315.424,
+        738.174,
+        1351.625
+      ],
+      "source_refs": [
+        "pdf.line.p9.0015"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0008",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "（三）依法采取监管措施及实施行政处罚。",
+      "text_tail": "（三）依法采取监管措施及实施行政处罚。",
+      "reading_order": 8,
+      "bbox_image_px": [
+        237.858,
+        1403.864,
+        713.159,
+        1440.066
+      ],
+      "source_refs": [
+        "pdf.line.p9.0016"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0009",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 2,
+      "text": "第七章  附则",
+      "text_tail": "第七章  附则",
+      "reading_order": 9,
+      "bbox_image_px": [
+        552.536,
+        1492.305,
+        688.872,
+        1528.506
+      ],
+      "source_refs": [
+        "pdf.line.p9.0017"
+      ]
+    }
+  ]
+}

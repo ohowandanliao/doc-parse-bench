@@ -1,0 +1,1008 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_d3d0a5b4",
+  "page": 2,
+  "annotator": "anonymous",
+  "revision": 4,
+  "updated_at": "2026-10-27T11:15:06+00:00",
+  "base_signature_at_write": "98c4e3bd4e636c8e",
+  "signature": "200d1505ca6dd8f0",
+  "chain_blocks": 22,
+  "annotated_blocks": 22,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p2.0009",
+      "at": "2026-10-26T07:51:50+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p2.0019",
+      "at": "2026-10-26T07:51:54+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0003",
+      "at": "2026-10-27T11:14:54+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0020",
+      "at": "2026-10-27T11:15:06+00:00",
+      "fields": [
+        "cross_page_text.continued_by_block_id"
+      ],
+      "note": "reciprocal of candidate.block.p3.0007",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "header",
+      "text": "https://doi.org/10.1038/s42004-026-02188-z",
+      "bbox_image_px": [
+        106,
+        66,
+        551,
+        92
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        106.0,
+        66.0,
+        551.0,
+        92.0
+      ],
+      "bbox_normalized": [
+        0.06408706,
+        0.03004096,
+        0.3331318,
+        0.04187528
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "header",
+      "text": "Article",
+      "bbox_image_px": [
+        1469,
+        62,
+        1561,
+        90
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1469.0,
+        62.0,
+        1561.0,
+        90.0
+      ],
+      "bbox_normalized": [
+        0.88814994,
+        0.0282203,
+        0.94377267,
+        0.04096495
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0003",
+      "type": "text",
+      "text": "predictors to steer generation. In the field of molecular generation, there are similar implementations, such as a fragment-distance constraining term for linker design $^{32}$ , and a neural network parameterized predictor for target property $^{33,34}$ . Qiu et al. $^{35}$ proposed a guidance method for Bayesian Flow Networks that refines the sampling process by evaluating an energy function on previous states. These methods rely on differentiable, well-performing functions to provide necessary gradients. However, obtaining such functions either by empirical formulation or additional training is nontrivial. Most optimization objectives in the pharmaceutical industry are not explicitly defined with respect to quantitative features and are thus non-differentiable (e.g., outcomes of physical based simulations or external predictive models). Moreover, constructing well-curated, labeled datasets for training predictors is costly. These factors limit the generalization of classifier-based guidance to broader optimization tasks in molecular design. In contrast, classifier-free guidance achieves comparable performance in image generation. It linearly combines the conditional and unconditional score estimates during fine-tuning, thereby bypassing the necessity of gradients. Hu et al. $^{36}$ applied the method to improve a series of molecular properties using a pre-trained diffusion model, where optimizing each property required a corresponding conditional model. While effective for single-objective optimization, the approach can be challenging to extend to multiple properties optimization (MPO) tasks. Classifierfree guidance treats all conditions with the same weight, and is therefore unable to balance inherently competing objectives. Related to our work, several molecular generation guidance methods do not require differentiable score functions. Zhou et al. $^{37}$ proposed an optimization algorithm based on a decomposable diffusion model for molecular generation, which iteratively improves generation quality by providing better prior fragments decomposed from high-scoring molecules generated in the previous round. AliDiff $^{38}$ andDecompDPO $^{39}$ construct the fine-tuning loss function based on user-defined preferences, which are derived from the pairwise rewards of winning and losing ligands.",
+      "bbox_image_px": [
+        108,
+        130,
+        820,
+        1173
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p1.0014",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        108.0,
+        130.0,
+        820.0,
+        1173.0
+      ],
+      "bbox_normalized": [
+        0.06529625,
+        0.0591716,
+        0.49576784,
+        0.53390988
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0004",
+      "type": "text",
+      "text": "Here, we present a reinforcement learning (RL) framework for flow-matching (FM) generative models. The methodology aims to fine-tune a FM generative model (the agent), based on a pre-trained FM generative model (the prior). By integrating reward functions as weighting factors throughout the training process, our agent model is able to produce larger proportion of compounds exhibiting specified properties. The rewards can arise from a wide variety of score functions without the necessity of being differentiable. This is also the first method to support fine-tuning of FM models on both continuous and discrete features. We systematically validate the performance of agent models across diverse molecular properties, including under MPO scenarios. Results demonstrate that this RL framework can effectively improve pre-trained models' capabilities to generate samples with targeted properties. We summarize our contributions as follows:",
+      "bbox_image_px": [
+        108,
+        1175,
+        820,
+        1615
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        108.0,
+        1175.0,
+        820.0,
+        1615.0
+      ],
+      "bbox_normalized": [
+        0.06529625,
+        0.53482021,
+        0.49576784,
+        0.73509331
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0005",
+      "type": "text",
+      "text": "- We propose a flexible reinforcement learning method for flow-matching based generative models, allowing the velocity field to be refined according to user-defined rewards, including non-differentiable objectives.",
+      "bbox_image_px": [
+        122,
+        1648,
+        820,
+        1766
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        122.0,
+        1648.0,
+        820.0,
+        1766.0
+      ],
+      "bbox_normalized": [
+        0.07376058,
+        0.75011379,
+        0.49576784,
+        0.8038234
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0006",
+      "type": "text",
+      "text": "- To our knowledge this is the method first to jointly optimize continuous and discrete flows in FM models, a critical capability for generating molecules that have continuous coordinates and discrete chemical features (atom and bond types).",
+      "bbox_image_px": [
+        122,
+        1769,
+        820,
+        1887
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        122.0,
+        1769.0,
+        820.0,
+        1887.0
+      ],
+      "bbox_normalized": [
+        0.07376058,
+        0.80518889,
+        0.49576784,
+        0.8588985
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0007",
+      "type": "text",
+      "text": "- A learnable molecular-size sampler is incorporated into the training process to determine the more appropriate number of atoms for a given context.",
+      "bbox_image_px": [
+        122,
+        1889,
+        820,
+        1973
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        122.0,
+        1889.0,
+        820.0,
+        1973.0
+      ],
+      "bbox_normalized": [
+        0.07376058,
+        0.85980883,
+        0.49576784,
+        0.89804279
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0008",
+      "type": "text",
+      "text": "- Through extensive experiments in both unconditional and conditional settings, we demonstrate that RL-trained agent models consistently outperform prior models on target objectives.",
+      "bbox_image_px": [
+        122,
+        1975,
+        820,
+        2065
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        122.0,
+        1975.0,
+        820.0,
+        2065.0
+      ],
+      "bbox_normalized": [
+        0.07376058,
+        0.89895312,
+        0.49576784,
+        0.93991807
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0009",
+      "type": "text",
+      "text": "Results",
+      "bbox_image_px": [
+        844,
+        127,
+        951,
+        156
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        844.0,
+        127.0,
+        951.0,
+        156.0
+      ],
+      "bbox_normalized": [
+        0.51027811,
+        0.0578061,
+        0.57496977,
+        0.07100592
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0010",
+      "type": "text",
+      "text": "We first provide a theoretical description of our RL-training method for FM-based molecular generative models. We then evaluate our method across a range of application scenarios. The goal is to show the efficiency and versatility of this approach to transform a pre-trained flow-matching model into agent models tailored for specific tasks, such as improving one or several molecular properties. The assessments for these properties are either through established computation chemistry software, or additionally trained machine learning models (e.g. for property prediction). For all experiments, we first normalize each scalar property to the  $[0,1]$  range and then aggregate them by computing their geometric mean (see Section 4 for further details). After training the agent, we generated samples from both the prior and the agent for comparison.",
+      "bbox_image_px": [
+        840,
+        158,
+        1561,
+        516
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        840.0,
+        158.0,
+        1561.0,
+        516.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.07191625,
+        0.94377267,
+        0.23486573
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0011",
+      "type": "text",
+      "text": "The pre-trained model we chose as PRIOR model is SemlaFlow $^{17}$ , a state-of-the-art FM model parametrized by a set of weights  $\\theta_{prior}$  and denoted by  $p_{prior}^{\\theta}$ , which is capable of unconditionally sampling molecules in 3D space. The goal of RL fine-tuning is to improve the ability of the prior model to generate molecules that satisfy a set of predefined criteria, which are summarized by a single reward function  $r(z) \\in [0,1]$ , where z denotes a molecule. Intuitively, we expect that the generated data distribution associated with the agent will be proportional to the reward, that is:",
+      "bbox_image_px": [
+        840,
+        516,
+        1561,
+        756
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        840.0,
+        516.0,
+        1561.0,
+        756.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.23486573,
+        0.94377267,
+        0.3441056
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0012",
+      "type": "formula",
+      "text": "$${q}_{agent}\\left(z\\right)\\propto{q}_{prior}\\left(z\\right)r\\left(z\\right).\\tag{1}$$",
+      "bbox_image_px": [
+        1083,
+        789,
+        1561,
+        824
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        1083.0,
+        789.0,
+        1561.0,
+        824.0
+      ],
+      "bbox_normalized": [
+        0.6547763,
+        0.35912608,
+        0.94377267,
+        0.3750569
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0013",
+      "type": "text",
+      "text": "To enforce this distribution shift, we modify the SemlaFlow loss by introducing the reward as a weighting factor, analogous to importance sampling $^{40}$ , thereby emphasizing high-reward regions during training. The fine-tuning is stopped as soon as the agent scores are no longer increasing. As is commonly observed in RL training, the agent model may suffer from policy collapse by overemphasizing high-reward regions $^{41,42}$ . To mitigate this issue, we add a regularization term that restricts the parameters of the agent model to remain close to those of the prior model. The number of atoms used to generate each batch of molecules is sampled from a learnable distribution that is updated based on rewards at each epoch. The adaptive mechanism offers the agent greater flexibility to select context-appropriate molecular sizes.",
+      "bbox_image_px": [
+        840,
+        844,
+        1561,
+        1200
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        840.0,
+        844.0,
+        1561.0,
+        1200.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.38416022,
+        0.94377267,
+        0.54619936
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0014",
+      "type": "text",
+      "text": "In the next section, we provide results of applying this method to controllable 3D molecular generation across four kinds of property-steered tasks:",
+      "bbox_image_px": [
+        840,
+        1202,
+        1561,
+        1290
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "bbox_pdf_pt": [
+        840.0,
+        1202.0,
+        1561.0,
+        1290.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.5471097,
+        0.94377267,
+        0.58716431
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0015",
+      "type": "text",
+      "text": "- Intrinsic property optimization: The agent is rewarded by polar surface area computed by RDKit, to assess method performance on physicochemical properties;",
+      "bbox_image_px": [
+        862,
+        1320,
+        1561,
+        1410
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "bbox_pdf_pt": [
+        862.0,
+        1320.0,
+        1561.0,
+        1410.0
+      ],
+      "bbox_normalized": [
+        0.52116082,
+        0.6008193,
+        0.94377267,
+        0.64178425
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0016",
+      "type": "text",
+      "text": "- Customized property optimization: The agent is rewarded using predicted activities from a pre-trained model, to assess method performance on task-specific properties;",
+      "bbox_image_px": [
+        862,
+        1410,
+        1561,
+        1501
+      ],
+      "source_refs": [],
+      "reading_order": 15,
+      "bbox_pdf_pt": [
+        862.0,
+        1410.0,
+        1561.0,
+        1501.0
+      ],
+      "bbox_normalized": [
+        0.52116082,
+        0.64178425,
+        0.94377267,
+        0.68320437
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0017",
+      "type": "text",
+      "text": "- Dual-objective optimization: The agent is rewarded by a score combining two objectives, to assess method's generalization to MPO tasks;",
+      "bbox_image_px": [
+        862,
+        1501,
+        1561,
+        1586
+      ],
+      "source_refs": [],
+      "reading_order": 16,
+      "bbox_pdf_pt": [
+        862.0,
+        1501.0,
+        1561.0,
+        1586.0
+      ],
+      "bbox_normalized": [
+        0.52116082,
+        0.68320437,
+        0.94377267,
+        0.72189349
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0018",
+      "type": "text",
+      "text": "- Conditional generation: The agent is rewarded by interaction energy based on ligand binding pose within a specified pocket, to assess method performance under conditional generation scenarios.",
+      "bbox_image_px": [
+        862,
+        1588,
+        1561,
+        1681
+      ],
+      "source_refs": [],
+      "reading_order": 17,
+      "bbox_pdf_pt": [
+        862.0,
+        1588.0,
+        1561.0,
+        1681.0
+      ],
+      "bbox_normalized": [
+        0.52116082,
+        0.72280382,
+        0.94377267,
+        0.76513427
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0019",
+      "type": "text",
+      "text": "Intrinsic property optimization",
+      "bbox_image_px": [
+        842,
+        1707,
+        1189,
+        1736
+      ],
+      "source_refs": [],
+      "reading_order": 18,
+      "bbox_pdf_pt": [
+        842.0,
+        1707.0,
+        1189.0,
+        1736.0
+      ],
+      "bbox_normalized": [
+        0.50906892,
+        0.77696859,
+        0.71886336,
+        0.79016841
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0020",
+      "type": "text",
+      "text": "In this experiment, we aim to minimize the polar surface area (PSA) of the generated compounds. The PSA refers to the total solvent-accessible surface of polar atoms and associated hydrogens in a molecule. As one of the key physicochemical properties for drug development, PSA significantly influences absorption, permeability, and the ability of molecules to traverse blood-brain barriers $^{43}$ . Compounds with high PSA values often exhibit reduced absorption and limited membrane permeability, restricting their pharmacokinetic profiles. We trained the agent under RL with the objective of rewarding generated compounds with lower PSA and number of atoms ranging between 10 and 100. Upon convergence (epoch 300; see Fig. 1b), 5000 molecules were generated from both the prior and the agent. During",
+      "bbox_image_px": [
+        840,
+        1738,
+        1561,
+        2065
+      ],
+      "source_refs": [],
+      "reading_order": 19,
+      "cross_page_text": {
+        "continued_by_block_id": "candidate.block.p3.0007",
+        "status": "CHECK",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        840.0,
+        1738.0,
+        1561.0,
+        2065.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.79107874,
+        0.94377267,
+        0.93991807
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0021",
+      "type": "footer",
+      "text": "Communications Chemistry | (2026)9:291",
+      "bbox_image_px": [
+        104,
+        2114,
+        519,
+        2142
+      ],
+      "source_refs": [],
+      "reading_order": 20,
+      "bbox_pdf_pt": [
+        104.0,
+        2114.0,
+        519.0,
+        2142.0
+      ],
+      "bbox_normalized": [
+        0.06287787,
+        0.96222121,
+        0.31378476,
+        0.97496586
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0022",
+      "type": "page_number",
+      "text": "2",
+      "bbox_image_px": [
+        1542,
+        2118,
+        1561,
+        2140
+      ],
+      "source_refs": [],
+      "reading_order": 21,
+      "bbox_pdf_pt": [
+        1542.0,
+        2118.0,
+        1561.0,
+        2140.0
+      ],
+      "bbox_normalized": [
+        0.93228537,
+        0.96404188,
+        0.94377267,
+        0.97405553
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p2.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0016": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0017": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0018": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0019": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0020": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0021": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0022": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

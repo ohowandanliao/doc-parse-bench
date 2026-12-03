@@ -1,0 +1,342 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_31140de8",
+  "page": 2,
+  "annotator": "anonymous",
+  "revision": 4,
+  "updated_at": "2026-10-27T11:47:02+00:00",
+  "base_signature_at_write": "855ddd0368ebaeda",
+  "signature": "6a7f46b061504946",
+  "chain_blocks": 5,
+  "annotated_blocks": 5,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0001",
+      "at": "2026-10-26T11:08:11+00:00",
+      "fields": [
+        "cross_page_table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p2.0002",
+      "at": "2026-10-27T11:46:49+00:00",
+      "fields": [
+        "type",
+        "table_caption→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p2.0002",
+      "at": "2026-10-27T11:46:57+00:00",
+      "fields": [
+        "type",
+        "text→title"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0002",
+      "at": "2026-10-27T11:46:57+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p2.0004",
+      "at": "2026-10-27T11:47:02+00:00",
+      "fields": [
+        "type",
+        "table_caption→title"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0004",
+      "at": "2026-10-27T11:47:02+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>Operating Income</td><td>6,800,000</td></tr><tr><td>Interest Expense</td><td>950,000</td></tr><tr><td>Income Before Tax</td><td>5,850,000</td></tr><tr><td>Income Tax</td><td>1,350,000</td></tr><tr><td>Net Income</td><td>4,500,000</td></tr></table>",
+      "bbox_image_px": [
+        196,
+        196,
+        894,
+        462
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "html": "<table border=\"1\"><tr><td>Operating Income</td><td>6,800,000</td></tr><tr><td>Interest Expense</td><td>950,000</td></tr><tr><td>Income Before Tax</td><td>5,850,000</td></tr><tr><td>Income Tax</td><td>1,350,000</td></tr><tr><td>Net Income</td><td>4,500,000</td></tr></table>",
+      "cross_page_table": {
+        "continues_block_id": "candidate.block.p1.0021",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        196.0,
+        196.0,
+        894.0,
+        462.0
+      ],
+      "bbox_normalized": [
+        0.11529412,
+        0.08909091,
+        0.52588235,
+        0.21
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "title",
+      "text": "4. Balance Sheet (As of December 31, 2025)",
+      "bbox_image_px": [
+        190,
+        519,
+        867,
+        561
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "level": 2,
+      "bbox_pdf_pt": [
+        190.0,
+        519.0,
+        867.0,
+        561.0
+      ],
+      "bbox_normalized": [
+        0.11176471,
+        0.23590909,
+        0.51,
+        0.255
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0003",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>Assets</td><td>Amount (USD)</td><td>Liabilities &amp; Equity</td><td>Amount (USD)</td></tr><tr><td>Current Assets</td><td></td><td>Current Liabilities</td><td></td></tr><tr><td>Cash and Cash Equivalents</td><td>8,900,000</td><td>Accounts Payable</td><td>3,700,000</td></tr><tr><td>Accounts Receivable</td><td>7,600,000</td><td>Short-term Debt</td><td>2,400,000</td></tr><tr><td>Inventory</td><td>4,200,000</td><td>Accrued Expenses</td><td>1,800,000</td></tr><tr><td>Other Current Assets</td><td>1,500,000</td><td>Other Current Liabilities</td><td>1,100,000</td></tr><tr><td>Total Current Assets</td><td>22,200,000</td><td>Total Current Liabilities</td><td>9,000,000</td></tr><tr><td>Non-Current Assets</td><td></td><td>Non-Current Liabilities</td><td></td></tr><tr><td>Property, Plant &amp; Equipment</td><td>24,800,000</td><td>Long-term Debt</td><td>9,300,000</td></tr><tr><td>Intangible Assets</td><td>3,700,000</td><td>Deferred Tax Liabilities</td><td>0</td></tr><tr><td>Other Non-Current Assets</td><td>1,900,000</td><td>Total Non-Current Liabilities</td><td>9,300,000</td></tr><tr><td>Total Non-Current Assets</td><td>30,400,000</td><td>Total Liabilities</td><td>18,300,000</td></tr><tr><td></td><td></td><td>Equity</td><td></td></tr><tr><td></td><td></td><td>Common Stock</td><td>10,000,000</td></tr><tr><td></td><td></td><td>Retained Earnings</td><td>24,300,000</td></tr><tr><td></td><td></td><td>Total Equity</td><td>34,300,000</td></tr><tr><td>Total Assets</td><td>52,600,000</td><td>Total Liabilities &amp; Equity</td><td>52,600,000</td></tr></table>",
+      "bbox_image_px": [
+        196,
+        603,
+        1503,
+        1791
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "html": "<table border=\"1\"><tr><td>Assets</td><td>Amount (USD)</td><td>Liabilities &amp; Equity</td><td>Amount (USD)</td></tr><tr><td>Current Assets</td><td></td><td>Current Liabilities</td><td></td></tr><tr><td>Cash and Cash Equivalents</td><td>8,900,000</td><td>Accounts Payable</td><td>3,700,000</td></tr><tr><td>Accounts Receivable</td><td>7,600,000</td><td>Short-term Debt</td><td>2,400,000</td></tr><tr><td>Inventory</td><td>4,200,000</td><td>Accrued Expenses</td><td>1,800,000</td></tr><tr><td>Other Current Assets</td><td>1,500,000</td><td>Other Current Liabilities</td><td>1,100,000</td></tr><tr><td>Total Current Assets</td><td>22,200,000</td><td>Total Current Liabilities</td><td>9,000,000</td></tr><tr><td>Non-Current Assets</td><td></td><td>Non-Current Liabilities</td><td></td></tr><tr><td>Property, Plant &amp; Equipment</td><td>24,800,000</td><td>Long-term Debt</td><td>9,300,000</td></tr><tr><td>Intangible Assets</td><td>3,700,000</td><td>Deferred Tax Liabilities</td><td>0</td></tr><tr><td>Other Non-Current Assets</td><td>1,900,000</td><td>Total Non-Current Liabilities</td><td>9,300,000</td></tr><tr><td>Total Non-Current Assets</td><td>30,400,000</td><td>Total Liabilities</td><td>18,300,000</td></tr><tr><td></td><td></td><td>Equity</td><td></td></tr><tr><td></td><td></td><td>Common Stock</td><td>10,000,000</td></tr><tr><td></td><td></td><td>Retained Earnings</td><td>24,300,000</td></tr><tr><td></td><td></td><td>Total Equity</td><td>34,300,000</td></tr><tr><td>Total Assets</td><td>52,600,000</td><td>Total Liabilities &amp; Equity</td><td>52,600,000</td></tr></table>",
+      "bbox_pdf_pt": [
+        196.0,
+        603.0,
+        1503.0,
+        1791.0
+      ],
+      "bbox_normalized": [
+        0.11529412,
+        0.27409091,
+        0.88411765,
+        0.81409091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0004",
+      "type": "title",
+      "text": "5. Cash Flow Statement Highlights (2025)",
+      "bbox_image_px": [
+        194,
+        1844,
+        819,
+        1888
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "level": 2,
+      "bbox_pdf_pt": [
+        194.0,
+        1844.0,
+        819.0,
+        1888.0
+      ],
+      "bbox_normalized": [
+        0.11411765,
+        0.83818182,
+        0.48176471,
+        0.85818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0005",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>Category</td><td>Amount (USD)</td></tr></table>",
+      "bbox_image_px": [
+        196,
+        1929,
+        1025,
+        1989
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "html": "<table border=\"1\"><tr><td>Category</td><td>Amount (USD)</td></tr></table>",
+      "bbox_pdf_pt": [
+        196.0,
+        1929.0,
+        1025.0,
+        1989.0
+      ],
+      "bbox_normalized": [
+        0.11529412,
+        0.87681818,
+        0.60294118,
+        0.90409091
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p2.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

@@ -1,0 +1,547 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_545b7a21",
+  "page": 31,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-10-26T11:49:23+00:00",
+  "base_signature_at_write": "70c939d132fef01f",
+  "signature": "c07aeb32053337e0",
+  "chain_blocks": 11,
+  "annotated_blocks": 11,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p31.0005",
+      "at": "2026-10-26T11:49:04+00:00",
+      "fields": [
+        "cross_page_table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p31.0006",
+      "at": "2026-10-26T11:49:21+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p31.0007",
+      "at": "2026-10-26T11:49:23+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p31.0001",
+      "type": "header",
+      "text": "PDF-XChange Viewer\n\nClick to buy NOW!\n\nwww.docu-track.com",
+      "bbox_image_px": [
+        0,
+        0,
+        203,
+        203
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        0.0,
+        0.0,
+        203.0,
+        203.0
+      ],
+      "bbox_normalized": [
+        0.0,
+        0.0,
+        0.12273277,
+        0.08682635
+      ]
+    },
+    {
+      "block_id": "candidate.block.p31.0002",
+      "type": "header",
+      "text": "PDF-XChange Viewer\nClick to buy NOW!\nwww.docu-track.com",
+      "bbox_image_px": [
+        1447,
+        2,
+        1652,
+        201
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1447.0,
+        2.0,
+        1652.0,
+        201.0
+      ],
+      "bbox_normalized": [
+        0.87484885,
+        0.00085543,
+        0.99879081,
+        0.08597092
+      ]
+    },
+    {
+      "block_id": "candidate.block.p31.0003",
+      "type": "header",
+      "text": "AQ 1017—2005",
+      "bbox_image_px": [
+        1287,
+        192,
+        1494,
+        224
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        1287.0,
+        192.0,
+        1494.0,
+        224.0
+      ],
+      "bbox_normalized": [
+        0.77811366,
+        0.08212147,
+        0.90326481,
+        0.09580838
+      ]
+    },
+    {
+      "block_id": "candidate.block.p31.0004",
+      "type": "table_caption",
+      "text": "表8（续）",
+      "bbox_image_px": [
+        786,
+        290,
+        910,
+        325
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "parent_id": "candidate.block.p31.0005",
+      "bbox_pdf_pt": [
+        786.0,
+        290.0,
+        910.0,
+        325.0
+      ],
+      "bbox_normalized": [
+        0.47521161,
+        0.12403764,
+        0.55018138,
+        0.1390077
+      ]
+    },
+    {
+      "block_id": "candidate.block.p31.0005",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>编号</td><td colspan=\"4\">符号</td><td>名称</td><td>设置地点</td><td>说明</td></tr><tr><td rowspan=\"6\">8-19</td><td colspan=\"4\">炮检牌</td><td rowspan=\"6\">炮检牌</td><td rowspan=\"6\">井下采、掘工作面等要求设置的地点</td><td rowspan=\"6\"></td></tr><tr><td>次数浓度</td><td>装药前</td><td>放炮前</td><td>放炮后</td></tr><tr><td>CH4</td><td></td><td></td><td></td></tr><tr><td>CO2</td><td></td><td></td><td></td></tr><tr><td>地点</td><td></td><td>班次</td><td></td></tr><tr><td>时间</td><td></td><td>瓦检员</td><td></td></tr><tr><td rowspan=\"6\">8-20</td><td colspan=\"4\">瓦斯巡检牌</td><td rowspan=\"6\">瓦斯巡检牌</td><td rowspan=\"6\">井下采、掘工作面等要求设置的地点</td><td rowspan=\"6\"></td></tr><tr><td>次数浓度</td><td>一次</td><td>二次</td><td>三次</td></tr><tr><td>CH4</td><td></td><td></td><td></td></tr><tr><td>CO2</td><td></td><td></td><td></td></tr><tr><td>地点</td><td></td><td></td><td></td></tr><tr><td>时间</td><td></td><td></td><td></td></tr></table>",
+      "bbox_image_px": [
+        212,
+        337,
+        1505,
+        1557
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "html": "<table border=\"1\"><tr><td>编号</td><td colspan=\"4\">符号</td><td>名称</td><td>设置地点</td><td>说明</td></tr><tr><td rowspan=\"6\">8-19</td><td colspan=\"4\">炮检牌</td><td rowspan=\"6\">炮检牌</td><td rowspan=\"6\">井下采、掘工作面等要求设置的地点</td><td rowspan=\"6\"></td></tr><tr><td>次数浓度</td><td>装药前</td><td>放炮前</td><td>放炮后</td></tr><tr><td>CH4</td><td></td><td></td><td></td></tr><tr><td>CO2</td><td></td><td></td><td></td></tr><tr><td>地点</td><td></td><td>班次</td><td></td></tr><tr><td>时间</td><td></td><td>瓦检员</td><td></td></tr><tr><td rowspan=\"6\">8-20</td><td colspan=\"4\">瓦斯巡检牌</td><td rowspan=\"6\">瓦斯巡检牌</td><td rowspan=\"6\">井下采、掘工作面等要求设置的地点</td><td rowspan=\"6\"></td></tr><tr><td>次数浓度</td><td>一次</td><td>二次</td><td>三次</td></tr><tr><td>CH4</td><td></td><td></td><td></td></tr><tr><td>CO2</td><td></td><td></td><td></td></tr><tr><td>地点</td><td></td><td></td><td></td></tr><tr><td>时间</td><td></td><td></td><td></td></tr></table>",
+      "cross_page_table": {
+        "continues_block_id": "candidate.block.p30.0005",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        212.0,
+        337.0,
+        1505.0,
+        1557.0
+      ],
+      "bbox_normalized": [
+        0.12817412,
+        0.14414029,
+        0.90991536,
+        0.66595381
+      ]
+    },
+    {
+      "block_id": "candidate.block.p31.0006",
+      "type": "title",
+      "text": "8 补充标志",
+      "bbox_image_px": [
+        232,
+        1655,
+        392,
+        1690
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "level": 3,
+      "bbox_pdf_pt": [
+        232.0,
+        1655.0,
+        392.0,
+        1690.0
+      ],
+      "bbox_normalized": [
+        0.14026602,
+        0.70786997,
+        0.23700121,
+        0.72284003
+      ]
+    },
+    {
+      "block_id": "candidate.block.p31.0007",
+      "type": "text",
+      "text": "8.1 文字补充标志的规定",
+      "bbox_image_px": [
+        232,
+        1725,
+        561,
+        1758
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        232.0,
+        1725.0,
+        561.0,
+        1758.0
+      ],
+      "bbox_normalized": [
+        0.14026602,
+        0.73781009,
+        0.33917775,
+        0.75192472
+      ]
+    },
+    {
+      "block_id": "candidate.block.p31.0008",
+      "type": "text",
+      "text": "8.1.1 文字补充标志是将主标志的名称用黑体字横写在矩形的底板上。文字补充标志必须与主标志联用，单独使用没有任何安全含义。",
+      "bbox_image_px": [
+        232,
+        1756,
+        1517,
+        1840
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        232.0,
+        1756.0,
+        1517.0,
+        1840.0
+      ],
+      "bbox_normalized": [
+        0.14026602,
+        0.75106929,
+        0.9171705,
+        0.78699743
+      ]
+    },
+    {
+      "block_id": "candidate.block.p31.0009",
+      "type": "text",
+      "text": "812 文字补充标志基本形式是矩形边框，放在主标志下方，也可放在左方或右方，如图5、图6所示。",
+      "bbox_image_px": [
+        232,
+        1840,
+        1512,
+        1877
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        232.0,
+        1840.0,
+        1512.0,
+        1877.0
+      ],
+      "bbox_normalized": [
+        0.14026602,
+        0.78699743,
+        0.91414752,
+        0.80282293
+      ]
+    },
+    {
+      "block_id": "candidate.block.p31.0010",
+      "type": "text",
+      "text": "8.1.3 文字补充标志的底色应与联用的主标志底色相统一，其文字的颜色，除警告标志用黑色外，其他标志均为白色。",
+      "bbox_image_px": [
+        232,
+        1882,
+        1520,
+        1969
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        232.0,
+        1882.0,
+        1520.0,
+        1969.0
+      ],
+      "bbox_normalized": [
+        0.14026602,
+        0.80496151,
+        0.91898428,
+        0.8421728
+      ]
+    },
+    {
+      "block_id": "candidate.block.p31.0011",
+      "type": "page_number",
+      "text": "143",
+      "bbox_image_px": [
+        1464,
+        2172,
+        1503,
+        2198
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        1464.0,
+        2172.0,
+        1503.0,
+        2198.0
+      ],
+      "bbox_normalized": [
+        0.88512696,
+        0.92899914,
+        0.90870617,
+        0.94011976
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p31.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p31.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p31.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p31.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p31.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p31.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p31.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p31.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p31.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p31.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p31.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

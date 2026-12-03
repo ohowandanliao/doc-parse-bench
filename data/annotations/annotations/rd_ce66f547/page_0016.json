@@ -1,0 +1,469 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_ce66f547",
+  "page": 16,
+  "annotator": "anonymous",
+  "revision": 4,
+  "updated_at": "2026-10-26T12:19:53+00:00",
+  "base_signature_at_write": "8c9cd0cb1d32996f",
+  "signature": "35b6a6d93ddf5cb2",
+  "chain_blocks": 9,
+  "annotated_blocks": 9,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p16.0001",
+      "at": "2026-10-26T12:19:17+00:00",
+      "fields": [
+        "cross_page_table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p16.0009",
+      "at": "2026-10-26T12:19:35+00:00",
+      "fields": [
+        "type",
+        "footnote→seal"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p16.0008",
+      "at": "2026-10-26T12:19:44+00:00",
+      "fields": [
+        "order 8→9"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p16.0003",
+      "at": "2026-10-26T12:19:53+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "retype",
+      "block_id": "candidate.block.p16.0005",
+      "at": "2026-10-26T12:19:53+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p16.0001",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>电子邮件:pengzhj1984@163.com</td><td>电子邮件:majingjin@sinorail.com</td></tr><tr><td>邮政编码:550081</td><td>邮政编码:550081</td></tr></table>",
+      "bbox_image_px": [
+        221,
+        379,
+        4851,
+        1408
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "html": "<table border=\"1\"><tr><td>电子邮件:pengzhj1984@163.com</td><td>电子邮件:majingjin@sinorail.com</td></tr><tr><td>邮政编码:550081</td><td>邮政编码:550081</td></tr></table>",
+      "cross_page_table": {
+        "continues_block_id": "candidate.block.p15.0008",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        221.0,
+        379.0,
+        4851.0,
+        1408.0
+      ],
+      "bbox_normalized": [
+        0.03795295,
+        0.04200377,
+        0.83307573,
+        0.15604566
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0002",
+      "type": "text",
+      "text": "15.2 乙方发生承包、托管（接管）、股份制改造、减少注册资本、重大投资联营、合并、兼并、收购重组、分立、合资、（申请）停业整顿、申请解散、被撤销、（被）申请破产、控股股东/实际控制人变更或重大资产转让、停产、歇业、被有权机关施以高额罚款、被注销登记、被吊销营业执照、法定代表人或主要负责人无法正常履行职责、涉及重大法律纠纷、生产经营出现严重困难或财务状况恶化等情况的，应立即书面通知甲方，甲方有权要求乙方为本合同的履行提供方认可的担保（包括保证、抵押、质押或银行保函等方式），在乙方提供甲方认可的担保前，甲方有权暂停履行本合同项下的采购或支付义务。",
+      "bbox_image_px": [
+        210,
+        1245,
+        4769,
+        3645
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        210.0,
+        1245.0,
+        4769.0,
+        3645.0
+      ],
+      "bbox_normalized": [
+        0.03606388,
+        0.13798072,
+        0.81899365,
+        0.40396764
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0003",
+      "type": "text",
+      "text": "16.1 权利保留",
+      "bbox_image_px": [
+        408,
+        3781,
+        1293,
+        3988
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        408.0,
+        3781.0,
+        1293.0,
+        3988.0
+      ],
+      "bbox_normalized": [
+        0.07006698,
+        0.41904023,
+        0.22205049,
+        0.4419816
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0004",
+      "type": "text",
+      "text": "任何一方对违约或延误行为施以宽容、宽限、优惠的行为，均不能视为对本合同项下权利、权益的放弃或对违约、延误行为的许可或认可，也不妨碍其对该权利或任何其它权利的继续行使。",
+      "bbox_image_px": [
+        175,
+        4087,
+        4728,
+        4899
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        175.0,
+        4087.0,
+        4728.0,
+        4899.0
+      ],
+      "bbox_normalized": [
+        0.03005324,
+        0.45295356,
+        0.8119526,
+        0.54294581
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0005",
+      "type": "text",
+      "text": "16.2 税收",
+      "bbox_image_px": [
+        384,
+        4954,
+        996,
+        5143
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        384.0,
+        4954.0,
+        996.0,
+        5143.0
+      ],
+      "bbox_normalized": [
+        0.06594539,
+        0.54904134,
+        0.17104585,
+        0.56998781
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0006",
+      "type": "text",
+      "text": "双方均同意根据适用的税收法律法规各自缴纳其应承担的本合同或本合同项下的一切税收。甲方除依据本合同付款外，无义务向乙方额外补偿或支付任何税款。如果依据税收法律法规，甲方应为乙方代扣代缴税款的，甲方有权在付款前扣除应代扣的税款，代扣代缴后甲方及时向乙方提供已代扣代缴税款的证明文件；如甲方在向乙方付款后为其代缴了税款，则乙方应当在收到甲方提供的代缴税收证明文件后立即全额偿付甲方已代缴的税款。",
+      "bbox_image_px": [
+        157,
+        5242,
+        4688,
+        6912
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        157.0,
+        5242.0,
+        4688.0,
+        6912.0
+      ],
+      "bbox_normalized": [
+        0.02696205,
+        0.58095977,
+        0.80508329,
+        0.76604234
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0007",
+      "type": "text",
+      "text": "16.3 本合同及附件的内容是甲乙双方关于本次合作所最终确定的全部内容，双方均承认已审阅、理解其内容。本合同签订前经历了招标程序的，招标文件、中标人的投标文件、补充或修改的文件及澄清或承诺文件等均为本合同的组成部分，与合同具有同等法律效力。本合同及其附件、招标文件、投标文件不一",
+      "bbox_image_px": [
+        140,
+        6939,
+        4641,
+        8103
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        140.0,
+        6939.0,
+        4641.0,
+        8103.0
+      ],
+      "bbox_normalized": [
+        0.02404259,
+        0.76903469,
+        0.79701185,
+        0.89803835
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0009",
+      "type": "seal",
+      "bbox_image_px": [
+        5491,
+        3492,
+        5817,
+        7724
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        5491.0,
+        3492.0,
+        5817.0,
+        7724.0
+      ],
+      "bbox_normalized": [
+        0.94298472,
+        0.38701097,
+        0.9989696,
+        0.85603458
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0008",
+      "type": "page_number",
+      "text": "15/22",
+      "bbox_image_px": [
+        2265,
+        8446,
+        2620,
+        8608
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        2265.0,
+        8446.0,
+        2620.0,
+        8608.0
+      ],
+      "bbox_normalized": [
+        0.38897476,
+        0.93605231,
+        0.44993989,
+        0.95400643
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p16.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

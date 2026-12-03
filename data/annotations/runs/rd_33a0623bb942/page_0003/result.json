@@ -1,0 +1,526 @@
+{
+  "status": "PASS",
+  "sample_id": "rd_33a0623bb942",
+  "page": 3,
+  "task_count": 1,
+  "trace_count": 1,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_33a0623bb942",
+    "page": 3,
+    "revision": 1,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p3.0000",
+        "type": "title",
+        "bbox_image_px": [
+          187.827,
+          177.8,
+          353.482,
+          210.984
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.line.p3.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p3.0000",
+          "paddle.block.p3.0000"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "五、党组织情况 ",
+        "level": 2,
+        "bbox_pdf_pt": [
+          90.1,
+          85.3409,
+          169.5642,
+          101.2687
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.1013683,
+          0.28483642,
+          0.12028734
+        ]
+      },
+      {
+        "block_id": "candidate.block.p3.0001",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          264.365,
+          1037.086,
+          372.24
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p3.0001",
+          "pdf.line.p3.0002"
+        ],
+        "support_refs": [
+          "mineru.block.p3.0001"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "党的地方委员会。全国共有党的各级地方委员会3200 个。其中,省(区、市)委31 个,\n市(州)委397 个,县(市、区、旗)委2772 个。 ",
+        "bbox_pdf_pt": [
+          90.1,
+          126.8906,
+          497.487,
+          178.6688
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.15072121,
+          0.83568574,
+          0.21222349
+        ]
+      },
+      {
+        "block_id": "candidate.block.p3.0003",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          425.621,
+          1020.853,
+          533.496
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p3.0003",
+          "pdf.line.p3.0004"
+        ],
+        "support_refs": [
+          "mineru.block.p3.0002"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "城市街道、乡镇、社区、行政村党组织。全国9160 个城市街道、29607 个乡镇、\n121270 个社区、486326 个行政村已建立党组织,覆盖率均超过99.9%。 ",
+        "bbox_pdf_pt": [
+          90.1,
+          204.2907,
+          489.7001,
+          256.0689
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.24265735,
+          0.82260516,
+          0.30415964
+        ]
+      },
+      {
+        "block_id": "candidate.block.p3.0002",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          586.877,
+          1035.028,
+          769.442
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.line.p3.0005",
+          "pdf.line.p3.0006",
+          "pdf.line.p3.0007"
+        ],
+        "support_refs": [
+          "mineru.block.p3.0003",
+          "paddle.block.p3.0001"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "机关、事业单位、企业和社会组织党组织。全国共有机关基层党组织80.0 万个,事业\n单位基层党组织100.1 万个,企业基层党组织160.0 万个,社会组织基层党组织18.3\n万个,基本实现应建尽建。 ",
+        "bbox_pdf_pt": [
+          90.1,
+          281.6908,
+          496.4998,
+          369.3189
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.3345935,
+          0.8340274,
+          0.43867845
+        ]
+      },
+      {
+        "block_id": "candidate.block.p3.0004",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          822.823,
+          1007.094,
+          930.698
+        ],
+        "reading_order": 4,
+        "source_refs": [
+          "pdf.line.p3.0008",
+          "pdf.line.p3.0009"
+        ],
+        "support_refs": [
+          "mineru.block.p3.0004"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "(注:本公报部分合计数或相对数由于单位取舍不同而产生的计算误差均未作机械调\n整。) ",
+        "bbox_pdf_pt": [
+          90.1,
+          394.9409,
+          483.1,
+          446.719
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.46911231,
+          0.81151813,
+          0.5306146
+        ]
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p3.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p3.0000",
+              "mineru.block.p3.0000",
+              "paddle.block.p3.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p3.0000",
+            "evidence_refs": [
+              "pdf.line.p3.0000"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p3.0000"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p3.0000",
+              "mineru.block.p3.0000",
+              "paddle.block.p3.0000"
+            ]
+          }
+        },
+        "candidate.block.p3.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p3.0001",
+              "pdf.line.p3.0002",
+              "mineru.block.p3.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p3.0001",
+            "evidence_refs": [
+              "pdf.line.p3.0001",
+              "pdf.line.p3.0002"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p3.0001",
+              "pdf.line.p3.0002"
+            ]
+          }
+        },
+        "candidate.block.p3.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p3.0003",
+              "paddle.block.p3.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p3.0003",
+            "evidence_refs": [
+              "pdf.line.p3.0005",
+              "pdf.line.p3.0006",
+              "pdf.line.p3.0007"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p3.0005",
+              "pdf.line.p3.0006",
+              "pdf.line.p3.0007"
+            ]
+          }
+        },
+        "candidate.block.p3.0003": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p3.0003",
+              "pdf.line.p3.0004",
+              "mineru.block.p3.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p3.0002",
+            "evidence_refs": [
+              "pdf.line.p3.0003",
+              "pdf.line.p3.0004"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p3.0003",
+              "pdf.line.p3.0004"
+            ]
+          }
+        },
+        "candidate.block.p3.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p3.0008",
+              "pdf.line.p3.0009",
+              "mineru.block.p3.0004"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p3.0004",
+            "evidence_refs": [
+              "pdf.line.p3.0008",
+              "pdf.line.p3.0009"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p3.0008",
+              "pdf.line.p3.0009"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [
+      {
+        "task_id": "rd_33a0623bb942.p3.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p3.0000",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p3.0000",
+              "mineru.block.p3.0000",
+              "paddle.block.p3.0000"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p3.0001",
+            "type": "text",
+            "evidence_refs": [
+              "pdf.line.p3.0001",
+              "pdf.line.p3.0002",
+              "mineru.block.p3.0001"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p3.0003",
+            "type": "text",
+            "evidence_refs": [
+              "pdf.line.p3.0003",
+              "pdf.line.p3.0004",
+              "mineru.block.p3.0002"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p3.0004",
+            "type": "text",
+            "evidence_refs": [
+              "pdf.line.p3.0008",
+              "pdf.line.p3.0009",
+              "mineru.block.p3.0004"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "PASS",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 0,
+    "unresolved_fields": [],
+    "required_evidence": 10,
+    "claimed_required_evidence": 10,
+    "errors": []
+  },
+  "input_sha256": "619260e8a14c14fe41ba8bdd0069ad902c4693d36c74f646ec5a234915470b90",
+  "first_pass_title_context": {
+    "confirmed": [
+      {
+        "block_id": "candidate.block.p3.0000",
+        "page": 3,
+        "text": "五、党组织情况 ",
+        "level": 2,
+        "status": "provisional_model_decision"
+      }
+    ],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p3.0000",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 2,
+      "text": "五、党组织情况 ",
+      "text_tail": "五、党组织情况 ",
+      "reading_order": 0,
+      "bbox_image_px": [
+        187.827,
+        177.8,
+        353.482,
+        210.984
+      ],
+      "source_refs": [
+        "pdf.line.p3.0000"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0001",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "党的地方委员会。全国共有党的各级地方委员会3200 个。其中,省(区、市)委31 个,\n市(州)委397 个,县(市、区、旗)委2772 个。 ",
+      "text_tail": "党的地方委员会。全国共有党的各级地方委员会3200 个。其中,省(区、市)委31 个,\n市(州)委397 个,县(市、区、旗)委2772 个。 ",
+      "reading_order": 1,
+      "bbox_image_px": [
+        187.827,
+        264.365,
+        1037.086,
+        372.24
+      ],
+      "source_refs": [
+        "pdf.line.p3.0001",
+        "pdf.line.p3.0002"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0003",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "城市街道、乡镇、社区、行政村党组织。全国9160 个城市街道、29607 个乡镇、\n121270 个社区、486326 个行政村已建立党组织,覆盖率均超过99.9%。 ",
+      "text_tail": "城市街道、乡镇、社区、行政村党组织。全国9160 个城市街道、29607 个乡镇、\n121270 个社区、486326 个行政村已建立党组织,覆盖率均超过99.9%。 ",
+      "reading_order": 2,
+      "bbox_image_px": [
+        187.827,
+        425.621,
+        1020.853,
+        533.496
+      ],
+      "source_refs": [
+        "pdf.line.p3.0003",
+        "pdf.line.p3.0004"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0002",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "机关、事业单位、企业和社会组织党组织。全国共有机关基层党组织80.0 万个,事业\n单位基层党组织100.1 万个,企业基层党组织160.0 万个,社会组织基层党组织18.3\n万个,基本实现应建尽建。 ",
+      "text_tail": "机关、事业单位、企业和社会组织党组织。全国共有机关基层党组织80.0 万个,事业\n单位基层党组织100.1 万个,企业基层党组织160.0 万个,社会组织基层党组织18.3\n万个,基本实现应建尽建。 ",
+      "reading_order": 3,
+      "bbox_image_px": [
+        187.827,
+        586.877,
+        1035.028,
+        769.442
+      ],
+      "source_refs": [
+        "pdf.line.p3.0005",
+        "pdf.line.p3.0006",
+        "pdf.line.p3.0007"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0004",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "(注:本公报部分合计数或相对数由于单位取舍不同而产生的计算误差均未作机械调\n整。) ",
+      "text_tail": "(注:本公报部分合计数或相对数由于单位取舍不同而产生的计算误差均未作机械调\n整。) ",
+      "reading_order": 4,
+      "bbox_image_px": [
+        187.827,
+        822.823,
+        1007.094,
+        930.698
+      ],
+      "source_refs": [
+        "pdf.line.p3.0008",
+        "pdf.line.p3.0009"
+      ]
+    }
+  ]
+}

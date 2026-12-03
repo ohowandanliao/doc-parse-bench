@@ -1,0 +1,145 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_ce66f547",
+  "page": 3,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-26T06:59:00+00:00",
+  "base_signature_at_write": "4b6f415ce1edcc80",
+  "signature": "ea94caf1575ebf52",
+  "chain_blocks": 2,
+  "annotated_blocks": 2,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0001",
+      "at": "2026-10-26T06:58:54+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0001",
+      "at": "2026-10-26T06:59:00+00:00",
+      "fields": [
+        "cross_page_table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p3.0001",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td></td><td></td><td></td><td></td><td>2.4Gbps,可支持802.11a/b/g/n/ac和802.11ax工作,胖/瘦模式切换、802.3af供电和本地供电。</td><td></td><td></td></tr><tr><td>3</td><td>锐捷</td><td>POE交换机</td><td>RG-S2910-24GT4SF P-UP-H(V3.0)</td><td>固化24个10/100/1000M自适应电口,4个1GSFP光口,1-24</td><td></td><td></td></tr></table>",
+      "bbox_image_px": [
+        543,
+        193,
+        6028,
+        7769
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "html": "<!-- rd_ce66f547 p3 -->\n<!-- 表: 设备清单（续，上接p2；首行仅产品描述有字，为p2序号2描述的续文；本页含序号3-6行，单价/数量/合计金额空白） -->\n<table border=\"1\">\n<tr><td></td><td></td><td></td><td></td><td>2.4Gbps，可支持802.11a/b/g/n/ac和802.11ax工作，胖/瘦模式切换、802.3af供电和本地供电。</td><td></td><td></td><td></td></tr>\n<tr><td>3</td><td>锐捷</td><td>POE交换机</td><td>RG-S2910-24GT4SFP-UP-H(V3.0)</td><td>固化24个10/100/1000M自适应电口，4个1G SFP光口，1-24口支持PoE+/PoE，1-4号口支持HPoE（60W），整机PoE最大输出370W。2个千兆多模光模块。</td><td></td><td></td><td></td></tr>\n<tr><td>4</td><td>深信服</td><td>上网行为管理</td><td>AC-1000-B2500-BU 标准产品</td><td>网络吞吐量：35Gb，带宽性能：2Gb，支持用户数：50000，最大并发连接数：8000000。硬件参数：规格：2U，内存大小：24G，硬盘容量：SATA 1T+64G SSD，电源：冗余电源，接口：4千兆电口+4千兆光口SFP+2万兆光口SFP+，含未知威胁实时检测和杀毒订阅软件，含URL系统软件V5.0三年升级服务，含系统软件V13.0。</td><td></td><td></td><td></td></tr>\n<tr><td>5</td><td>锐捷</td><td>认证系统</td><td>RG-SMP 2.X 专业版</td><td>RG-SMP 2.X专业版软件本体，含安全域功能，按在线终端数授权：软件本体包含100终端的授权，RG-SMP 2.X专业版License-5000。</td><td></td><td></td><td></td></tr>\n<tr><td>6</td><td>锐捷</td><td>日志系统</td><td>RG-BDS-C</td><td>大数据安全平台基础版软件，自带200个监控节点授权，最大支持监控节点授权数和服务器的配置有关，可对日志进行收集、统计，满足日志合规要求，软件自带三年升级服务授权。</td><td></td><td></td><td></td></tr>\n</table>\n",
+      "cross_page_table": {
+        "continues_block_id": "candidate.block.p2.0011",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        543.0,
+        193.0,
+        6028.0,
+        7769.0
+      ],
+      "bbox_normalized": [
+        0.08999006,
+        0.02198679,
+        0.99900563,
+        0.88505354
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0002",
+      "type": "page_number",
+      "text": "2/22",
+      "bbox_image_px": [
+        2914,
+        7909,
+        3204,
+        8067
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        2914.0,
+        7909.0,
+        3204.0,
+        8067.0
+      ],
+      "bbox_normalized": [
+        0.48293006,
+        0.90100251,
+        0.53099105,
+        0.91900205
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p3.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

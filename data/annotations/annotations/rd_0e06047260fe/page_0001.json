@@ -1,0 +1,1125 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "标注_batch3",
+  "sample_id": "rd_0e06047260fe",
+  "page": 1,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-21T08:15:00+00:00",
+  "base_signature_at_write": "e5a35361f0d93a42",
+  "signature": "c74911e3a8473519",
+  "chain_blocks": 11,
+  "annotated_blocks": 11,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p1.0008",
+      "at": "2026-10-21T08:15:00+00:00",
+      "fields": [
+        "type",
+        "text→table_caption"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0008",
+      "at": "2026-10-21T08:15:00+00:00",
+      "fields": [
+        "parent_id"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p1.0000",
+      "type": "title",
+      "bbox_image_px": [
+        446.771,
+        147.517,
+        828.75,
+        181.437
+      ],
+      "reading_order": 0,
+      "source_refs": [
+        "pdf.line.p1.0000"
+      ],
+      "support_refs": [
+        "paddle.block.p1.0000"
+      ],
+      "type_candidates": [
+        "header",
+        "text",
+        "title"
+      ],
+      "issues": [],
+      "text": "办公场景选型规则（第5 版）",
+      "cross_page_role_evidence": {
+        "candidate_role": "header",
+        "repeat_count": 1,
+        "document_page_count": 1,
+        "at_expected_edge": true
+      },
+      "level": 1,
+      "bbox_pdf_pt": [
+        214.4501,
+        70.8082,
+        397.8,
+        87.0898
+      ],
+      "bbox_normalized": [
+        0.35040863,
+        0.08940424,
+        0.65,
+        0.10996182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0001",
+      "type": "table",
+      "bbox_image_px": [
+        93.75,
+        186.979,
+        1158.75,
+        353.229
+      ],
+      "reading_order": 1,
+      "source_refs": [
+        "pdf.line.p1.0001",
+        "pdf.line.p1.0002",
+        "pdf.line.p1.0003",
+        "pdf.line.p1.0004",
+        "pdf.line.p1.0005",
+        "pdf.line.p1.0006",
+        "pdf.line.p1.0007",
+        "pdf.line.p1.0008",
+        "pdf.line.p1.0009",
+        "pdf.line.p1.0010",
+        "pdf.line.p1.0011",
+        "pdf.line.p1.0012"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0000",
+        "paddle.block.p1.0001",
+        "word.table.0000"
+      ],
+      "type_candidates": [
+        "table"
+      ],
+      "issues": [],
+      "html": "<table><tr><td>文档编号</td><td>ZF-SALES-042</td></tr><tr><td>版本号</td><td>V1.0</td></tr><tr><td>更新日期</td><td>2026-04-17</td></tr><tr><td>负责部门</td><td>解决方案销售部</td></tr><tr><td>适用范围</td><td>智风智能风扇单产品业务资料</td></tr><tr><td>保密等级</td><td>内部使用</td></tr></table>",
+      "text": "文档编号\nZF-SALES-042\n版本号\nV1.0\n更新日期\n2026-04-17\n负责部门\n解决方案销售部\n适用范围\n智风智能风扇单产品业务资料\n保密等级\n内部使用",
+      "table_cell_geometry": [
+        {
+          "row": 0,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            93.75,
+            186.97949999999997,
+            626.25,
+            214.6875
+          ],
+          "text": ""
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            626.25,
+            186.97949999999997,
+            1158.75,
+            214.6875
+          ],
+          "text": ""
+        },
+        {
+          "row": 1,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            93.75,
+            214.6875,
+            626.25,
+            242.39550000000003
+          ],
+          "text": ""
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            626.25,
+            214.6875,
+            1158.75,
+            242.39550000000003
+          ],
+          "text": ""
+        },
+        {
+          "row": 2,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            93.75,
+            242.39550000000003,
+            626.25,
+            270.10450000000003
+          ],
+          "text": ""
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            626.25,
+            242.39550000000003,
+            1158.75,
+            270.10450000000003
+          ],
+          "text": ""
+        },
+        {
+          "row": 3,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            93.75,
+            270.10450000000003,
+            626.25,
+            297.8125
+          ],
+          "text": ""
+        },
+        {
+          "row": 3,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            626.25,
+            270.10450000000003,
+            1158.75,
+            297.8125
+          ],
+          "text": ""
+        },
+        {
+          "row": 4,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            93.75,
+            297.8125,
+            626.25,
+            325.52049999999997
+          ],
+          "text": ""
+        },
+        {
+          "row": 4,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            626.25,
+            297.8125,
+            1158.75,
+            325.52049999999997
+          ],
+          "text": ""
+        },
+        {
+          "row": 5,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            93.75,
+            325.52049999999997,
+            626.25,
+            353.22900000000004
+          ],
+          "text": ""
+        },
+        {
+          "row": 5,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            626.25,
+            325.52049999999997,
+            1158.75,
+            353.22900000000004
+          ],
+          "text": ""
+        }
+      ],
+      "table_grid_evidence": {
+        "rows": 6,
+        "cols": 2,
+        "physical_cells": 12,
+        "method": "pdf_ruled_line_segments"
+      },
+      "word_table_ref": "word.table.0000",
+      "word_table_match_score": 1,
+      "word_table_shape": [
+        6,
+        2
+      ],
+      "word_table_binding_scope": "document",
+      "word_row_range": [
+        0,
+        5
+      ],
+      "word_row_match_score": 1,
+      "repeated_page_header": true,
+      "cross_page_role_evidence": {
+        "candidate_role": "repeated_page_table",
+        "repeat_count": 1,
+        "document_page_count": 1,
+        "at_expected_edge": true,
+        "stable_geometry": true
+      },
+      "bbox_pdf_pt": [
+        45.0,
+        89.7499,
+        556.2,
+        169.5499
+      ],
+      "bbox_normalized": [
+        0.07352941,
+        0.11332061,
+        0.90882353,
+        0.21407818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0002",
+      "type": "title",
+      "bbox_image_px": [
+        105.208,
+        374.554,
+        252.083,
+        406.052
+      ],
+      "reading_order": 2,
+      "source_refs": [
+        "pdf.line.p1.0013"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0001",
+        "paddle.block.p1.0002"
+      ],
+      "type_candidates": [
+        "title"
+      ],
+      "issues": [],
+      "text": "1. 流程说明",
+      "level": 2,
+      "bbox_pdf_pt": [
+        50.4998,
+        179.7859,
+        120.9998,
+        194.905
+      ],
+      "bbox_normalized": [
+        0.08251608,
+        0.22700242,
+        0.19771216,
+        0.24609212
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0003",
+      "type": "text",
+      "bbox_image_px": [
+        105.208,
+        410.817,
+        816.354,
+        437.469
+      ],
+      "reading_order": 3,
+      "source_refs": [
+        "pdf.line.p1.0014"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0002",
+        "paddle.block.p1.0003"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "小微办公场景:20-35 ㎡单间或小工作室,Lite 即可满足,预算有限优先。",
+      "bbox_pdf_pt": [
+        50.4998,
+        197.1922,
+        391.8499,
+        209.9851
+      ],
+      "bbox_normalized": [
+        0.08251608,
+        0.24898,
+        0.64027765,
+        0.26513273
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0004",
+      "type": "title",
+      "bbox_image_px": [
+        105.208,
+        462.263,
+        252.083,
+        493.76
+      ],
+      "reading_order": 4,
+      "source_refs": [
+        "pdf.line.p1.0015"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0003",
+        "paddle.block.p1.0004"
+      ],
+      "type_candidates": [
+        "title"
+      ],
+      "issues": [],
+      "text": "2. 注意事项",
+      "level": 2,
+      "bbox_pdf_pt": [
+        50.4998,
+        221.8862,
+        120.9998,
+        237.0048
+      ],
+      "bbox_normalized": [
+        0.08251608,
+        0.28015939,
+        0.19771216,
+        0.29924848
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0005",
+      "type": "text",
+      "bbox_image_px": [
+        105.208,
+        498.525,
+        1117.708,
+        525.177
+      ],
+      "reading_order": 5,
+      "source_refs": [
+        "pdf.line.p1.0016"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0004",
+        "paddle.block.p1.0005"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "选型按单台有效覆盖面积的70%估算用量;会议室、酒店大堂、餐饮大厅需额外预留15%风量冗余。",
+      "bbox_pdf_pt": [
+        50.4998,
+        239.292,
+        536.4998,
+        252.085
+      ],
+      "bbox_normalized": [
+        0.08251608,
+        0.30213636,
+        0.87663373,
+        0.31828909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0006",
+      "type": "title",
+      "bbox_image_px": [
+        105.208,
+        549.971,
+        252.083,
+        581.469
+      ],
+      "reading_order": 6,
+      "source_refs": [
+        "pdf.line.p1.0017"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0005",
+        "paddle.block.p1.0006"
+      ],
+      "type_candidates": [
+        "title"
+      ],
+      "issues": [],
+      "text": "3. 责任归属",
+      "level": 2,
+      "bbox_pdf_pt": [
+        50.4998,
+        263.9861,
+        120.9998,
+        279.1051
+      ],
+      "bbox_normalized": [
+        0.08251608,
+        0.33331576,
+        0.19771216,
+        0.35240545
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0007",
+      "type": "text",
+      "bbox_image_px": [
+        105.208,
+        586.233,
+        1064.375,
+        612.885
+      ],
+      "reading_order": 7,
+      "source_refs": [
+        "pdf.line.p1.0018"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0006",
+        "paddle.block.p1.0007"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "选型建议由销售给出,涉及楼控/IoT 对接的会同技术支持部确认;最终配置以客户现场勘测为准。",
+      "bbox_pdf_pt": [
+        50.4998,
+        281.3918,
+        510.9,
+        294.1848
+      ],
+      "bbox_normalized": [
+        0.08251608,
+        0.35529273,
+        0.83480392,
+        0.37144545
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0008",
+      "type": "table_caption",
+      "bbox_image_px": [
+        105.208,
+        638.573,
+        213.542,
+        666.902
+      ],
+      "reading_order": 8,
+      "source_refs": [
+        "pdf.line.p1.0019"
+      ],
+      "support_refs": [
+        "paddle.block.p1.0008"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "业务表格",
+      "parent_id": "candidate.block.p1.0009",
+      "bbox_pdf_pt": [
+        50.4998,
+        306.515,
+        102.5002,
+        320.113
+      ],
+      "bbox_normalized": [
+        0.08251608,
+        0.38701394,
+        0.16748392,
+        0.40418303
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0009",
+      "type": "table",
+      "bbox_image_px": [
+        89.25,
+        669.9,
+        1160.25,
+        757.35
+      ],
+      "reading_order": 9,
+      "source_refs": [
+        "pdf.line.p1.0020",
+        "pdf.line.p1.0021",
+        "pdf.line.p1.0022",
+        "pdf.line.p1.0023",
+        "pdf.line.p1.0024",
+        "pdf.line.p1.0025",
+        "pdf.line.p1.0026",
+        "pdf.line.p1.0027",
+        "pdf.line.p1.0028",
+        "pdf.line.p1.0029",
+        "pdf.line.p1.0030",
+        "pdf.line.p1.0031"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0007",
+        "paddle.block.p1.0009",
+        "word.table.0001"
+      ],
+      "type_candidates": [
+        "table"
+      ],
+      "issues": [],
+      "html": "<table><tr><td>场景</td><td>面积/数量</td><td>推荐配置</td><td>说明</td></tr><tr><td>单间办公室</td><td>30㎡</td><td>Lite 1台</td><td>家用级够用</td></tr><tr><td>小工作室</td><td>50㎡</td><td>Standard 1台</td><td>性价比优先</td></tr></table>",
+      "text": "场景\n面积/数量\n推荐配置\n说明\n单间办公室\n30 ㎡\nLite 1 台\n家用级够用\n小工作室\n50 ㎡\nStandard 1 台\n性价比优先",
+      "word_table_ref": "word.table.0001",
+      "word_table_match_score": 1,
+      "word_table_shape": [
+        3,
+        4
+      ],
+      "word_table_binding_scope": "document",
+      "word_row_range": [
+        0,
+        2
+      ],
+      "word_row_match_score": 1,
+      "cross_page_table": {
+        "document_table_identity": null,
+        "continues_block_id": null,
+        "continued_by_block_id": null,
+        "truncated_at_page_end": false,
+        "truncated_at_page_start": false,
+        "repeated_header": null,
+        "has_closing_rule": true,
+        "status": "PASS",
+        "method": "word_table_row_coverage_page_state",
+        "evidence_refs": [
+          "pdf.drawing.p1.0010",
+          "pdf.drawing.p1.0011",
+          "pdf.drawing.p1.0012",
+          "pdf.drawing.p1.0013",
+          "pdf.drawing.p1.0014",
+          "pdf.drawing.p1.0015",
+          "pdf.drawing.p1.0016",
+          "pdf.drawing.p1.0017",
+          "pdf.drawing.p1.0018"
+        ]
+      },
+      "bbox_pdf_pt": [
+        42.84,
+        321.552,
+        556.92,
+        363.528
+      ],
+      "bbox_normalized": [
+        0.07,
+        0.406,
+        0.91,
+        0.459
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0010",
+      "type": "text",
+      "bbox_image_px": [
+        105.208,
+        758.865,
+        1067.708,
+        782.835
+      ],
+      "reading_order": 10,
+      "source_refs": [
+        "pdf.line.p1.0032"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0008",
+        "paddle.block.p1.0010"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "本资料仅适用于智风智能风扇相关销售、客服、运营、产品和技术工作，不适用于其他产品线。",
+      "bbox_pdf_pt": [
+        50.4998,
+        364.2552,
+        512.4998,
+        375.7608
+      ],
+      "bbox_normalized": [
+        0.08251608,
+        0.45991818,
+        0.83741804,
+        0.47444545
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p1.0000": {
+        "type": {
+          "status": "PASS",
+          "method": "semantic_task",
+          "evidence_refs": [
+            "pdf.line.p1.0000",
+            "paddle.block.p1.0000"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "paddle.block.p1.0000",
+          "evidence_refs": [
+            "pdf.line.p1.0000"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0000"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "document_heading_sequence",
+          "evidence_refs": [
+            "pdf.line.p1.0000",
+            "paddle.block.p1.0000"
+          ]
+        }
+      },
+      "candidate.block.p1.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "model_table_pdf_ruled_cell_matrix",
+          "evidence_refs": [
+            "mineru.block.p1.0000",
+            "paddle.block.p1.0001",
+            "pdf.line.p1.0001",
+            "pdf.line.p1.0002",
+            "pdf.line.p1.0003",
+            "pdf.line.p1.0004",
+            "pdf.line.p1.0005",
+            "pdf.line.p1.0006",
+            "pdf.line.p1.0007",
+            "pdf.line.p1.0008",
+            "pdf.line.p1.0009",
+            "pdf.line.p1.0010",
+            "pdf.line.p1.0011",
+            "pdf.line.p1.0012",
+            "pdf.drawing.p1.0000",
+            "pdf.drawing.p1.0001",
+            "pdf.drawing.p1.0002",
+            "pdf.drawing.p1.0003",
+            "pdf.drawing.p1.0004",
+            "pdf.drawing.p1.0005",
+            "pdf.drawing.p1.0006",
+            "pdf.drawing.p1.0007",
+            "pdf.drawing.p1.0008",
+            "pdf.drawing.p1.0009"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "pdf_ruled_line_segments_union",
+          "evidence_refs": [
+            "pdf.drawing.p1.0000",
+            "pdf.drawing.p1.0001",
+            "pdf.drawing.p1.0002",
+            "pdf.drawing.p1.0003",
+            "pdf.drawing.p1.0004",
+            "pdf.drawing.p1.0005",
+            "pdf.drawing.p1.0006",
+            "pdf.drawing.p1.0007",
+            "pdf.drawing.p1.0008",
+            "pdf.drawing.p1.0009"
+          ]
+        },
+        "html": {
+          "status": "PASS",
+          "method": "word_native_rows_pdf_fragment_binding",
+          "evidence_refs": [
+            "word.table.0000",
+            "pdf.line.p1.0001",
+            "pdf.line.p1.0002",
+            "pdf.line.p1.0003",
+            "pdf.line.p1.0004",
+            "pdf.line.p1.0005",
+            "pdf.line.p1.0006",
+            "pdf.line.p1.0007",
+            "pdf.line.p1.0008",
+            "pdf.line.p1.0009",
+            "pdf.line.p1.0010",
+            "pdf.line.p1.0011",
+            "pdf.line.p1.0012"
+          ],
+          "document_binding_score": 1.0,
+          "row_match_score": 1.0
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0001",
+            "pdf.line.p1.0002",
+            "pdf.line.p1.0003",
+            "pdf.line.p1.0004",
+            "pdf.line.p1.0005",
+            "pdf.line.p1.0006",
+            "pdf.line.p1.0007",
+            "pdf.line.p1.0008",
+            "pdf.line.p1.0009",
+            "pdf.line.p1.0010",
+            "pdf.line.p1.0011",
+            "pdf.line.p1.0012"
+          ]
+        }
+      },
+      "candidate.block.p1.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p1.0013",
+            "mineru.block.p1.0001",
+            "paddle.block.p1.0002"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0001",
+          "evidence_refs": [
+            "pdf.line.p1.0013"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0013"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p1.0013",
+            "mineru.block.p1.0001",
+            "paddle.block.p1.0002"
+          ]
+        }
+      },
+      "candidate.block.p1.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0002",
+            "paddle.block.p1.0003"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0002",
+          "evidence_refs": [
+            "pdf.line.p1.0014"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0014"
+          ]
+        }
+      },
+      "candidate.block.p1.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p1.0015",
+            "mineru.block.p1.0003",
+            "paddle.block.p1.0004"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0003",
+          "evidence_refs": [
+            "pdf.line.p1.0015"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0015"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p1.0015",
+            "mineru.block.p1.0003",
+            "paddle.block.p1.0004"
+          ]
+        }
+      },
+      "candidate.block.p1.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0004",
+            "paddle.block.p1.0005"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0004",
+          "evidence_refs": [
+            "pdf.line.p1.0016"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0016"
+          ]
+        }
+      },
+      "candidate.block.p1.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p1.0017",
+            "mineru.block.p1.0005",
+            "paddle.block.p1.0006"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0005",
+          "evidence_refs": [
+            "pdf.line.p1.0017"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0017"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p1.0017",
+            "mineru.block.p1.0005",
+            "paddle.block.p1.0006"
+          ]
+        }
+      },
+      "candidate.block.p1.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0006",
+            "paddle.block.p1.0007"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0006",
+          "evidence_refs": [
+            "pdf.line.p1.0018"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0018"
+          ]
+        }
+      },
+      "candidate.block.p1.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p1.0019"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p1.0019"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0007",
+            "paddle.block.p1.0009"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0007",
+          "evidence_refs": [
+            "pdf.line.p1.0020",
+            "pdf.line.p1.0021",
+            "pdf.line.p1.0022",
+            "pdf.line.p1.0023",
+            "pdf.line.p1.0024",
+            "pdf.line.p1.0025",
+            "pdf.line.p1.0026",
+            "pdf.line.p1.0027",
+            "pdf.line.p1.0028",
+            "pdf.line.p1.0029",
+            "pdf.line.p1.0030",
+            "pdf.line.p1.0031"
+          ]
+        },
+        "html": {
+          "status": "PASS",
+          "method": "word_native_rows_pdf_fragment_binding",
+          "evidence_refs": [
+            "word.table.0001",
+            "pdf.line.p1.0020",
+            "pdf.line.p1.0021",
+            "pdf.line.p1.0022",
+            "pdf.line.p1.0023",
+            "pdf.line.p1.0024",
+            "pdf.line.p1.0025",
+            "pdf.line.p1.0026",
+            "pdf.line.p1.0027",
+            "pdf.line.p1.0028",
+            "pdf.line.p1.0029",
+            "pdf.line.p1.0030",
+            "pdf.line.p1.0031"
+          ],
+          "document_binding_score": 1.0,
+          "row_match_score": 1.0
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0020",
+            "pdf.line.p1.0021",
+            "pdf.line.p1.0022",
+            "pdf.line.p1.0023",
+            "pdf.line.p1.0024",
+            "pdf.line.p1.0025",
+            "pdf.line.p1.0026",
+            "pdf.line.p1.0027",
+            "pdf.line.p1.0028",
+            "pdf.line.p1.0029",
+            "pdf.line.p1.0030",
+            "pdf.line.p1.0031"
+          ]
+        },
+        "cross_page_table": {
+          "status": "PASS",
+          "method": "word_table_row_coverage_page_state",
+          "evidence_refs": [
+            "pdf.drawing.p1.0010",
+            "pdf.drawing.p1.0011",
+            "pdf.drawing.p1.0012",
+            "pdf.drawing.p1.0013",
+            "pdf.drawing.p1.0014",
+            "pdf.drawing.p1.0015",
+            "pdf.drawing.p1.0016",
+            "pdf.drawing.p1.0017",
+            "pdf.drawing.p1.0018"
+          ]
+        }
+      },
+      "candidate.block.p1.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0008",
+            "paddle.block.p1.0010"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0008",
+          "evidence_refs": [
+            "pdf.line.p1.0032"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0032"
+          ]
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

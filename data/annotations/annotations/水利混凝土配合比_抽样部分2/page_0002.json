@@ -1,0 +1,484 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "水利混凝土配合比_抽样部分2",
+  "page": 2,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-27T03:27:33+00:00",
+  "base_signature_at_write": "29edcfc43e8f7112",
+  "signature": "3bb53e7008a69f23",
+  "chain_blocks": 10,
+  "annotated_blocks": 10,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p2.0001",
+      "at": "2026-10-27T03:27:33+00:00",
+      "fields": [
+        "type",
+        "table→table_caption"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "retype",
+      "block_id": "candidate.block.p2.0001",
+      "at": "2026-10-27T03:27:33+00:00",
+      "fields": [
+        "type",
+        "table_caption→table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "table",
+      "bbox_image_px": [
+        177,
+        152,
+        1517,
+        407
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "html": "<table border=\"1\"><tr><td>混凝土类别</td><td>坍落度（mm）</td></tr><tr><td>素混凝土</td><td>10~40</td></tr><tr><td>配筋率不超过1%的钢筋混凝土</td><td>30~60</td></tr><tr><td>配筋率超过1%的钢筋混凝土</td><td>50~90</td></tr><tr><td>泵送混凝土</td><td>140~220</td></tr><tr><td colspan=\"2\">注:在有温度控制要求或高、低温季节浇筑混凝土时,其坍落度可根据实际情况酌量增减。</td></tr></table>",
+      "bbox_pdf_pt": [
+        177.0,
+        152.0,
+        1517.0,
+        407.0
+      ],
+      "bbox_normalized": [
+        0.1070133,
+        0.06498504,
+        0.9171705,
+        0.17400599
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "text",
+      "text": "（6）大体积内部常态混凝土的胶凝材料用量不宜低于  $140kg/m^{3}$，水泥熟料含量不宜低于  $70kg/m^{3}$。",
+      "bbox_image_px": [
+        187,
+        421,
+        1487,
+        529
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        187.0,
+        421.0,
+        1487.0,
+        529.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.17999145,
+        0.89903265,
+        0.22616503
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0003",
+      "type": "text",
+      "text": "（7）混凝土的水胶比应根据设计对混凝土性能的要求，经试验确定，且不应超过表2-15的规定。",
+      "bbox_image_px": [
+        187,
+        550,
+        1485,
+        655
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        187.0,
+        550.0,
+        1485.0,
+        655.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.23514322,
+        0.89782346,
+        0.2800342
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0004",
+      "type": "table_caption",
+      "text": "表 2-15 水胶比最大允许值",
+      "bbox_image_px": [
+        637,
+        681,
+        1052,
+        720
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "parent_id": "candidate.block.p2.0005",
+      "bbox_pdf_pt": [
+        637.0,
+        681.0,
+        1052.0,
+        720.0
+      ],
+      "bbox_normalized": [
+        0.38512696,
+        0.29115006,
+        0.63603386,
+        0.30782386
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0005",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>部位</td><td>严寒地区</td><td>寒冷地区</td><td>温和地区</td></tr><tr><td>上、下游水位以上(坝体外部)</td><td>0.50</td><td>0.55</td><td>0.60</td></tr><tr><td>上、下游水位变化区(坝体外部)</td><td>0.45</td><td>0.50</td><td>0.55</td></tr><tr><td>上、下游最低水位以下(坝体外部)</td><td>0.50</td><td>0.55</td><td>0.60</td></tr><tr><td>基础</td><td>0.50</td><td>0.55</td><td>0.60</td></tr><tr><td>内部</td><td>0.60</td><td>0.65</td><td>0.65</td></tr><tr><td>受水流冲刷部位</td><td>0.45</td><td>0.50</td><td>0.50</td></tr><tr><td colspan=\"4\">注:(1)在有环境水侵蚀情况下,水位变化区外部及水下混凝土最大允许水胶比减小0.05; (2)表中规定的水胶比最大允许值,已考虑了掺用减水剂和引气剂的情况,否则酌情减小0.05。</td></tr></table>",
+      "bbox_image_px": [
+        177,
+        739,
+        1517,
+        1099
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "html": "<table border=\"1\"><tr><td>部位</td><td>严寒地区</td><td>寒冷地区</td><td>温和地区</td></tr><tr><td>上、下游水位以上(坝体外部)</td><td>0.50</td><td>0.55</td><td>0.60</td></tr><tr><td>上、下游水位变化区(坝体外部)</td><td>0.45</td><td>0.50</td><td>0.55</td></tr><tr><td>上、下游最低水位以下(坝体外部)</td><td>0.50</td><td>0.55</td><td>0.60</td></tr><tr><td>基础</td><td>0.50</td><td>0.55</td><td>0.60</td></tr><tr><td>内部</td><td>0.60</td><td>0.65</td><td>0.65</td></tr><tr><td>受水流冲刷部位</td><td>0.45</td><td>0.50</td><td>0.50</td></tr><tr><td colspan=\"4\">注:(1)在有环境水侵蚀情况下,水位变化区外部及水下混凝土最大允许水胶比减小0.05; (2)表中规定的水胶比最大允许值,已考虑了掺用减水剂和引气剂的情况,否则酌情减小0.05。</td></tr></table>",
+      "bbox_pdf_pt": [
+        177.0,
+        739.0,
+        1517.0,
+        1099.0
+      ],
+      "bbox_normalized": [
+        0.1070133,
+        0.31594699,
+        0.9171705,
+        0.46985891
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0006",
+      "type": "text",
+      "text": "（8）用碱活性骨料时，应采取抑制措施并专门论证，混凝土总碱含量最大允许值不应超过 $3.0 \\mathrm{kg/m^{3}}。$ 混凝上总碱含量的计算方法：规定了混凝土各组成材料中的有效时取值原则。",
+      "bbox_image_px": [
+        187,
+        1113,
+        1495,
+        1284
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        187.0,
+        1113.0,
+        1495.0,
+        1284.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.47584438,
+        0.90386941,
+        0.54895254
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0007",
+      "type": "text",
+      "text": "混凝土各组成材料中的碱按含量大小依次为总碱、可溶性碱和有效碱。总碱量并不能说明它对 $\\mathrm{S i O_{2}}$ 的活性，而有效碱量则可作为对 $\\mathrm{S i O_{2}}$ 的一个比较好的活性指标。但由于有效碱随可溶性碱量的不确定变化较大，目前还没有能准确测试有效碱的方法，一般将可溶性碱视同为有效碱。",
+      "bbox_image_px": [
+        187,
+        1308,
+        1475,
+        1544
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        187.0,
+        1308.0,
+        1475.0,
+        1544.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.55921334,
+        0.89177751,
+        0.66011116
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0008",
+      "type": "text",
+      "text": "基于安全考虑，通常将水泥、外加剂、拌和水中的总碱均视为有效碱。掺合料中的有效碱，根据各国研究人员的大量试验研究，国际上通常取粉煤灰总碱量的 1/6~1/5作为其有效碱量，取矿渣或硅粉总碱量的 1/2作为其有效碱量。",
+      "bbox_image_px": [
+        187,
+        1567,
+        1487,
+        1738
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        187.0,
+        1567.0,
+        1487.0,
+        1738.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.66994442,
+        0.89903265,
+        0.74305259
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0009",
+      "type": "text",
+      "text": "一些研究人员认为以上关于有效碱取值的粉煤灰“1/6规则”和矿渣“1/2规则”不够科学。英国建筑研究协会标准（BRE Digest 330,2004 Edition)根据掺合料惨量的不同分别考虑其有效碱量。对矿渣，当掺量低于 25%时，以全部碱作为有效碱；当惨量为 25%~39%时，以全部碱的 1/2作为有效碱；当掺量达 40%以上时，则忽略不计。对粉煤灰，当掺量低于 20%时，以全部碱作为有效碱；当掺量为 20%~24%时，以全部碱的 1/5作为有效碱；当掺量大于 25%时，则忽略不计。",
+      "bbox_image_px": [
+        187,
+        1761,
+        1503,
+        2128
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        187.0,
+        1761.0,
+        1503.0,
+        2128.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.75288585,
+        0.90870617,
+        0.90979051
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0010",
+      "type": "page_number",
+      "text": "- 31 -",
+      "bbox_image_px": [
+        804,
+        2171,
+        887,
+        2199
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        804.0,
+        2171.0,
+        887.0,
+        2199.0
+      ],
+      "bbox_normalized": [
+        0.48609432,
+        0.92817443,
+        0.5362757,
+        0.94014536
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p2.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

@@ -1,0 +1,284 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_567fbc16",
+  "page": 30,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-10-24T07:17:14+00:00",
+  "base_signature_at_write": "20183f8943102f48",
+  "signature": "8941f95f3d8d1564",
+  "chain_blocks": 5,
+  "annotated_blocks": 5,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p30.0005",
+      "at": "2026-10-24T07:16:49+00:00",
+      "fields": [
+        "order 5→2"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p30.0002",
+      "at": "2026-10-24T07:17:02+00:00",
+      "fields": [
+        "type",
+        "table_caption→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p30.0003",
+      "at": "2026-10-24T07:17:14+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p30.0001",
+      "type": "header",
+      "text": "INNER MONGOLIA YILI INDUSTRIAL GROUP CO.,LTD.",
+      "bbox_image_px": [
+        78,
+        29,
+        794,
+        62
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        78.0,
+        29.0,
+        794.0,
+        62.0
+      ],
+      "bbox_normalized": [
+        0.04588235,
+        0.01318182,
+        0.46705882,
+        0.02818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p30.0005",
+      "type": "table_caption",
+      "text": "资产负债表",
+      "bbox_image_px": [
+        663,
+        90,
+        906,
+        145
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "parent_id": "candidate.block.p30.0003",
+      "bbox_pdf_pt": [
+        663.0,
+        90.0,
+        906.0,
+        145.0
+      ],
+      "bbox_normalized": [
+        0.39,
+        0.04090909,
+        0.53294118,
+        0.06590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p30.0002",
+      "type": "text",
+      "text": "单位：（人民币）元",
+      "bbox_image_px": [
+        1193,
+        189,
+        1501,
+        229
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        1193.0,
+        189.0,
+        1501.0,
+        229.0
+      ],
+      "bbox_normalized": [
+        0.70176471,
+        0.08590909,
+        0.88294118,
+        0.10409091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p30.0003",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td rowspan=\"2\">资产</td><td colspan=\"2\">期末数</td><td colspan=\"2\">期初数</td></tr><tr><td>合并</td><td>母公司</td><td>合并</td><td>母公司</td></tr><tr><td>长期投资:</td><td></td><td></td><td></td><td></td></tr><tr><td>长期股权投资</td><td>5,541,020.33</td><td>38,063,567.13</td><td>6,033,157.91</td><td>27,478,779.20</td></tr><tr><td>长期债权投资</td><td>10,014,860.25</td><td>10,000,000.00</td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td>长期投资合计</td><td>15,555,880.58</td><td>48,063,567.13</td><td>6,033,157.91</td><td>27,478,779.20</td></tr><tr><td>其中:合并价差</td><td></td><td></td><td></td><td></td></tr><tr><td>减:长期投资减值准备</td><td>250,000.00</td><td>250,000.00</td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td>长期投资净额</td><td>15,305,880.58</td><td>47,813,567.13</td><td>6,033,157.91</td><td>27,478,779.20</td></tr><tr><td>固定资产:</td><td></td><td></td><td></td><td></td></tr><tr><td>固定资产原价</td><td>382,163,903.12</td><td>327,742,280.30</td><td>241,971,268.07</td><td>202,121,069.39</td></tr><tr><td>减:累计折旧</td><td>86,819,559.03</td><td>68,374,233.84</td><td>57,106,247.97</td><td>45,439,710.25</td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td>固定资产净值</td><td>295,344,344.09</td><td>259,368,046.46</td><td>184,865,020.10</td><td>156,681,359.14</td></tr><tr><td>工程物资</td><td>12,000.00</td><td>12,000.00</td><td>22,446,622.56</td><td>22,446,622.56</td></tr><tr><td>在建工程</td><td>176,854,305.94</td><td>174,794,712.37</td><td>37,593,791.57</td><td>37,014,599.57</td></tr><tr><td>固定资产清理</td><td></td><td></td><td></td><td></td></tr><tr><td>待处理固定资产净损失</td><td></td><td></td><td></td><td></td></tr><tr><td>固定资产合计</td><td>472,210,650.03</td><td>434,174,758.83</td><td>244,905,434.23</td><td>216,142,581.27</td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td>无形资产及其他资产:</td><td></td><td></td><td></td><td></td></tr><tr><td>无形资产</td><td>49,507,476.89</td><td>39,834,776.65</td><td>43,588,847.34</td><td>37,218,335.99</td></tr><tr><td>开办费</td><td>149,233.97</td><td>34,430.43</td><td>502,814.76</td><td>129,951.04</td></tr><tr><td>长期待摊费用</td><td>10,585,715.10</td><td>9,273,122.70</td><td>8,087,181.73</td><td>7,524,969.90</td></tr><tr><td>其他长期资产</td><td></td><td></td><td></td><td></td></tr><tr><td>无形资产及其他资产合计</td><td>60,242,425.96</td><td>49,142,329.78</td><td>52,178,843.83</td><td>44,873,256.93</td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td>递延税项:</td><td></td><td></td><td></td><td></td></tr><tr><td>递延税款借项</td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td>资产总计</td><td>996,152,228.19</td><td>942,739,386.11</td><td>934,435,512.86</td><td>886,364,387.70</td></tr></table>",
+      "bbox_image_px": [
+        26,
+        244,
+        1673,
+        2090
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "html": "<!-- rd_567fbc16 p30 -->\n<!-- 表: 资产负债表 单位:人民币元 -->\n<table border=\"1\">\n<tr><td rowspan=\"2\">资　产</td><td colspan=\"2\">期末数</td><td colspan=\"2\">期初数</td></tr>\n<tr><td>合并</td><td>母公司</td><td>合并</td><td>母公司</td></tr>\n<tr><td>长期投资：</td><td></td><td></td><td></td><td></td></tr>\n<tr><td>长期股权投资</td><td>5,541,020.33</td><td>38,063,567.13</td><td>6,033,157.91</td><td>27,478,779.20</td></tr>\n<tr><td>长期债权投资</td><td>10,014,860.25</td><td>10,000,000.00</td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td>长期投资合计</td><td>15,555,880.58</td><td>48,063,567.13</td><td>6,033,157.91</td><td>27,478,779.20</td></tr>\n<tr><td>其中：合并价差</td><td></td><td></td><td></td><td></td></tr>\n<tr><td>减：长期投资减值准备</td><td>250,000.00</td><td>250,000.00</td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td>长期投资净额</td><td>15,305,880.58</td><td>47,813,567.13</td><td>6,033,157.91</td><td>27,478,779.20</td></tr>\n<tr><td>固定资产：</td><td></td><td></td><td></td><td></td></tr>\n<tr><td>固定资产原价</td><td>382,163,903.12</td><td>327,742,280.30</td><td>241,971,268.07</td><td>202,121,069.39</td></tr>\n<tr><td>减：累计折旧</td><td>86,819,559.03</td><td>68,374,233.84</td><td>57,106,247.97</td><td>45,439,710.25</td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td>固定资产净值</td><td>295,344,344.09</td><td>259,368,046.46</td><td>184,865,020.10</td><td>156,681,359.14</td></tr>\n<tr><td>工程物资</td><td>12,000.00</td><td>12,000.00</td><td>22,446,622.56</td><td>22,446,622.56</td></tr>\n<tr><td>在建工程</td><td>176,854,305.94</td><td>174,794,712.37</td><td>37,593,791.57</td><td>37,014,599.57</td></tr>\n<tr><td>固定资产清理</td><td></td><td></td><td></td><td></td></tr>\n<tr><td>待处理固定资产净损失</td><td></td><td></td><td></td><td></td></tr>\n<tr><td>固定资产合计</td><td>472,210,650.03</td><td>434,174,758.83</td><td>244,905,434.23</td><td>216,142,581.27</td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td>无形资产及其他资产：</td><td></td><td></td><td></td><td></td></tr>\n<tr><td>无形资产</td><td>49,507,476.89</td><td>39,834,776.65</td><td>43,588,847.34</td><td>37,218,335.99</td></tr>\n<tr><td>开办费</td><td>149,233.97</td><td>34,430.43</td><td>502,814.76</td><td>129,951.04</td></tr>\n<tr><td>长期待摊费用</td><td>10,585,715.10</td><td>9,273,122.70</td><td>8,087,181.73</td><td>7,524,969.90</td></tr>\n<tr><td>其他长期资产</td><td></td><td></td><td></td><td></td></tr>\n<tr><td>无形资产及其他资产合计</td><td>60,242,425.96</td><td>49,142,329.78</td><td>52,178,843.83</td><td>44,873,256.93</td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td>递延税项：</td><td></td><td></td><td></td><td></td></tr>\n<tr><td>递延税款借项</td><td></td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td>资产总计</td><td>996,152,228.19</td><td>942,739,386.11</td><td>934,435,512.86</td><td>886,364,387.70</td></tr>\n</table>\n",
+      "bbox_pdf_pt": [
+        26.0,
+        244.0,
+        1673.0,
+        2090.0
+      ],
+      "bbox_normalized": [
+        0.01529412,
+        0.11090909,
+        0.98411765,
+        0.95
+      ]
+    },
+    {
+      "block_id": "candidate.block.p30.0004",
+      "type": "page_number",
+      "text": "[30]",
+      "bbox_image_px": [
+        819,
+        2147,
+        870,
+        2180
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        819.0,
+        2147.0,
+        870.0,
+        2180.0
+      ],
+      "bbox_normalized": [
+        0.48176471,
+        0.97590909,
+        0.51176471,
+        0.99090909
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p30.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p30.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p30.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p30.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p30.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

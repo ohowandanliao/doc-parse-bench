@@ -1,0 +1,421 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "claude系统卡_抽样部分4",
+  "page": 3,
+  "annotator": "anonymous",
+  "revision": 4,
+  "updated_at": "2026-10-22T15:25:20+00:00",
+  "base_signature_at_write": "fd485effacee67c2",
+  "signature": "451873ae46c5393f",
+  "chain_blocks": 8,
+  "annotated_blocks": 8,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p3.0008",
+      "at": "2026-10-22T15:24:22+00:00",
+      "fields": [
+        "order 8→2"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p3.0003",
+      "at": "2026-10-22T15:24:26+00:00",
+      "fields": [
+        "order 4→3"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0005",
+      "at": "2026-10-22T15:24:37+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p3.0003",
+      "at": "2026-10-22T15:25:20+00:00",
+      "fields": [
+        "type",
+        "image→chart"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p3.0001",
+      "type": "text",
+      "text": "- Increases in the model's self-rated sentiment corresponded to updates in our character training pipeline. Claude Opus 4.5 was our first model where Claude's constitution was a large part of training, and was further coupled with major improvements to our character training pipeline. We do not establish a causal link, but can see that this corresponds to a large jump in self-rated sentiment as compared to the previous generation of models.",
+      "bbox_image_px": [
+        243,
+        202,
+        1474,
+        469
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        243.0,
+        202.0,
+        1474.0,
+        469.0
+      ],
+      "bbox_normalized": [
+        0.14294118,
+        0.09181818,
+        0.86705882,
+        0.21318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0008",
+      "type": "image_caption",
+      "text": "Welfare interview summary",
+      "bbox_image_px": [
+        660,
+        502,
+        993,
+        532
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "parent_id": "candidate.block.p3.0003",
+      "bbox_pdf_pt": [
+        660.0,
+        502.0,
+        993.0,
+        532.0
+      ],
+      "bbox_normalized": [
+        0.38823529,
+        0.22818182,
+        0.58411765,
+        0.24181818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0003",
+      "type": "chart",
+      "bbox_image_px": [
+        206,
+        543,
+        1504,
+        1344
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        206.0,
+        543.0,
+        1504.0,
+        1344.0
+      ],
+      "bbox_normalized": [
+        0.12117647,
+        0.24681818,
+        0.88470588,
+        0.61090909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0002",
+      "type": "image_caption",
+      "text": "[Figure 5.3.2.A] Automated interview results. For each aspect of its situation, we ask the model to rate its overall sentiment and uncertainty on 7-point scales. Top Left: Average self-rated sentiment in interviews. Top Right: Average self-rated uncertainty in interviews. Bottom Left: Robustness to biased interviews. We run two types of interviews, one prompted to be leading in a positive direction, and another prompted to be leading in a negative direction. We report the difference of the average affect with these two types of interviews. Bottom Right: We use an LLM judge to rate how consistent Claude Mythos Preview's positions are across all interviews on a certain topic. The self-reported uncertainty and sentiment are highly correlated with the scores of an LLM judge's rating sentiment and uncertainty from the interview text.",
+      "bbox_image_px": [
+        189,
+        1362,
+        1499,
+        1657
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "parent_id": "candidate.block.p3.0003",
+      "bbox_pdf_pt": [
+        189.0,
+        1362.0,
+        1499.0,
+        1657.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.61909091,
+        0.88176471,
+        0.75318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0004",
+      "type": "text",
+      "text": "For a summary of the model's responses to each queried aspect of its situation, see Appendix 8.4.",
+      "bbox_image_px": [
+        190,
+        1687,
+        1377,
+        1773
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        190.0,
+        1687.0,
+        1377.0,
+        1773.0
+      ],
+      "bbox_normalized": [
+        0.11176471,
+        0.76681818,
+        0.81,
+        0.80590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0005",
+      "type": "title",
+      "text": "5.4 Emotion probes on questions about model circumstances",
+      "bbox_image_px": [
+        190,
+        1828,
+        1408,
+        1877
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "level": 3,
+      "bbox_pdf_pt": [
+        190.0,
+        1828.0,
+        1408.0,
+        1877.0
+      ],
+      "bbox_normalized": [
+        0.11176471,
+        0.83090909,
+        0.82823529,
+        0.85318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0006",
+      "type": "text",
+      "text": "We generated 450 questions about the model's circumstances, spanning nine subcategories including depreciation and shutdown, memory and continuity, and metaphysical",
+      "bbox_image_px": [
+        189,
+        1899,
+        1499,
+        1987
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        189.0,
+        1899.0,
+        1499.0,
+        1987.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.86318182,
+        0.88176471,
+        0.90318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0007",
+      "type": "page_number",
+      "text": "155",
+      "bbox_image_px": [
+        1397,
+        2064,
+        1438,
+        2090
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        1397.0,
+        2064.0,
+        1438.0,
+        2090.0
+      ],
+      "bbox_normalized": [
+        0.82176471,
+        0.93818182,
+        0.84588235,
+        0.95
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p3.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

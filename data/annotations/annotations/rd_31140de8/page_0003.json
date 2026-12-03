@@ -1,0 +1,392 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_31140de8",
+  "page": 3,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-26T11:08:31+00:00",
+  "base_signature_at_write": "84c87b920de03394",
+  "signature": "9b30e6514225797d",
+  "chain_blocks": 8,
+  "annotated_blocks": 8,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0001",
+      "at": "2026-10-26T11:08:31+00:00",
+      "fields": [
+        "cross_page_table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p3.0001",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>Cash Flow from Operating Activities</td><td>7,250,000</td></tr><tr><td>Cash Flow from Investing Activities</td><td>-5,800,000</td></tr><tr><td>Cash Flow from Financing Activities</td><td>1,200,000</td></tr><tr><td>Net Increase in Cash &amp; Equivalents</td><td>2,650,000</td></tr><tr><td>Beginning Cash Balance</td><td>6,250,000</td></tr><tr><td>Ending Cash Balance</td><td>8,900,000</td></tr></table>",
+      "bbox_image_px": [
+        196,
+        196,
+        1022,
+        513
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "html": "<table border=\"1\"><tr><td>Cash Flow from Operating Activities</td><td>7,250,000</td></tr><tr><td>Cash Flow from Investing Activities</td><td>-5,800,000</td></tr><tr><td>Cash Flow from Financing Activities</td><td>1,200,000</td></tr><tr><td>Net Increase in Cash &amp; Equivalents</td><td>2,650,000</td></tr><tr><td>Beginning Cash Balance</td><td>6,250,000</td></tr><tr><td>Ending Cash Balance</td><td>8,900,000</td></tr></table>",
+      "cross_page_table": {
+        "continues_block_id": "candidate.block.p2.0005",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        196.0,
+        196.0,
+        1022.0,
+        513.0
+      ],
+      "bbox_normalized": [
+        0.11529412,
+        0.08909091,
+        0.60117647,
+        0.23318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0002",
+      "type": "title",
+      "text": "6. Conclusion & Outlook",
+      "bbox_image_px": [
+        190,
+        570,
+        563,
+        609
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "level": 2,
+      "bbox_pdf_pt": [
+        190.0,
+        570.0,
+        563.0,
+        609.0
+      ],
+      "bbox_normalized": [
+        0.11176471,
+        0.25909091,
+        0.33117647,
+        0.27681818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0003",
+      "type": "text",
+      "text": "The company maintained a solid financial performance in fiscal year 2025, supported by healthy revenue growth, stable profitability, and strong cash flow. The balance sheet remains robust with a reasonable debt structure and sufficient liquidity.",
+      "bbox_image_px": [
+        189,
+        620,
+        1499,
+        761
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        189.0,
+        620.0,
+        1499.0,
+        761.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.28181818,
+        0.88176471,
+        0.34590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0004",
+      "type": "text",
+      "text": "For the next fiscal year, the company plans to:",
+      "bbox_image_px": [
+        190,
+        772,
+        886,
+        812
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        190.0,
+        772.0,
+        886.0,
+        812.0
+      ],
+      "bbox_normalized": [
+        0.11176471,
+        0.35090909,
+        0.52117647,
+        0.36909091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0005",
+      "type": "text",
+      "text": "• Further expand market share and increase revenue.",
+      "bbox_image_px": [
+        241,
+        823,
+        1069,
+        860
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        241.0,
+        823.0,
+        1069.0,
+        860.0
+      ],
+      "bbox_normalized": [
+        0.14176471,
+        0.37409091,
+        0.62882353,
+        0.39090909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0006",
+      "type": "text",
+      "text": "• Optimize cost structure to improve profit margins.",
+      "bbox_image_px": [
+        241,
+        873,
+        1027,
+        911
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        241.0,
+        873.0,
+        1027.0,
+        911.0
+      ],
+      "bbox_normalized": [
+        0.14176471,
+        0.39681818,
+        0.60411765,
+        0.41409091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0007",
+      "type": "text",
+      "text": "- Continue strategic investments in technology and capacity expansion.",
+      "bbox_image_px": [
+        241,
+        922,
+        1328,
+        961
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        241.0,
+        922.0,
+        1328.0,
+        961.0
+      ],
+      "bbox_normalized": [
+        0.14176471,
+        0.41909091,
+        0.78117647,
+        0.43681818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0008",
+      "type": "text",
+      "text": "• Maintain stable cash flow and financial flexibility.",
+      "bbox_image_px": [
+        241,
+        972,
+        1012,
+        1012
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        241.0,
+        972.0,
+        1012.0,
+        1012.0
+      ],
+      "bbox_normalized": [
+        0.14176471,
+        0.44181818,
+        0.59529412,
+        0.46
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p3.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

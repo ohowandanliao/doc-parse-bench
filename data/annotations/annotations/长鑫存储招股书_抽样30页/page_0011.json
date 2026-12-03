@@ -1,0 +1,397 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "长鑫存储招股书_抽样30页",
+  "page": 11,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-26T02:59:45+00:00",
+  "base_signature_at_write": "91d9c0390f01845a",
+  "signature": "3da36dd9470655b2",
+  "chain_blocks": 7,
+  "annotated_blocks": 7,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p11.0006",
+      "at": "2026-10-23T09:30:17+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p11.0005",
+      "at": "2026-10-26T02:59:45+00:00",
+      "fields": [
+        "type",
+        "table_caption→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "retype",
+      "block_id": "candidate.block.p11.0005",
+      "at": "2026-10-26T02:59:45+00:00",
+      "fields": [
+        "type",
+        "text→title"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00003",
+      "kind": "update",
+      "block_id": "candidate.block.p11.0005",
+      "at": "2026-10-26T02:59:45+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00004",
+      "kind": "update",
+      "block_id": "candidate.block.p11.0005",
+      "at": "2026-10-26T02:59:45+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p11.0001",
+      "type": "header",
+      "text": "长鑫科技集团股份有限公司",
+      "bbox_image_px": [
+        197,
+        119,
+        551,
+        154
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        197.0,
+        119.0,
+        551.0,
+        154.0
+      ],
+      "bbox_normalized": [
+        0.1191052,
+        0.05087644,
+        0.3331318,
+        0.0658401
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0002",
+      "type": "header",
+      "text": "招股说明书",
+      "bbox_image_px": [
+        1297,
+        119,
+        1451,
+        154
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1297.0,
+        119.0,
+        1451.0,
+        154.0
+      ],
+      "bbox_normalized": [
+        0.78415961,
+        0.05087644,
+        0.87726723,
+        0.0658401
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0003",
+      "type": "title",
+      "text": "第一节 释义",
+      "bbox_image_px": [
+        688,
+        220,
+        963,
+        269
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "level": 2,
+      "bbox_pdf_pt": [
+        688.0,
+        220.0,
+        963.0,
+        269.0
+      ],
+      "bbox_normalized": [
+        0.41596131,
+        0.09405729,
+        0.58222491,
+        0.11500641
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0004",
+      "type": "text",
+      "text": "本招股说明书中，除非文意另有所指，下列缩略语和术语具有如下含义：",
+      "bbox_image_px": [
+        260,
+        320,
+        1315,
+        363
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        260.0,
+        320.0,
+        1315.0,
+        363.0
+      ],
+      "bbox_normalized": [
+        0.15719468,
+        0.1368106,
+        0.79504232,
+        0.15519453
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0005",
+      "type": "title",
+      "text": "一、一般释义",
+      "bbox_image_px": [
+        194,
+        402,
+        435,
+        449
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "level": 3,
+      "bbox_pdf_pt": [
+        194.0,
+        402.0,
+        435.0,
+        449.0
+      ],
+      "bbox_normalized": [
+        0.11729141,
+        0.17186832,
+        0.26299879,
+        0.19196238
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0006",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>长鑫科技、公司、发行人</td><td>指</td><td>长鑫科技集团股份有限公司</td></tr><tr><td>睿力集成</td><td>指</td><td>睿力集成电路有限公司，发行人前身</td></tr><tr><td>合肥智聚</td><td>指</td><td>合肥智聚集成电路有限公司，发行人前身</td></tr><tr><td>集团公司</td><td>指</td><td>公司及其合并报表范围内的控股子公司及分支机构</td></tr><tr><td>长鑫存储</td><td>指</td><td>长鑫存储技术有限公司</td></tr><tr><td>长鑫新桥</td><td>指</td><td>长鑫新桥存储技术有限公司</td></tr><tr><td>长鑫集电</td><td>指</td><td>长鑫集电（北京）存储技术有限公司</td></tr><tr><td>长鑫香港</td><td>指</td><td>长鑫存储技术（香港）有限公司</td></tr><tr><td>长鑫科服</td><td>指</td><td>合肥长鑫科技服务有限公司</td></tr><tr><td>久芯科技</td><td>指</td><td>北京久芯科技有限公司</td></tr><tr><td>长鑫日本</td><td>指</td><td>ChangXin Memory Technologies ジャパン株式会社</td></tr><tr><td>长鑫西安</td><td>指</td><td>长鑫存储技术（西安）有限公司</td></tr><tr><td>长鑫芯聚</td><td>指</td><td>长鑫芯聚股权投资（安徽）有限公司</td></tr><tr><td>启航鑫睿</td><td>指</td><td>安徽启航鑫睿私募基金管理有限公司</td></tr><tr><td>长鑫芯元</td><td>指</td><td>长鑫芯元股权投资（安徽）有限公司</td></tr><tr><td>长鑫科技合肥</td><td>指</td><td>长鑫存储科技（合肥）有限公司</td></tr><tr><td>长鑫产品合肥</td><td>指</td><td>长鑫存储产品（合肥）有限公司</td></tr><tr><td>长鑫集电科技</td><td>指</td><td>长鑫集电科技（北京）有限公司</td></tr><tr><td>长鑫集电半导体</td><td>指</td><td>长鑫集电半导体（北京）有限公司</td></tr><tr><td>长鑫闵科</td><td>指</td><td>长鑫闵科存储技术（上海）有限公司</td></tr><tr><td>安徽新一代</td><td>指</td><td>安徽省新一代信息技术产业基金合伙企业（有限合伙）</td></tr><tr><td>启航创芯</td><td>指</td><td>合肥启航创芯基金合伙企业（有限合伙）</td></tr><tr><td>长鑫芯达</td><td>指</td><td>长鑫芯达企业管理（合肥）有限公司</td></tr><tr><td>长鑫芯安</td><td>指</td><td>长鑫芯安（合肥）企业管理合伙企业（有限合伙）</td></tr><tr><td>长鑫深芯</td><td>指</td><td>长鑫深芯科技（深圳）有限公司</td></tr><tr><td>长鑫芯瑞</td><td>指</td><td>长鑫芯瑞存储技术（北京）有限公司</td></tr><tr><td>长鑫汇芯</td><td>指</td><td>长鑫汇芯贸易（合肥）有限公司</td></tr><tr><td>长鑫汇芯北京</td><td>指</td><td>长鑫汇芯贸易（北京）有限公司</td></tr><tr><td>合肥才聚</td><td>指</td><td>合肥才聚科技有限公司</td></tr></table>",
+      "bbox_image_px": [
+        192,
+        477,
+        1462,
+        2126
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "html": "<table border=\"1\"><tr><td>长鑫科技、公司、发行人</td><td>指</td><td>长鑫科技集团股份有限公司</td></tr><tr><td>睿力集成</td><td>指</td><td>睿力集成电路有限公司，发行人前身</td></tr><tr><td>合肥智聚</td><td>指</td><td>合肥智聚集成电路有限公司，发行人前身</td></tr><tr><td>集团公司</td><td>指</td><td>公司及其合并报表范围内的控股子公司及分支机构</td></tr><tr><td>长鑫存储</td><td>指</td><td>长鑫存储技术有限公司</td></tr><tr><td>长鑫新桥</td><td>指</td><td>长鑫新桥存储技术有限公司</td></tr><tr><td>长鑫集电</td><td>指</td><td>长鑫集电（北京）存储技术有限公司</td></tr><tr><td>长鑫香港</td><td>指</td><td>长鑫存储技术（香港）有限公司</td></tr><tr><td>长鑫科服</td><td>指</td><td>合肥长鑫科技服务有限公司</td></tr><tr><td>久芯科技</td><td>指</td><td>北京久芯科技有限公司</td></tr><tr><td>长鑫日本</td><td>指</td><td>ChangXin Memory Technologies ジャパン株式会社</td></tr><tr><td>长鑫西安</td><td>指</td><td>长鑫存储技术（西安）有限公司</td></tr><tr><td>长鑫芯聚</td><td>指</td><td>长鑫芯聚股权投资（安徽）有限公司</td></tr><tr><td>启航鑫睿</td><td>指</td><td>安徽启航鑫睿私募基金管理有限公司</td></tr><tr><td>长鑫芯元</td><td>指</td><td>长鑫芯元股权投资（安徽）有限公司</td></tr><tr><td>长鑫科技合肥</td><td>指</td><td>长鑫存储科技（合肥）有限公司</td></tr><tr><td>长鑫产品合肥</td><td>指</td><td>长鑫存储产品（合肥）有限公司</td></tr><tr><td>长鑫集电科技</td><td>指</td><td>长鑫集电科技（北京）有限公司</td></tr><tr><td>长鑫集电半导体</td><td>指</td><td>长鑫集电半导体（北京）有限公司</td></tr><tr><td>长鑫闵科</td><td>指</td><td>长鑫闵科存储技术（上海）有限公司</td></tr><tr><td>安徽新一代</td><td>指</td><td>安徽省新一代信息技术产业基金合伙企业（有限合伙）</td></tr><tr><td>启航创芯</td><td>指</td><td>合肥启航创芯基金合伙企业（有限合伙）</td></tr><tr><td>长鑫芯达</td><td>指</td><td>长鑫芯达企业管理（合肥）有限公司</td></tr><tr><td>长鑫芯安</td><td>指</td><td>长鑫芯安（合肥）企业管理合伙企业（有限合伙）</td></tr><tr><td>长鑫深芯</td><td>指</td><td>长鑫深芯科技（深圳）有限公司</td></tr><tr><td>长鑫芯瑞</td><td>指</td><td>长鑫芯瑞存储技术（北京）有限公司</td></tr><tr><td>长鑫汇芯</td><td>指</td><td>长鑫汇芯贸易（合肥）有限公司</td></tr><tr><td>长鑫汇芯北京</td><td>指</td><td>长鑫汇芯贸易（北京）有限公司</td></tr><tr><td>合肥才聚</td><td>指</td><td>合肥才聚科技有限公司</td></tr></table>",
+      "bbox_pdf_pt": [
+        192.0,
+        477.0,
+        1462.0,
+        2126.0
+      ],
+      "bbox_normalized": [
+        0.11608222,
+        0.2039333,
+        0.88391778,
+        0.90893544
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0007",
+      "type": "page_number",
+      "text": "1-1-10",
+      "bbox_image_px": [
+        792,
+        2173,
+        863,
+        2199
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        792.0,
+        2173.0,
+        863.0,
+        2199.0
+      ],
+      "bbox_normalized": [
+        0.47883918,
+        0.9290295,
+        0.52176542,
+        0.94014536
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p11.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

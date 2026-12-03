@@ -1,0 +1,242 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_567fbc16",
+  "page": 1,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-23T08:47:10+00:00",
+  "base_signature_at_write": "63b3e3c80a213ebb",
+  "signature": "1cdb291479159efd",
+  "chain_blocks": 4,
+  "annotated_blocks": 4,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0002",
+      "at": "2026-10-23T08:47:04+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p1.0003",
+      "at": "2026-10-23T08:47:10+00:00",
+      "fields": [
+        "type",
+        "text→title"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0003",
+      "at": "2026-10-23T08:47:10+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p1.0001",
+      "type": "header",
+      "text": "INNER MONGOLIA YILI INDUSTRIAL GROUP CO.,LTD.",
+      "bbox_image_px": [
+        78,
+        29,
+        794,
+        62
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        78.0,
+        29.0,
+        794.0,
+        62.0
+      ],
+      "bbox_normalized": [
+        0.04588235,
+        0.01318182,
+        0.46705882,
+        0.02818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0002",
+      "type": "title",
+      "text": "内蒙古伊利实业集团股份有限公司",
+      "bbox_image_px": [
+        253,
+        552,
+        1506,
+        651
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "level": 1,
+      "bbox_pdf_pt": [
+        253.0,
+        552.0,
+        1506.0,
+        651.0
+      ],
+      "bbox_normalized": [
+        0.14882353,
+        0.25090909,
+        0.88588235,
+        0.29590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0003",
+      "type": "title",
+      "text": "1999年年度报告",
+      "bbox_image_px": [
+        581,
+        829,
+        977,
+        893
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "level": 1,
+      "bbox_pdf_pt": [
+        581.0,
+        829.0,
+        977.0,
+        893.0
+      ],
+      "bbox_normalized": [
+        0.34176471,
+        0.37681818,
+        0.57470588,
+        0.40590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0004",
+      "type": "page_number",
+      "text": "[1]",
+      "bbox_image_px": [
+        818,
+        2145,
+        857,
+        2180
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        818.0,
+        2145.0,
+        857.0,
+        2180.0
+      ],
+      "bbox_normalized": [
+        0.48117647,
+        0.975,
+        0.50411765,
+        0.99090909
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p1.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

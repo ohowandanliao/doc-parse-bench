@@ -1,0 +1,740 @@
+{
+  "status": "PASS",
+  "sample_id": "rd_7729d6ae5b6d",
+  "page": 1,
+  "task_count": 1,
+  "trace_count": 1,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_7729d6ae5b6d",
+    "page": 1,
+    "revision": 1,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p1.0000",
+        "type": "title",
+        "bbox_image_px": [
+          470.61,
+          195.3,
+          770.799,
+          243.569
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.line.p1.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0000",
+          "paddle.block.p1.0000"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "第三方设备接入指引",
+        "level": 1,
+        "bbox_pdf_pt": [
+          225.7502,
+          93.7406,
+          369.75,
+          116.9089
+        ],
+        "bbox_normalized": [
+          0.37921837,
+          0.1113455,
+          0.6211112,
+          0.13886488
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0001",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          258.698,
+          1053.398,
+          387.878
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p1.0001",
+          "pdf.line.p1.0002",
+          "pdf.line.p1.0004",
+          "pdf.line.p1.0003"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0001",
+          "paddle.block.p1.0001"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "针对现场交付过程中遇到第三方设备（如剩余车位显示屏、平板车位锁、城市诱导屏）\n接入无法快速获取连接参数问题，现临时解决方案在运维平台-项目联云配置中显示第三方\n设备接入I0T 的IP/域名等参数，现场实施人员及客服可以根据项目编号快速查询到配置，\n操作如下：",
+        "bbox_pdf_pt": [
+          90.1,
+          124.1706,
+          505.3118,
+          186.1748
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.14749031,
+          0.84882998,
+          0.22113911
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0002",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          388.703,
+          918.08,
+          420.379
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p1.0005"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0002",
+          "paddle.block.p1.0002"
+        ],
+        "type_candidates": [
+          "text",
+          "title"
+        ],
+        "issues": [],
+        "text": "1、进入运维平台-交付中心-项目联云，输入对应的项目编号查找，点击处理",
+        "bbox_pdf_pt": [
+          90.1,
+          186.5707,
+          440.4002,
+          201.7747
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.22160946,
+          0.73979049,
+          0.23966876
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0005",
+        "type": "image",
+        "bbox_image_px": [
+          186.0,
+          420.642,
+          1053.373,
+          602.315
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.image.p1.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0003",
+          "paddle.block.p1.0003"
+        ],
+        "type_candidates": [
+          "image"
+        ],
+        "issues": [],
+        "bbox_pdf_pt": [
+          89.2236,
+          201.9009,
+          505.2998,
+          289.1008
+        ],
+        "bbox_normalized": [
+          0.14987913,
+          0.2398187,
+          0.84880983,
+          0.3433951
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0003",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          616.211,
+          575.989,
+          647.887
+        ],
+        "reading_order": 4,
+        "source_refs": [
+          "pdf.line.p1.0006"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0004",
+          "paddle.block.p1.0004"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "2、查看已配联云参数中的捷顺IOT 参数",
+        "bbox_pdf_pt": [
+          90.1,
+          295.7707,
+          276.3002,
+          310.9746
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.35131756,
+          0.46413296,
+          0.36937685
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0006",
+        "type": "image",
+        "bbox_image_px": [
+          187.618,
+          648.15,
+          1053.373,
+          980.558
+        ],
+        "reading_order": 5,
+        "source_refs": [
+          "pdf.image.p1.0001"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0005",
+          "paddle.block.p1.0005",
+          "paddle.block.p1.0006"
+        ],
+        "type_candidates": [
+          "image"
+        ],
+        "issues": [],
+        "bbox_pdf_pt": [
+          89.9998,
+          311.1008,
+          505.2998,
+          470.6509
+        ],
+        "bbox_normalized": [
+          0.15118292,
+          0.3695268,
+          0.84880983,
+          0.55904105
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0004",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          1006.225,
+          822.603,
+          1037.901
+        ],
+        "reading_order": 6,
+        "source_refs": [
+          "pdf.line.p1.0007"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0006",
+          "paddle.block.p1.0007"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "注意：旧项目如不展示部分内容，进行切换联云配置操作即可显示",
+        "bbox_pdf_pt": [
+          90.1,
+          482.9707,
+          394.6002,
+          498.1746
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.57367446,
+          0.66285496,
+          0.59173375
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0007",
+        "type": "image",
+        "bbox_image_px": [
+          187.0,
+          1038.164,
+          1053.373,
+          1370.155
+        ],
+        "reading_order": 7,
+        "source_refs": [
+          "pdf.image.p1.0002"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0007",
+          "paddle.block.p1.0008"
+        ],
+        "type_candidates": [
+          "image"
+        ],
+        "issues": [],
+        "bbox_pdf_pt": [
+          89.7033,
+          498.3008,
+          505.2998,
+          657.6508
+        ],
+        "bbox_normalized": [
+          0.15068493,
+          0.59188369,
+          0.84880983,
+          0.78116021
+        ]
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p1.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0000",
+            "evidence_refs": [
+              "pdf.line.p1.0000"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0000"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_heading_sequence",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          }
+        },
+        "candidate.block.p1.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0001",
+              "paddle.block.p1.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_inline_fragment_union",
+            "evidence_refs": [
+              "pdf.line.p1.0001",
+              "pdf.line.p1.0002",
+              "pdf.line.p1.0004",
+              "pdf.line.p1.0003"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_inline_reading_flow",
+            "evidence_refs": [
+              "pdf.line.p1.0001",
+              "pdf.line.p1.0002",
+              "pdf.line.p1.0004",
+              "pdf.line.p1.0003"
+            ]
+          }
+        },
+        "candidate.block.p1.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p1.0005",
+              "mineru.block.p1.0002",
+              "paddle.block.p1.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0002",
+            "evidence_refs": [
+              "pdf.line.p1.0005"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0005"
+            ]
+          }
+        },
+        "candidate.block.p1.0003": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p1.0006",
+              "mineru.block.p1.0004",
+              "paddle.block.p1.0004"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0004",
+            "evidence_refs": [
+              "pdf.line.p1.0006"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0006"
+            ]
+          }
+        },
+        "candidate.block.p1.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p1.0007",
+              "mineru.block.p1.0006",
+              "paddle.block.p1.0007"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0006",
+            "evidence_refs": [
+              "pdf.line.p1.0007"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0007"
+            ]
+          }
+        },
+        "candidate.block.p1.0005": {
+          "type": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p1.0000",
+              "mineru.block.p1.0003",
+              "paddle.block.p1.0003"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_evidence_containment_union",
+            "evidence_refs": [
+              "pdf.image.p1.0000"
+            ]
+          }
+        },
+        "candidate.block.p1.0006": {
+          "type": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p1.0001",
+              "mineru.block.p1.0005",
+              "paddle.block.p1.0005",
+              "paddle.block.p1.0006"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_evidence_containment_union",
+            "evidence_refs": [
+              "pdf.image.p1.0001"
+            ]
+          }
+        },
+        "candidate.block.p1.0007": {
+          "type": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p1.0002",
+              "mineru.block.p1.0007",
+              "paddle.block.p1.0008"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_evidence_containment_union",
+            "evidence_refs": [
+              "pdf.image.p1.0002"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [
+      {
+        "task_id": "rd_7729d6ae5b6d.p1.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p1.0000",
+            "type": "title",
+            "level": 1,
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0002",
+            "type": "text",
+            "evidence_refs": [
+              "pdf.line.p1.0005",
+              "mineru.block.p1.0002",
+              "paddle.block.p1.0002"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0003",
+            "type": "text",
+            "evidence_refs": [
+              "pdf.line.p1.0006",
+              "mineru.block.p1.0004",
+              "paddle.block.p1.0004"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0004",
+            "type": "text",
+            "evidence_refs": [
+              "pdf.line.p1.0007",
+              "mineru.block.p1.0006",
+              "paddle.block.p1.0007"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "PASS",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 0,
+    "unresolved_fields": [],
+    "required_evidence": 11,
+    "claimed_required_evidence": 11,
+    "errors": []
+  },
+  "input_sha256": "5621eebb5fd0b367aa8c5fa0b867471907c621463d0150f323fa295c02f0b871",
+  "first_pass_title_context": {
+    "confirmed": [
+      {
+        "block_id": "candidate.block.p1.0000",
+        "page": 1,
+        "text": "第三方设备接入指引",
+        "level": 1,
+        "status": "provisional_model_decision"
+      }
+    ],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p1.0000",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 1,
+      "text": "第三方设备接入指引",
+      "text_tail": "第三方设备接入指引",
+      "reading_order": 0,
+      "bbox_image_px": [
+        470.61,
+        195.3,
+        770.799,
+        243.569
+      ],
+      "source_refs": [
+        "pdf.line.p1.0000"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0001",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "针对现场交付过程中遇到第三方设备（如剩余车位显示屏、平板车位锁、城市诱导屏）\n接入无法快速获取连接参数问题，现临时解决方案在运维平台-项目联云配置中显示第三方\n设备接入I0T 的IP/域名等参数，现场实施人员及客服可以根据项目编号快速查询到配置，\n操作如下：",
+      "text_tail": "针对现场交付过程中遇到第三方设备（如剩余车位显示屏、平板车位锁、城市诱导屏）\n接入无法快速获取连接参数问题，现临时解决方案在运维平台-项目联云配置中显示第三方\n设备接入I0T 的IP/域名等参数，现场实施人员及客服可以根据项目编号快速查询到配置，\n操作如下：",
+      "reading_order": 1,
+      "bbox_image_px": [
+        187.827,
+        258.698,
+        1053.398,
+        387.878
+      ],
+      "source_refs": [
+        "pdf.line.p1.0001",
+        "pdf.line.p1.0002",
+        "pdf.line.p1.0004",
+        "pdf.line.p1.0003"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0002",
+      "type": "text",
+      "type_candidates": [
+        "text",
+        "title"
+      ],
+      "level": null,
+      "text": "1、进入运维平台-交付中心-项目联云，输入对应的项目编号查找，点击处理",
+      "text_tail": "1、进入运维平台-交付中心-项目联云，输入对应的项目编号查找，点击处理",
+      "reading_order": 2,
+      "bbox_image_px": [
+        187.827,
+        388.703,
+        918.08,
+        420.379
+      ],
+      "source_refs": [
+        "pdf.line.p1.0005"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0005",
+      "type": "image",
+      "type_candidates": [
+        "image"
+      ],
+      "level": null,
+      "text": "",
+      "text_tail": "",
+      "reading_order": 3,
+      "bbox_image_px": [
+        186.0,
+        420.642,
+        1053.373,
+        602.315
+      ],
+      "source_refs": [
+        "pdf.image.p1.0000"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0003",
+      "type": "text",
+      "type_candidates": [
+        "title"
+      ],
+      "level": null,
+      "text": "2、查看已配联云参数中的捷顺IOT 参数",
+      "text_tail": "2、查看已配联云参数中的捷顺IOT 参数",
+      "reading_order": 4,
+      "bbox_image_px": [
+        187.827,
+        616.211,
+        575.989,
+        647.887
+      ],
+      "source_refs": [
+        "pdf.line.p1.0006"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0006",
+      "type": "image",
+      "type_candidates": [
+        "image"
+      ],
+      "level": null,
+      "text": "",
+      "text_tail": "",
+      "reading_order": 5,
+      "bbox_image_px": [
+        187.618,
+        648.15,
+        1053.373,
+        980.558
+      ],
+      "source_refs": [
+        "pdf.image.p1.0001"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0004",
+      "type": "text",
+      "type_candidates": [
+        "title"
+      ],
+      "level": null,
+      "text": "注意：旧项目如不展示部分内容，进行切换联云配置操作即可显示",
+      "text_tail": "注意：旧项目如不展示部分内容，进行切换联云配置操作即可显示",
+      "reading_order": 6,
+      "bbox_image_px": [
+        187.827,
+        1006.225,
+        822.603,
+        1037.901
+      ],
+      "source_refs": [
+        "pdf.line.p1.0007"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0007",
+      "type": "image",
+      "type_candidates": [
+        "image"
+      ],
+      "level": null,
+      "text": "",
+      "text_tail": "",
+      "reading_order": 7,
+      "bbox_image_px": [
+        187.0,
+        1038.164,
+        1053.373,
+        1370.155
+      ],
+      "source_refs": [
+        "pdf.image.p1.0002"
+      ]
+    }
+  ]
+}

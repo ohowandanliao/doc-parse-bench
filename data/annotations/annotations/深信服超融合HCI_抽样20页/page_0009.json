@@ -1,0 +1,645 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "深信服超融合HCI_抽样20页",
+  "page": 9,
+  "annotator": "anonymous",
+  "revision": 5,
+  "updated_at": "2026-10-26T07:16:38+00:00",
+  "base_signature_at_write": "4d8424bad0584339",
+  "signature": "86a701bdf41b86d3",
+  "chain_blocks": 13,
+  "annotated_blocks": 13,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p9.0005",
+      "at": "2026-10-26T06:25:39+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p9.0003",
+      "at": "2026-10-26T06:25:50+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p9.0008",
+      "at": "2026-10-26T06:51:18+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p9.0009",
+      "at": "2026-10-26T07:16:35+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p9.0010",
+      "at": "2026-10-26T07:16:38+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p9.0001",
+      "type": "header",
+      "text": "深信服_超融合HCI_HCI 6.11.1 安装部署",
+      "bbox_image_px": [
+        36,
+        9,
+        450,
+        44
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        36.0,
+        9.0,
+        450.0,
+        44.0
+      ],
+      "bbox_normalized": [
+        0.02177858,
+        0.0038478,
+        0.2722323,
+        0.01881146
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0002",
+      "type": "header",
+      "text": "密级：公开",
+      "bbox_image_px": [
+        1494,
+        9,
+        1613,
+        40
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1494.0,
+        9.0,
+        1613.0,
+        40.0
+      ],
+      "bbox_normalized": [
+        0.90381125,
+        0.0038478,
+        0.97580157,
+        0.01710133
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0003",
+      "type": "text",
+      "text": "硬件配置要求",
+      "bbox_image_px": [
+        159,
+        136,
+        344,
+        171
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        159.0,
+        136.0,
+        344.0,
+        171.0
+      ],
+      "bbox_normalized": [
+        0.09618875,
+        0.05814451,
+        0.20810647,
+        0.07310817
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0004",
+      "type": "text",
+      "text": "部署延伸集群的时候需要部署仲裁节点，仲裁节点既可以部署于物理服务器上，也可以部署在 VMware 虚拟化环境上（C86），可根据集群规模参考下表做相应的硬件规划。",
+      "bbox_image_px": [
+        157,
+        213,
+        1570,
+        299
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        157.0,
+        213.0,
+        1570.0,
+        299.0
+      ],
+      "bbox_normalized": [
+        0.09497883,
+        0.09106456,
+        0.94978826,
+        0.12783241
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0005",
+      "type": "text",
+      "text": "注意：",
+      "bbox_image_px": [
+        160,
+        332,
+        326,
+        391
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        160.0,
+        332.0,
+        326.0,
+        391.0
+      ],
+      "bbox_normalized": [
+        0.09679371,
+        0.141941,
+        0.19721718,
+        0.16716546
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0006",
+      "type": "text",
+      "text": "仲裁盘不支持使用机械盘，必须为企业级 SSD，并且在兼容性列表中，否则无法通过。",
+      "bbox_image_px": [
+        159,
+        433,
+        1278,
+        472
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        159.0,
+        433.0,
+        1278.0,
+        472.0
+      ],
+      "bbox_normalized": [
+        0.09618875,
+        0.18512185,
+        0.77313975,
+        0.20179564
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0007",
+      "type": "table_caption",
+      "text": "表4 仲裁节点选型要求",
+      "bbox_image_px": [
+        160,
+        512,
+        461,
+        550
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "parent_id": "candidate.block.p9.0008",
+      "bbox_pdf_pt": [
+        160.0,
+        512.0,
+        461.0,
+        550.0
+      ],
+      "bbox_normalized": [
+        0.09679371,
+        0.21889696,
+        0.27888687,
+        0.23514322
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0008",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>集群规模</td><td>最低硬件要求</td><td>说明</td></tr><tr><td>小型部署(4~6台超融合主机,每机房2~3台)</td><td>CPU:6核内存:32GB系统盘:容量&gt;=128G仲裁盘:容量&gt;100GB的企业级SSD,虚拟化部署要求不低于1000IOPS。</td><td>支持VMware虚拟化部署和物理机部署。</td></tr><tr><td>中型部署(8~16台超融合主机,每机房4~8台)</td><td>CPU:8核内存:32GB系统盘:容量&gt;=128G仲裁盘:采用2块128GB或248GB的企业级SSD,配置成RAID1</td><td>推荐采用物理机部署。</td></tr><tr><td>大型部署(18~24台超融合主机,每机房9~12台)</td><td>CPU:16核内存:32GB系统盘:容量&gt;=128G仲裁盘:采用2块128GB或248GB的企业级SSD,配置成RAID1</td><td>务必使用物理机部署。</td></tr></table>",
+      "bbox_image_px": [
+        96,
+        580,
+        1577,
+        1867
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "html": "<table border=1><tr><td rowspan=\"2\"></td><td></td><td rowspan=\"2\">兼容性检测,若不满足要求将不被允许加入到虚拟存储中。深信服技术支持:829695:15883**8918</td><td>量比例小于1:20(最佳实践推荐容量比为20%)。6.如果使用读密集型SSD,则禁止SSD缓存盘/HDD容量比例低于7%。7.禁止缓存盘SSD/数据盘HDD个数比例小于1:7。8.各个主机之间的数据盘容量总和,最高的容量不能超过剩下所有主机之和的80%。9.单个主机内数据盘容量的大小存在差异是允许的,但最大和最小的数据盘的容量差距不要超过2倍。10.无论是测试还是实施,不能出现缓存盘的数量大于数据盘的数量。11.要求SSD接口速率为6Gbps,如果速率为3Gbps,不允许加入虚拟存储卷。12.禁止速率低于50MB/s的HDD加入虚拟存储卷。13.禁止IOPS低于1万的SSD数据盘(全闪)加入虚拟存储卷。</td></tr><tr><td>缓存盘</td><td>1.禁止使用非企业级SSD。2.缓存盘禁止使用小于240GB的SSD。3.禁止使用DWPD小于1的SSD。(SSD的spec参数表可以查到)4.禁止使用不支持掉电数据保护的SSD。5.禁止IOPS低于3万的SSD加入虚拟存储卷。</td></tr><tr><td rowspan=\"2\">交换机</td><td>VXLAN管理业务交换机</td><td>支持堆叠/M-LAG,VXLAN交换机额外支持巨帧。(调整MTU值)</td><td>禁止选择不支持巨帧交换机。(有些厂商叫做网口MTU)</td></tr><tr><td>存储交换机</td><td>1.必须使用万兆交换机2.实施RDMA存储网络,交换机网卡需支持RDMA特性,且交换机使用RDMA需要配置拥塞算法</td><td>1.存储私网禁止使用千兆交换机2.RDMA存储网络,交换机未配拥塞算法,在业务高峰期,可能造成业务卡慢</td></tr></table>",
+      "bbox_pdf_pt": [
+        96.0,
+        580.0,
+        1577.0,
+        1867.0
+      ],
+      "bbox_normalized": [
+        0.05807623,
+        0.24796922,
+        0.95402299,
+        0.79820436
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0009",
+      "type": "text",
+      "text": "两主机防脑裂场景",
+      "bbox_image_px": [
+        94,
+        1904,
+        337,
+        1941
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        94.0,
+        1904.0,
+        337.0,
+        1941.0
+      ],
+      "bbox_normalized": [
+        0.0568663,
+        0.81402309,
+        0.20387175,
+        0.82984181
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0010",
+      "type": "text",
+      "text": "硬件配置要求（超融合仲裁盒子）",
+      "bbox_image_px": [
+        159,
+        1988,
+        588,
+        2026
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        159.0,
+        1988.0,
+        588.0,
+        2026.0
+      ],
+      "bbox_normalized": [
+        0.09618875,
+        0.84993587,
+        0.35571688,
+        0.86618213
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0011",
+      "type": "text",
+      "text": "仲裁盒子是一种将仲裁机制和仲裁节点操作系统导入瘦终端载体，以解决双节点服务器集群脑裂问题的外置物理节点方案，外观与 aDesk 瘦终端一致。只需要接上电源线、网线、服务器，按下开机键后即可开机部署。",
+      "bbox_image_px": [
+        157,
+        2065,
+        1570,
+        2152
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        157.0,
+        2065.0,
+        1570.0,
+        2152.0
+      ],
+      "bbox_normalized": [
+        0.09497883,
+        0.88285592,
+        0.94978826,
+        0.9200513
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0012",
+      "type": "footer",
+      "text": "版权所有：深信服科技股份有限公司",
+      "bbox_image_px": [
+        38,
+        2266,
+        400,
+        2297
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        38.0,
+        2266.0,
+        400.0,
+        2297.0
+      ],
+      "bbox_normalized": [
+        0.02298851,
+        0.96879008,
+        0.24198427,
+        0.98204361
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0013",
+      "type": "page_number",
+      "text": "第9页",
+      "bbox_image_px": [
+        1551,
+        2266,
+        1613,
+        2297
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        1551.0,
+        2266.0,
+        1613.0,
+        2297.0
+      ],
+      "bbox_normalized": [
+        0.93829401,
+        0.96879008,
+        0.97580157,
+        0.98204361
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p9.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

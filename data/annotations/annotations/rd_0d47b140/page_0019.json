@@ -1,0 +1,302 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_0d47b140",
+  "page": 19,
+  "annotator": "anonymous",
+  "revision": 4,
+  "updated_at": "2026-10-22T15:45:45+00:00",
+  "base_signature_at_write": "196587fdfe71ec30",
+  "signature": "f442a16004516ca6",
+  "chain_blocks": 10,
+  "annotated_blocks": 5,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "merge",
+      "block_id": "candidate.block.p19.0001",
+      "at": "2026-10-22T15:45:23+00:00",
+      "fields": [
+        "merged 6 blocks",
+        "candidate.block.p19.0004",
+        "candidate.block.p19.0002",
+        "candidate.block.p19.0003",
+        "candidate.block.p19.0006",
+        "candidate.block.p19.0005"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "retype",
+      "block_id": "candidate.block.p19.0001",
+      "at": "2026-10-22T15:45:23+00:00",
+      "fields": [
+        "type",
+        "table→image"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p19.0009",
+      "at": "2026-10-22T15:45:34+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p19.0010",
+      "at": "2026-10-22T15:45:42+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p19.0007",
+      "at": "2026-10-22T15:45:45+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p19.0001",
+      "type": "image",
+      "bbox_image_px": [
+        194,
+        194,
+        1462,
+        1387
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "support_refs": [],
+      "bbox_pdf_pt": [
+        194.0,
+        194.0,
+        1462.0,
+        1387.0
+      ],
+      "bbox_normalized": [
+        0.11729141,
+        0.08294143,
+        0.88391778,
+        0.59298846
+      ]
+    },
+    {
+      "block_id": "candidate.block.p19.0007",
+      "type": "text",
+      "text": "3. 单个打印",
+      "bbox_image_px": [
+        190,
+        1396,
+        389,
+        1446
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        190.0,
+        1396.0,
+        389.0,
+        1446.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.59683625,
+        0.23518742,
+        0.61821291
+      ]
+    },
+    {
+      "block_id": "candidate.block.p19.0008",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        265,
+        1483,
+        1462,
+        1852
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        265.0,
+        1483.0,
+        1462.0,
+        1852.0
+      ],
+      "bbox_normalized": [
+        0.16021765,
+        0.63403164,
+        0.88391778,
+        0.79179136
+      ]
+    },
+    {
+      "block_id": "candidate.block.p19.0009",
+      "type": "title",
+      "text": "1.10 注意事项",
+      "bbox_image_px": [
+        194,
+        1862,
+        466,
+        1916
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "level": 3,
+      "bbox_pdf_pt": [
+        194.0,
+        1862.0,
+        466.0,
+        1916.0
+      ],
+      "bbox_normalized": [
+        0.11729141,
+        0.7960667,
+        0.28174123,
+        0.81915348
+      ]
+    },
+    {
+      "block_id": "candidate.block.p19.0010",
+      "type": "text",
+      "text": "1.10.1 新旧系统差异",
+      "bbox_image_px": [
+        240,
+        1951,
+        590,
+        2000
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        240.0,
+        1951.0,
+        590.0,
+        2000.0
+      ],
+      "bbox_normalized": [
+        0.14510278,
+        0.83411714,
+        0.356711,
+        0.85506627
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p19.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p19.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p19.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p19.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p19.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

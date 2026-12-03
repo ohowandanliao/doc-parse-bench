@@ -1,0 +1,270 @@
+{
+  "status": "PASS",
+  "sample_id": "rd_7729d6ae5b6d",
+  "page": 2,
+  "task_count": 0,
+  "trace_count": 0,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_7729d6ae5b6d",
+    "page": 2,
+    "revision": 0,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p2.0001",
+        "type": "image",
+        "bbox_image_px": [
+          187.618,
+          161.0,
+          1053.373,
+          405.174
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.image.p2.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0000",
+          "paddle.block.p2.0000"
+        ],
+        "type_candidates": [
+          "image"
+        ],
+        "issues": [],
+        "bbox_pdf_pt": [
+          89.9998,
+          77.2772,
+          505.2998,
+          194.4765
+        ],
+        "bbox_normalized": [
+          0.15118292,
+          0.09179019,
+          0.84880983,
+          0.231
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0002",
+        "type": "image",
+        "bbox_image_px": [
+          187.618,
+          421.892,
+          1053.373,
+          752.112
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.image.p2.0001"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0001",
+          "paddle.block.p2.0001"
+        ],
+        "type_candidates": [
+          "image"
+        ],
+        "issues": [],
+        "bbox_pdf_pt": [
+          89.9998,
+          202.5009,
+          505.2998,
+          361.0008
+        ],
+        "bbox_normalized": [
+          0.15118292,
+          0.24053136,
+          0.84880983,
+          0.42879818
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0000",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          779.967,
+          1051.109,
+          844.144
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p2.0000",
+          "pdf.line.p2.0001"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0002",
+          "paddle.block.p2.0002"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "3、现场配置设备连接IOT 地址时根据项目编号在运维平台联云参数中进行查看，设备服\n务端填写IOT 对应服务的地址即可。",
+        "bbox_pdf_pt": [
+          90.1,
+          374.3707,
+          504.2138,
+          405.1746
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.44467902,
+          0.8469855,
+          0.48126796
+        ]
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p2.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p2.0002",
+              "paddle.block.p2.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0002",
+            "evidence_refs": [
+              "pdf.line.p2.0000",
+              "pdf.line.p2.0001"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0000",
+              "pdf.line.p2.0001"
+            ]
+          }
+        },
+        "candidate.block.p2.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p2.0000",
+              "mineru.block.p2.0000",
+              "paddle.block.p2.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_evidence_containment_union",
+            "evidence_refs": [
+              "pdf.image.p2.0000"
+            ]
+          }
+        },
+        "candidate.block.p2.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p2.0001",
+              "mineru.block.p2.0001",
+              "paddle.block.p2.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_evidence_containment_union",
+            "evidence_refs": [
+              "pdf.image.p2.0001"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "PASS",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 0,
+    "unresolved_fields": [],
+    "required_evidence": 4,
+    "claimed_required_evidence": 4,
+    "errors": []
+  },
+  "input_sha256": "8a28d2d3159ff7820e58c2a4604c26879d59d0ff2831a76051e219be44037f18",
+  "first_pass_title_context": {
+    "confirmed": [],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "image",
+      "type_candidates": [
+        "image"
+      ],
+      "level": null,
+      "text": "",
+      "text_tail": "",
+      "reading_order": 0,
+      "bbox_image_px": [
+        187.618,
+        161.0,
+        1053.373,
+        405.174
+      ],
+      "source_refs": [
+        "pdf.image.p2.0000"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "image",
+      "type_candidates": [
+        "image"
+      ],
+      "level": null,
+      "text": "",
+      "text_tail": "",
+      "reading_order": 1,
+      "bbox_image_px": [
+        187.618,
+        421.892,
+        1053.373,
+        752.112
+      ],
+      "source_refs": [
+        "pdf.image.p2.0001"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0000",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "3、现场配置设备连接IOT 地址时根据项目编号在运维平台联云参数中进行查看，设备服\n务端填写IOT 对应服务的地址即可。",
+      "text_tail": "3、现场配置设备连接IOT 地址时根据项目编号在运维平台联云参数中进行查看，设备服\n务端填写IOT 对应服务的地址即可。",
+      "reading_order": 2,
+      "bbox_image_px": [
+        187.827,
+        779.967,
+        1051.109,
+        844.144
+      ],
+      "source_refs": [
+        "pdf.line.p2.0000",
+        "pdf.line.p2.0001"
+      ]
+    }
+  ]
+}

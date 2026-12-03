@@ -1,0 +1,563 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "深信服超融合HCI_抽样20页",
+  "page": 14,
+  "annotator": "anonymous",
+  "revision": 5,
+  "updated_at": "2026-10-26T07:18:07+00:00",
+  "base_signature_at_write": "33ebac7625cb8bb7",
+  "signature": "7720d2fb0ebf89cd",
+  "chain_blocks": 11,
+  "annotated_blocks": 11,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p14.0003",
+      "at": "2026-10-26T06:53:55+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p14.0003",
+      "at": "2026-10-26T06:53:56+00:00",
+      "fields": [
+        "cross_page_table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p14.0004",
+      "at": "2026-10-26T07:17:55+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p14.0005",
+      "at": "2026-10-26T07:17:58+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p14.0005",
+      "at": "2026-10-26T07:18:07+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p14.0001",
+      "type": "header",
+      "text": "深信服_超融合HCI_HCI 6.11.1 安装部署",
+      "bbox_image_px": [
+        36,
+        9,
+        450,
+        44
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        36.0,
+        9.0,
+        450.0,
+        44.0
+      ],
+      "bbox_normalized": [
+        0.02177858,
+        0.0038478,
+        0.2722323,
+        0.01881146
+      ]
+    },
+    {
+      "block_id": "candidate.block.p14.0002",
+      "type": "header",
+      "text": "密级：公开",
+      "bbox_image_px": [
+        1494,
+        9,
+        1613,
+        40
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1494.0,
+        9.0,
+        1613.0,
+        40.0
+      ],
+      "bbox_normalized": [
+        0.90381125,
+        0.0038478,
+        0.97580157,
+        0.01710133
+      ]
+    },
+    {
+      "block_id": "candidate.block.p14.0003",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>链接克隆</td><td>基于虚拟机快照实现,实现原理:1)首先源虚拟机会立即创建一个存储快照,并将源镜像置为只读模式。2)链接克隆虚拟机运行时,从源镜像中读取旧数据,将业务虚拟机增改数据写入到链接克隆的快照空间中。</td><td>支持</td><td>不支持</td><td>支持</td><td>链接克隆</td></tr><tr><td>快速全量克隆</td><td>综合全量克隆和链接克隆的优劣势实现。克隆前期,基于链接克隆方式,快速全量克隆虚拟机可以快速启动运行。克隆过程中,超融合后台会生成数据全量克隆的任务,将源镜像一份完整的数据持续复制至快速全量克隆虚拟机的镜像中。数据全量克隆完成后,快速全量克隆虚拟机断开与源虚拟机的链接关系,保持独立。</td><td>支持</td><td>不支持</td><td>支持</td><td>快速全量克隆</td></tr><tr><td>磁盘分卷</td><td>aSAN 支持以磁盘为单位创建分卷,3 主机起步即可,存储分卷更加灵活,更低成本满足多种性能。</td><td>支持</td><td>不支持</td><td>不支持</td><td>磁盘分卷</td></tr><tr><td>信创版本</td><td></td><td>支持</td><td>不支持</td><td>不支持</td><td>信创版本</td></tr><tr><td>RDMA存储网络</td><td>存储内部通信使用 RDMA 网络,可降低时延,提升存储性能</td><td>支持</td><td>不支持</td><td>不支持</td><td>不支持</td></tr></table>",
+      "bbox_image_px": [
+        96,
+        94,
+        1582,
+        1757
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "html": "<table border=\"1\"><tr><td>链接克隆</td><td>基于虚拟机快照实现,实现原理:1)首先源虚拟机会立即创建一个存储快照,并将源镜像置为只读模式。2)链接克隆虚拟机运行时,从源镜像中读取旧数据,将业务虚拟机增改数据写入到链接克隆的快照空间中。</td><td>支持</td><td>不支持</td><td>支持</td><td>链接克隆</td></tr><tr><td>快速全量克隆</td><td>综合全量克隆和链接克隆的优劣势实现。克隆前期,基于链接克隆方式,快速全量克隆虚拟机可以快速启动运行。克隆过程中,超融合后台会生成数据全量克隆的任务,将源镜像一份完整的数据持续复制至快速全量克隆虚拟机的镜像中。数据全量克隆完成后,快速全量克隆虚拟机断开与源虚拟机的链接关系,保持独立。</td><td>支持</td><td>不支持</td><td>支持</td><td>快速全量克隆</td></tr><tr><td>磁盘分卷</td><td>aSAN 支持以磁盘为单位创建分卷,3 主机起步即可,存储分卷更加灵活,更低成本满足多种性能。</td><td>支持</td><td>不支持</td><td>不支持</td><td>磁盘分卷</td></tr><tr><td>信创版本</td><td></td><td>支持</td><td>不支持</td><td>不支持</td><td>信创版本</td></tr><tr><td>RDMA存储网络</td><td>存储内部通信使用 RDMA 网络,可降低时延,提升存储性能</td><td>支持</td><td>不支持</td><td>不支持</td><td>不支持</td></tr></table>",
+      "cross_page_table": {
+        "continues_block_id": "candidate.block.p13.0003",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        96.0,
+        94.0,
+        1582.0,
+        1757.0
+      ],
+      "bbox_normalized": [
+        0.05807623,
+        0.04018811,
+        0.95704779,
+        0.75117572
+      ]
+    },
+    {
+      "block_id": "candidate.block.p14.0004",
+      "type": "title",
+      "text": "交换机配置要求",
+      "bbox_image_px": [
+        94,
+        1785,
+        341,
+        1829
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "level": 3,
+      "bbox_pdf_pt": [
+        94.0,
+        1785.0,
+        341.0,
+        1829.0
+      ],
+      "bbox_normalized": [
+        0.0568663,
+        0.76314664,
+        0.20629159,
+        0.7819581
+      ]
+    },
+    {
+      "block_id": "candidate.block.p14.0005",
+      "type": "text",
+      "text": "基本配置要求",
+      "bbox_image_px": [
+        160,
+        1869,
+        344,
+        1906
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        160.0,
+        1869.0,
+        344.0,
+        1906.0
+      ],
+      "bbox_normalized": [
+        0.09679371,
+        0.79905943,
+        0.20810647,
+        0.81487815
+      ]
+    },
+    {
+      "block_id": "candidate.block.p14.0006",
+      "type": "text",
+      "text": "• 管理、业务、存储、隧道等基于安全合规考虑采用不同 VLAN 隔离。",
+      "bbox_image_px": [
+        160,
+        1946,
+        1055,
+        1986
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        160.0,
+        1946.0,
+        1055.0,
+        1986.0
+      ],
+      "bbox_normalized": [
+        0.09679371,
+        0.83197948,
+        0.63823351,
+        0.8490808
+      ]
+    },
+    {
+      "block_id": "candidate.block.p14.0007",
+      "type": "text",
+      "text": "- 交换机关闭 STP 协议。",
+      "bbox_image_px": [
+        162,
+        2023,
+        488,
+        2061
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        162.0,
+        2023.0,
+        488.0,
+        2061.0
+      ],
+      "bbox_normalized": [
+        0.09800363,
+        0.86489953,
+        0.29522081,
+        0.88114579
+      ]
+    },
+    {
+      "block_id": "candidate.block.p14.0008",
+      "type": "text",
+      "text": "- 交换机 VXLAN 端口开启巨帧。",
+      "bbox_image_px": [
+        162,
+        2100,
+        575,
+        2138
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        162.0,
+        2100.0,
+        575.0,
+        2138.0
+      ],
+      "bbox_normalized": [
+        0.09800363,
+        0.89781958,
+        0.34785239,
+        0.91406584
+      ]
+    },
+    {
+      "block_id": "candidate.block.p14.0009",
+      "type": "text",
+      "text": "- 超融合采用标准链路聚合模式对接对端交换机堆叠组 /M-LAG。",
+      "bbox_image_px": [
+        160,
+        2178,
+        997,
+        2215
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        160.0,
+        2178.0,
+        997.0,
+        2215.0
+      ],
+      "bbox_normalized": [
+        0.09679371,
+        0.93116717,
+        0.6031458,
+        0.94698589
+      ]
+    },
+    {
+      "block_id": "candidate.block.p14.0010",
+      "type": "footer",
+      "text": "版权所有：深信服科技股份有限公司",
+      "bbox_image_px": [
+        36,
+        2266,
+        398,
+        2297
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        36.0,
+        2266.0,
+        398.0,
+        2297.0
+      ],
+      "bbox_normalized": [
+        0.02177858,
+        0.96879008,
+        0.24077435,
+        0.98204361
+      ]
+    },
+    {
+      "block_id": "candidate.block.p14.0011",
+      "type": "page_number",
+      "text": "第14页",
+      "bbox_image_px": [
+        1537,
+        2266,
+        1613,
+        2297
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        1537.0,
+        2266.0,
+        1613.0,
+        2297.0
+      ],
+      "bbox_normalized": [
+        0.92982456,
+        0.96879008,
+        0.97580157,
+        0.98204361
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p14.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p14.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p14.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p14.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p14.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p14.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p14.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p14.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p14.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p14.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p14.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

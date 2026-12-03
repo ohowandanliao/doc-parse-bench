@@ -1,0 +1,345 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_6f7611dc",
+  "page": 1,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-26T09:59:46+00:00",
+  "base_signature_at_write": "19c05c2bcc7e83d3",
+  "signature": "e987cd48ebf37973",
+  "chain_blocks": 7,
+  "annotated_blocks": 7,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0001",
+      "at": "2026-10-26T09:59:46+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p1.0001",
+      "type": "title",
+      "text": "Employment Application",
+      "bbox_image_px": [
+        417,
+        968,
+        478,
+        1532
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "level": 1,
+      "bbox_pdf_pt": [
+        417.0,
+        968.0,
+        478.0,
+        1532.0
+      ],
+      "bbox_normalized": [
+        0.2522686,
+        0.41385207,
+        0.2891712,
+        0.65498076
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0002",
+      "type": "text",
+      "text": "Application Information",
+      "bbox_image_px": [
+        512,
+        1623,
+        550,
+        1953
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        512.0,
+        1623.0,
+        550.0,
+        1953.0
+      ],
+      "bbox_normalized": [
+        0.30973987,
+        0.69388628,
+        0.33272837,
+        0.83497221
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0003",
+      "type": "text",
+      "text": "Full Name: Jane Doe",
+      "bbox_image_px": [
+        577,
+        1675,
+        613,
+        1958
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        577.0,
+        1675.0,
+        613.0,
+        1958.0
+      ],
+      "bbox_normalized": [
+        0.34906231,
+        0.716118,
+        0.3708409,
+        0.83710988
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0004",
+      "type": "text",
+      "text": "Phone Number: 555-0100",
+      "bbox_image_px": [
+        638,
+        1441,
+        683,
+        1962
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        638.0,
+        1441.0,
+        683.0,
+        1962.0
+      ],
+      "bbox_normalized": [
+        0.38596491,
+        0.61607525,
+        0.41318814,
+        0.83882001
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0005",
+      "type": "text",
+      "text": "Home Address: 123 Any Street, Any Town, USA",
+      "bbox_image_px": [
+        684,
+        732,
+        767,
+        1965
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        684.0,
+        732.0,
+        767.0,
+        1965.0
+      ],
+      "bbox_normalized": [
+        0.4137931,
+        0.31295425,
+        0.46400484,
+        0.84010261
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0006",
+      "type": "text",
+      "text": "Mailing Address: same as above",
+      "bbox_image_px": [
+        772,
+        1525,
+        810,
+        1969
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        772.0,
+        1525.0,
+        810.0,
+        1969.0
+      ],
+      "bbox_normalized": [
+        0.46702964,
+        0.65198803,
+        0.49001815,
+        0.84181274
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0007",
+      "type": "table",
+      "text": "Previous Employment History\n\n<table border=1><tr><td>Start Date</td><td>End Date</td><td>Employer Name</td><td>Position Held</td><td>Reason for leaving</td></tr><tr><td>1/15/2009</td><td>6/30/2011</td><td>Any Company</td><td>Assistant baker</td><td>relocated</td></tr><tr><td>7/11/2011</td><td>8/10/2013</td><td>Example Corp.</td><td>Baker</td><td>better opp.</td></tr><tr><td>8/15/2013</td><td>Present</td><td>Any Company</td><td>head baker</td><td>N/A, current</td></tr></table>",
+      "bbox_image_px": [
+        840,
+        416,
+        1236,
+        1993
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "html": "Previous Employment History\n\n<table border=1><tr><td>Start Date</td><td>End Date</td><td>Employer Name</td><td>Position Held</td><td>Reason for leaving</td></tr><tr><td>1/15/2009</td><td>6/30/2011</td><td>Any Company</td><td>Assistant baker</td><td>relocated</td></tr><tr><td>7/11/2011</td><td>8/10/2013</td><td>Example Corp.</td><td>Baker</td><td>better opp.</td></tr><tr><td>8/15/2013</td><td>Present</td><td>Any Company</td><td>head baker</td><td>N/A, current</td></tr></table>",
+      "bbox_pdf_pt": [
+        840.0,
+        416.0,
+        1236.0,
+        1993.0
+      ],
+      "bbox_normalized": [
+        0.50816697,
+        0.17785378,
+        0.7477314,
+        0.85207354
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p1.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

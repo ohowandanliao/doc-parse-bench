@@ -1,0 +1,533 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_a93778ad",
+  "page": 1,
+  "annotator": "anonymous",
+  "revision": 4,
+  "updated_at": "2026-10-26T08:43:29+00:00",
+  "base_signature_at_write": "9d9e2c5aed82f23e",
+  "signature": "5e17d809283ce070",
+  "chain_blocks": 10,
+  "annotated_blocks": 10,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0001",
+      "at": "2026-10-26T08:43:12+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0003",
+      "at": "2026-10-26T08:43:20+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0001",
+      "at": "2026-10-26T08:43:26+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0003",
+      "at": "2026-10-26T08:43:26+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0005",
+      "at": "2026-10-26T08:43:29+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p1.0001",
+      "type": "title",
+      "text": "23. 云停车 V5.0 数据流程思维导图",
+      "bbox_image_px": [
+        241,
+        260,
+        898,
+        304
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "level": 2,
+      "bbox_pdf_pt": [
+        241.0,
+        260.0,
+        898.0,
+        304.0
+      ],
+      "bbox_normalized": [
+        0.14570738,
+        0.11115861,
+        0.54292624,
+        0.12997007
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0002",
+      "type": "text",
+      "text": "用户登录 Xmind 思维导图 中文官方网站",
+      "bbox_image_px": [
+        243,
+        388,
+        870,
+        433
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        243.0,
+        388.0,
+        870.0,
+        433.0
+      ],
+      "bbox_normalized": [
+        0.14691657,
+        0.16588286,
+        0.52599758,
+        0.18512185
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0003",
+      "type": "title",
+      "text": "24. 问题分析与定位",
+      "bbox_image_px": [
+        241,
+        599,
+        643,
+        643
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "level": 2,
+      "bbox_pdf_pt": [
+        241.0,
+        599.0,
+        643.0,
+        643.0
+      ],
+      "bbox_normalized": [
+        0.14570738,
+        0.25609235,
+        0.38875453,
+        0.27490381
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0004",
+      "type": "text",
+      "text": "一般简单问题要先定位是上位机问题还是下位机问题，均无报错的情况下才查通讯链路，要明确的是云停车大部分动作与语音播报都是通过上位机来下发指令，可以通过现场语音播报情况来快速定位问题点，在针对性查询对应日志解决问题。",
+      "bbox_image_px": [
+        241,
+        730,
+        1404,
+        945
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        241.0,
+        730.0,
+        1404.0,
+        945.0
+      ],
+      "bbox_normalized": [
+        0.14570738,
+        0.31209919,
+        0.84885127,
+        0.40401881
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0005",
+      "type": "title",
+      "text": "3.云停车项目的下位机（控制机）日志简单分析",
+      "bbox_image_px": [
+        182,
+        1081,
+        1007,
+        1127
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "level": 1,
+      "bbox_pdf_pt": [
+        182.0,
+        1081.0,
+        1007.0,
+        1127.0
+      ],
+      "bbox_normalized": [
+        0.11003628,
+        0.46216332,
+        0.60882709,
+        0.48182984
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0006",
+      "type": "title",
+      "text": "3.1 基本信息",
+      "bbox_image_px": [
+        243,
+        1212,
+        453,
+        1254
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "level": 2,
+      "bbox_pdf_pt": [
+        243.0,
+        1212.0,
+        453.0,
+        1254.0
+      ],
+      "bbox_normalized": [
+        0.14691657,
+        0.51817016,
+        0.2738815,
+        0.53612655
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0007",
+      "type": "text",
+      "text": "下位机日志获取途径有 2 个，一是在控制机页面-查看配置日志里下载；二是通过 oss 在平台下载。控制机页面获取的日志是实时日志，但一般只会保存近三天的日志，oss 上保存的日志一般为近三个月的日志，但因为是通过数据量上传的设定，oss 上日志一般会比实时日志晚半小时左右（看 9 点的日志需要等到 9 点半，具体时间根据现场数据量不同而不同，低版本下位机程序可能会出现日志丢失情况），oss 上日志根据项目编号和设备 id 来查询。",
+      "bbox_image_px": [
+        241,
+        1300,
+        1406,
+        1771
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        241.0,
+        1300.0,
+        1406.0,
+        1771.0
+      ],
+      "bbox_normalized": [
+        0.14570738,
+        0.55579307,
+        0.85006046,
+        0.75716118
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0008",
+      "type": "text",
+      "text": "云停车下位机日志查询工具",
+      "bbox_image_px": [
+        303,
+        1799,
+        680,
+        1836
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        303.0,
+        1799.0,
+        680.0,
+        1836.0
+      ],
+      "bbox_normalized": [
+        0.18319226,
+        0.76913211,
+        0.41112455,
+        0.78495083
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0009",
+      "type": "title",
+      "text": "3.2 1102/1104 下位机日志分析",
+      "bbox_image_px": [
+        243,
+        1862,
+        736,
+        1904
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "level": 2,
+      "bbox_pdf_pt": [
+        243.0,
+        1862.0,
+        736.0,
+        1904.0
+      ],
+      "bbox_normalized": [
+        0.14691657,
+        0.7960667,
+        0.44498186,
+        0.81402309
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0010",
+      "type": "text",
+      "text": "1102/1104 版本的设备日志由两部分组成:park、std，如下图所示:",
+      "bbox_image_px": [
+        301,
+        1951,
+        1169,
+        1990
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        301.0,
+        1951.0,
+        1169.0,
+        1990.0
+      ],
+      "bbox_normalized": [
+        0.18198307,
+        0.83411714,
+        0.70677146,
+        0.85079094
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p1.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

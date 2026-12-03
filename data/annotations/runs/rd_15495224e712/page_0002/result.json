@@ -1,0 +1,526 @@
+{
+  "status": "CHECK",
+  "sample_id": "rd_15495224e712",
+  "page": 2,
+  "task_count": 3,
+  "trace_count": 2,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_15495224e712",
+    "page": 2,
+    "revision": 3,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p2.0000",
+        "type": "table",
+        "bbox_image_px": [
+          89.352,
+          52.62,
+          1173.986,
+          1575.092
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.line.p2.0000",
+          "pdf.line.p2.0001",
+          "pdf.line.p2.0002",
+          "pdf.line.p2.0003",
+          "pdf.line.p2.0004",
+          "pdf.line.p2.0005",
+          "pdf.line.p2.0006",
+          "pdf.line.p2.0007",
+          "pdf.line.p2.0008",
+          "pdf.line.p2.0009",
+          "pdf.line.p2.0010",
+          "pdf.line.p2.0011",
+          "pdf.line.p2.0012",
+          "pdf.line.p2.0013",
+          "pdf.line.p2.0014",
+          "pdf.line.p2.0015",
+          "pdf.line.p2.0016",
+          "pdf.image.p2.0000",
+          "pdf.image.p2.0001"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0000",
+          "mineru.block.p2.0001",
+          "paddle.block.p2.0000",
+          "paddle.block.p2.0001",
+          "paddle.block.p2.0003",
+          "paddle.block.p2.0005",
+          "paddle.block.p2.0006",
+          "paddle.block.p2.0002",
+          "paddle.block.p2.0004"
+        ],
+        "type_candidates": [
+          "table",
+          "text",
+          "title"
+        ],
+        "issues": [],
+        "html": "<table><tr><td colspan=\"3\">Discipline 4 原因分析</td></tr><tr><td colspan=\"3\">1、不良品 SN 经排查 MES 流程确认为 9 月 1 号上线,因不良进入维修站,9 月 20 号做清机处理。<img src=\"images/6187ede2fd5cb0b0597f68a6c404c9959ec587651498fcc0fc2d8376129c1d0c.jpg\">2、排查 9 月 20 号监控,生产拉线正常生产水桶版产品,未有生产上下水版产品。<img src=\"images/7050e4f17f06701be28bfbc955366276ec7c89e9d5a14252d4640de2d08deac4.jpg\">3、质询生产人员确认为线外清机作业。</td></tr><tr><td>Discipline 5 永久改善对策:</td><td>负责人<img data-image-ref=\"pdf.image.p2.0000\" alt=\"\"><img data-image-ref=\"pdf.image.p2.0001\" alt=\"\"></td><td>完成时间</td></tr><tr><td>1、组织生产人员定义清尾要求,禁止产品在线外做清尾处理,维修完成产品统一归类做好标识,生产协调大线统一安排清机。---责任人:程春生 完成时间:10 月 31 日2、对线外余留的电脑全部清退处理,不允许预留清机设备。---责任人:杨天飞 完成时间:10 月 31 日3、IPQC 巡检时重点检查生产是否有线外清机以及多余电脑设备。---责任人:甘萍 完成时间:10 月 31 日</td><td>杨金光</td><td>2025.10.31</td></tr></table>",
+        "text": "Discipline 4 原因分析\n1、不良品SN 经排查MES 流程确认为9 月1 号上线，因不良进入维修站，9 月20 号做清机处理。\n2、排查9 月20 号监控，生产拉线正常生产水桶版产品，未有生产上下水版产品。\n3、质询生产人员确认为线外清机作业。\nDiscipline 5 永久改善对策：\n负责人\n完成时间\n1、组织生产人员定义清尾要求，禁止产品在线外做清尾处理，维修完成产品统\n一归类做好标识，生产协调大线统一安排清机。\n2025.10.3\n2、对线外余留的电脑全部清退处理，不允许预留清机设备。\n杨金光\n1\n3、IPQC 巡检时重点检查生产是否有线外清机以及多余电脑设备。",
+        "bbox_pdf_pt": [
+          42.8619,
+          25.2567,
+          563.1575,
+          756.017
+        ],
+        "bbox_normalized": [
+          0.072,
+          0.03,
+          0.946,
+          0.898
+        ],
+        "embedded_images": [
+          {
+            "image_ref": "pdf.image.p2.0000",
+            "row": 2,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              106.421,
+              222.093,
+              370.651,
+              374.807
+            ],
+            "bbox_pdf_pt": [
+              51.05,
+              106.6008,
+              177.8,
+              179.9008
+            ],
+            "status": "PASS",
+            "method": "pdf_grid_model_table_image_binding",
+            "evidence_refs": [
+              "pdf.image.p2.0000",
+              "mineru.block.p2.0000",
+              "mineru.block.p2.0001",
+              "paddle.block.p2.0002",
+              "pdf.drawing.p2.0021",
+              "pdf.drawing.p2.0024",
+              "pdf.drawing.p2.0016",
+              "pdf.drawing.p2.0017",
+              "pdf.drawing.p2.0018",
+              "pdf.drawing.p2.0019",
+              "pdf.drawing.p2.0020"
+            ]
+          },
+          {
+            "image_ref": "pdf.image.p2.0001",
+            "row": 2,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              106.421,
+              480.748,
+              409.112,
+              624.816
+            ],
+            "bbox_pdf_pt": [
+              51.05,
+              230.7508,
+              196.25,
+              299.9008
+            ],
+            "status": "PASS",
+            "method": "pdf_grid_model_table_image_binding",
+            "evidence_refs": [
+              "pdf.image.p2.0001",
+              "mineru.block.p2.0000",
+              "mineru.block.p2.0001",
+              "paddle.block.p2.0004",
+              "pdf.drawing.p2.0021",
+              "pdf.drawing.p2.0024",
+              "pdf.drawing.p2.0016",
+              "pdf.drawing.p2.0017",
+              "pdf.drawing.p2.0018",
+              "pdf.drawing.p2.0019",
+              "pdf.drawing.p2.0020"
+            ]
+          }
+        ],
+        "document_table_identity": "rd_15495224e712.table.candidate.block.p1.0001",
+        "cross_page_table": {
+          "document_table_identity": "rd_15495224e712.table.candidate.block.p1.0001",
+          "continues_block_id": "candidate.block.p1.0001",
+          "continued_by_block_id": "candidate.block.p3.0000",
+          "truncated_at_page_end": true,
+          "truncated_at_page_start": true,
+          "repeated_header": null,
+          "has_closing_rule": true,
+          "status": "PASS",
+          "method": "pdf_ruled_grid_cross_page_continuation_quote_verified",
+          "evidence_refs": [
+            "pdf.drawing.p2.0000",
+            "pdf.drawing.p2.0001",
+            "pdf.drawing.p2.0002",
+            "pdf.drawing.p2.0003",
+            "pdf.drawing.p2.0004",
+            "pdf.drawing.p2.0005",
+            "pdf.drawing.p2.0006",
+            "pdf.drawing.p2.0007",
+            "pdf.drawing.p2.0008",
+            "pdf.drawing.p2.0009",
+            "pdf.drawing.p2.0010",
+            "pdf.drawing.p2.0011"
+          ],
+          "part_index": 2,
+          "part_count": 3
+        }
+      },
+      {
+        "block_id": "candidate.block.p2.0001",
+        "type": "footer",
+        "bbox_image_px": [
+          106.526,
+          1667.791,
+          439.127,
+          1694.942
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p2.0017"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0002",
+          "paddle.block.p2.0007"
+        ],
+        "type_candidates": [
+          "footer"
+        ],
+        "issues": [],
+        "text": "表格编号：HCT-QD-025 版本号：A/0",
+        "bbox_pdf_pt": [
+          51.1002,
+          800.5109,
+          210.6479,
+          813.5429
+        ],
+        "bbox_normalized": [
+          0.08583884,
+          0.95085006,
+          0.35384932,
+          0.96632953
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "footer",
+          "repeat_count": 3,
+          "document_page_count": 3,
+          "at_expected_edge": true
+        }
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p2.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "mineru.block.p2.0000",
+              "mineru.block.p2.0001",
+              "paddle.block.p2.0006",
+              "pdf.line.p2.0004",
+              "pdf.line.p2.0005",
+              "pdf.line.p2.0006"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0000",
+            "evidence_refs": [
+              "pdf.line.p2.0000",
+              "pdf.line.p2.0001",
+              "pdf.line.p2.0002",
+              "pdf.line.p2.0003",
+              "pdf.line.p2.0004",
+              "pdf.line.p2.0005",
+              "pdf.line.p2.0006",
+              "pdf.line.p2.0007",
+              "pdf.line.p2.0008",
+              "pdf.line.p2.0009",
+              "pdf.line.p2.0010",
+              "pdf.line.p2.0011",
+              "pdf.line.p2.0012",
+              "pdf.line.p2.0013",
+              "pdf.line.p2.0014",
+              "pdf.line.p2.0015",
+              "pdf.line.p2.0016"
+            ]
+          },
+          "html": {
+            "status": "CHECK",
+            "method": "model_html_candidate",
+            "evidence_refs": [
+              "mineru.block.p2.0000",
+              "mineru.block.p2.0001",
+              "paddle.block.p2.0000",
+              "paddle.block.p2.0001",
+              "paddle.block.p2.0003",
+              "paddle.block.p2.0005",
+              "paddle.block.p2.0006"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0000",
+              "pdf.line.p2.0001",
+              "pdf.line.p2.0002",
+              "pdf.line.p2.0003",
+              "pdf.line.p2.0004",
+              "pdf.line.p2.0005",
+              "pdf.line.p2.0006",
+              "pdf.line.p2.0007",
+              "pdf.line.p2.0008",
+              "pdf.line.p2.0009",
+              "pdf.line.p2.0010",
+              "pdf.line.p2.0011",
+              "pdf.line.p2.0012",
+              "pdf.line.p2.0013",
+              "pdf.line.p2.0014",
+              "pdf.line.p2.0015",
+              "pdf.line.p2.0016"
+            ]
+          },
+          "embedded_images": {
+            "status": "PASS",
+            "method": "pdf_grid_model_table_image_binding",
+            "evidence_refs": [
+              "pdf.image.p2.0001",
+              "mineru.block.p2.0000",
+              "mineru.block.p2.0001",
+              "paddle.block.p2.0004",
+              "pdf.drawing.p2.0021",
+              "pdf.drawing.p2.0024",
+              "pdf.drawing.p2.0016",
+              "pdf.drawing.p2.0017",
+              "pdf.drawing.p2.0018",
+              "pdf.drawing.p2.0019",
+              "pdf.drawing.p2.0020"
+            ]
+          },
+          "cross_page_table": {
+            "status": "PASS",
+            "method": "pdf_ruled_grid_cross_page_continuation_quote_verified",
+            "evidence_refs": [
+              "pdf.drawing.p2.0000",
+              "pdf.drawing.p2.0001",
+              "pdf.drawing.p2.0002",
+              "pdf.drawing.p2.0003",
+              "pdf.drawing.p2.0004",
+              "pdf.drawing.p2.0005",
+              "pdf.drawing.p2.0006",
+              "pdf.drawing.p2.0007",
+              "pdf.drawing.p2.0008",
+              "pdf.drawing.p2.0009",
+              "pdf.drawing.p2.0010",
+              "pdf.drawing.p2.0011"
+            ]
+          }
+        },
+        "candidate.block.p2.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": [
+              "mineru.block.p2.0002",
+              "paddle.block.p2.0007"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0002",
+            "evidence_refs": [
+              "pdf.line.p2.0017"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0017"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [
+      {
+        "field": "html",
+        "issue": "table HTML requires verified PDF grid or table reconstruction tool",
+        "target": "candidate.block.p2.0000",
+        "task_id": "rd_15495224e712.p2.candidate.block.p2.0000.table",
+        "evidence_refs": [
+          "mineru.block.p2.0000",
+          "mineru.block.p2.0001",
+          "paddle.block.p2.0006"
+        ]
+      }
+    ],
+    "operation_log": [
+      {
+        "task_id": "rd_15495224e712.p2.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p2.0000",
+            "type": "table",
+            "evidence_refs": [
+              "mineru.block.p2.0000",
+              "mineru.block.p2.0001",
+              "paddle.block.p2.0006",
+              "pdf.line.p2.0004",
+              "pdf.line.p2.0005",
+              "pdf.line.p2.0006"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [
+      {
+        "task_id": "rd_15495224e712.p2.document_relation.1",
+        "relation": "continuation",
+        "previous_block_id": "candidate.block.p1.0001",
+        "current_block_ids": [
+          "candidate.block.p2.0000"
+        ],
+        "boundary_before": "2、对清尾产品临时在线安排全检。\n1",
+        "boundary_after": "Discipline 4 原因分析",
+        "reason": "Same 8D report/table: page 1 ends within Discipline 3 temporary measures; page 2 top block continues with Discipline 4 and Discipline 5, preserving section numbering and table structure despite the page break.",
+        "table_identity": "rd_15495224e712.table.candidate.block.p1.0001"
+      }
+    ],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "CHECK",
+    "error_count": 0,
+    "review_count": 1,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 1,
+    "unresolved_fields": [
+      {
+        "block_id": "candidate.block.p2.0000",
+        "field": "html",
+        "status": "CHECK"
+      }
+    ],
+    "required_evidence": 17,
+    "claimed_required_evidence": 17,
+    "errors": []
+  },
+  "input_sha256": "1ccebfac67f0118f9347338c743208af749fbc6e8b8cbced4b52942c0b3c05db",
+  "first_pass_title_context": {
+    "confirmed": [],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p2.0000",
+      "type": "table",
+      "type_candidates": [
+        "table",
+        "text",
+        "title"
+      ],
+      "level": null,
+      "text": "Discipline 4 原因分析\n1、不良品SN 经排查MES 流程确认为9 月1 号上线，因不良进入维修站，9 月20 号做清机处理。\n2、排查9 月20 号监控，生产拉线正常生产水桶版产品，未有生产上下水版产品。\n3、质询生产人员确认为线外清机作业。\nDiscipline 5 永久改善对策：\n负责人\n完成时间\n1、组织生产人员定义清尾要求，禁止产品在线外做清尾处理，维修完成产品统\n一归类做好标识，生产协调大线统一安排清机。\n2025.10.3\n2、对线外余留的电脑全部清",
+      "text_tail": "修站，9 月20 号做清机处理。\n2、排查9 月20 号监控，生产拉线正常生产水桶版产品，未有生产上下水版产品。\n3、质询生产人员确认为线外清机作业。\nDiscipline 5 永久改善对策：\n负责人\n完成时间\n1、组织生产人员定义清尾要求，禁止产品在线外做清尾处理，维修完成产品统\n一归类做好标识，生产协调大线统一安排清机。\n2025.10.3\n2、对线外余留的电脑全部清退处理，不允许预留清机设备。\n杨金光\n1\n3、IPQC 巡检时重点检查生产是否有线外清机以及多余电脑设备。",
+      "reading_order": 0,
+      "bbox_image_px": [
+        89.352,
+        52.62,
+        1173.986,
+        1575.092
+      ],
+      "source_refs": [
+        "pdf.line.p2.0000",
+        "pdf.line.p2.0001",
+        "pdf.line.p2.0002",
+        "pdf.line.p2.0003",
+        "pdf.line.p2.0004",
+        "pdf.line.p2.0005",
+        "pdf.line.p2.0006",
+        "pdf.line.p2.0007",
+        "pdf.line.p2.0008",
+        "pdf.line.p2.0009",
+        "pdf.line.p2.0010",
+        "pdf.line.p2.0011",
+        "pdf.line.p2.0012",
+        "pdf.line.p2.0013",
+        "pdf.line.p2.0014",
+        "pdf.line.p2.0015",
+        "pdf.line.p2.0016",
+        "pdf.image.p2.0000",
+        "pdf.image.p2.0001"
+      ],
+      "cross_page_table": {
+        "document_table_identity": "rd_15495224e712.table.candidate.block.p1.0001",
+        "continues_block_id": "candidate.block.p1.0001",
+        "continued_by_block_id": null,
+        "truncated_at_page_end": true,
+        "truncated_at_page_start": true,
+        "repeated_header": null,
+        "has_closing_rule": true,
+        "status": "PASS",
+        "method": "pdf_ruled_grid_cross_page_continuation_quote_verified",
+        "evidence_refs": [
+          "pdf.drawing.p2.0000",
+          "pdf.drawing.p2.0001",
+          "pdf.drawing.p2.0002",
+          "pdf.drawing.p2.0003",
+          "pdf.drawing.p2.0004",
+          "pdf.drawing.p2.0005",
+          "pdf.drawing.p2.0006",
+          "pdf.drawing.p2.0007",
+          "pdf.drawing.p2.0008",
+          "pdf.drawing.p2.0009",
+          "pdf.drawing.p2.0010",
+          "pdf.drawing.p2.0011"
+        ]
+      },
+      "document_table_identity": "rd_15495224e712.table.candidate.block.p1.0001",
+      "table_content": [
+        "<table><tr><td colspan=\"3\">Discipline 4 原因分析</td></tr><tr><td colspan=\"3\">1、不良品 SN 经排查 MES 流程确认为 9 月 1 号上线,因不良进入维修站,9 月 20 号做清机处理。<img src=\"images/6187ede2fd5cb0b0597f68a6c404c9959ec587651498fcc0fc2d8376129c1d0c.jpg\"/>2、排查 9 月 20 号监控,生产拉线正常生产水桶版产品,未有生产上下水版产品。<img src=\"images/7050e4f17f06701be28bfbc955366276ec7c89e9d5a14252d4640de2d08deac4.jpg\"/>3、质询生产人员确认为线外清机作业。</td></tr><tr><td>Discipline 5 永久改善对策:</td><td>负责人</td><td>完成时间</td></tr><tr><td>1、组织生产人员定义清尾要求,禁止产品在线外做清尾处理,维修完成产品统一归类做好标识,生产协调大线统一安排清机。---责任人:程春生 完成时间:10 月 31 日2、对线外余留的电脑全部清退处理,不允许预留清机设备。---责任人:杨天飞 完成时间:10 月 31 日3、IPQC 巡检时重点检查生产是否有线外清机以及多余电脑设备。---责任人:甘萍 完成时间:10 月 31 日</td><td>杨金光</td><td>2025.10.31</td></tr></table>",
+        "<table><tr><td colspan=\"5\">Discipline 5 永久改善对策:</td><td>负责人</td><td>完成时间</td></tr><tr><td colspan=\"5\">1、组织生产人员定义清尾要求,禁止产品在线外做清尾处理,维修完成产品统一归类做好标识,生产协调大线统一安排清机。---责任人:程春生 完成时间:10月31日2、对线外余留的电脑全部清退处理,不允许预留清机设备。---责任人:杨天飞 完成时间:10月31日3、IPQC巡检时重点检查生产是否有线外清机以及多余电脑设备。---责任人:甘萍 完成时间:10月31日</td><td>杨金光</td><td>2025.10.31</td></tr><tr><td colspan=\"5\">Discipline 6 效果确认</td><td>负责人</td><td>完成时间</td></tr><tr><td colspan=\"5\">按以上改善方案持续跟进</td><td>杨金光</td><td>长期</td></tr><tr><td colspan=\"5\">Discipline 7 预防再发生--标准化</td><td>负责人</td><td>完成时间</td></tr><tr><td colspan=\"5\">1、制定维修与清机作业要求。---责任人:程春生/罗凯 完成时间:10月31日<img src=\"images/a568c6bac062a195355f0077985def99d77d7fa1a3c5ae105edb2ad78643f4c1.jpg\"/>4.2清尾工作4.2.1前一个现将产线产生的散料清理完成,拉长根据前面生产的状况以及抛料情况预申请物料开《物料超领单》提前补料生产。4.2.2跟线技术人员和操作员负责收集机器拖料或产线遗留的少量物料,以备补充清尾物料。2、IPQC督查维修以及生产是否按要求执行。3、对未按要求执行者(王顺)进行处罚,同类问题再次发生统一做处罚处理。<img src=\"images/fc9c1d612c55dc033c6e9b7ba373a92175fbbfa36f9e0d6762d238350a510ed2.jpg\"/></td><td>杨金光</td><td>2025.10.31</td></tr><tr><td colspan=\"7\">Discipline 8 相关单位承认,并感谢团队</td></tr><tr><td>制造部</td><td colspan=\"2\">质量部</td><td>工程部</td><td>工程PE</td><td>计划部</td><td>NPI</td></tr><tr><td>程春生</td><td colspan=\"2\">唐华勇</td><td>杨天飞</td><td>周六军</td><td>/</td><td>/</td></tr><tr><td colspan=\"7\"></td></tr><tr><td>核准</td><td colspan=\"2\">阳柏安</td><td>确认</td><td>唐华勇</td><td>制作</td><td>杨金光</td></tr><tr><td colspan=\"2\">客户确认</td><td colspan=\"5\">□接受 □不接受</td></tr><tr><td colspan=\"2\">客户意见</td><td colspan=\"5\"></td></tr><tr><td colspan=\"2\">备注</td><td colspan=\"5\"></td></tr></table>",
+        "<table><tr><td>Discipline 5 永久改善对策：</td><td>负责人</td><td>完成时间</td></tr><tr><td>1、组织生产人员定义清尾要求，禁止产品在线外做清尾处理，维修完成产品统一归类做好标识，生产协调大线统一安排清机。\\n---责任人：程春生 完成时间：10月31日\\n2、对线外余留的电脑全部清退处理，不允许预留清机设备。\\n---责任人：杨天飞 完成时间：10月31日\\n3、IPQC巡检时重点检查生产是否有线外清机以及多余电脑设备。\\n---责任人：甘萍 完成时间：10月31日</td><td>杨金光</td><td>2025.10.31\\n1</td></tr></table>"
+      ],
+      "column_boundaries": [
+        95.1,
+        905.4,
+        1029.4,
+        1169.5
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "footer",
+      "type_candidates": [
+        "footer"
+      ],
+      "level": null,
+      "text": "表格编号：HCT-QD-025 版本号：A/0",
+      "text_tail": "表格编号：HCT-QD-025 版本号：A/0",
+      "reading_order": 1,
+      "bbox_image_px": [
+        106.526,
+        1667.791,
+        439.127,
+        1694.942
+      ],
+      "source_refs": [
+        "pdf.line.p2.0017"
+      ]
+    }
+  ]
+}

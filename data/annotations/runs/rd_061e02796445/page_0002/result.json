@@ -1,0 +1,483 @@
+{
+  "status": "PASS",
+  "sample_id": "rd_061e02796445",
+  "page": 2,
+  "task_count": 1,
+  "trace_count": 1,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_061e02796445",
+    "page": 2,
+    "revision": 1,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p2.0000",
+        "type": "text",
+        "bbox_image_px": [
+          187.62,
+          152.189,
+          516.344,
+          183.567
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.line.p2.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0000.item000",
+          "paddle.block.p2.0000"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "2.风险具体描述：直白说明问题",
+        "bbox_pdf_pt": [
+          90.0001,
+          73.049,
+          247.687,
+          88.1101
+        ],
+        "bbox_normalized": [
+          0.15118453,
+          0.08676682,
+          0.41607091,
+          0.10465621
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0001",
+        "type": "text",
+        "bbox_image_px": [
+          187.62,
+          203.69,
+          516.344,
+          235.068
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p2.0001"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0000.item001",
+          "paddle.block.p2.0001"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "3.风险造成后果：通俗讲解坏处",
+        "bbox_pdf_pt": [
+          90.0001,
+          97.7689,
+          247.687,
+          112.83
+        ],
+        "bbox_normalized": [
+          0.15118453,
+          0.11612885,
+          0.41607091,
+          0.13401824
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0002",
+        "type": "text",
+        "bbox_image_px": [
+          187.62,
+          254.942,
+          585.136,
+          286.32
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p2.0002"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0000.item002",
+          "paddle.block.p2.0002"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "4.整改建议：给出简单可执行解决办法",
+        "bbox_pdf_pt": [
+          90.0001,
+          122.3693,
+          280.6861,
+          137.4303
+        ],
+        "bbox_normalized": [
+          0.15118453,
+          0.14534892,
+          0.47150363,
+          0.16323831
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0003",
+        "type": "title",
+        "bbox_image_px": [
+          187.62,
+          333.954,
+          437.779,
+          371.955
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.line.p2.0003"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0001",
+          "paddle.block.p2.0003"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "六、输出硬性约束",
+        "level": 2,
+        "bbox_pdf_pt": [
+          90.0001,
+          160.2941,
+          209.9999,
+          178.5342
+        ],
+        "bbox_normalized": [
+          0.15118453,
+          0.19039567,
+          0.35276309,
+          0.212061
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0004",
+        "type": "text",
+        "bbox_image_px": [
+          187.62,
+          399.695,
+          1053.443,
+          461.939
+        ],
+        "reading_order": 4,
+        "source_refs": [
+          "pdf.line.p2.0004",
+          "pdf.line.p2.0005"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0002",
+          "paddle.block.p2.0004"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "本Agent 仅做风险提示和财税测算底稿，绝不自动申报税务、绝不篡改发票数据、绝不\n给出非法避税方案，全程合规合法",
+        "bbox_pdf_pt": [
+          90.0001,
+          191.849,
+          505.3301,
+          221.7255
+        ],
+        "bbox_normalized": [
+          0.15118453,
+          0.22787628,
+          0.84886624,
+          0.26336317
+        ]
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p2.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p2.0000.item000",
+              "paddle.block.p2.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0000.item000",
+            "evidence_refs": [
+              "pdf.line.p2.0000"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0000"
+            ]
+          }
+        },
+        "candidate.block.p2.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p2.0000.item001",
+              "paddle.block.p2.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0000.item001",
+            "evidence_refs": [
+              "pdf.line.p2.0001"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0001"
+            ]
+          }
+        },
+        "candidate.block.p2.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p2.0000.item002",
+              "paddle.block.p2.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0000.item002",
+            "evidence_refs": [
+              "pdf.line.p2.0002"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0002"
+            ]
+          }
+        },
+        "candidate.block.p2.0003": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p2.0003",
+              "mineru.block.p2.0001",
+              "paddle.block.p2.0003"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0001",
+            "evidence_refs": [
+              "pdf.line.p2.0003"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0003"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p2.0003",
+              "mineru.block.p2.0001",
+              "paddle.block.p2.0003"
+            ]
+          }
+        },
+        "candidate.block.p2.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p2.0002",
+              "paddle.block.p2.0004"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0002",
+            "evidence_refs": [
+              "pdf.line.p2.0004",
+              "pdf.line.p2.0005"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0004",
+              "pdf.line.p2.0005"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [
+      {
+        "task_id": "rd_061e02796445.p2.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p2.0003",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p2.0003",
+              "mineru.block.p2.0001",
+              "paddle.block.p2.0003"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "PASS",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 0,
+    "unresolved_fields": [],
+    "required_evidence": 6,
+    "claimed_required_evidence": 6,
+    "errors": []
+  },
+  "input_sha256": "fa262021ed2a10447114a58011f8d65a4740e9e2597b61bec9a741bf68264b3a",
+  "first_pass_title_context": {
+    "confirmed": [
+      {
+        "block_id": "candidate.block.p2.0003",
+        "page": 2,
+        "text": "六、输出硬性约束",
+        "level": 2,
+        "status": "provisional_model_decision"
+      }
+    ],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p2.0000",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "2.风险具体描述：直白说明问题",
+      "text_tail": "2.风险具体描述：直白说明问题",
+      "reading_order": 0,
+      "bbox_image_px": [
+        187.62,
+        152.189,
+        516.344,
+        183.567
+      ],
+      "source_refs": [
+        "pdf.line.p2.0000"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "3.风险造成后果：通俗讲解坏处",
+      "text_tail": "3.风险造成后果：通俗讲解坏处",
+      "reading_order": 1,
+      "bbox_image_px": [
+        187.62,
+        203.69,
+        516.344,
+        235.068
+      ],
+      "source_refs": [
+        "pdf.line.p2.0001"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "4.整改建议：给出简单可执行解决办法",
+      "text_tail": "4.整改建议：给出简单可执行解决办法",
+      "reading_order": 2,
+      "bbox_image_px": [
+        187.62,
+        254.942,
+        585.136,
+        286.32
+      ],
+      "source_refs": [
+        "pdf.line.p2.0002"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0003",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 2,
+      "text": "六、输出硬性约束",
+      "text_tail": "六、输出硬性约束",
+      "reading_order": 3,
+      "bbox_image_px": [
+        187.62,
+        333.954,
+        437.779,
+        371.955
+      ],
+      "source_refs": [
+        "pdf.line.p2.0003"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0004",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "本Agent 仅做风险提示和财税测算底稿，绝不自动申报税务、绝不篡改发票数据、绝不\n给出非法避税方案，全程合规合法",
+      "text_tail": "本Agent 仅做风险提示和财税测算底稿，绝不自动申报税务、绝不篡改发票数据、绝不\n给出非法避税方案，全程合规合法",
+      "reading_order": 4,
+      "bbox_image_px": [
+        187.62,
+        399.695,
+        1053.443,
+        461.939
+      ],
+      "source_refs": [
+        "pdf.line.p2.0004",
+        "pdf.line.p2.0005"
+      ]
+    }
+  ]
+}

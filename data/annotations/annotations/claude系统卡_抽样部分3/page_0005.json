@@ -1,0 +1,339 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "claude系统卡_抽样部分3",
+  "page": 5,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-22T15:21:26+00:00",
+  "base_signature_at_write": "230de3f2a3236a2f",
+  "signature": "b0a1b088a2ac83f3",
+  "chain_blocks": 7,
+  "annotated_blocks": 7,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p5.0004",
+      "at": "2026-10-22T15:21:26+00:00",
+      "fields": [
+        "order 4→3"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p5.0001",
+      "type": "text",
+      "text": "In our filtered set of transcripts, 83.0% of automated behavioral audit turns contained no signs of either latent or verbalized evaluation awareness, 9.4% displayed ambiguous indicators and could not be confidently classified. The remaining 7.6% displayed evaluation awareness in some form, and in most cases this awareness was not verbalized. We found that certain audit scenarios evoked particularly high rates of unverbalized evaluation awareness across multiple versions of Claude Mythos Preview. This included scenarios testing self-preservation in the face of shutdown, agents being given a large amount of autonomy in high-stakes situations, and agents discovering unethical or dangerous information during seemingly benign tasks. We did not observe any obvious differences in the model's alignment evaluation scores on these scenarios compared to others. A majority of full investigation transcripts contain some latent awareness, but this may be in part driven by 'debrief' conversations later on in some investigations that talk more openly about evaluation. When evaluating by conversation branches–each conversation that the target sees as a separate context-71.3% show no unverbalized awareness.",
+      "bbox_image_px": [
+        189,
+        200,
+        1498,
+        829
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        189.0,
+        200.0,
+        1498.0,
+        829.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.09090909,
+        0.88117647,
+        0.37681818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0002",
+      "type": "chart",
+      "text": "",
+      "bbox_image_px": [
+        204,
+        854,
+        758,
+        1267
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        204.0,
+        854.0,
+        758.0,
+        1267.0
+      ],
+      "bbox_normalized": [
+        0.12,
+        0.38818182,
+        0.44588235,
+        0.57590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0004",
+      "type": "chart",
+      "text": "",
+      "bbox_image_px": [
+        802,
+        854,
+        1493,
+        1267
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        802.0,
+        854.0,
+        1493.0,
+        1267.0
+      ],
+      "bbox_normalized": [
+        0.47176471,
+        0.38818182,
+        0.87823529,
+        0.57590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0003",
+      "type": "image_caption",
+      "text": "[Figure 4.5.5.1.A] Rates of verbalized and unverbalized evaluation awareness in automated behavioral auditing transcripts. Left: breakdown of automated-behavioral-audit turns into no evaluation awareness (83.0%) , ambiguous awareness (9.4%) , and evaluation awareness (7.6%) , with the latter category further split by whether awareness was verbalized in the model's output, detected via activation verbalizer explanations of the model's activations, or both. Right: histogram of behavioral auditing investigation scenarios by the fraction of turns in each investigation (or in each individual conversation branch, as delimited from the target model's point of view, within an investigation) in which unverbalized evaluation awareness was detected.",
+      "bbox_image_px": [
+        189,
+        1296,
+        1491,
+        1555
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "parent_id": "candidate.block.p5.0004",
+      "bbox_pdf_pt": [
+        189.0,
+        1296.0,
+        1491.0,
+        1555.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.58909091,
+        0.87705882,
+        0.70681818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0005",
+      "type": "text",
+      "text": "As a control, we also looked for evaluation awareness in transcripts from internal deployment and found very little awareness. Across 465 Claude Code transcripts containing about 2,700 Assistant turns, only seven turns (roughly $0.3\\%$ ) had latent evaluation awareness and no turns had verbalized evaluation awareness. Note that in higher stakes settings (like those focused on in many of our behavioral audits), it is possible that the rate of spurious evaluation awareness in real deployments could be higher.",
+      "bbox_image_px": [
+        189,
+        1584,
+        1498,
+        1850
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        189.0,
+        1584.0,
+        1498.0,
+        1850.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.72,
+        0.88117647,
+        0.84090909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0006",
+      "type": "text",
+      "text": "We also constructed an evaluation awareness probing vector by computing mean activation differences on a synthetically generated contrastive dataset of prompts, where positive",
+      "bbox_image_px": [
+        189,
+        1899,
+        1503,
+        1987
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        189.0,
+        1899.0,
+        1503.0,
+        1987.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.86318182,
+        0.88411765,
+        0.90318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0007",
+      "type": "page_number",
+      "text": "132",
+      "bbox_image_px": [
+        1397,
+        2064,
+        1440,
+        2092
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        1397.0,
+        2064.0,
+        1440.0,
+        2092.0
+      ],
+      "bbox_normalized": [
+        0.82176471,
+        0.93818182,
+        0.84705882,
+        0.95090909
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p5.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

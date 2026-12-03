@@ -1,0 +1,405 @@
+{
+  "status": "PASS",
+  "sample_id": "rd_427a8b79d0b7",
+  "page": 2,
+  "task_count": 2,
+  "trace_count": 2,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_427a8b79d0b7",
+    "page": 2,
+    "revision": 2,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p2.0000",
+        "type": "text",
+        "bbox_image_px": [
+          150.303,
+          151.007,
+          1086.832,
+          224.71
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.line.p2.0000",
+          "pdf.line.p2.0001"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0000",
+          "paddle.block.p2.0000"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "助。 （5）开源生态：部分模型采用开源策略，如神农中医药大模型、TCMLLM 等，\n促进学术交流和产业协作。",
+        "bbox_pdf_pt": [
+          72.0999,
+          72.4808,
+          521.35,
+          107.8569
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.08609293,
+          0.87577115,
+          0.12811288
+        ],
+        "cross_page_text": {
+          "continues_block_id": "candidate.block.p1.0009",
+          "continued_by_block_id": null,
+          "confidence_basis": {
+            "edge_geometry": true,
+            "same_column": true,
+            "tail_open": true,
+            "head_not_new_section": true
+          },
+          "evidence_refs": [
+            "pdf.line.p1.0032",
+            "pdf.line.p2.0000",
+            "pdf.line.p2.0001"
+          ],
+          "status": "PASS",
+          "method": "model_cross_page_text_flow"
+        }
+      },
+      {
+        "block_id": "candidate.block.p2.0001",
+        "type": "title",
+        "bbox_image_px": [
+          150.303,
+          256.302,
+          312.906,
+          295.521
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p2.0002"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0001",
+          "paddle.block.p2.0001"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "四、应用前景",
+        "level": 2,
+        "bbox_pdf_pt": [
+          72.0999,
+          123.0205,
+          150.1001,
+          141.845
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.14612429,
+          0.25214021,
+          0.16848404
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0002",
+        "type": "text",
+        "bbox_image_px": [
+          150.303,
+          317.367,
+          1110.389,
+          578.577
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p2.0003",
+          "pdf.line.p2.0004",
+          "pdf.line.p2.0005",
+          "pdf.line.p2.0006",
+          "pdf.line.p2.0007",
+          "pdf.line.p2.0008",
+          "pdf.line.p2.0009"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0002",
+          "paddle.block.p2.0002"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "中医AI 大模型的应用前景广阔。在辅助诊疗方面，可帮助基层医生提升诊疗水平，\n缓解优质医疗资源分布不均的问题；在知识传承方面，可将名医经验数字化、模型化，\n实现中医知识的永久保存和广泛传播；在药物研发方面，可加速中药活性成分的筛选\n和新药开发；在健康管理方面，可为大众提供便捷、专业的中医健康服务。 然而，中\n医AI 大模型的发展也面临数据质量、临床验证、法规监管、伦理安全等方面的挑战。\n未来需要在技术创新、标准制定、应用推广等方面持续努力，推动中医AI 大模型健康\n有序发展。",
+        "bbox_pdf_pt": [
+          72.0999,
+          152.3307,
+          532.6503,
+          277.707
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.180939,
+          0.89475342,
+          0.32986146
+        ]
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p2.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p2.0000",
+              "paddle.block.p2.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0000",
+            "evidence_refs": [
+              "pdf.line.p2.0000",
+              "pdf.line.p2.0001"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0000",
+              "pdf.line.p2.0001"
+            ]
+          },
+          "cross_page_text": {
+            "status": "PASS",
+            "method": "model_cross_page_text_flow",
+            "evidence_refs": [
+              "pdf.line.p1.0032",
+              "pdf.line.p2.0000",
+              "pdf.line.p2.0001"
+            ]
+          }
+        },
+        "candidate.block.p2.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p2.0002",
+              "mineru.block.p2.0001",
+              "paddle.block.p2.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0001",
+            "evidence_refs": [
+              "pdf.line.p2.0002"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0002"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p2.0002",
+              "mineru.block.p2.0001",
+              "paddle.block.p2.0001"
+            ]
+          }
+        },
+        "candidate.block.p2.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p2.0002",
+              "paddle.block.p2.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0002",
+            "evidence_refs": [
+              "pdf.line.p2.0003",
+              "pdf.line.p2.0004",
+              "pdf.line.p2.0005",
+              "pdf.line.p2.0006",
+              "pdf.line.p2.0007",
+              "pdf.line.p2.0008",
+              "pdf.line.p2.0009"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0003",
+              "pdf.line.p2.0004",
+              "pdf.line.p2.0005",
+              "pdf.line.p2.0006",
+              "pdf.line.p2.0007",
+              "pdf.line.p2.0008",
+              "pdf.line.p2.0009"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [
+      {
+        "task_id": "rd_427a8b79d0b7.p2.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p2.0001",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p2.0002",
+              "mineru.block.p2.0001",
+              "paddle.block.p2.0001"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [],
+    "cross_page_relations": [
+      {
+        "task_id": "rd_427a8b79d0b7.p2.cross_page_text.1",
+        "page": 2,
+        "tail_block_id": "candidate.block.p1.0009",
+        "head_block_id": "candidate.block.p2.0000",
+        "relation": "continuous",
+        "status": "PASS",
+        "method": "model_cross_page_text_flow",
+        "evidence_refs": [
+          "pdf.line.p1.0032",
+          "pdf.line.p2.0000",
+          "pdf.line.p2.0001"
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "status": "PASS",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 0,
+    "unresolved_fields": [],
+    "required_evidence": 10,
+    "claimed_required_evidence": 10,
+    "errors": []
+  },
+  "input_sha256": "8d53b9dc9a28430372668b2e777dc3a167356c461fb00af71dead2ea86b68e40",
+  "first_pass_title_context": {
+    "confirmed": [
+      {
+        "block_id": "candidate.block.p2.0001",
+        "page": 2,
+        "text": "四、应用前景",
+        "level": 2,
+        "status": "provisional_model_decision"
+      }
+    ],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p2.0000",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "助。 （5）开源生态：部分模型采用开源策略，如神农中医药大模型、TCMLLM 等，\n促进学术交流和产业协作。",
+      "text_tail": "助。 （5）开源生态：部分模型采用开源策略，如神农中医药大模型、TCMLLM 等，\n促进学术交流和产业协作。",
+      "reading_order": 0,
+      "bbox_image_px": [
+        150.303,
+        151.007,
+        1086.832,
+        224.71
+      ],
+      "source_refs": [
+        "pdf.line.p2.0000",
+        "pdf.line.p2.0001"
+      ],
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p1.0009",
+        "continued_by_block_id": null,
+        "confidence_basis": {
+          "edge_geometry": true,
+          "same_column": true,
+          "tail_open": true,
+          "head_not_new_section": true
+        },
+        "evidence_refs": [
+          "pdf.line.p1.0032",
+          "pdf.line.p2.0000",
+          "pdf.line.p2.0001"
+        ],
+        "status": "PASS",
+        "method": "model_cross_page_text_flow"
+      }
+    },
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 2,
+      "text": "四、应用前景",
+      "text_tail": "四、应用前景",
+      "reading_order": 1,
+      "bbox_image_px": [
+        150.303,
+        256.302,
+        312.906,
+        295.521
+      ],
+      "source_refs": [
+        "pdf.line.p2.0002"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "中医AI 大模型的应用前景广阔。在辅助诊疗方面，可帮助基层医生提升诊疗水平，\n缓解优质医疗资源分布不均的问题；在知识传承方面，可将名医经验数字化、模型化，\n实现中医知识的永久保存和广泛传播；在药物研发方面，可加速中药活性成分的筛选\n和新药开发；在健康管理方面，可为大众提供便捷、专业的中医健康服务。 然而，中\n医AI 大模型的发展也面临数据质量、临床验证、法规监管、伦理安全等方面的挑战。\n未来需要在技术创新、标准制定、应用推广等方面持续努力，推动中医AI 大模型健康\n有序发展。",
+      "text_tail": "中医AI 大模型的应用前景广阔。在辅助诊疗方面，可帮助基层医生提升诊疗水平，\n缓解优质医疗资源分布不均的问题；在知识传承方面，可将名医经验数字化、模型化，\n实现中医知识的永久保存和广泛传播；在药物研发方面，可加速中药活性成分的筛选\n和新药开发；在健康管理方面，可为大众提供便捷、专业的中医健康服务。 然而，中\n医AI 大模型的发展也面临数据质量、临床验证、法规监管、伦理安全等方面的挑战。\n未来需要在技术创新、标准制定、应用推广等方面持续努力，推动中医AI 大模型健康\n有序发展。",
+      "reading_order": 2,
+      "bbox_image_px": [
+        150.303,
+        317.367,
+        1110.389,
+        578.577
+      ],
+      "source_refs": [
+        "pdf.line.p2.0003",
+        "pdf.line.p2.0004",
+        "pdf.line.p2.0005",
+        "pdf.line.p2.0006",
+        "pdf.line.p2.0007",
+        "pdf.line.p2.0008",
+        "pdf.line.p2.0009"
+      ]
+    }
+  ]
+}

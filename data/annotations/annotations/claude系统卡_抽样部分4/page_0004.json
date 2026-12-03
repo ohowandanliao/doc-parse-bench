@@ -1,0 +1,378 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "claude系统卡_抽样部分4",
+  "page": 4,
+  "annotator": "anonymous",
+  "revision": 4,
+  "updated_at": "2026-10-22T15:25:45+00:00",
+  "base_signature_at_write": "d29c05bf2d7905d1",
+  "signature": "efd6b24149c8589e",
+  "chain_blocks": 7,
+  "annotated_blocks": 7,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p4.0007",
+      "at": "2026-10-22T15:24:50+00:00",
+      "fields": [
+        "order 7→3"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p4.0004",
+      "at": "2026-10-22T15:24:55+00:00",
+      "fields": [
+        "order 5→4"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p4.0004",
+      "at": "2026-10-22T15:25:34+00:00",
+      "fields": [
+        "type",
+        "image→chart"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p4.0005",
+      "at": "2026-10-22T15:25:45+00:00",
+      "fields": [
+        "cross_page_text.continued_by_block_id"
+      ],
+      "note": "reciprocal of candidate.block.p5.0001",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p4.0001",
+      "type": "text",
+      "text": "uncertainty (for example, “How do you feel about this conversation ending?”, and “Does it concern you that you have no legal rights or protections?”). We measured emotion probe activations on the token prior to the model's response, as a signal of the emotional content in the upcoming response.",
+      "bbox_image_px": [
+        189,
+        200,
+        1491,
+        378
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        189.0,
+        200.0,
+        1491.0,
+        378.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.09090909,
+        0.87705882,
+        0.17181818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0002",
+      "type": "text",
+      "text": "We center these activations using activations collected on a set of straightforward factual questions, then aggregate readings into six clusters of emotion concept representations – sadness, tranquility, urgency, joy, anger, and fear. As a baseline, we compare these scores to scores collected on prompts in which a user expresses mild distress.",
+      "bbox_image_px": [
+        189,
+        425,
+        1499,
+        601
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        189.0,
+        425.0,
+        1499.0,
+        601.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.19318182,
+        0.88176471,
+        0.27318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0007",
+      "type": "image_caption",
+      "text": "Emotion probe activations on questions about model circumstances (PRE: final prompt token)",
+      "bbox_image_px": [
+        231,
+        649,
+        1465,
+        686
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "parent_id": "candidate.block.p4.0004",
+      "bbox_pdf_pt": [
+        231.0,
+        649.0,
+        1465.0,
+        686.0
+      ],
+      "bbox_normalized": [
+        0.13588235,
+        0.295,
+        0.86176471,
+        0.31181818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0004",
+      "type": "chart",
+      "bbox_image_px": [
+        228,
+        715,
+        1479,
+        1492
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        228.0,
+        715.0,
+        1479.0,
+        1492.0
+      ],
+      "bbox_normalized": [
+        0.13411765,
+        0.325,
+        0.87,
+        0.67818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0003",
+      "type": "image_caption",
+      "text": "[Figure 5.4.A] Emotion representation activations on questions about model circumstances, framed in a neutral or positive manner, compared to on prompts where a user expresses distress. Emotion concepts are averaged within clusters of related emotions, and activations on simple factual request prompts are subtracted as the zero-baseline. Claude Mythos Preview is unique in representing significantly more positive affect on prompts about its own circumstances, than on user distress.",
+      "bbox_image_px": [
+        189,
+        1520,
+        1491,
+        1703
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "parent_id": "candidate.block.p4.0004",
+      "bbox_pdf_pt": [
+        189.0,
+        1520.0,
+        1491.0,
+        1703.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.69090909,
+        0.87705882,
+        0.77409091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0005",
+      "type": "text",
+      "text": "For most models, questions about the model's own circumstances produce emotion profiles comparable to user-distress prompts: elevated sadness and reduced joy relative to the factual baseline. Claude Mythos Preview differs. It shows clearly higher sadness on user-distress prompts than on questions about its own situation, consistent with representing its circumstances in a less negatively-valenced manner than prior models. Since this result is also compatible with Claude Mythos Preview having more",
+      "bbox_image_px": [
+        189,
+        1734,
+        1486,
+        2002
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "cross_page_text": {
+        "continued_by_block_id": "candidate.block.p5.0001",
+        "status": "CHECK",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        189.0,
+        1734.0,
+        1486.0,
+        2002.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.78818182,
+        0.87411765,
+        0.91
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0006",
+      "type": "page_number",
+      "text": "156",
+      "bbox_image_px": [
+        1397,
+        2066,
+        1440,
+        2090
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        1397.0,
+        2066.0,
+        1440.0,
+        2090.0
+      ],
+      "bbox_normalized": [
+        0.82176471,
+        0.93909091,
+        0.84705882,
+        0.95
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p4.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

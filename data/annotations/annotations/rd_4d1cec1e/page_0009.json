@@ -1,0 +1,1415 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_4d1cec1e",
+  "page": 9,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-10-27T09:57:40+00:00",
+  "base_signature_at_write": "607875912a6b92be",
+  "signature": "d6139530697cd9ae",
+  "chain_blocks": 33,
+  "annotated_blocks": 32,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "delete",
+      "block_id": "candidate.block.p9.0033",
+      "at": "2026-10-26T09:39:35+00:00",
+      "fields": [
+        "deleted"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p9.0003",
+      "at": "2026-10-27T09:57:28+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p9.0031",
+      "at": "2026-10-27T09:57:40+00:00",
+      "fields": [
+        "cross_page_text.continued_by_block_id"
+      ],
+      "note": "reciprocal of candidate.block.p10.0003",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p9.0001",
+      "type": "header",
+      "text": "中华血液学杂志2025年10月第46卷第10期 Chin J Hematol, October 2025, Vol. 46, No. 10",
+      "bbox_image_px": [
+        228,
+        205,
+        1112,
+        236
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        228.0,
+        205.0,
+        1112.0,
+        236.0
+      ],
+      "bbox_normalized": [
+        0.12694878,
+        0.08591785,
+        0.61915367,
+        0.09891031
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0002",
+      "type": "page_number",
+      "text": "·889·",
+      "bbox_image_px": [
+        1510,
+        208,
+        1570,
+        234
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1510.0,
+        208.0,
+        1570.0,
+        234.0
+      ],
+      "bbox_normalized": [
+        0.84075724,
+        0.08717519,
+        0.87416481,
+        0.09807209
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0003",
+      "type": "text",
+      "text": "10.1182/blood-2010-02-267476.",
+      "bbox_image_px": [
+        284,
+        272,
+        578,
+        301
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p8.0022",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        284.0,
+        272.0,
+        578.0,
+        301.0
+      ],
+      "bbox_normalized": [
+        0.15812918,
+        0.11399832,
+        0.32182628,
+        0.12615256
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0004",
+      "type": "text",
+      "text": "[12] Rossi D, Bertoni F, Zucca E. Marginal-Zone Lymphomas [J]. N Engl J Med, 2022, 386 (6): 568-581. DOI: 10.1056/NEJMra2102568.",
+      "bbox_image_px": [
+        226,
+        305,
+        873,
+        403
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        226.0,
+        305.0,
+        873.0,
+        403.0
+      ],
+      "bbox_normalized": [
+        0.12583519,
+        0.127829,
+        0.48608018,
+        0.16890193
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0005",
+      "type": "text",
+      "text": "[13] 中国抗癌协会血液肿瘤专业委员会, 中华医学会血液学分会淋巴细胞疾病学组, 中国惰性淋巴瘤协作组. 惰性B细胞淋巴瘤诊断与鉴别诊断中国专家共识(2025年版)[J]. 中华血液学杂志, 2025, 46(7): 601-610. DOI: 10.3760/cma.j.cn121090-20250220-00081.",
+      "bbox_image_px": [
+        226,
+        410,
+        871,
+        577
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        226.0,
+        410.0,
+        871.0,
+        577.0
+      ],
+      "bbox_normalized": [
+        0.12583519,
+        0.17183571,
+        0.48496659,
+        0.24182733
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0006",
+      "type": "text",
+      "text": "Hematological Oncology Committee of China Anti-Cancer Association; Lymphoid Disease Group, Chinese Society of Hematology, Chinese Medical Association; Chinese Working Group for indolent lymphoma. Expert consensus on the diagnosis and differential diagnosis of indolent B-cell lymphomas in China (2025) [J]. Chin J Hematol, 2025, 46(7): 601-610. DOI: 10.3760/cma.j.cn121090-20250220-00081.",
+      "bbox_image_px": [
+        280,
+        585,
+        873,
+        823
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        280.0,
+        585.0,
+        873.0,
+        823.0
+      ],
+      "bbox_normalized": [
+        0.155902,
+        0.24518022,
+        0.48608018,
+        0.34492875
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0007",
+      "type": "text",
+      "text": "[14] Cheson BD, Fisher RI, Barrington SF, et al. Recommendations for initial evaluation, staging, and response assessment of Hodgkin and non-Hodgkin lymphoma: the Lugano classification[J]. J Clin Oncol, 2014, 32 (27): 3059-3068. DOI: 10.1200/JCO.2013.54.8800.",
+      "bbox_image_px": [
+        226,
+        828,
+        873,
+        995
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        226.0,
+        828.0,
+        873.0,
+        995.0
+      ],
+      "bbox_normalized": [
+        0.12583519,
+        0.34702431,
+        0.48608018,
+        0.41701593
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0008",
+      "type": "text",
+      "text": "[15] Rohatiner A, d'Amore F, Coiffier B, et al. Report on a workshop convened to discuss the pathological and staging classifications of gastrointestinal tract lymphoma [J]. Ann Oncol, 1994, 5(5): 397-400. DOI: 10.1093/oxfordjournals.annonc.a058869.",
+      "bbox_image_px": [
+        226,
+        1000,
+        871,
+        1136
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        226.0,
+        1000.0,
+        871.0,
+        1136.0
+      ],
+      "bbox_normalized": [
+        0.12583519,
+        0.41911148,
+        0.48496659,
+        0.47611065
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0009",
+      "type": "text",
+      "text": "[16] Cheah CY, Seymour JF. Marginal zone lymphoma: 2023 update on diagnosis and management [J]. Am J Hematol, 2023, 98(10): 1645-1657. DOI: 10.1002/ajh.27058.",
+      "bbox_image_px": [
+        226,
+        1141,
+        871,
+        1241
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        226.0,
+        1141.0,
+        871.0,
+        1241.0
+      ],
+      "bbox_normalized": [
+        0.12583519,
+        0.4782062,
+        0.48496659,
+        0.52011735
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0010",
+      "type": "text",
+      "text": "[17] Arcaini L, Lazzarino M, Colombo N, et al. Splenic marginal zone lymphoma: a prognostic model for clinical use[J]. Blood, 2006, 107(12): 4643-4649. DOI: 10.1182/blood-2005-11-4659.",
+      "bbox_image_px": [
+        226,
+        1245,
+        871,
+        1343
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        226.0,
+        1245.0,
+        871.0,
+        1343.0
+      ],
+      "bbox_normalized": [
+        0.12583519,
+        0.5217938,
+        0.48496659,
+        0.56286672
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0011",
+      "type": "text",
+      "text": "[18] Montalbán C, Abraira V, Arcaini L, et al. Risk stratification for Splenic Marginal Zone Lymphoma based on haemoglobin concentration, platelet count, high lactate dehydrogenase level and extrahilar lymphadenopathy: development and validation on 593 cases[J]. Br J Haematol, 2012, 159(2): 164-171. DOI: 10.1111/bjh.12011.",
+      "bbox_image_px": [
+        226,
+        1348,
+        873,
+        1551
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        226.0,
+        1348.0,
+        873.0,
+        1551.0
+      ],
+      "bbox_normalized": [
+        0.12583519,
+        0.56496228,
+        0.48608018,
+        0.65004191
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0012",
+      "type": "text",
+      "text": "[19] Yi SH, Yan YT, Xiong WT, et al. Distinct clinical characteristics draw a new prognostic model for splenic marginal zone lymphoma in HBV high prevalent region [J]. Oncotarget, 2017, 8(58): 98757-98770. DOI: 10.18632/oncotarget.21931.",
+      "bbox_image_px": [
+        226,
+        1558,
+        873,
+        1692
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        226.0,
+        1558.0,
+        873.0,
+        1692.0
+      ],
+      "bbox_normalized": [
+        0.12583519,
+        0.65297569,
+        0.48608018,
+        0.70913663
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0013",
+      "type": "text",
+      "text": "[20] Lyu R, Wang T, Wang Y, et al. Undetectable minimal residual disease is an independent prognostic factor in splenic marginal zone lymphoma [J]. Br J Haematol, 2021, 194(5): 862-869. DOI: 10.1111/bjh.17703.",
+      "bbox_image_px": [
+        226,
+        1696,
+        873,
+        1830
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        226.0,
+        1696.0,
+        873.0,
+        1830.0
+      ],
+      "bbox_normalized": [
+        0.12583519,
+        0.71081308,
+        0.48608018,
+        0.76697402
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0014",
+      "type": "text",
+      "text": "[21] Luminari S, Bommier C, Fabbri N, et al. Marginal zone lymphoma international prognostic index (MZL-IPI): a prognostic score for the entire spectrum of marginal zone lymphomas. a FIL and SPORE-MER study [J]. Hematol Oncol, 2023, 41(Supplment 2): 102-103. DOI: 10.1002/hon.3163_63.",
+      "bbox_image_px": [
+        226,
+        1835,
+        873,
+        2004
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "bbox_pdf_pt": [
+        226.0,
+        1835.0,
+        873.0,
+        2004.0
+      ],
+      "bbox_normalized": [
+        0.12583519,
+        0.76906957,
+        0.48608018,
+        0.83989941
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0015",
+      "type": "text",
+      "text": "[22] Tracy SI, Larson MC, Feldman AL, et al. The utility of prognostic indices, early events, and histological subtypes on predicting outcomes in non-follicular indolent B-cell lymphomas [J]. Am J Hematol, 2019, 94(6): 658-666. DOI: 10.1002/ajh.25473.",
+      "bbox_image_px": [
+        226,
+        2009,
+        873,
+        2143
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "bbox_pdf_pt": [
+        226.0,
+        2009.0,
+        873.0,
+        2143.0
+      ],
+      "bbox_normalized": [
+        0.12583519,
+        0.84199497,
+        0.48608018,
+        0.89815591
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0016",
+      "type": "text",
+      "text": "[23] Epperla N, Zhao Q, Karmali R, et al. Impact of detectable mono-",
+      "bbox_image_px": [
+        226,
+        2147,
+        873,
+        2181
+      ],
+      "source_refs": [],
+      "reading_order": 15,
+      "bbox_pdf_pt": [
+        226.0,
+        2147.0,
+        873.0,
+        2181.0
+      ],
+      "bbox_normalized": [
+        0.12583519,
+        0.89983236,
+        0.48608018,
+        0.91408215
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0017",
+      "type": "text",
+      "text": "clonal protein at diagnosis on outcomes in marginal zone lymphoma: a multicenter cohort study[J]. Blood Adv, 2023, 7(17): 5038-5046. DOI: 10.1182/bloodadvances.2023010133.",
+      "bbox_image_px": [
+        979,
+        272,
+        1570,
+        370
+      ],
+      "source_refs": [],
+      "reading_order": 16,
+      "bbox_pdf_pt": [
+        979.0,
+        272.0,
+        1570.0,
+        370.0
+      ],
+      "bbox_normalized": [
+        0.54510022,
+        0.11399832,
+        0.87416481,
+        0.15507125
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0018",
+      "type": "text",
+      "text": "[24] Grover NS, Annunzio K, Watkins M, et al. Evaluation of Ki-67 expression and large cell content as prognostic markers in MZL: a multicenter cohort study [J]. Blood Cancer J, 2024, 14(1): 182. DOI: 10.1038/s41408-024-01162-z.",
+      "bbox_image_px": [
+        925,
+        377,
+        1572,
+        508
+      ],
+      "source_refs": [],
+      "reading_order": 17,
+      "bbox_pdf_pt": [
+        925.0,
+        377.0,
+        1572.0,
+        508.0
+      ],
+      "bbox_normalized": [
+        0.51503341,
+        0.15800503,
+        0.8752784,
+        0.21290863
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0019",
+      "type": "text",
+      "text": "[25] Thieblemont C, Cascione L, Conconi A, et al. A MALT lymphoma prognostic index [J]. Blood, 2017, 130(12): 1409-1417. DOI: 10.1182/blood-2017-03-771915.",
+      "bbox_image_px": [
+        925,
+        515,
+        1570,
+        613
+      ],
+      "source_refs": [],
+      "reading_order": 18,
+      "bbox_pdf_pt": [
+        925.0,
+        515.0,
+        1570.0,
+        613.0
+      ],
+      "bbox_normalized": [
+        0.51503341,
+        0.21584241,
+        0.87416481,
+        0.25691534
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0020",
+      "type": "text",
+      "text": "[26] Arcaini L, Lazzarino M, Colombo N, et al. Splenic marginal zone lymphoma: a prognostic model for clinical use [J]. Blood, 2006, 107(12): 4643-4649. DOI: 10.1182/blood-2005-11-4659.",
+      "bbox_image_px": [
+        925,
+        618,
+        1570,
+        716
+      ],
+      "source_refs": [],
+      "reading_order": 19,
+      "bbox_pdf_pt": [
+        925.0,
+        618.0,
+        1570.0,
+        716.0
+      ],
+      "bbox_normalized": [
+        0.51503341,
+        0.2590109,
+        0.87416481,
+        0.30008382
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0021",
+      "type": "text",
+      "text": "[27] Montalban C, Abraira V, Arcaini L, et al. Simplification of risk stratification for splenic marginal zone lymphoma: a point-based score for practical use[J]. Leuk Lymphoma, 2014, 55(4): 929-931. DOI: 10.3109/10428194.2013.818143.",
+      "bbox_image_px": [
+        925,
+        721,
+        1570,
+        857
+      ],
+      "source_refs": [],
+      "reading_order": 20,
+      "bbox_pdf_pt": [
+        925.0,
+        721.0,
+        1570.0,
+        857.0
+      ],
+      "bbox_normalized": [
+        0.51503341,
+        0.30217938,
+        0.87416481,
+        0.35917854
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0022",
+      "type": "text",
+      "text": "[28] Zucca E, Arcaini L, Buske C, et al. Marginal zone lymphomas: ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up [J]. Ann Oncol, 2020, 31(1): 17-29. DOI: 10.1016/j.annonc.2019.10.010.",
+      "bbox_image_px": [
+        925,
+        861,
+        1570,
+        995
+      ],
+      "source_refs": [],
+      "reading_order": 21,
+      "bbox_pdf_pt": [
+        925.0,
+        861.0,
+        1570.0,
+        995.0
+      ],
+      "bbox_normalized": [
+        0.51503341,
+        0.36085499,
+        0.87416481,
+        0.41701593
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0023",
+      "type": "text",
+      "text": "[29] Kiesewetter B, Raderer M. Antibiotic therapy in nongastrointestinal MALT lymphoma: a review of the literature [J]. Blood, 2013, 122(8): 1350-1357. DOI: 10.1182/blood-2013-02-486522.",
+      "bbox_image_px": [
+        925,
+        1002,
+        1570,
+        1100
+      ],
+      "source_refs": [],
+      "reading_order": 22,
+      "bbox_pdf_pt": [
+        925.0,
+        1002.0,
+        1570.0,
+        1100.0
+      ],
+      "bbox_normalized": [
+        0.51503341,
+        0.41994971,
+        0.87416481,
+        0.46102263
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0024",
+      "type": "text",
+      "text": "[30] Ferreri AJ, Ponzoni M, Guidoboni M, et al. Bacteria-eradicating therapy with doxycycline in ocular adnexal MALT lymphoma: a multicenter prospective trial [J]. J Natl Cancer Inst, 2006, 98(19): 1375-1382. DOI: 10.1093/jnci/djj373.",
+      "bbox_image_px": [
+        925,
+        1105,
+        1570,
+        1241
+      ],
+      "source_refs": [],
+      "reading_order": 23,
+      "bbox_pdf_pt": [
+        925.0,
+        1105.0,
+        1570.0,
+        1241.0
+      ],
+      "bbox_normalized": [
+        0.51503341,
+        0.46311819,
+        0.87416481,
+        0.52011735
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0025",
+      "type": "text",
+      "text": "[31] Merli M, Arcaini L. Management of marginal zone lymphomas [J]. Hematology Am Soc Hematol Educ Program, 2022, 2022 (1): 676-687. DOI: 10.1182/hematology.2022000362.",
+      "bbox_image_px": [
+        925,
+        1245,
+        1570,
+        1343
+      ],
+      "source_refs": [],
+      "reading_order": 24,
+      "bbox_pdf_pt": [
+        925.0,
+        1245.0,
+        1570.0,
+        1343.0
+      ],
+      "bbox_normalized": [
+        0.51503341,
+        0.5217938,
+        0.87416481,
+        0.56286672
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0026",
+      "type": "text",
+      "text": "[32] Hermine O, Lefrère F, Bronowicki JP, et al. Regression of splenic lymphoma with villous lymphocytes after treatment of hepatitis C virus infection[J]. N Engl J Med, 2002, 347(2): 89-94. DOI: 10.1056/NEJMoa013376.",
+      "bbox_image_px": [
+        925,
+        1348,
+        1572,
+        1482
+      ],
+      "source_refs": [],
+      "reading_order": 25,
+      "bbox_pdf_pt": [
+        925.0,
+        1348.0,
+        1572.0,
+        1482.0
+      ],
+      "bbox_normalized": [
+        0.51503341,
+        0.56496228,
+        0.8752784,
+        0.62112322
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0027",
+      "type": "text",
+      "text": "[33] Arcaini L, Vallisa D, Rattotti S, et al. Antiviral treatment in patients with indolent B-cell lymphomas associated with HCV infection: a study of the Fondazione Italiana Linfomi[J]. Ann Oncol, 2014, 25(7): 1404-1410. DOI: 10.1093/annonc/mdu166.",
+      "bbox_image_px": [
+        925,
+        1489,
+        1570,
+        1620
+      ],
+      "source_refs": [],
+      "reading_order": 26,
+      "bbox_pdf_pt": [
+        925.0,
+        1489.0,
+        1570.0,
+        1620.0
+      ],
+      "bbox_normalized": [
+        0.51503341,
+        0.624057,
+        0.87416481,
+        0.6789606
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0028",
+      "type": "text",
+      "text": "[34] Merli M, Rattotti S, Spina M, et al. Direct-acting antivirals as primary treatment for hepatitis C virus-associated indolent non-Hodgkin lymphomas: The BArT study of the Fondazione Italiana Linfomi[J]. J Clin Oncol, 2022, 40(35): 4060-4070. DOI: 10.1200/JCO.22.00668.",
+      "bbox_image_px": [
+        925,
+        1627,
+        1570,
+        1794
+      ],
+      "source_refs": [],
+      "reading_order": 27,
+      "bbox_pdf_pt": [
+        925.0,
+        1627.0,
+        1570.0,
+        1794.0
+      ],
+      "bbox_normalized": [
+        0.51503341,
+        0.68189438,
+        0.87416481,
+        0.751886
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0029",
+      "type": "text",
+      "text": "[35] Gunther JR, Xu J, Bhutani MS, et al. Response-adapted ultra-low-dose 4 Gy radiation as definitive therapy of gastric MALT lymphoma: a single-centre, pilot trial [J]. Lancet Haematol, 2024, 11(7): e521-e529. DOI: 10.1016/S2352-3026(24)00133-9.",
+      "bbox_image_px": [
+        925,
+        1799,
+        1570,
+        1968
+      ],
+      "source_refs": [],
+      "reading_order": 28,
+      "bbox_pdf_pt": [
+        925.0,
+        1799.0,
+        1570.0,
+        1968.0
+      ],
+      "bbox_normalized": [
+        0.51503341,
+        0.75398156,
+        0.87416481,
+        0.8248114
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0030",
+      "type": "text",
+      "text": "[36] Wang XY, Zhang XM, Wang L, et al. Low-dose moderate hypofractionated radiotherapy for indolent non-Hodgkin lymphoma: a multicentre, single-arm, phase 2 trial [J]. Lancet Haematol, 2025, 12(6): e442-e450. DOI: 10.1016/S2352-3026(25)00071-7.",
+      "bbox_image_px": [
+        925,
+        1976,
+        1570,
+        2143
+      ],
+      "source_refs": [],
+      "reading_order": 29,
+      "bbox_pdf_pt": [
+        925.0,
+        1976.0,
+        1570.0,
+        2143.0
+      ],
+      "bbox_normalized": [
+        0.51503341,
+        0.82816429,
+        0.87416481,
+        0.89815591
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0031",
+      "type": "text",
+      "text": "[37] Broccoli A, Zinzani PL. How do we sequence therapy for mar-",
+      "bbox_image_px": [
+        925,
+        2147,
+        1570,
+        2181
+      ],
+      "source_refs": [],
+      "reading_order": 30,
+      "cross_page_text": {
+        "continued_by_block_id": "candidate.block.p10.0003",
+        "status": "CHECK",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        925.0,
+        2147.0,
+        1570.0,
+        2181.0
+      ],
+      "bbox_normalized": [
+        0.51503341,
+        0.89983236,
+        0.87416481,
+        0.91408215
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0032",
+      "type": "footer",
+      "text": "中梁器掌金杂志社\nChinese Medical Association Publishing House",
+      "bbox_image_px": [
+        199,
+        2205,
+        471,
+        2274
+      ],
+      "source_refs": [],
+      "reading_order": 31,
+      "bbox_pdf_pt": [
+        199.0,
+        2205.0,
+        471.0,
+        2274.0
+      ],
+      "bbox_normalized": [
+        0.11080178,
+        0.92414082,
+        0.26224944,
+        0.95305951
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p9.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0016": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0017": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0018": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0019": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0020": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0021": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0022": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0023": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0024": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0025": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0026": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0027": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0028": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0029": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0030": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0031": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0032": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

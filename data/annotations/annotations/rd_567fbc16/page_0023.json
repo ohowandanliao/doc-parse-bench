@@ -1,0 +1,562 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_567fbc16",
+  "page": 23,
+  "annotator": "anonymous",
+  "revision": 7,
+  "updated_at": "2026-10-24T06:54:31+00:00",
+  "base_signature_at_write": "9cda5dd4244f3434",
+  "signature": "27227a31feb02704",
+  "chain_blocks": 10,
+  "annotated_blocks": 10,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p23.0002",
+      "at": "2026-10-24T06:53:44+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p23.0002",
+      "at": "2026-10-24T06:53:46+00:00",
+      "fields": [
+        "cross_page_table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p23.0010",
+      "at": "2026-10-24T06:53:55+00:00",
+      "fields": [
+        "type",
+        "table_caption→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "retype",
+      "block_id": "candidate.block.p23.0006",
+      "at": "2026-10-24T06:53:55+00:00",
+      "fields": [
+        "type",
+        "table_caption→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p23.0004",
+      "at": "2026-10-24T06:54:07+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p23.0010",
+      "at": "2026-10-24T06:54:14+00:00",
+      "fields": [
+        "order 10→4"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p23.0008",
+      "at": "2026-10-24T06:54:22+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p23.0007",
+      "at": "2026-10-24T06:54:31+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p23.0001",
+      "type": "header",
+      "text": "INNER MONGOLIA YILI INDUSTRIAL GROUP CO.,LTD.",
+      "bbox_image_px": [
+        78,
+        29,
+        794,
+        62
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        78.0,
+        29.0,
+        794.0,
+        62.0
+      ],
+      "bbox_normalized": [
+        0.04588235,
+        0.01318182,
+        0.46705882,
+        0.02818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p23.0002",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>呼市科委</td><td>25,000.00</td><td></td><td>无息</td></tr><tr><td>呼市财政局</td><td>3,340,000.00</td><td>85-90年</td><td>无息</td></tr><tr><td>呼市财政局--农财科</td><td>1,000,000.00</td><td>96.5-98.5</td><td>4.8%</td></tr><tr><td>呼盟财政局</td><td>4,168,216.00</td><td></td><td>7.2%</td></tr><tr><td>合计</td><td>8,797,216.00</td><td></td><td></td></tr></table>",
+      "bbox_image_px": [
+        76,
+        141,
+        1117,
+        359
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "html": "<table border=\"1\"><tr><td>呼市科委</td><td>25,000.00</td><td></td><td>无息</td><td></td></tr><tr><td>呼市财政局</td><td>3,340,000.00</td><td>85-90年</td><td>无息</td><td></td></tr><tr><td>呼市财政局--农财科</td><td>1,000,000.00</td><td>96.5-98.5</td><td>4.8%</td><td></td></tr><tr><td>呼盟财政局</td><td>4,168,216.00</td><td></td><td>7.2%</td><td></td></tr><tr><td>合 计</td><td>8,797,216.00</td><td></td><td></td><td></td></tr></table>\n",
+      "cross_page_table": {
+        "continues_block_id": "candidate.block.p22.0017",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        76.0,
+        141.0,
+        1117.0,
+        359.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.06409091,
+        0.65705882,
+        0.16318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p23.0003",
+      "type": "footnote",
+      "text": "较期初增长53.56%，主要是增加了合并子公司扎兰屯乳业公司的借款。",
+      "bbox_image_px": [
+        131,
+        365,
+        983,
+        400
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        131.0,
+        365.0,
+        983.0,
+        400.0
+      ],
+      "bbox_normalized": [
+        0.07705882,
+        0.16590909,
+        0.57823529,
+        0.18181818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p23.0010",
+      "type": "text",
+      "text": "28、股本",
+      "bbox_image_px": [
+        76,
+        455,
+        197,
+        488
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        76.0,
+        455.0,
+        197.0,
+        488.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.20681818,
+        0.11588235,
+        0.22181818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p23.0004",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>股份</td><td>期初数</td><td>本次变动增减</td><td>期末数</td></tr><tr><td>类别</td><td></td><td></td><td></td></tr><tr><td>一、未上市流通股份</td><td></td><td></td><td></td></tr><tr><td>1、发起人股份</td><td></td><td></td><td></td></tr><tr><td>其中:国家拥有股份</td><td>33,028,743.00</td><td></td><td>33,028,743.00</td></tr><tr><td>境内法人持有股份</td><td>9,710,220.00</td><td></td><td>9,710,220.00</td></tr><tr><td>2、募集法人股份</td><td>24,038,176.00</td><td></td><td>24,038,176.00</td></tr><tr><td>3、内部职工股</td><td>8,740,232.00</td><td>-8,740,232.00</td><td>0.00</td></tr><tr><td>4、优先股或其他</td><td></td><td></td><td></td></tr><tr><td>其中:转配股</td><td>10,313,699.00</td><td></td><td>10,313,699.00</td></tr><tr><td>未上市流通股合计</td><td>85,831,070.00</td><td>-8,740,232.00</td><td>77,090,838.00</td></tr><tr><td>(二) 已上市流通股份</td><td></td><td></td><td></td></tr><tr><td>1、人民币普通股</td><td>60,840,000.00</td><td>+8,740,232.00</td><td>69,580,232.00</td></tr><tr><td>已上市流通股份合计</td><td>60,840,000.00</td><td>+8,740,232.00</td><td>69,580,232.00</td></tr><tr><td>(三)股份总数</td><td>146,671,070.00</td><td>0.00</td><td>146,671,070.00</td></tr></table>",
+      "bbox_image_px": [
+        76,
+        497,
+        1386,
+        1159
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "html": "<table border=\"1\"><tr><td>股 份</td><td>期初数</td><td>本次变动增减</td><td>期末数</td></tr><tr><td>类 别</td><td></td><td></td><td></td></tr><tr><td>一、 未上市流通股份</td><td></td><td></td><td></td></tr><tr><td>1、 发起人股份</td><td></td><td></td><td></td></tr><tr><td>其中:国家拥有股份</td><td>33,028,743.00</td><td></td><td>33,028,743.00</td></tr><tr><td>境内法人持有股份</td><td>9,710,220.00</td><td></td><td>9,710,220.00</td></tr><tr><td>2、 募集法人股份</td><td>24,038,176.00</td><td></td><td>24,038,176.00</td></tr><tr><td>3、 内部职工股</td><td>8,740,232.00</td><td>-8,740,232.00</td><td>0.00</td></tr><tr><td>4、 优先股或其他</td><td></td><td></td><td></td></tr><tr><td>其中：转配股</td><td>10,313,699.00</td><td></td><td>10,313,699.00</td></tr><tr><td>未上市流通股合计</td><td>85,831,070.00</td><td>-8,740,232.00</td><td>77,090,838.00</td></tr><tr><td>(二) 已上市流通股份</td><td></td><td></td><td></td></tr><tr><td>1、 人民币普通股</td><td>60,840,000.00</td><td>+8,740,232.00</td><td>69,580,232.00</td></tr><tr><td>已上市流通股份合计</td><td>60,840,000.00</td><td>+8,740,232.00</td><td>69,580,232.00</td></tr><tr><td>(三) 股份总数</td><td>146,671,070.00</td><td>0.00</td><td>146,671,070.00</td></tr></table>\n",
+      "bbox_pdf_pt": [
+        76.0,
+        497.0,
+        1386.0,
+        1159.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.22590909,
+        0.81529412,
+        0.52681818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p23.0005",
+      "type": "footnote",
+      "text": "本次股本变动是由于内部职工股上市。",
+      "bbox_image_px": [
+        78,
+        1166,
+        541,
+        1201
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        78.0,
+        1166.0,
+        541.0,
+        1201.0
+      ],
+      "bbox_normalized": [
+        0.04588235,
+        0.53,
+        0.31823529,
+        0.54590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p23.0006",
+      "type": "text",
+      "text": "29、资本公积金",
+      "bbox_image_px": [
+        76,
+        1256,
+        280,
+        1289
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        76.0,
+        1256.0,
+        280.0,
+        1289.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.57090909,
+        0.16470588,
+        0.58590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p23.0007",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>项目</td><td>期初数</td><td>本期增加数</td><td>本期减少数</td><td>期末数</td></tr><tr><td>股本溢价</td><td>422,596,333.42</td><td></td><td></td><td>422,596,333.42</td></tr><tr><td>接受捐赠资产准备</td><td></td><td></td><td></td><td></td></tr><tr><td>住房周转金转入</td><td></td><td></td><td></td><td></td></tr><tr><td>资产评估增值准备</td><td></td><td></td><td></td><td></td></tr><tr><td>股权投资准备</td><td></td><td></td><td></td><td></td></tr><tr><td>被投资单位接受捐赠准备</td><td></td><td></td><td></td><td></td></tr><tr><td>被投资单位评估增值准备</td><td></td><td></td><td></td><td></td></tr><tr><td>被投资单位股权投资准备</td><td></td><td></td><td></td><td></td></tr><tr><td>被投资单位外币指标折算差额</td><td></td><td></td><td></td><td></td></tr><tr><td>其他资本公积转入</td><td></td><td></td><td></td><td></td></tr><tr><td>合计</td><td>422,596,333.42</td><td></td><td></td><td>422,596,333.42</td></tr></table>",
+      "bbox_image_px": [
+        76,
+        1298,
+        1572,
+        1826
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "html": "<table border=\"1\"><tr><td>项 目</td><td>期初数</td><td>本期增加数</td><td>本期减少数</td><td>期末数</td></tr><tr><td>股本溢价</td><td>422,596,333.42</td><td></td><td></td><td>422,596,333.42</td></tr><tr><td>接受捐赠资产准备</td><td></td><td></td><td></td><td></td></tr><tr><td>住房周转金转入</td><td></td><td></td><td></td><td></td></tr><tr><td>资产评估增值准备</td><td></td><td></td><td></td><td></td></tr><tr><td>股权投资准备</td><td></td><td></td><td></td><td></td></tr><tr><td>被投资单位接受捐赠准备</td><td></td><td></td><td></td><td></td></tr><tr><td>被投资单位评估增值准备</td><td></td><td></td><td></td><td></td></tr><tr><td>被投资单位股权投资准备</td><td></td><td></td><td></td><td></td></tr><tr><td>被投资单位外币指标折算差额</td><td></td><td></td><td></td><td></td></tr><tr><td>其他资本公积转入</td><td></td><td></td><td></td><td></td></tr><tr><td>合 计</td><td>422,596,333.42</td><td></td><td></td><td>422,596,333.42</td></tr></table>\n",
+      "bbox_pdf_pt": [
+        76.0,
+        1298.0,
+        1572.0,
+        1826.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.59,
+        0.92470588,
+        0.83
+      ]
+    },
+    {
+      "block_id": "candidate.block.p23.0008",
+      "type": "text",
+      "text": "30、盈余公积",
+      "bbox_image_px": [
+        78,
+        1879,
+        252,
+        1912
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        78.0,
+        1879.0,
+        252.0,
+        1912.0
+      ],
+      "bbox_normalized": [
+        0.04588235,
+        0.85409091,
+        0.14823529,
+        0.86909091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p23.0009",
+      "type": "page_number",
+      "text": "[23]",
+      "bbox_image_px": [
+        818,
+        2147,
+        869,
+        2180
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        818.0,
+        2147.0,
+        869.0,
+        2180.0
+      ],
+      "bbox_normalized": [
+        0.48117647,
+        0.97590909,
+        0.51117647,
+        0.99090909
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p23.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p23.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p23.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p23.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p23.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p23.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p23.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p23.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p23.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p23.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

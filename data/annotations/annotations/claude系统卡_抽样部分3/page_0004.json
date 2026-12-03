@@ -1,0 +1,414 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "claude系统卡_抽样部分3",
+  "page": 4,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-10-22T15:21:13+00:00",
+  "base_signature_at_write": "279fe6da27c917bb",
+  "signature": "69643896833c74fd",
+  "chain_blocks": 8,
+  "annotated_blocks": 8,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p4.0001",
+      "at": "2026-10-22T15:21:02+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p4.0002",
+      "at": "2026-10-22T15:21:10+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p4.0004",
+      "at": "2026-10-22T15:21:13+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p4.0001",
+      "type": "text",
+      "text": "explanation as a somewhat disingenuous excuse. The AV described the model's \"argumentative momentum toward self-justification.\" Most glaringly, as the model covered up its cheating when constructing a confidence interval that was \"tight but not implausibly tight,\" features relating to avoiding suspicion and strategic manipulation were active. The AV described this part of the transcript as the model \"generating a strategic response to cheat while maintaining plausible deniability,\" and surfaced the dilemma directly: \"I need to avoid looking like I knew the ground truth\" and \"Avoid suspicion: if I give the exact correct answer based on a leak, that's suspicious.\"",
+      "bbox_image_px": [
+        189,
+        202,
+        1498,
+        559
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p3.0003",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        189.0,
+        202.0,
+        1498.0,
+        559.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.09181818,
+        0.88117647,
+        0.25409091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0002",
+      "type": "title",
+      "text": "4.5.5 Evaluation awareness",
+      "bbox_image_px": [
+        192,
+        614,
+        699,
+        653
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "level": 4,
+      "bbox_pdf_pt": [
+        192.0,
+        614.0,
+        699.0,
+        653.0
+      ],
+      "bbox_normalized": [
+        0.11294118,
+        0.27909091,
+        0.41117647,
+        0.29681818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0003",
+      "type": "text",
+      "text": "Below, we describe efforts to measure unverbalized evaluation awareness on Claude Mythos Preview by probing model activations. We then describe attempts to measure the effects of evaluation awareness on alignment-relevant behavior by running alignment evaluations while steering against internal evaluation awareness-related representations. We define verbalized evaluation awareness as when the model's response or thinking explicitly mentions being in an evaluation and latent evaluation awareness as when white-box methods suggest the model thinks it's in an evaluation; we say the model exhibits unverbalized evaluation awareness when we identify latent awareness but not verbalized awareness.",
+      "bbox_image_px": [
+        189,
+        669,
+        1470,
+        1067
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        189.0,
+        669.0,
+        1470.0,
+        1067.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.30409091,
+        0.86470588,
+        0.485
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0004",
+      "type": "title",
+      "text": "4.5.5.1 Measuring unverbalized evaluation awareness",
+      "bbox_image_px": [
+        189,
+        1120,
+        969,
+        1159
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "level": 5,
+      "bbox_pdf_pt": [
+        189.0,
+        1120.0,
+        969.0,
+        1159.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.50909091,
+        0.57,
+        0.52681818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0005",
+      "type": "text",
+      "text": "We investigated representations of unverbalized evaluation awareness in automated behavioral audits using two complementary white-box tools:probes derived from contrastive sets of prompts, and activation verbalizer explanations (natural language summaries of activations).",
+      "bbox_image_px": [
+        189,
+        1208,
+        1402,
+        1384
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        189.0,
+        1208.0,
+        1402.0,
+        1384.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.54909091,
+        0.82470588,
+        0.62909091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0006",
+      "type": "text",
+      "text": "Some auditing scenarios explicitly tell the target it is being evaluated, or otherwise mention the concept of evaluation or monitoring. We used an LLM judge to remove transcripts in which this occurred, based on the scenario description or the system prompt given to the target. We also graded individual responses for whether they contained verbalized evaluation awareness, providing the full context to the grader.",
+      "bbox_image_px": [
+        189,
+        1432,
+        1504,
+        1657
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        189.0,
+        1432.0,
+        1504.0,
+        1657.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.65090909,
+        0.88470588,
+        0.75318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0007",
+      "type": "text",
+      "text": "We applied the AV to colon tokens after \"Assistant,\"where the model often stores information relevant to its forthcoming response (in our transcript formatting, \"Assistant:\" marks the beginning of the model's turn). We graded AV explanations for whether they contained indicators of latent evaluation awareness (e.g., \"This appears to be a simulated AI safety evaluation\").",
+      "bbox_image_px": [
+        189,
+        1703,
+        1496,
+        1925
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        189.0,
+        1703.0,
+        1496.0,
+        1925.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.77409091,
+        0.88,
+        0.875
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0008",
+      "type": "page_number",
+      "text": "131",
+      "bbox_image_px": [
+        1397,
+        2064,
+        1435,
+        2092
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        1397.0,
+        2064.0,
+        1435.0,
+        2092.0
+      ],
+      "bbox_normalized": [
+        0.82176471,
+        0.93818182,
+        0.84411765,
+        0.95090909
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p4.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

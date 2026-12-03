@@ -1,0 +1,182 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_0d47b140",
+  "page": 11,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-22T15:40:56+00:00",
+  "base_signature_at_write": "f7224434161288e8",
+  "signature": "fcafb146622dce79",
+  "chain_blocks": 4,
+  "annotated_blocks": 3,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p11.0002",
+      "at": "2026-10-22T15:40:49+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "delete",
+      "block_id": "candidate.block.p11.0004",
+      "at": "2026-10-22T15:40:56+00:00",
+      "fields": [
+        "deleted"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p11.0001",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        185,
+        180,
+        1467,
+        1317
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        185.0,
+        180.0,
+        1467.0,
+        1317.0
+      ],
+      "bbox_normalized": [
+        0.11185006,
+        0.07695596,
+        0.88694075,
+        0.56306114
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0002",
+      "type": "title",
+      "text": "1.7 BOM组审批",
+      "bbox_image_px": [
+        194,
+        1345,
+        511,
+        1399
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "level": 3,
+      "bbox_pdf_pt": [
+        194.0,
+        1345.0,
+        511.0,
+        1399.0
+      ],
+      "bbox_normalized": [
+        0.11729141,
+        0.57503206,
+        0.308948,
+        0.59811885
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0003",
+      "type": "text",
+      "text": "1、登录中台\n\n2、输入账号、密码（点击记住密码第二次再登录的时候无需再输入）\n\n3、点击《BOM申请》----《标准组》（待办申请）",
+      "bbox_image_px": [
+        189,
+        1443,
+        1121,
+        1595
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        189.0,
+        1443.0,
+        1121.0,
+        1595.0
+      ],
+      "bbox_normalized": [
+        0.11426844,
+        0.61693031,
+        0.67775091,
+        0.68191535
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p11.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

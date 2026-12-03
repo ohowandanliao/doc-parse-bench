@@ -1,0 +1,699 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "标注_batch2",
+  "sample_id": "rd_5662aee42d2a",
+  "page": 2,
+  "annotator": "anonymous",
+  "revision": 4,
+  "updated_at": "2026-10-20T12:13:09+00:00",
+  "base_signature_at_write": "4525b852ebc3dd17",
+  "signature": "fd19f7bf73a84148",
+  "chain_blocks": 9,
+  "annotated_blocks": 9,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p2.0001",
+      "at": "2026-10-20T12:12:53+00:00",
+      "fields": [
+        "type",
+        "text→title"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0001",
+      "at": "2026-10-20T12:12:53+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p2.0002",
+      "at": "2026-10-20T12:12:58+00:00",
+      "fields": [
+        "type",
+        "text→title"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0002",
+      "at": "2026-10-20T12:12:58+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p2.0008",
+      "at": "2026-10-20T12:13:04+00:00",
+      "fields": [
+        "type",
+        "text→title"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p2.0009",
+      "at": "2026-10-20T12:13:09+00:00",
+      "fields": [
+        "type",
+        "text→title"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0009",
+      "at": "2026-10-20T12:13:09+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p2.0000",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        177.8,
+        1036.279,
+        360.365
+      ],
+      "reading_order": 0,
+      "source_refs": [
+        "pdf.line.p2.0000",
+        "pdf.line.p2.0001",
+        "pdf.line.p2.0002"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0000",
+        "paddle.block.p2.0000"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "云南省第十四届人民代表大会常务委员会第十九次会议审查了《临沧市文明行为促进\n条例》,同意省人民代表大会法制委员会审查结果的报告,决定予以批准,由临沧市人民\n代表大会常务委员会公布施行。 ",
+      "bbox_pdf_pt": [
+        90.1,
+        85.3409,
+        497.0999,
+        172.969
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.1013683,
+        0.83503546,
+        0.20545325
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "title",
+      "bbox_image_px": [
+        187.827,
+        413.746,
+        514,
+        446.93
+      ],
+      "reading_order": 1,
+      "source_refs": [
+        "pdf.line.p2.0003"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0001",
+        "paddle.block.p2.0001"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "云南省人民代表大会常务委员会 ",
+      "level": 2,
+      "bbox_pdf_pt": [
+        90.1,
+        198.5909,
+        246.5642,
+        214.5187
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.23588712,
+        0.41418211,
+        0.25480616
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "title",
+      "bbox_image_px": [
+        187.827,
+        500.311,
+        789.173,
+        533.496
+      ],
+      "reading_order": 2,
+      "source_refs": [
+        "pdf.line.p2.0004"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0002",
+        "paddle.block.p2.0002"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "关于批准《临沧市网络餐饮服务食品安全管理规定》的决议 ",
+      "level": 2,
+      "bbox_pdf_pt": [
+        90.1,
+        240.1407,
+        378.5639,
+        256.0689
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.28524002,
+        0.635917,
+        0.30415964
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0003",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        586.877,
+        1003.106,
+        620.061
+      ],
+      "reading_order": 3,
+      "source_refs": [
+        "pdf.line.p2.0005"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0003",
+        "paddle.block.p2.0003"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "(2025 年9 月24 日云南省第十四届人民代表大会常务委员会第十九次会议通过) ",
+      "bbox_pdf_pt": [
+        90.1,
+        281.6908,
+        481.1869,
+        297.6186
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.3345935,
+        0.80830459,
+        0.35351254
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0004",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        673.442,
+        1036.279,
+        856.007
+      ],
+      "reading_order": 4,
+      "source_refs": [
+        "pdf.line.p2.0006",
+        "pdf.line.p2.0007",
+        "pdf.line.p2.0008"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0004",
+        "paddle.block.p2.0004",
+        "paddle.block.p2.0005",
+        "paddle.block.p2.0006"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "云南省第十四届人民代表大会常务委员会第十九次会议审查了《临沧市网络餐饮服务\n食品安全管理规定》,同意省人民代表大会法制委员会审查结果的报告,决定予以批准,\n由临沧市人民代表大会常务委员会公布施行。 ",
+      "bbox_pdf_pt": [
+        90.1,
+        323.2406,
+        497.0999,
+        410.8686
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.38394641,
+        0.83503546,
+        0.48803136
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0008",
+      "type": "title",
+      "bbox_image_px": [
+        187.827,
+        909.388,
+        514,
+        942.573
+      ],
+      "reading_order": 5,
+      "source_refs": [
+        "pdf.line.p2.0009"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0005",
+        "paddle.block.p2.0007"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "云南省人民代表大会常务委员会 ",
+      "level": 1,
+      "bbox_pdf_pt": [
+        90.1,
+        436.4906,
+        246.5642,
+        452.4188
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.51846522,
+        0.41418211,
+        0.53738483
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0009",
+      "type": "title",
+      "bbox_image_px": [
+        187.827,
+        995.954,
+        1036.279,
+        1103.829
+      ],
+      "reading_order": 6,
+      "source_refs": [
+        "pdf.line.p2.0010",
+        "pdf.line.p2.0011"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0006",
+        "paddle.block.p2.0008",
+        "paddle.block.p2.0009"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "关于批准《云南省澜沧拉祜族自治县人民代表大会关于废止〈云南省澜沧拉祜族自治\n县环境污染防治条例〉的决定》的决议 ",
+      "level": 2,
+      "bbox_pdf_pt": [
+        90.1,
+        478.0408,
+        497.0999,
+        529.8189
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.5678187,
+        0.83503546,
+        0.62932098
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0011",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        1157.21,
+        1003.106,
+        1190.394
+      ],
+      "reading_order": 7,
+      "source_refs": [
+        "pdf.line.p2.0012"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0007",
+        "paddle.block.p2.0010"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "(2025 年9 月24 日云南省第十四届人民代表大会常务委员会第十九次会议通过) ",
+      "bbox_pdf_pt": [
+        90.1,
+        555.4409,
+        481.1869,
+        571.3686
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.65975485,
+        0.80830459,
+        0.67867389
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0012",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        1243.775,
+        1050.872,
+        1501.031
+      ],
+      "reading_order": 8,
+      "source_refs": [
+        "pdf.line.p2.0013",
+        "pdf.line.p2.0014",
+        "pdf.line.p2.0015",
+        "pdf.line.p2.0016"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0008",
+        "paddle.block.p2.0011",
+        "paddle.block.p2.0012",
+        "paddle.block.p2.0013",
+        "paddle.block.p2.0014"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "云南省第十四届人民代表大会常务委员会第十九次会议审议了《云南省澜沧拉祜族自\n治县人民代表大会关于废止〈云南省澜沧拉祜族自治县环境污染防治条例〉的决定》,\n同意省人大民族委员会的审议结果报告,决定批准这个决定,由澜沧拉祜族自治县人民代\n表大会常务委员会公布施行。 ",
+      "bbox_pdf_pt": [
+        90.1,
+        596.9906,
+        504.1001,
+        720.469
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.70910775,
+        0.84679452,
+        0.85577594
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p2.0000": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0000",
+            "paddle.block.p2.0000"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0000",
+          "evidence_refs": [
+            "pdf.line.p2.0000",
+            "pdf.line.p2.0001",
+            "pdf.line.p2.0002"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0000",
+            "pdf.line.p2.0001",
+            "pdf.line.p2.0002"
+          ]
+        }
+      },
+      "candidate.block.p2.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0003"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0003"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0004"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0004"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0003",
+            "paddle.block.p2.0003"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0003",
+          "evidence_refs": [
+            "pdf.line.p2.0005"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0005"
+          ]
+        }
+      },
+      "candidate.block.p2.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "semantic_task",
+          "evidence_refs": [
+            "pdf.line.p2.0006",
+            "pdf.line.p2.0007",
+            "pdf.line.p2.0008",
+            "mineru.block.p2.0004",
+            "paddle.block.p2.0004",
+            "paddle.block.p2.0005",
+            "paddle.block.p2.0006"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0004",
+          "evidence_refs": [
+            "pdf.line.p2.0006",
+            "pdf.line.p2.0007",
+            "pdf.line.p2.0008"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0006",
+            "pdf.line.p2.0007",
+            "pdf.line.p2.0008"
+          ]
+        }
+      },
+      "candidate.block.p2.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0009"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0009"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0010",
+            "pdf.line.p2.0011"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0010",
+            "pdf.line.p2.0011"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0007",
+            "paddle.block.p2.0010"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0007",
+          "evidence_refs": [
+            "pdf.line.p2.0012"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0012"
+          ]
+        }
+      },
+      "candidate.block.p2.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "semantic_task",
+          "evidence_refs": [
+            "pdf.line.p2.0013",
+            "pdf.line.p2.0014",
+            "pdf.line.p2.0015",
+            "pdf.line.p2.0016",
+            "mineru.block.p2.0008",
+            "paddle.block.p2.0011",
+            "paddle.block.p2.0012",
+            "paddle.block.p2.0013",
+            "paddle.block.p2.0014"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0008",
+          "evidence_refs": [
+            "pdf.line.p2.0013",
+            "pdf.line.p2.0014",
+            "pdf.line.p2.0015",
+            "pdf.line.p2.0016"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0013",
+            "pdf.line.p2.0014",
+            "pdf.line.p2.0015",
+            "pdf.line.p2.0016"
+          ]
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

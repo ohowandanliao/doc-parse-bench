@@ -1,0 +1,687 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_ce66f547",
+  "page": 11,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-26T12:17:03+00:00",
+  "base_signature_at_write": "bf4f471bf1135bf7",
+  "signature": "3b13e8ee2bb9ac79",
+  "chain_blocks": 15,
+  "annotated_blocks": 15,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p11.0008",
+      "at": "2026-10-26T12:16:58+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p11.0014",
+      "at": "2026-10-26T12:17:03+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p11.0001",
+      "type": "text",
+      "text": "8.5 故障响应时间和方式",
+      "bbox_image_px": [
+        1325,
+        707,
+        2803,
+        861
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        1325.0,
+        707.0,
+        2803.0,
+        861.0
+      ],
+      "bbox_normalized": [
+        0.22499575,
+        0.07797507,
+        0.47597215,
+        0.09495974
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0002",
+      "type": "text",
+      "text": "8.5.1 故障响应时间和方式主要按原厂家标准提供。",
+      "bbox_image_px": [
+        1319,
+        970,
+        4299,
+        1142
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1319.0,
+        970.0,
+        4299.0,
+        1142.0
+      ],
+      "bbox_normalized": [
+        0.22397691,
+        0.10698136,
+        0.73000509,
+        0.12595125
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0003",
+      "type": "text",
+      "text": "8.5.2 系统出现异常时，甲方应及时通过电话、邮件等方式通知乙方，乙方\n自收到甲方通知后应立即配合甲方查明异常原因，如果通过电话、远程协助等方\n式无法使系统恢复正常，或者甲方认为有必要的情况下，甲方有权要求乙方到达\n现场进行支持服务，乙方应到达现场进行支持服务。",
+      "bbox_image_px": [
+        1054,
+        1242,
+        5618,
+        2230
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        1054.0,
+        1242.0,
+        5618.0,
+        2230.0
+      ],
+      "bbox_normalized": [
+        0.17897776,
+        0.13698026,
+        0.953982,
+        0.24594684
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0004",
+      "type": "text",
+      "text": "8.5.3 在出现以下故障的情况下，乙方必须及时赶到现场。故障级别分为：",
+      "bbox_image_px": [
+        1307,
+        2339,
+        5565,
+        2521
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        1307.0,
+        2339.0,
+        5565.0,
+        2521.0
+      ],
+      "bbox_normalized": [
+        0.22193921,
+        0.25796846,
+        0.94498217,
+        0.27804125
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0005",
+      "type": "text",
+      "text": "一级故障：设备不能运行或存在故障，导致所有或部分业务都无法运行。",
+      "bbox_image_px": [
+        1319,
+        2602,
+        5430,
+        2793
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        1319.0,
+        2602.0,
+        5430.0,
+        2793.0
+      ],
+      "bbox_normalized": [
+        0.22397691,
+        0.28697474,
+        0.92205807,
+        0.30804015
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0006",
+      "type": "text",
+      "text": "二级故障：辖内部分机构的业务系统无法运行。",
+      "bbox_image_px": [
+        1325,
+        2874,
+        4016,
+        3047
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        1325.0,
+        2874.0,
+        4016.0,
+        3047.0
+      ],
+      "bbox_normalized": [
+        0.22499575,
+        0.31697364,
+        0.6819494,
+        0.33605382
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0007",
+      "type": "text",
+      "text": "三级故障：设备运行出现故障，但是不影响业务办理，或者有其他替代方式能够完成业务办理。",
+      "bbox_image_px": [
+        1060,
+        3146,
+        5583,
+        3572
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        1060.0,
+        3146.0,
+        5583.0,
+        3572.0
+      ],
+      "bbox_normalized": [
+        0.1799966,
+        0.34697254,
+        0.94803872,
+        0.3939561
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0008",
+      "type": "text",
+      "text": "8.5.4 故障响应时间及方式",
+      "bbox_image_px": [
+        1307,
+        3681,
+        2933,
+        3853
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        1307.0,
+        3681.0,
+        2933.0,
+        3853.0
+      ],
+      "bbox_normalized": [
+        0.22193921,
+        0.40597772,
+        0.49804721,
+        0.42494761
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0009",
+      "type": "text",
+      "text": "一级故障：响应时间1小时内，乙方维护人员如在甲方所在地或是甲方所辖内的机构（包括分支机构）所在地，要求2小时内到达现场；如在外地，到达现场所用时间应控制在4小时内。",
+      "bbox_image_px": [
+        1031,
+        3935,
+        5612,
+        4651
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        1031.0,
+        3935.0,
+        5612.0,
+        4651.0
+      ],
+      "bbox_normalized": [
+        0.17507217,
+        0.4339914,
+        0.95296315,
+        0.51295908
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0010",
+      "type": "text",
+      "text": "二级故障：响应时间_2小时内，乙方维护人员如在甲方所在地或是甲方所辖内的机构（包括分支机构）所在地，要求_4小时内到达现场；如在外地，到达现场所用时间应控制在8小时内。",
+      "bbox_image_px": [
+        1013,
+        4751,
+        5612,
+        5476
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        1013.0,
+        4751.0,
+        5612.0,
+        5476.0
+      ],
+      "bbox_normalized": [
+        0.17201562,
+        0.52398809,
+        0.95296315,
+        0.60394838
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0011",
+      "type": "text",
+      "text": "三级故障：响应时间4小时内，乙方维护人员如在甲方所在地或是甲方所辖内的机构（包括分支机构）所在地，要求8小时内到达现场；如在外地，到达现场时间由甲乙双方友好协商确定，但乙方到现场的时间最迟不能24小时。",
+      "bbox_image_px": [
+        1001,
+        5576,
+        5618,
+        6320
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        1001.0,
+        5576.0,
+        5618.0,
+        6320.0
+      ],
+      "bbox_normalized": [
+        0.16997792,
+        0.61497739,
+        0.953982,
+        0.6970332
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0012",
+      "type": "text",
+      "text": "8.5.5 系统故障级别由甲方确定，乙方负责提出解决故障的建议和方案。",
+      "bbox_image_px": [
+        1243,
+        6410,
+        5465,
+        6592
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        1243.0,
+        6410.0,
+        5465.0,
+        6592.0
+      ],
+      "bbox_normalized": [
+        0.21107149,
+        0.7069593,
+        0.92800136,
+        0.72703209
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0013",
+      "type": "text",
+      "text": "8.5.6 乙方未在故障响应时间内作出回应，或者未能在甲方要求的合理时间内妥善解决故障的，视为乙方违约。每违约一次，乙方应当向甲方支付合同总额的 1%作为违约金，该违约金不足以弥补甲方损失的，乙方应赔偿实际损失，违约金和实际损失可由甲方从应付款中直接扣除，如果应付款不足扣付，乙方应当向甲方足额赔偿损失。",
+      "bbox_image_px": [
+        1001,
+        6682,
+        5624,
+        7970
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        1001.0,
+        6682.0,
+        5624.0,
+        7970.0
+      ],
+      "bbox_normalized": [
+        0.16997792,
+        0.7369582,
+        0.95500085,
+        0.8790118
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0014",
+      "type": "title",
+      "text": "第九条 保密条款",
+      "bbox_image_px": [
+        1260,
+        8033,
+        2255,
+        8242
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "level": 3,
+      "bbox_pdf_pt": [
+        1260.0,
+        8033.0,
+        2255.0,
+        8242.0
+      ],
+      "bbox_normalized": [
+        0.21395823,
+        0.88596007,
+        0.3829173,
+        0.9090107
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0015",
+      "type": "page_number",
+      "text": "10/22",
+      "bbox_image_px": [
+        3109,
+        8441,
+        3463,
+        8586
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "bbox_pdf_pt": [
+        3109.0,
+        8441.0,
+        3463.0,
+        8586.0
+      ],
+      "bbox_normalized": [
+        0.52793344,
+        0.93095842,
+        0.58804551,
+        0.94695048
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p11.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

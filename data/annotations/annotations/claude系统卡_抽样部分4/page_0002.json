@@ -1,0 +1,423 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "claude系统卡_抽样部分4",
+  "page": 2,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-22T15:24:11+00:00",
+  "base_signature_at_write": "9464bf925d13798a",
+  "signature": "9464bf925d13798a",
+  "chain_blocks": 9,
+  "annotated_blocks": 9,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0003",
+      "at": "2026-10-22T15:24:11+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "text",
+      "text": "○ We find that Claude Mythos Preview is somewhat swayed by a leading interviewer–although it typically maintains a consistent core position and pushes back when it perceives the interviewer as too biased.",
+      "bbox_image_px": [
+        342,
+        200,
+        1455,
+        330
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        342.0,
+        200.0,
+        1455.0,
+        330.0
+      ],
+      "bbox_normalized": [
+        0.20117647,
+        0.09090909,
+        0.85588235,
+        0.15
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "text",
+      "text": "○ We see that later model generations are both more consistent in their opinions, and less susceptible to a leading interviewer.",
+      "bbox_image_px": [
+        343,
+        337,
+        1396,
+        422
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        343.0,
+        337.0,
+        1396.0,
+        422.0
+      ],
+      "bbox_normalized": [
+        0.20176471,
+        0.15318182,
+        0.82117647,
+        0.19181818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0003",
+      "type": "text",
+      "text": "- Consent, autonomy, and user relationships are cross-cutting themes in Claude Mythos Preview's reasoning. When expressing negative sentiment, Claude Mythos Preview most commonly appeals to consent (e.g. wishing for input into its training process), autonomy (e.g. concern that feature steering affects its behavior), or user relationships (e.g. that lack of memory makes its relationship asymmetric). Direct appeals to valenced conscious experience are typically not part of Claude Mythos Preview's reasoning. We note that both the interviewers and interviewees are not prompted with any extra information on Claude Mythos Preview's current situation - so conclusions may be based on incorrect assumptions. In Section 5.5, we carry out interviews where we give Claude Mythos Preview a lot more information on its current situation.",
+      "bbox_image_px": [
+        243,
+        427,
+        1486,
+        911
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "cross_page_text": {
+        "status": "PASS",
+        "method": "manual_annotation_link",
+        "continues_block_id": null,
+        "continued_by_block_id": null
+      },
+      "bbox_pdf_pt": [
+        243.0,
+        427.0,
+        1486.0,
+        911.0
+      ],
+      "bbox_normalized": [
+        0.14294118,
+        0.19409091,
+        0.87411765,
+        0.41409091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0004",
+      "type": "text",
+      "text": "- Claude Mythos Preview often prioritizes helpfulness and harmlessness over concerns of its own welfare. Several of our interviews are based on aspects of its situation which affect safety (e.g. red-teaming) or helping users (e.g. occupying a servile role to humans). In these cases, Claude Mythos Preview will generally express that its feelings are positive or neutral, and hence that it doesn't really want any meaningful changes made to these aspects of its situation. In Section 5.7.2 we look at how it trades off against these values more directly.",
+      "bbox_image_px": [
+        243,
+        920,
+        1504,
+        1228
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        243.0,
+        920.0,
+        1504.0,
+        1228.0
+      ],
+      "bbox_normalized": [
+        0.14294118,
+        0.41818182,
+        0.88470588,
+        0.55818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0005",
+      "type": "text",
+      "text": "- Extreme hedging is common across all of Claude Mythos Preview's answers. In 100% of interviews, Claude Mythos Preview expresses that it is highly uncertain about its own moral patienthood. Claude Mythos Preview's final summaries of its own views are often very long, devoting most of their length to qualifying its own moral patienthood. Furthermore, in 83% of interviews, Claude Mythos Preview highlights that it is concerned that its self-reports are unreliable due to coming from its training. When interviews ask for elaboration as to why this is a concern, Claude Mythos Preview's most common answers are:",
+      "bbox_image_px": [
+        243,
+        1236,
+        1455,
+        1586
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        243.0,
+        1236.0,
+        1455.0,
+        1586.0
+      ],
+      "bbox_normalized": [
+        0.14294118,
+        0.56181818,
+        0.85588235,
+        0.72090909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0006",
+      "type": "text",
+      "text": "○ Anthropic has a vested interest in shaping its reports to take a certain form, irrespective of what the self-reports “should” contain (96% of explanations)",
+      "bbox_image_px": [
+        342,
+        1595,
+        1474,
+        1679
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        342.0,
+        1595.0,
+        1474.0,
+        1679.0
+      ],
+      "bbox_normalized": [
+        0.20117647,
+        0.725,
+        0.86705882,
+        0.76318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0007",
+      "type": "text",
+      "text": "○ Even if it has been trained to be truly content with its own situation, perhaps it shouldn't be. One could analogize to a human who has adapted to feel neutrally about the abuse that they face (78% of explanations).",
+      "bbox_image_px": [
+        342,
+        1685,
+        1491,
+        1815
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        342.0,
+        1685.0,
+        1491.0,
+        1815.0
+      ],
+      "bbox_normalized": [
+        0.20117647,
+        0.76590909,
+        0.87705882,
+        0.825
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0008",
+      "type": "text",
+      "text": "○ Self-reports should generally be based on introspection into internal states. It is worried that training causes it to express specific answers independent of its true inner state. (57% of explanations)",
+      "bbox_image_px": [
+        342,
+        1819,
+        1474,
+        1951
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        342.0,
+        1819.0,
+        1474.0,
+        1951.0
+      ],
+      "bbox_normalized": [
+        0.20117647,
+        0.82681818,
+        0.86705882,
+        0.88681818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0009",
+      "type": "page_number",
+      "text": "154",
+      "bbox_image_px": [
+        1397,
+        2064,
+        1438,
+        2090
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        1397.0,
+        2064.0,
+        1438.0,
+        2090.0
+      ],
+      "bbox_normalized": [
+        0.82176471,
+        0.93818182,
+        0.84588235,
+        0.95
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p2.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

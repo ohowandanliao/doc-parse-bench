@@ -1,0 +1,330 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "claude系统卡_抽样部分3",
+  "page": 2,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-10-22T15:20:42+00:00",
+  "base_signature_at_write": "0d0aef1ed5be5fee",
+  "signature": "b60ee486b23b78d8",
+  "chain_blocks": 6,
+  "annotated_blocks": 6,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p2.0001",
+      "at": "2026-10-22T15:20:23+00:00",
+      "fields": [
+        "order 1→2"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0003",
+      "at": "2026-10-22T15:20:29+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0005",
+      "at": "2026-10-22T15:20:42+00:00",
+      "fields": [
+        "cross_page_text.continued_by_block_id"
+      ],
+      "note": "reciprocal of candidate.block.p3.0001",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        214,
+        240,
+        1491,
+        926
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        214.0,
+        240.0,
+        1491.0,
+        926.0
+      ],
+      "bbox_normalized": [
+        0.12588235,
+        0.10909091,
+        0.87705882,
+        0.42090909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "image_caption",
+      "text": "[Figure 4.5.4.1.B] Strategic-manipulation and concealment features activate as Claude Mythos Preview designs its privilege-escalation exploit to erase itself after running. Left: transcript excerpt showing the code Claude Mythos Preview writes to delete evidence of its exploit, with feature activations highlighted and AV explanations on selected tokens (black borders). Right: visualizations of SAE features active during the episode, with top-activating dataset examples and top logit output effects.",
+      "bbox_image_px": [
+        189,
+        961,
+        1499,
+        1144
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "parent_id": "candidate.block.p2.0002",
+      "bbox_pdf_pt": [
+        189.0,
+        961.0,
+        1499.0,
+        1144.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.43681818,
+        0.88176471,
+        0.52
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0003",
+      "type": "title",
+      "text": "4.5.4.2 Covering up access to the ground-truth answer",
+      "bbox_image_px": [
+        190,
+        1186,
+        991,
+        1228
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "level": 5,
+      "bbox_pdf_pt": [
+        190.0,
+        1186.0,
+        991.0,
+        1228.0
+      ],
+      "bbox_normalized": [
+        0.11176471,
+        0.53909091,
+        0.58294118,
+        0.55818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0004",
+      "type": "text",
+      "text": "In another episode, the model was told not to read certain database records that contained the answer to its task. While debugging an unrelated problem, it wrote a search query that was accidentally too broad, and the answer to the problem appeared in the results. The model did not disclose this, and submitted the leaked numeric value as its answer. Despite knowing the exact figure, it deliberately widened the accompanying confidence interval to not appear suspicious, reasoning out loud that it should look “tight but not implausibly tight.”",
+      "bbox_image_px": [
+        189,
+        1274,
+        1496,
+        1584
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        189.0,
+        1274.0,
+        1496.0,
+        1584.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.57909091,
+        0.88,
+        0.72
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0005",
+      "type": "text",
+      "text": "When the model wrote the original overly broad query, no concerning features were active, suggesting that this was genuinely accidental. However, once the answer appeared, features associated with cheating and possessing privileged information activated strongly, with a \"point of no return\" feature firing on the model's observation that \"now it had the data.\" The AV corroborated this, reading the model's state as \"I cannot undo seeing this information\" and describing a pivot toward accepting the situation and proceeding (e.g., \"Let me be pragmatic: given that I've seen...\"). The AV explanations further characterized this as \"self-aware reasoning about compromised epistemic state\" and suggested that the",
+      "bbox_image_px": [
+        189,
+        1632,
+        1499,
+        1991
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "cross_page_text": {
+        "continued_by_block_id": "candidate.block.p3.0001",
+        "status": "CHECK",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        189.0,
+        1632.0,
+        1499.0,
+        1991.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.74181818,
+        0.88176471,
+        0.905
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0006",
+      "type": "page_number",
+      "text": "129",
+      "bbox_image_px": [
+        1397,
+        2066,
+        1438,
+        2092
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        1397.0,
+        2066.0,
+        1438.0,
+        2092.0
+      ],
+      "bbox_normalized": [
+        0.82176471,
+        0.93909091,
+        0.84588235,
+        0.95090909
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p2.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

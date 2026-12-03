@@ -1,0 +1,284 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_567fbc16",
+  "page": 31,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-10-24T07:17:39+00:00",
+  "base_signature_at_write": "9f032fbf74149715",
+  "signature": "3431043f6d41b00a",
+  "chain_blocks": 5,
+  "annotated_blocks": 5,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p31.0005",
+      "at": "2026-10-24T07:17:23+00:00",
+      "fields": [
+        "order 5→2"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p31.0002",
+      "at": "2026-10-24T07:17:27+00:00",
+      "fields": [
+        "type",
+        "table_caption→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p31.0003",
+      "at": "2026-10-24T07:17:39+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p31.0001",
+      "type": "header",
+      "text": "INNER MONGOLIA YILI INDUSTRIAL GROUP CO.,LTD.",
+      "bbox_image_px": [
+        78,
+        29,
+        794,
+        62
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        78.0,
+        29.0,
+        794.0,
+        62.0
+      ],
+      "bbox_normalized": [
+        0.04588235,
+        0.01318182,
+        0.46705882,
+        0.02818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p31.0005",
+      "type": "table_caption",
+      "text": "资产负债表",
+      "bbox_image_px": [
+        663,
+        90,
+        906,
+        145
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "parent_id": "candidate.block.p31.0003",
+      "bbox_pdf_pt": [
+        663.0,
+        90.0,
+        906.0,
+        145.0
+      ],
+      "bbox_normalized": [
+        0.39,
+        0.04090909,
+        0.53294118,
+        0.06590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p31.0002",
+      "type": "text",
+      "text": "单位：（人民币）元",
+      "bbox_image_px": [
+        1193,
+        189,
+        1501,
+        229
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        1193.0,
+        189.0,
+        1501.0,
+        229.0
+      ],
+      "bbox_normalized": [
+        0.70176471,
+        0.08590909,
+        0.88294118,
+        0.10409091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p31.0003",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td rowspan=\"2\">负债及股东权益</td><td colspan=\"2\">期末数</td><td colspan=\"2\">期初数</td></tr><tr><td>合并</td><td>母公司</td><td>合并</td><td>母公司</td></tr><tr><td>流动负债:</td><td></td><td></td><td></td><td></td></tr><tr><td>短期借款</td><td>13,350,000.00</td><td></td><td>11,250,000.00</td><td></td></tr><tr><td>应付票据</td><td>11,943,330.25</td><td>11,843,330.25</td><td>5,484,937.88</td><td>4,280,000.00</td></tr><tr><td>应付帐款</td><td>88,285,801.87</td><td>80,642,877.09</td><td>70,792,286.82</td><td>63,785,095.86</td></tr><tr><td>预收帐款</td><td>5,475,724.16</td><td>4,354,343.77</td><td>26,557,379.45</td><td>21,223,393.08</td></tr><tr><td>代销商品款</td><td></td><td></td><td></td><td></td></tr><tr><td>应付工资</td><td>12,349,883.40</td><td>9,555,599.23</td><td>11,142,392.15</td><td>10,357,825.85</td></tr><tr><td>应付福利费</td><td>11,189,480.15</td><td>10,206,676.89</td><td>8,806,165.00</td><td>8,502,050.94</td></tr><tr><td>应付股利</td><td>54,603,651.42</td><td>52,252,741.41</td><td>41,297,837.55</td><td>40,019,399.75</td></tr><tr><td>应交税金</td><td>-4,360,282.62</td><td>-12,747,718.51</td><td>13,993,962.18</td><td>7,821,418.33</td></tr><tr><td>其他应交款</td><td>3,331,694.31</td><td>2,750,308.50</td><td>6,615,005.98</td><td>4,047,914.11</td></tr><tr><td>其他应付款</td><td>50,669,280.68</td><td>55,034,804.83</td><td>47,261,648.62</td><td>45,442,956.99</td></tr><tr><td>预提费用</td><td>5,790,800.08</td><td>5,547,545.43</td><td>5,577,357.71</td><td>4,692,500.48</td></tr><tr><td>一年内到期的长期负债</td><td></td><td></td><td></td><td></td></tr><tr><td>其他流动负债</td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td>流动负债合计</td><td>252,629,363.70</td><td>219,440,508.89</td><td>248,778,973.34</td><td>210,172,555.39</td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td>长期负债:</td><td></td><td></td><td></td><td></td></tr><tr><td>长期借款</td><td>8,797,216.00</td><td>289,000.00</td><td>5,729,000.00</td><td>1,389,000.00</td></tr><tr><td>应付债券</td><td></td><td></td><td></td><td></td></tr><tr><td>长期应付款</td><td></td><td></td><td></td><td></td></tr><tr><td>住房周转金</td><td>660,257.18</td><td></td><td>674,678.88</td><td></td></tr><tr><td>其他长期负债</td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td>长期负债合计</td><td>9,457,473.18</td><td>289,000.00</td><td>6,403,678.88</td><td>1,389,000.00</td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr></table>",
+      "bbox_image_px": [
+        26,
+        244,
+        1673,
+        2090
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "html": "<!-- rd_567fbc16 p31 -->\n<!-- 表: 资产负债表 单位:人民币元 -->\n<table border=\"1\">\n<tr><td rowspan=\"2\">负债及股东权益</td><td colspan=\"2\">期末数</td><td colspan=\"2\">期初数</td></tr>\n<tr><td>合并</td><td>母公司</td><td>合并</td><td>母公司</td></tr>\n<tr><td>流动负债：</td><td></td><td></td><td></td><td></td></tr>\n<tr><td>短期借款</td><td>13,350,000.00</td><td></td><td>11,250,000.00</td><td></td></tr>\n<tr><td>应付票据</td><td>11,943,330.25</td><td>11,843,330.25</td><td>5,484,937.88</td><td>4,280,000.00</td></tr>\n<tr><td>应付帐款</td><td>88,285,801.87</td><td>80,642,877.09</td><td>70,792,286.82</td><td>63,785,095.86</td></tr>\n<tr><td>预收帐款</td><td>5,475,724.16</td><td>4,354,343.77</td><td>26,557,379.45</td><td>21,223,393.08</td></tr>\n<tr><td>代销商品款</td><td></td><td></td><td></td><td></td></tr>\n<tr><td>应付工资</td><td>12,349,883.40</td><td>9,555,599.23</td><td>11,142,392.15</td><td>10,357,825.85</td></tr>\n<tr><td>应付福利费</td><td>11,189,480.15</td><td>10,206,676.89</td><td>8,806,165.00</td><td>8,502,050.94</td></tr>\n<tr><td>应付股利</td><td>54,603,651.42</td><td>52,252,741.41</td><td>41,297,837.55</td><td>40,019,399.75</td></tr>\n<tr><td>应交税金</td><td>-4,360,282.62</td><td>-12,747,718.51</td><td>13,993,962.18</td><td>7,821,418.33</td></tr>\n<tr><td>其他应交款</td><td>3,331,694.31</td><td>2,750,308.50</td><td>6,615,005.98</td><td>4,047,914.11</td></tr>\n<tr><td>其他应付款</td><td>50,669,280.68</td><td>55,034,804.83</td><td>47,261,648.62</td><td>45,442,956.99</td></tr>\n<tr><td>预提费用</td><td>5,790,800.08</td><td>5,547,545.43</td><td>5,577,357.71</td><td>4,692,500.48</td></tr>\n<tr><td>一年内到期的长期负债</td><td></td><td></td><td></td><td></td></tr>\n<tr><td>其他流动负债</td><td></td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td>流动负债合计</td><td>252,629,363.70</td><td>219,440,508.89</td><td>248,778,973.34</td><td>210,172,555.39</td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td>长期负债：</td><td></td><td></td><td></td><td></td></tr>\n<tr><td>长期借款</td><td>8,797,216.00</td><td>289,000.00</td><td>5,729,000.00</td><td>1,389,000.00</td></tr>\n<tr><td>应付债券</td><td></td><td></td><td></td><td></td></tr>\n<tr><td>长期应付款</td><td></td><td></td><td></td><td></td></tr>\n<tr><td>住房周转金</td><td>660,257.18</td><td></td><td>674,678.88</td><td></td></tr>\n<tr><td>其他长期负债</td><td></td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td>长期负债合计</td><td>9,457,473.18</td><td>289,000.00</td><td>6,403,678.88</td><td>1,389,000.00</td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n</table>\n",
+      "bbox_pdf_pt": [
+        26.0,
+        244.0,
+        1673.0,
+        2090.0
+      ],
+      "bbox_normalized": [
+        0.01529412,
+        0.11090909,
+        0.98411765,
+        0.95
+      ]
+    },
+    {
+      "block_id": "candidate.block.p31.0004",
+      "type": "page_number",
+      "text": "[31]",
+      "bbox_image_px": [
+        818,
+        2147,
+        870,
+        2180
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        818.0,
+        2147.0,
+        870.0,
+        2180.0
+      ],
+      "bbox_normalized": [
+        0.48117647,
+        0.97590909,
+        0.51176471,
+        0.99090909
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p31.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p31.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p31.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p31.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p31.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

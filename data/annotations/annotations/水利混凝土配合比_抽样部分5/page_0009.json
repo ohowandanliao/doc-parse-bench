@@ -1,0 +1,368 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "水利混凝土配合比_抽样部分5",
+  "page": 9,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-27T03:25:38+00:00",
+  "base_signature_at_write": "2d726268841d47dc",
+  "signature": "8e1b4d956d174a74",
+  "chain_blocks": 7,
+  "annotated_blocks": 7,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p9.0002",
+      "at": "2026-10-26T12:16:05+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p9.0001",
+      "at": "2026-10-27T03:25:38+00:00",
+      "fields": [
+        "cross_page_table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p9.0001",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td></td><td>地下</td><td></td><td></td><td></td><td>18</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>CHJ-5</td><td>进出口闸等</td><td>C25W4F150</td><td>二</td><td>0.45</td><td>6~8</td><td>34</td><td>25</td><td>0.6</td><td>0.005</td><td>2420</td><td>122</td><td>271</td><td>203</td><td>68</td><td>1.234</td></tr><tr><td>CHJ-6</td><td>进出口渐变段</td><td>C20W4F150</td><td>二</td><td>0.52</td><td>6~8</td><td>35</td><td>30</td><td>0.6</td><td>0.005</td><td>2420</td><td>122</td><td>235</td><td>164</td><td>70</td><td>1.032</td></tr><tr><td>CHJ-7</td><td>上部结构</td><td>C30F150</td><td>二</td><td>0.42</td><td>6~8</td><td>33</td><td>20</td><td>0.6</td><td>0.005</td><td>2420</td><td>122</td><td>290</td><td>232</td><td>58</td><td>1.367</td></tr><tr><td>CHJ-8</td><td>垫层</td><td>C10</td><td>二</td><td>0.65</td><td>6~8</td><td>35</td><td>35</td><td>0.6</td><td></td><td>2400</td><td>128</td><td>197</td><td>128</td><td>69</td><td>0.835</td></tr></table>",
+      "bbox_image_px": [
+        177,
+        192,
+        1500,
+        545
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "html": "<table border=\"1\"><tr><td></td><td>地下</td><td></td><td></td><td></td><td>18</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>CHJ-5</td><td>进出口闸等</td><td>C25W4F150</td><td>二</td><td>0.45</td><td>6~8</td><td>34</td><td>25</td><td>0.6</td><td>0.005</td><td>2420</td><td>122</td><td>271</td><td>203</td><td>68</td><td>1.234</td></tr><tr><td>CHJ-6</td><td>进出口渐变段</td><td>C20W4F150</td><td>二</td><td>0.52</td><td>6~8</td><td>35</td><td>30</td><td>0.6</td><td>0.005</td><td>2420</td><td>122</td><td>235</td><td>164</td><td>70</td><td>1.032</td></tr><tr><td>CHJ-7</td><td>上部结构</td><td>C30F150</td><td>二</td><td>0.42</td><td>6~8</td><td>33</td><td>20</td><td>0.6</td><td>0.005</td><td>2420</td><td>122</td><td>290</td><td>232</td><td>58</td><td>1.367</td></tr><tr><td>CHJ-8</td><td>垫层</td><td>C10</td><td>二</td><td>0.65</td><td>6~8</td><td>35</td><td>35</td><td>0.6</td><td></td><td>2400</td><td>128</td><td>197</td><td>128</td><td>69</td><td>0.835</td></tr></table>",
+      "cross_page_table": {
+        "continues_block_id": "candidate.block.p8.0005",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        177.0,
+        192.0,
+        1500.0,
+        545.0
+      ],
+      "bbox_normalized": [
+        0.1070133,
+        0.08208636,
+        0.90689238,
+        0.23300556
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0002",
+      "type": "text",
+      "text": "1）混凝土拌和物性能试验",
+      "bbox_image_px": [
+        258,
+        547,
+        650,
+        585
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        258.0,
+        547.0,
+        650.0,
+        585.0
+      ],
+      "bbox_normalized": [
+        0.15598549,
+        0.23386062,
+        0.3929867,
+        0.25010688
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0003",
+      "type": "text",
+      "text": "混凝土拌合物性能试验遵照《水工混凝土试验规程》(DL/T5150-2001)进行。拌合采用型号60L自落式混凝土搅拌机，最大拌合容量45L。拌和前先将搅拌机冲洗干净，并预拌少量同种混凝土拌和物，使搅拌机内壁挂浆。原材料用量以质量计，且砂石骨料为饱和面干状态，外加剂称好后加入胶凝材中，搅拌均匀，引气剂溶液配制浓度为 1%。将称好的石料、水泥、砂、水和外加剂一并加入，投料顺序为粗骨料、胶凝材料、细骨料、水（溶液外加剂先溶于水并搅拌均匀），搅拌时间180s，将拌制好的拌和物倒出，卸在钢板上，刮出粘结在搅拌机内壁上的拌和物，然后人工翻拌3次，使之均匀，然后进行新拌混凝土的坍落度、和易性、温度、含气量、凝结时间、密度等试验，对于三级配混凝土先检测密度，然后采用湿筛法将大于 40mm 骨料剔除，再进行新拌混凝土的和易性、坍落度、温度、含气量、凝结时间等试验，符合要求后，在人工翻拌3次后成型所需要进行试验项目的相应试件。",
+      "bbox_image_px": [
+        187,
+        608,
+        1475,
+        1298
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        187.0,
+        608.0,
+        1475.0,
+        1298.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.25994015,
+        0.89177751,
+        0.55493801
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0004",
+      "type": "text",
+      "text": "混凝土和易性，包括流动性、粘聚性及保水性，一般用坍落度试验评定混凝土和易性，要求坍落度控制在设计范围之内，新拌混凝土坍落度测定以出机 15min测值为准。《水工混凝土施工规范》(DL/T5150-2001)中规定：混凝土坍落度是指浇筑地点的坍落度。由于新拌混凝土水泥的水化反应硬化过程、外加剂机理、自然条件、施工运输、浇筑手段等诸多方面的因素，新拌混凝土的坍落度损失是必然的。大量的施工经验证明，坍落度以出机 15min测值为准，可以保证混凝土的入仓浇筑，使室内试验新拌坍落度测值能更好指导现场施工。在测试坍落度同时，观察捣棒插捣的难易程度，石子是否发生离析现象，以及水从拌和物中析出的情况等，从这些现象综合评定混凝土的粘聚性和保水性。混凝土拌和物性能和强度检测结果见表2-146~147，试验结果表明：混凝土拌和物性能满足施工和设计要求。",
+      "bbox_image_px": [
+        187,
+        1322,
+        1484,
+        1948
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        187.0,
+        1322.0,
+        1484.0,
+        1948.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.5651988,
+        0.89721886,
+        0.83283454
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0005",
+      "type": "table_caption",
+      "text": "表 2-146 混凝土拌和物性能和强度检测结果（GK 系列外加剂）",
+      "bbox_image_px": [
+        344,
+        1972,
+        1315,
+        2012
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "parent_id": "candidate.block.p9.0006",
+      "bbox_pdf_pt": [
+        344.0,
+        1972.0,
+        1315.0,
+        2012.0
+      ],
+      "bbox_normalized": [
+        0.20798065,
+        0.84309534,
+        0.79504232,
+        0.86019667
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0006",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>编号</td><td>设计标号</td><td>拌和物性能</td><td>强度(MPa)</td></tr></table>",
+      "bbox_image_px": [
+        175,
+        2030,
+        1500,
+        2082
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "html": "<table border=\"1\"><tr><td>编号</td><td>设计标号</td><td>拌和物性能</td><td>强度(MPa)</td></tr></table>",
+      "bbox_pdf_pt": [
+        175.0,
+        2030.0,
+        1500.0,
+        2082.0
+      ],
+      "bbox_normalized": [
+        0.10580411,
+        0.86789226,
+        0.90689238,
+        0.89012398
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0007",
+      "type": "page_number",
+      "text": "- 120 -",
+      "bbox_image_px": [
+        804,
+        2192,
+        873,
+        2220
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        804.0,
+        2192.0,
+        873.0,
+        2220.0
+      ],
+      "bbox_normalized": [
+        0.48609432,
+        0.93715263,
+        0.52781137,
+        0.94912356
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p9.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

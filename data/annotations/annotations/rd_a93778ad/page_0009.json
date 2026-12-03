@@ -1,0 +1,339 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_a93778ad",
+  "page": 9,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-26T08:46:18+00:00",
+  "base_signature_at_write": "6c0be3664623e855",
+  "signature": "6d85bbb67a3822ec",
+  "chain_blocks": 7,
+  "annotated_blocks": 7,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p9.0002",
+      "at": "2026-10-26T08:46:18+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p9.0001",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        245,
+        203,
+        1398,
+        760
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        245.0,
+        203.0,
+        1398.0,
+        760.0
+      ],
+      "bbox_normalized": [
+        0.14812576,
+        0.08678923,
+        0.8452237,
+        0.32492518
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0002",
+      "type": "title",
+      "text": "6.云停车的项目，满位等待功能不可用",
+      "bbox_image_px": [
+        182,
+        924,
+        849,
+        973
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "level": 1,
+      "bbox_pdf_pt": [
+        182.0,
+        924.0,
+        849.0,
+        973.0
+      ],
+      "bbox_normalized": [
+        0.11003628,
+        0.39504062,
+        0.51330109,
+        0.41598974
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0003",
+      "type": "text",
+      "text": "1）满位等待强依赖地感，如果地感发生跳变，会导致等待车辆的记录消失，从而导致满位等待失效，可按1.1的地感问题定位方式确定",
+      "bbox_image_px": [
+        241,
+        1057,
+        1408,
+        1184
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        241.0,
+        1057.0,
+        1408.0,
+        1184.0
+      ],
+      "bbox_normalized": [
+        0.14570738,
+        0.45190252,
+        0.85126965,
+        0.50619923
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0004",
+      "type": "text",
+      "text": "2）满位等待，只有在有车辆出场之后，才会触发，只是更改剩余车位数是不会触发的",
+      "bbox_image_px": [
+        241,
+        1230,
+        1365,
+        1268
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        241.0,
+        1230.0,
+        1365.0,
+        1268.0
+      ],
+      "bbox_normalized": [
+        0.14570738,
+        0.52586575,
+        0.82527207,
+        0.54211201
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0005",
+      "type": "text",
+      "text": "3）车位数是会一直递减，存在负数的可能，可能-100（但是显示是0），所以在车辆出场后，如果车位数还是负数，可能不会触发满位等待车辆鉴权，确定该问题日志",
+      "bbox_image_px": [
+        241,
+        1317,
+        1408,
+        1443
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        241.0,
+        1317.0,
+        1408.0,
+        1443.0
+      ],
+      "bbox_normalized": [
+        0.14570738,
+        0.56306114,
+        0.85126965,
+        0.61693031
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0006",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        246,
+        1464,
+        1393,
+        1855
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        246.0,
+        1464.0,
+        1393.0,
+        1855.0
+      ],
+      "bbox_normalized": [
+        0.14873035,
+        0.62590851,
+        0.84220073,
+        0.79307396
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0007",
+      "type": "text",
+      "text": "4）车辆鉴权请求后，需要确认后面没有上传驶离通知（levelType=1 表示倒车），确认日志：",
+      "bbox_image_px": [
+        241,
+        1881,
+        1408,
+        2007
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        241.0,
+        1881.0,
+        1408.0,
+        2007.0
+      ],
+      "bbox_normalized": [
+        0.14570738,
+        0.80418982,
+        0.85126965,
+        0.858059
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p9.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

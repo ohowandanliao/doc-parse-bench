@@ -1,0 +1,1700 @@
+{
+  "status": "CHECK",
+  "sample_id": "rd_375189d09f98",
+  "page": 1,
+  "task_count": 2,
+  "trace_count": 2,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_375189d09f98",
+    "page": 1,
+    "revision": 2,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p1.0000",
+        "type": "title",
+        "bbox_image_px": [
+          414.324,
+          177.466,
+          827.085,
+          243.835
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.line.p1.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0000",
+          "paddle.block.p1.0000"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "一卡通研发团队周报",
+        "level": 1,
+        "bbox_pdf_pt": [
+          198.75,
+          85.1806,
+          396.7502,
+          117.0366
+        ],
+        "bbox_normalized": [
+          0.33386301,
+          0.10117788,
+          0.66646656,
+          0.13901653
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0001",
+        "type": "text",
+        "bbox_image_px": [
+          181.186,
+          338.522,
+          362.372,
+          371.848
+        ],
+        "reading_order": 1,
+        "source_refs": [],
+        "support_refs": [
+          "mineru.block.p1.0001",
+          "paddle.block.p1.0001"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "姓名：易欣文",
+        "bbox_pdf_pt": [
+          86.9144,
+          162.4847,
+          173.8288,
+          178.4806
+        ],
+        "bbox_normalized": [
+          0.146,
+          0.193,
+          0.292,
+          0.212
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0002",
+        "type": "text",
+        "bbox_image_px": [
+          518.738,
+          338.522,
+          886.074,
+          371.848
+        ],
+        "reading_order": 2,
+        "source_refs": [],
+        "support_refs": [
+          "mineru.block.p1.0002",
+          "paddle.block.p1.0002"
+        ],
+        "type_candidates": [
+          "text",
+          "title"
+        ],
+        "issues": [],
+        "text": "日期：2026年03月06日",
+        "bbox_pdf_pt": [
+          248.8371,
+          162.4847,
+          425.047,
+          178.4806
+        ],
+        "bbox_normalized": [
+          0.418,
+          0.193,
+          0.714,
+          0.212
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0003",
+        "type": "title",
+        "bbox_image_px": [
+          187.827,
+          424.975,
+          437.985,
+          461.176
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.line.p1.0002"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0003",
+          "paddle.block.p1.0003"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "一、本周完成的工作：",
+        "level": 2,
+        "bbox_pdf_pt": [
+          90.1,
+          203.9807,
+          210.1001,
+          221.3565
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.24228905,
+          0.35292909,
+          0.26292816
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0004",
+        "type": "title",
+        "bbox_image_px": [
+          187.827,
+          494.228,
+          623.102,
+          525.904
+        ],
+        "reading_order": 4,
+        "source_refs": [
+          "pdf.line.p1.0003"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0004",
+          "paddle.block.p1.0004"
+        ],
+        "type_candidates": [
+          "text",
+          "title"
+        ],
+        "issues": [
+          "geometric_heading_peer_review"
+        ],
+        "text": "1.炎黄班组考勤（进度：N/A，持续维护）：",
+        "bbox_pdf_pt": [
+          90.1,
+          237.2209,
+          298.9001,
+          252.4249
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.28177195,
+          0.5020967,
+          0.29983124
+        ],
+        "geometric_heading_peer_evidence": {
+          "peer_block_ids": [
+            "candidate.block.p1.0001",
+            "candidate.block.p1.0003",
+            "candidate.block.p1.0016",
+            "candidate.block.p2.0001",
+            "candidate.block.p2.0003",
+            "candidate.block.p2.0007",
+            "candidate.block.p2.0012"
+          ],
+          "following_block_id": "candidate.block.p1.0005",
+          "same_left_edge_tolerance": 14.892,
+          "peer_shape": "plain"
+        },
+        "level": 3
+      },
+      {
+        "block_id": "candidate.block.p1.0005",
+        "type": "text",
+        "bbox_image_px": [
+          231.605,
+          542.563,
+          749.014,
+          574.239
+        ],
+        "reading_order": 5,
+        "source_refs": [
+          "pdf.line.p1.0004"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0005.item000",
+          "paddle.block.p1.0005"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "（1）微信群系统使用答疑及问题记录、处理及反馈；",
+        "bbox_pdf_pt": [
+          111.1002,
+          260.4209,
+          359.2998,
+          275.6248
+        ],
+        "bbox_normalized": [
+          0.18662772,
+          0.30932896,
+          0.60355681,
+          0.32738826
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0006",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          590.898,
+          1051.728,
+          671.326
+        ],
+        "reading_order": 6,
+        "source_refs": [
+          "pdf.line.p1.0005",
+          "pdf.line.p1.0006"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0005.item001",
+          "paddle.block.p1.0006"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "（2）处理建分反映的部分员工系统统计夜班津贴时数与中心上报津贴时数不一致的\n情况；",
+        "bbox_pdf_pt": [
+          90.1,
+          283.6209,
+          504.5107,
+          322.2249
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.33688597,
+          0.84748429,
+          0.38274002
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0007",
+        "type": "text",
+        "bbox_image_px": [
+          231.605,
+          687.985,
+          683.348,
+          719.661
+        ],
+        "reading_order": 7,
+        "source_refs": [
+          "pdf.line.p1.0007"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0005.item002",
+          "paddle.block.p1.0007"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "（3）解答建分有关设置副班组长权限的疑问；",
+        "bbox_pdf_pt": [
+          111.1002,
+          330.2209,
+          327.8,
+          345.4249
+        ],
+        "bbox_normalized": [
+          0.18662772,
+          0.39223774,
+          0.55064303,
+          0.41029704
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0008",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          736.32,
+          1052.123,
+          816.748
+        ],
+        "reading_order": 8,
+        "source_refs": [
+          "pdf.line.p1.0008",
+          "pdf.line.p1.0009"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0005.item003",
+          "paddle.block.p1.0008"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "（4）排查建分反映的数据看板中副班组长数据与EHR 系统中数据不一致的情况，炎\n黄方面已修复该问题，待重保期结束更新解决；",
+        "bbox_pdf_pt": [
+          90.1,
+          353.4209,
+          504.7002,
+          392.025
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.41979475,
+          0.84780258,
+          0.4656488
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0009",
+        "type": "text",
+        "bbox_image_px": [
+          231.605,
+          833.407,
+          1011.68,
+          865.083
+        ],
+        "reading_order": 9,
+        "source_refs": [
+          "pdf.line.p1.0010"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0005.item004",
+          "paddle.block.p1.0009"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "（5）应建分要求修改考勤异常处理流程，新增总经理及其他领导班子审批支线。",
+        "bbox_pdf_pt": [
+          111.1002,
+          400.021,
+          485.2998,
+          415.2249
+        ],
+        "bbox_normalized": [
+          0.18662772,
+          0.47514652,
+          0.81521354,
+          0.49320582
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0010",
+        "type": "title",
+        "bbox_image_px": [
+          187.827,
+          926.952,
+          700.025,
+          958.628
+        ],
+        "reading_order": 10,
+        "source_refs": [
+          "pdf.line.p1.0011"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0006",
+          "paddle.block.p1.0010"
+        ],
+        "type_candidates": [
+          "text",
+          "title"
+        ],
+        "issues": [
+          "geometric_heading_peer_review"
+        ],
+        "text": "2.智慧廉政（测试进度：95%，交付进度：95%）：",
+        "bbox_pdf_pt": [
+          90.1,
+          444.921,
+          335.7999,
+          460.1249
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.52847891,
+          0.56408139,
+          0.5465382
+        ],
+        "geometric_heading_peer_evidence": {
+          "peer_block_ids": [
+            "candidate.block.p1.0001",
+            "candidate.block.p1.0003",
+            "candidate.block.p1.0016",
+            "candidate.block.p2.0001",
+            "candidate.block.p2.0003",
+            "candidate.block.p2.0007",
+            "candidate.block.p2.0012"
+          ],
+          "following_block_id": "candidate.block.p1.0011",
+          "same_left_edge_tolerance": 14.892,
+          "peer_shape": "plain"
+        },
+        "level": 3
+      },
+      {
+        "block_id": "candidate.block.p1.0011",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          975.287,
+          1052.748,
+          1104.466
+        ],
+        "reading_order": 11,
+        "source_refs": [
+          "pdf.line.p1.0012",
+          "pdf.line.p1.0013",
+          "pdf.line.p1.0014"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0007.item000",
+          "paddle.block.p1.0011"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "（1）3 月3 日将测试环境打包推送至正式环境并发版，解决正式环境档案无法导出的\n问题，原因：正式环境平台版本落后测试环境较多，导致同样的代码在两个环境运行结果\n不一致导致的；",
+        "bbox_pdf_pt": [
+          90.1,
+          468.121,
+          505.0,
+          530.1246
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.55603592,
+          0.8483062,
+          0.62968415
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0012",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          1121.125,
+          1051.728,
+          1201.553
+        ],
+        "reading_order": 12,
+        "source_refs": [
+          "pdf.line.p1.0015",
+          "pdf.line.p1.0016"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0007.item001",
+          "paddle.block.p1.0012"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "（2）调整月度报告提交流程，改为集团审阅名单与分子公司审阅名单独立经办的方\n式；",
+        "bbox_pdf_pt": [
+          90.1,
+          538.1207,
+          504.5107,
+          576.7247
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.63918187,
+          0.84748429,
+          0.68503592
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0013",
+        "type": "text",
+        "bbox_image_px": [
+          231.605,
+          1218.212,
+          835.319,
+          1249.888
+        ],
+        "reading_order": 13,
+        "source_refs": [
+          "pdf.line.p1.0017"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0007.item002",
+          "paddle.block.p1.0013"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "（3）解决正式环境无法推送代办提醒到集团OA 系统的问题；",
+        "bbox_pdf_pt": [
+          111.1002,
+          584.7208,
+          400.7,
+          599.9247
+        ],
+        "bbox_normalized": [
+          0.18662772,
+          0.69453364,
+          0.67310153,
+          0.71259293
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0014",
+        "type": "text",
+        "bbox_image_px": [
+          231.605,
+          1266.547,
+          836.57,
+          1298.223
+        ],
+        "reading_order": 14,
+        "source_refs": [
+          "pdf.line.p1.0018"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0007.item003",
+          "paddle.block.p1.0014"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "（4）解决测试环境手动新增的机构无法配置经办角色的问题；",
+        "bbox_pdf_pt": [
+          111.1002,
+          607.9207,
+          401.3001,
+          623.1247
+        ],
+        "bbox_normalized": [
+          0.18662772,
+          0.72209065,
+          0.67410959,
+          0.74014994
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0015",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          1314.882,
+          1053.157,
+          1395.31
+        ],
+        "reading_order": 15,
+        "source_refs": [
+          "pdf.line.p1.0019",
+          "pdf.line.p1.0020"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0007.item004",
+          "paddle.block.p1.0015"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "（5）应韩老师要求，修改定制化excel 模板解除工作簿保护机制并重新打包上传\n（待平台重启验证效果）。",
+        "bbox_pdf_pt": [
+          90.1,
+          631.1207,
+          505.1962,
+          669.7248
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.74964766,
+          0.84863578,
+          0.79550171
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0016",
+        "type": "title",
+        "bbox_image_px": [
+          187.827,
+          1457.179,
+          353.973,
+          1488.855
+        ],
+        "reading_order": 16,
+        "source_refs": [
+          "pdf.line.p1.0021"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0008",
+          "paddle.block.p1.0016"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "3.AI Agent 项目",
+        "level": 3,
+        "bbox_pdf_pt": [
+          90.1,
+          699.4208,
+          169.7998,
+          714.6247
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.8307748,
+          0.28523207,
+          0.84883409
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0017",
+        "type": "text",
+        "bbox_image_px": [
+          209.716,
+          1505.514,
+          1060.208,
+          1537.19
+        ],
+        "reading_order": 17,
+        "source_refs": [
+          "pdf.line.p1.0022",
+          "pdf.line.p1.0023",
+          "pdf.line.p1.0024",
+          "pdf.line.p1.0025",
+          "pdf.line.p1.0026",
+          "pdf.line.p1.0027",
+          "pdf.line.p1.0028",
+          "pdf.line.p1.0029",
+          "pdf.line.p1.0030",
+          "pdf.line.p1.0031",
+          "pdf.line.p1.0032",
+          "pdf.line.p1.0033",
+          "pdf.line.p1.0034"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0009"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "（\n1\n）\n学\n习\nlangGraph\n开\n发\n框\n架\n中\n的\nPrompt ",
+        "bbox_pdf_pt": [
+          100.6001,
+          722.6208,
+          508.5786,
+          737.8247
+        ],
+        "bbox_normalized": [
+          0.16898952,
+          0.85833181,
+          0.85431749,
+          0.87639111
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0018",
+        "type": "text",
+        "bbox_image_px": [
+          231.605,
+          1554.266,
+          965.61,
+          1585.942
+        ],
+        "reading_order": 18,
+        "source_refs": [
+          "pdf.line.p1.0035"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0010",
+          "paddle.block.p1.0017"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "Chaining、Parallelization、Routing、Orchestrator worker 等概念；",
+        "bbox_pdf_pt": [
+          111.1002,
+          746.0209,
+          463.2002,
+          761.2248
+        ],
+        "bbox_normalized": [
+          0.18662772,
+          0.88612657,
+          0.77809025,
+          0.90418586
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0019",
+        "type": "page_number",
+        "bbox_image_px": [
+          470.505,
+          1628.827,
+          489.067,
+          1662.749
+        ],
+        "reading_order": 19,
+        "source_refs": [
+          "pdf.line.p1.0036"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0011",
+          "paddle.block.p1.0018"
+        ],
+        "type_candidates": [
+          "page_number"
+        ],
+        "issues": [],
+        "text": "1",
+        "bbox_pdf_pt": [
+          225.6998,
+          781.8089,
+          234.604,
+          798.0909
+        ],
+        "bbox_normalized": [
+          0.37913376,
+          0.92863569,
+          0.39409106,
+          0.94797548
+        ]
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p1.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0000",
+            "evidence_refs": [
+              "pdf.line.p1.0000"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0000"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_heading_sequence",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          }
+        },
+        "candidate.block.p1.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "mineru.block.p1.0001",
+              "paddle.block.p1.0001"
+            ]
+          },
+          "bbox": {
+            "status": "CHECK",
+            "method": "model_bbox_unverified",
+            "base_bbox_ref": "mineru.block.p1.0001",
+            "evidence_refs": []
+          },
+          "text": {
+            "status": "CHECK",
+            "method": "model_text_unverified",
+            "evidence_refs": []
+          }
+        },
+        "candidate.block.p1.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "mineru.block.p1.0002",
+              "paddle.block.p1.0002"
+            ]
+          },
+          "bbox": {
+            "status": "CHECK",
+            "method": "model_bbox_unverified",
+            "base_bbox_ref": "mineru.block.p1.0002",
+            "evidence_refs": []
+          },
+          "text": {
+            "status": "CHECK",
+            "method": "model_text_unverified",
+            "evidence_refs": []
+          }
+        },
+        "candidate.block.p1.0003": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0002",
+              "mineru.block.p1.0003",
+              "paddle.block.p1.0003"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0003",
+            "evidence_refs": [
+              "pdf.line.p1.0002"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0002"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0002",
+              "mineru.block.p1.0003",
+              "paddle.block.p1.0003"
+            ]
+          }
+        },
+        "candidate.block.p1.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0003",
+              "mineru.block.p1.0004",
+              "paddle.block.p1.0004"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0004",
+            "evidence_refs": [
+              "pdf.line.p1.0003"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0003"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0003",
+              "mineru.block.p1.0004",
+              "paddle.block.p1.0004"
+            ]
+          }
+        },
+        "candidate.block.p1.0005": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0005.item000",
+              "paddle.block.p1.0005"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0005.item000",
+            "evidence_refs": [
+              "pdf.line.p1.0004"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0004"
+            ]
+          }
+        },
+        "candidate.block.p1.0006": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0005.item001",
+              "paddle.block.p1.0006"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0005.item001",
+            "evidence_refs": [
+              "pdf.line.p1.0005",
+              "pdf.line.p1.0006"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0005",
+              "pdf.line.p1.0006"
+            ]
+          }
+        },
+        "candidate.block.p1.0007": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0005.item002",
+              "paddle.block.p1.0007"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0005.item002",
+            "evidence_refs": [
+              "pdf.line.p1.0007"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0007"
+            ]
+          }
+        },
+        "candidate.block.p1.0008": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0005.item003",
+              "paddle.block.p1.0008"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0005.item003",
+            "evidence_refs": [
+              "pdf.line.p1.0008",
+              "pdf.line.p1.0009"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0008",
+              "pdf.line.p1.0009"
+            ]
+          }
+        },
+        "candidate.block.p1.0009": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0005.item004",
+              "paddle.block.p1.0009"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0005.item004",
+            "evidence_refs": [
+              "pdf.line.p1.0010"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0010"
+            ]
+          }
+        },
+        "candidate.block.p1.0010": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0011",
+              "mineru.block.p1.0006",
+              "paddle.block.p1.0010"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0006",
+            "evidence_refs": [
+              "pdf.line.p1.0011"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0011"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0011",
+              "mineru.block.p1.0006",
+              "paddle.block.p1.0010"
+            ]
+          }
+        },
+        "candidate.block.p1.0011": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0007.item000",
+              "paddle.block.p1.0011"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0007.item000",
+            "evidence_refs": [
+              "pdf.line.p1.0012",
+              "pdf.line.p1.0013",
+              "pdf.line.p1.0014"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0012",
+              "pdf.line.p1.0013",
+              "pdf.line.p1.0014"
+            ]
+          }
+        },
+        "candidate.block.p1.0012": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0007.item001",
+              "paddle.block.p1.0012"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0007.item001",
+            "evidence_refs": [
+              "pdf.line.p1.0015",
+              "pdf.line.p1.0016"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0015",
+              "pdf.line.p1.0016"
+            ]
+          }
+        },
+        "candidate.block.p1.0013": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0007.item002",
+              "paddle.block.p1.0013"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0007.item002",
+            "evidence_refs": [
+              "pdf.line.p1.0017"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0017"
+            ]
+          }
+        },
+        "candidate.block.p1.0014": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0007.item003",
+              "paddle.block.p1.0014"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0007.item003",
+            "evidence_refs": [
+              "pdf.line.p1.0018"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0018"
+            ]
+          }
+        },
+        "candidate.block.p1.0015": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0007.item004",
+              "paddle.block.p1.0015"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0007.item004",
+            "evidence_refs": [
+              "pdf.line.p1.0019",
+              "pdf.line.p1.0020"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0019",
+              "pdf.line.p1.0020"
+            ]
+          }
+        },
+        "candidate.block.p1.0016": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0021",
+              "mineru.block.p1.0008",
+              "paddle.block.p1.0016"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0008",
+            "evidence_refs": [
+              "pdf.line.p1.0021"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0021"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0021",
+              "mineru.block.p1.0008",
+              "paddle.block.p1.0016"
+            ]
+          }
+        },
+        "candidate.block.p1.0017": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p1.0022",
+              "pdf.line.p1.0024",
+              "pdf.line.p1.0026",
+              "pdf.line.p1.0027",
+              "mineru.block.p1.0009"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0009",
+            "evidence_refs": [
+              "pdf.line.p1.0022",
+              "pdf.line.p1.0023",
+              "pdf.line.p1.0024",
+              "pdf.line.p1.0025",
+              "pdf.line.p1.0026",
+              "pdf.line.p1.0027",
+              "pdf.line.p1.0028",
+              "pdf.line.p1.0029",
+              "pdf.line.p1.0030",
+              "pdf.line.p1.0031",
+              "pdf.line.p1.0032",
+              "pdf.line.p1.0033",
+              "pdf.line.p1.0034"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0022",
+              "pdf.line.p1.0023",
+              "pdf.line.p1.0024",
+              "pdf.line.p1.0025",
+              "pdf.line.p1.0026",
+              "pdf.line.p1.0027",
+              "pdf.line.p1.0028",
+              "pdf.line.p1.0029",
+              "pdf.line.p1.0030",
+              "pdf.line.p1.0031",
+              "pdf.line.p1.0032",
+              "pdf.line.p1.0033",
+              "pdf.line.p1.0034"
+            ]
+          }
+        },
+        "candidate.block.p1.0018": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0010",
+              "paddle.block.p1.0017"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "paddle.block.p1.0017",
+            "evidence_refs": [
+              "pdf.line.p1.0035"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0035"
+            ]
+          }
+        },
+        "candidate.block.p1.0019": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_page_number_consensus",
+            "evidence_refs": [
+              "mineru.block.p1.0011",
+              "paddle.block.p1.0018"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "cross_model_page_number_consensus",
+            "evidence_refs": [
+              "mineru.block.p1.0011",
+              "paddle.block.p1.0018"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "cross_model_page_number_consensus",
+            "evidence_refs": [
+              "mineru.block.p1.0011",
+              "paddle.block.p1.0018"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [
+      {
+        "task_id": "rd_375189d09f98.p1.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p1.0000",
+            "type": "title",
+            "level": 1,
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0001",
+            "type": "text",
+            "evidence_refs": [
+              "mineru.block.p1.0001",
+              "paddle.block.p1.0001"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0002",
+            "type": "text",
+            "evidence_refs": [
+              "mineru.block.p1.0002",
+              "paddle.block.p1.0002"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0003",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p1.0002",
+              "mineru.block.p1.0003",
+              "paddle.block.p1.0003"
+            ]
+          }
+        ],
+        "unresolved": []
+      },
+      {
+        "task_id": "rd_375189d09f98.p1.semantic.2",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p1.0004",
+            "type": "title",
+            "level": 3,
+            "evidence_refs": [
+              "pdf.line.p1.0003",
+              "mineru.block.p1.0004",
+              "paddle.block.p1.0004"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0010",
+            "type": "title",
+            "level": 3,
+            "evidence_refs": [
+              "pdf.line.p1.0011",
+              "mineru.block.p1.0006",
+              "paddle.block.p1.0010"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0016",
+            "type": "title",
+            "level": 3,
+            "evidence_refs": [
+              "pdf.line.p1.0021",
+              "mineru.block.p1.0008",
+              "paddle.block.p1.0016"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0017",
+            "type": "text",
+            "evidence_refs": [
+              "pdf.line.p1.0022",
+              "pdf.line.p1.0024",
+              "pdf.line.p1.0026",
+              "pdf.line.p1.0027",
+              "mineru.block.p1.0009"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "CHECK",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 4,
+    "unresolved_fields": [
+      {
+        "block_id": "candidate.block.p1.0001",
+        "field": "bbox",
+        "status": "CHECK"
+      },
+      {
+        "block_id": "candidate.block.p1.0001",
+        "field": "text",
+        "status": "CHECK"
+      },
+      {
+        "block_id": "candidate.block.p1.0002",
+        "field": "bbox",
+        "status": "CHECK"
+      },
+      {
+        "block_id": "candidate.block.p1.0002",
+        "field": "text",
+        "status": "CHECK"
+      }
+    ],
+    "required_evidence": 35,
+    "claimed_required_evidence": 35,
+    "errors": []
+  },
+  "input_sha256": "4814476eab5f9251867cba3459c1c2d7526290073bc71c7bf8218dfcb5ff8a10",
+  "first_pass_title_context": {
+    "confirmed": [
+      {
+        "block_id": "candidate.block.p1.0000",
+        "page": 1,
+        "text": "一卡通研发团队周报",
+        "level": 1,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0003",
+        "page": 1,
+        "text": "一、本周完成的工作：",
+        "level": 2,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0004",
+        "page": 1,
+        "text": "1.炎黄班组考勤（进度：N/A，持续维护）：",
+        "level": 3,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0010",
+        "page": 1,
+        "text": "2.智慧廉政（测试进度：95%，交付进度：95%）：",
+        "level": 3,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0016",
+        "page": 1,
+        "text": "3.AI Agent 项目",
+        "level": 3,
+        "status": "provisional_model_decision"
+      }
+    ],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p1.0012",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "（2）调整月度报告提交流程，改为集团审阅名单与分子公司审阅名单独立经办的方\n式；",
+      "text_tail": "（2）调整月度报告提交流程，改为集团审阅名单与分子公司审阅名单独立经办的方\n式；",
+      "reading_order": 12,
+      "bbox_image_px": [
+        187.827,
+        1121.125,
+        1051.728,
+        1201.553
+      ],
+      "source_refs": [
+        "pdf.line.p1.0015",
+        "pdf.line.p1.0016"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0013",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "（3）解决正式环境无法推送代办提醒到集团OA 系统的问题；",
+      "text_tail": "（3）解决正式环境无法推送代办提醒到集团OA 系统的问题；",
+      "reading_order": 13,
+      "bbox_image_px": [
+        231.605,
+        1218.212,
+        835.319,
+        1249.888
+      ],
+      "source_refs": [
+        "pdf.line.p1.0017"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0014",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "（4）解决测试环境手动新增的机构无法配置经办角色的问题；",
+      "text_tail": "（4）解决测试环境手动新增的机构无法配置经办角色的问题；",
+      "reading_order": 14,
+      "bbox_image_px": [
+        231.605,
+        1266.547,
+        836.57,
+        1298.223
+      ],
+      "source_refs": [
+        "pdf.line.p1.0018"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0015",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "（5）应韩老师要求，修改定制化excel 模板解除工作簿保护机制并重新打包上传\n（待平台重启验证效果）。",
+      "text_tail": "（5）应韩老师要求，修改定制化excel 模板解除工作簿保护机制并重新打包上传\n（待平台重启验证效果）。",
+      "reading_order": 15,
+      "bbox_image_px": [
+        187.827,
+        1314.882,
+        1053.157,
+        1395.31
+      ],
+      "source_refs": [
+        "pdf.line.p1.0019",
+        "pdf.line.p1.0020"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0016",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 3,
+      "text": "3.AI Agent 项目",
+      "text_tail": "3.AI Agent 项目",
+      "reading_order": 16,
+      "bbox_image_px": [
+        187.827,
+        1457.179,
+        353.973,
+        1488.855
+      ],
+      "source_refs": [
+        "pdf.line.p1.0021"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0017",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "（\n1\n）\n学\n习\nlangGraph\n开\n发\n框\n架\n中\n的\nPrompt ",
+      "text_tail": "（\n1\n）\n学\n习\nlangGraph\n开\n发\n框\n架\n中\n的\nPrompt ",
+      "reading_order": 17,
+      "bbox_image_px": [
+        209.716,
+        1505.514,
+        1060.208,
+        1537.19
+      ],
+      "source_refs": [
+        "pdf.line.p1.0022",
+        "pdf.line.p1.0023",
+        "pdf.line.p1.0024",
+        "pdf.line.p1.0025",
+        "pdf.line.p1.0026",
+        "pdf.line.p1.0027",
+        "pdf.line.p1.0028",
+        "pdf.line.p1.0029",
+        "pdf.line.p1.0030",
+        "pdf.line.p1.0031",
+        "pdf.line.p1.0032",
+        "pdf.line.p1.0033",
+        "pdf.line.p1.0034"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0018",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "Chaining、Parallelization、Routing、Orchestrator worker 等概念；",
+      "text_tail": "Chaining、Parallelization、Routing、Orchestrator worker 等概念；",
+      "reading_order": 18,
+      "bbox_image_px": [
+        231.605,
+        1554.266,
+        965.61,
+        1585.942
+      ],
+      "source_refs": [
+        "pdf.line.p1.0035"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0019",
+      "type": "page_number",
+      "type_candidates": [
+        "page_number"
+      ],
+      "level": null,
+      "text": "1",
+      "text_tail": "1",
+      "reading_order": 19,
+      "bbox_image_px": [
+        470.505,
+        1628.827,
+        489.067,
+        1662.749
+      ],
+      "source_refs": [
+        "pdf.line.p1.0036"
+      ]
+    }
+  ]
+}

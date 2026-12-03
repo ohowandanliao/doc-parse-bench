@@ -1,0 +1,473 @@
+{
+  "status": "PASS",
+  "sample_id": "rd_41507b143b28",
+  "page": 1,
+  "task_count": 1,
+  "trace_count": 1,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_41507b143b28",
+    "page": 1,
+    "revision": 1,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p1.0000",
+        "type": "title",
+        "bbox_image_px": [
+          187.827,
+          212.884,
+          480.245,
+          279.253
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.line.p1.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0000",
+          "paddle.block.p1.0000"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "主机安全AES",
+        "level": 1,
+        "bbox_pdf_pt": [
+          90.1,
+          102.1807,
+          230.3721,
+          134.0366
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.12137058,
+          0.38698227,
+          0.15920924
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0001",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          422.559,
+          1075.366,
+          486.736
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p1.0001",
+          "pdf.line.p1.0002"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0001",
+          "paddle.block.p1.0001"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "登录AES 控制台，点击左侧导航栏“客户端部署>终端部署”，选择操作系统类型，\nWindows 下载安装包进行安装，如图：",
+        "bbox_pdf_pt": [
+          90.1,
+          202.821,
+          515.8498,
+          233.6249
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.24091163,
+          0.86653183,
+          0.27750057
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0003",
+        "type": "image",
+        "bbox_image_px": [
+          187.618,
+          486.998,
+          1051.914,
+          877.012
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.image.p1.0000"
+        ],
+        "support_refs": [],
+        "type_candidates": [
+          "image"
+        ],
+        "issues": [],
+        "bbox_pdf_pt": [
+          89.9998,
+          233.7506,
+          504.6,
+          420.9506
+        ],
+        "bbox_normalized": [
+          0.15118292,
+          0.27764994,
+          0.84763417,
+          0.50000684
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0004",
+        "type": "image",
+        "bbox_image_px": [
+          187.618,
+          877.012,
+          1051.914,
+          1259.839
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.image.p1.0001"
+        ],
+        "support_refs": [],
+        "type_candidates": [
+          "image"
+        ],
+        "issues": [],
+        "bbox_pdf_pt": [
+          89.9998,
+          420.9506,
+          504.6,
+          604.701
+        ],
+        "bbox_normalized": [
+          0.15118292,
+          0.50000684,
+          0.84763417,
+          0.71826625
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0002",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          1267.589,
+          404.422,
+          1299.265
+        ],
+        "reading_order": 4,
+        "source_refs": [
+          "pdf.line.p1.0003"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0003",
+          "paddle.block.p1.0003"
+        ],
+        "type_candidates": [
+          "image_caption",
+          "table_caption",
+          "text",
+          "title"
+        ],
+        "issues": [],
+        "text": "Linux 可执行安装命令",
+        "bbox_pdf_pt": [
+          90.1,
+          608.4209,
+          194.0,
+          623.6248
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.72268472,
+          0.32588396,
+          0.74074401
+        ]
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p1.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_alignment_review",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0000",
+            "evidence_refs": [
+              "pdf.line.p1.0000"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0000"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_alignment_review",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          }
+        },
+        "candidate.block.p1.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0001",
+              "paddle.block.p1.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0001",
+            "evidence_refs": [
+              "pdf.line.p1.0001",
+              "pdf.line.p1.0002"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0001",
+              "pdf.line.p1.0002"
+            ]
+          }
+        },
+        "candidate.block.p1.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p1.0003",
+              "mineru.block.p1.0003",
+              "paddle.block.p1.0003"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0003",
+            "evidence_refs": [
+              "pdf.line.p1.0003"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0003"
+            ]
+          }
+        },
+        "candidate.block.p1.0003": {
+          "type": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p1.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p1.0000"
+            ]
+          }
+        },
+        "candidate.block.p1.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p1.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p1.0001"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [
+      {
+        "task_id": "rd_41507b143b28.p1.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p1.0000",
+            "type": "title",
+            "level": 1,
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0002",
+            "type": "text",
+            "evidence_refs": [
+              "pdf.line.p1.0003",
+              "mineru.block.p1.0003",
+              "paddle.block.p1.0003"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "PASS",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 0,
+    "unresolved_fields": [],
+    "required_evidence": 6,
+    "claimed_required_evidence": 6,
+    "errors": []
+  },
+  "input_sha256": "bc8b09db978d3a8abffbcbfc8a35bfc64926da2836442e03675162caa706ae91",
+  "first_pass_title_context": {
+    "confirmed": [
+      {
+        "block_id": "candidate.block.p1.0000",
+        "page": 1,
+        "text": "主机安全AES",
+        "level": 1,
+        "status": "provisional_model_decision"
+      }
+    ],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p1.0000",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 1,
+      "text": "主机安全AES",
+      "text_tail": "主机安全AES",
+      "reading_order": 0,
+      "bbox_image_px": [
+        187.827,
+        212.884,
+        480.245,
+        279.253
+      ],
+      "source_refs": [
+        "pdf.line.p1.0000"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0001",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "登录AES 控制台，点击左侧导航栏“客户端部署>终端部署”，选择操作系统类型，\nWindows 下载安装包进行安装，如图：",
+      "text_tail": "登录AES 控制台，点击左侧导航栏“客户端部署>终端部署”，选择操作系统类型，\nWindows 下载安装包进行安装，如图：",
+      "reading_order": 1,
+      "bbox_image_px": [
+        187.827,
+        422.559,
+        1075.366,
+        486.736
+      ],
+      "source_refs": [
+        "pdf.line.p1.0001",
+        "pdf.line.p1.0002"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0003",
+      "type": "image",
+      "type_candidates": [
+        "image"
+      ],
+      "level": null,
+      "text": "",
+      "text_tail": "",
+      "reading_order": 2,
+      "bbox_image_px": [
+        187.618,
+        486.998,
+        1051.914,
+        877.012
+      ],
+      "source_refs": [
+        "pdf.image.p1.0000"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0004",
+      "type": "image",
+      "type_candidates": [
+        "image"
+      ],
+      "level": null,
+      "text": "",
+      "text_tail": "",
+      "reading_order": 3,
+      "bbox_image_px": [
+        187.618,
+        877.012,
+        1051.914,
+        1259.839
+      ],
+      "source_refs": [
+        "pdf.image.p1.0001"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0002",
+      "type": "text",
+      "type_candidates": [
+        "image_caption",
+        "table_caption",
+        "text",
+        "title"
+      ],
+      "level": null,
+      "text": "Linux 可执行安装命令",
+      "text_tail": "Linux 可执行安装命令",
+      "reading_order": 4,
+      "bbox_image_px": [
+        187.827,
+        1267.589,
+        404.422,
+        1299.265
+      ],
+      "source_refs": [
+        "pdf.line.p1.0003"
+      ]
+    }
+  ]
+}

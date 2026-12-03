@@ -1,0 +1,730 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "水利混凝土配合比_抽样部分5",
+  "page": 1,
+  "annotator": "anonymous",
+  "revision": 8,
+  "updated_at": "2026-10-27T11:44:08+00:00",
+  "base_signature_at_write": "764c2f71d3bb3925",
+  "signature": "37785404d79944b9",
+  "chain_blocks": 13,
+  "annotated_blocks": 13,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0001",
+      "at": "2026-10-26T09:43:37+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0003",
+      "at": "2026-10-26T09:46:11+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0005",
+      "at": "2026-10-26T09:46:25+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0007",
+      "at": "2026-10-26T09:47:02+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p1.0009",
+      "at": "2026-10-26T09:50:29+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0011",
+      "at": "2026-10-26T09:50:31+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "retype",
+      "block_id": "candidate.block.p1.0011",
+      "at": "2026-10-26T09:50:31+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p1.0009",
+      "at": "2026-10-27T11:42:31+00:00",
+      "fields": [
+        "type",
+        "text→title"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0009",
+      "at": "2026-10-27T11:42:31+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p1.0009",
+      "at": "2026-10-27T11:44:08+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p1.0001",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>标准</td><td>DL/T5055-96</td><td>≤20</td><td>≤8</td><td>≤105</td><td>≤3</td><td>≤1.0</td><td>II</td><td>/</td></tr></table>",
+      "bbox_image_px": [
+        177,
+        194,
+        1500,
+        241
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "html": "<table border=\"1\"><tr><td>标准</td><td>DL/T5055-96</td><td>≤20</td><td>≤8</td><td>≤105</td><td>≤3</td><td>≤1.0</td><td>II</td><td>/</td></tr></table>",
+      "bbox_pdf_pt": [
+        177.0,
+        194.0,
+        1500.0,
+        241.0
+      ],
+      "bbox_normalized": [
+        0.1070133,
+        0.08294143,
+        0.90689238,
+        0.10303549
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0002",
+      "type": "table_caption",
+      "text": "表 2-126 粉煤灰化学分析检测结果",
+      "bbox_image_px": [
+        571,
+        274,
+        1103,
+        316
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "parent_id": "candidate.block.p1.0003",
+      "bbox_pdf_pt": [
+        571.0,
+        274.0,
+        1103.0,
+        316.0
+      ],
+      "bbox_normalized": [
+        0.3452237,
+        0.11714408,
+        0.6668682,
+        0.13510047
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0003",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>序号</td><td>厂家</td><td>等级</td><td>烧失 (%)</td><td>\\( Al_{2}O_{3} \\) (%)</td><td>CaO (%)</td><td>\\( SO_{3} \\) (%)</td><td>\\( SiO_{2} \\) (%)</td><td>\\( Fe_{2}O_{3} \\) (%)</td><td>MgO (%)</td><td>碱含量</td></tr><tr><td>1</td><td>保定开达热电有限责任公司</td><td>II</td><td>7.79</td><td>31.03</td><td>2.32</td><td>0.71</td><td>48.45</td><td>5.36</td><td>0.62</td><td>1.00</td></tr><tr><td>标准</td><td>DL/T5055-96</td><td>II</td><td>≤8</td><td>--</td><td>--</td><td>≤3</td><td>--</td><td>--</td><td>--</td><td>--</td></tr></table>",
+      "bbox_image_px": [
+        177,
+        334,
+        1500,
+        512
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "html": "<table border=\"1\"><tr><td>序号</td><td>厂家</td><td>等级</td><td>烧失 (%)</td><td>$ Al_{2}O_{3} $ (%)</td><td>CaO (%)</td><td>$ SO_{3} $ (%)</td><td>$ SiO_{2} $ (%)</td><td>$ Fe_{2}O_{3} $ (%)</td><td>MgO (%)</td><td>碱含量</td></tr><tr><td>1</td><td>保定开达热电有限责任公司</td><td>II</td><td>7.79</td><td>31.03</td><td>2.32</td><td>0.71</td><td>48.45</td><td>5.36</td><td>0.62</td><td>1.00</td></tr><tr><td>标准</td><td>DL/T5055-96</td><td>II</td><td>≤8</td><td>--</td><td>--</td><td>≤3</td><td>--</td><td>--</td><td>--</td><td>--</td></tr></table>",
+      "bbox_pdf_pt": [
+        177.0,
+        334.0,
+        1500.0,
+        512.0
+      ],
+      "bbox_normalized": [
+        0.1070133,
+        0.14279607,
+        0.90689238,
+        0.21889696
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0004",
+      "type": "table_caption",
+      "text": "表 2-127 粉煤灰品质试验结果",
+      "bbox_image_px": [
+        604,
+        543,
+        1068,
+        585
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "parent_id": "candidate.block.p1.0005",
+      "bbox_pdf_pt": [
+        604.0,
+        543.0,
+        1068.0,
+        585.0
+      ],
+      "bbox_normalized": [
+        0.36517533,
+        0.23215049,
+        0.64570738,
+        0.25010688
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0005",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>序号</td><td>厂家</td><td>细度 (%)</td><td>烧失量 (%)</td><td>需水量比 (%)</td><td>SO3 (%)</td><td>含水量 (%)</td><td>等级评定</td><td>密度 kg/m3</td></tr><tr><td>1</td><td>河北微水电厂</td><td>10.6</td><td>4.82</td><td>95</td><td>0.26</td><td>0.1</td><td>I</td><td>2090</td></tr><tr><td>标准</td><td>DL/T5055-96</td><td>≤12</td><td>≤5</td><td>≤95</td><td>≤3</td><td>≤1.0</td><td>I</td><td>/</td></tr></table>",
+      "bbox_image_px": [
+        177,
+        603,
+        1500,
+        763
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "html": "<table border=\"1\"><tr><td>序号</td><td>厂家</td><td>细度 (%)</td><td>烧失量 (%)</td><td>需水量比 (%)</td><td>SO3 (%)</td><td>含水量 (%)</td><td>等级评定</td><td>密度 kg/m3</td></tr><tr><td>1</td><td>河北微水电厂</td><td>10.6</td><td>4.82</td><td>95</td><td>0.26</td><td>0.1</td><td>I</td><td>2090</td></tr><tr><td>标准</td><td>DL/T5055-96</td><td>≤12</td><td>≤5</td><td>≤95</td><td>≤3</td><td>≤1.0</td><td>I</td><td>/</td></tr></table>",
+      "bbox_pdf_pt": [
+        177.0,
+        603.0,
+        1500.0,
+        763.0
+      ],
+      "bbox_normalized": [
+        0.1070133,
+        0.25780248,
+        0.90689238,
+        0.32620778
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0006",
+      "type": "table_caption",
+      "text": "表 2-128 粉煤灰化学分析检测结果",
+      "bbox_image_px": [
+        571,
+        793,
+        1103,
+        833
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "parent_id": "candidate.block.p1.0007",
+      "bbox_pdf_pt": [
+        571.0,
+        793.0,
+        1103.0,
+        833.0
+      ],
+      "bbox_normalized": [
+        0.3452237,
+        0.33903378,
+        0.6668682,
+        0.3561351
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0007",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>序号</td><td>厂家</td><td>等级</td><td>烧失量 (%)</td><td>Al2O3 (%)</td><td>CaO (%)</td><td>SO3 (%)</td><td>SiO2 (%)</td><td>Fe2O3 (%)</td><td>MgO (%)</td><td>碱含量 (%)</td></tr><tr><td>1</td><td>河北微水电厂</td><td>I</td><td>4.82</td><td>33.26</td><td>2.12</td><td>0.26</td><td>50.36</td><td>4.40</td><td>0.96</td><td>0.86</td></tr><tr><td>标准</td><td>DL/T5055-96</td><td>I</td><td>≤5</td><td>--</td><td>--</td><td>≤3</td><td>--</td><td>--</td><td>--</td><td>--</td></tr></table>",
+      "bbox_image_px": [
+        177,
+        851,
+        1499,
+        1008
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "html": "<table border=\"1\"><tr><td>序号</td><td>厂家</td><td>等级</td><td>烧失量 (%)</td><td>Al2O3 (%)</td><td>CaO (%)</td><td>SO3 (%)</td><td>SiO2 (%)</td><td>Fe2O3 (%)</td><td>MgO (%)</td><td>碱含量 (%)</td></tr><tr><td>1</td><td>河北微水电厂</td><td>I</td><td>4.82</td><td>33.26</td><td>2.12</td><td>0.26</td><td>50.36</td><td>4.40</td><td>0.96</td><td>0.86</td></tr><tr><td>标准</td><td>DL/T5055-96</td><td>I</td><td>≤5</td><td>--</td><td>--</td><td>≤3</td><td>--</td><td>--</td><td>--</td><td>--</td></tr></table>",
+      "bbox_pdf_pt": [
+        177.0,
+        851.0,
+        1499.0,
+        1008.0
+      ],
+      "bbox_normalized": [
+        0.1070133,
+        0.3638307,
+        0.90628779,
+        0.4309534
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0008",
+      "type": "text",
+      "text": "从试验结果看：河北微水电厂的I级粉煤灰指标能满足I级粉煤灰的要求。因此，初步确定选用河北微水电厂的I级粉煤灰进行配合比试验。",
+      "bbox_image_px": [
+        189,
+        1062,
+        1456,
+        1170
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        189.0,
+        1062.0,
+        1456.0,
+        1170.0
+      ],
+      "bbox_normalized": [
+        0.11426844,
+        0.45404019,
+        0.88029021,
+        0.50021377
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0009",
+      "type": "text",
+      "text": "3）骨料",
+      "bbox_image_px": [
+        256,
+        1193,
+        392,
+        1230
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        256.0,
+        1193.0,
+        392.0,
+        1230.0
+      ],
+      "bbox_normalized": [
+        0.1547763,
+        0.51004703,
+        0.23700121,
+        0.52586575
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0010",
+      "type": "text",
+      "text": "骨料是混凝土的主要组成部分，在混凝土中起骨架支撑作用，骨料的存在从技术上使混凝土比单纯的水泥石具有更高的体积稳定性和更好的耐久性；从经济上来讲，骨料以 85% 左右的体积取代了水泥浆，是混凝土中廉价的填充材料，具有良好的经济效果。但骨料的有害物质的存在及其骨料的机械物理性能很大程度的影响混凝土的性能及质量。骨料的级配对混凝土的和易性以及混凝土是否经济合理具有比较大的影响；骨料针片状含量较多时，对混凝土的和易性、强度和耐久性均有很大影响。本工程初步选用曲阳大沙河的天然砂、北淇料场的人工碎石进行配合比试验。",
+      "bbox_image_px": [
+        187,
+        1256,
+        1475,
+        1689
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        187.0,
+        1256.0,
+        1475.0,
+        1689.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.53698162,
+        0.89177751,
+        0.72210346
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0011",
+      "type": "text",
+      "text": "①细骨料",
+      "bbox_image_px": [
+        255,
+        1712,
+        400,
+        1752
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        255.0,
+        1712.0,
+        400.0,
+        1752.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.73193673,
+        0.24183797,
+        0.74903805
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0012",
+      "type": "text",
+      "text": "混凝土用砂应：清洁致密、级配良好、细度适中、有害物质含量低，砂颗粒级配应处于Ⅱ区，砂子过粗或过细对混凝土都有一定影响。砂颗粒级配及品质检验结果见表2129~130。",
+      "bbox_image_px": [
+        189,
+        1775,
+        1465,
+        1944
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        189.0,
+        1775.0,
+        1465.0,
+        1944.0
+      ],
+      "bbox_normalized": [
+        0.11426844,
+        0.75887131,
+        0.88573156,
+        0.83112441
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0013",
+      "type": "page_number",
+      "text": "-112 -",
+      "bbox_image_px": [
+        804,
+        2192,
+        873,
+        2220
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        804.0,
+        2192.0,
+        873.0,
+        2220.0
+      ],
+      "bbox_normalized": [
+        0.48609432,
+        0.93715263,
+        0.52781137,
+        0.94912356
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p1.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

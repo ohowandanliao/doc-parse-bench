@@ -1,0 +1,874 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "水利混凝土配合比_抽样部分5",
+  "page": 7,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-26T12:15:51+00:00",
+  "base_signature_at_write": "0a7b5c40c95669c1",
+  "signature": "bde7d3764cff4aa3",
+  "chain_blocks": 19,
+  "annotated_blocks": 19,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p7.0004",
+      "at": "2026-10-26T12:15:04+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p7.0008",
+      "at": "2026-10-26T12:15:51+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p7.0001",
+      "type": "text",
+      "text": "根据一元回归方程可以较精确的推断混凝土抗压强度与胶水比的关系，根据设计要求选择满足于配制强度的水胶比。回归方程中的相关系数 r 是表示混凝土强度与胶水比线形相关的密实程度。胶水比与混凝土抗压强度一元回归方程见表 2-142。",
+      "bbox_image_px": [
+        187,
+        199,
+        1469,
+        370
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        187.0,
+        199.0,
+        1469.0,
+        370.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.08507909,
+        0.88814994,
+        0.15818726
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0002",
+      "type": "table_caption",
+      "text": "表 2-142胶水比与混凝土抗压强度一元回归方程",
+      "bbox_image_px": [
+        470,
+        426,
+        1209,
+        468
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "parent_id": "candidate.block.p7.0003",
+      "bbox_pdf_pt": [
+        470.0,
+        426.0,
+        1209.0,
+        468.0
+      ],
+      "bbox_normalized": [
+        0.28415961,
+        0.18212912,
+        0.73095526,
+        0.20008551
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0003",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td rowspan=\"2\">混凝土类别</td><td rowspan=\"2\">编号</td><td rowspan=\"2\">级配</td><td rowspan=\"2\">龄期(d)</td><td rowspan=\"2\">一元线性回归方程</td><td rowspan=\"2\">相关系数 r</td><td colspan=\"3\">抗压强度(MPa)</td></tr><tr><td>0.40</td><td>0.45</td><td>0.50</td></tr><tr><td rowspan=\"3\">粉煤灰25%</td><td rowspan=\"3\">SK-1~3</td><td rowspan=\"3\">二</td><td>7</td><td>y=16.6721x-15.2246</td><td>0.9929</td><td>26.2</td><td>22.4</td><td>17.8</td></tr><tr><td>14</td><td>y=20.6410x-17.1844</td><td>0.9929</td><td>34.1</td><td>29.4</td><td>23.7</td></tr><tr><td>28</td><td>y=21.7475x-14.6639</td><td>0.9993</td><td>39.6</td><td>33.9</td><td>28.7</td></tr></table>",
+      "bbox_image_px": [
+        179,
+        487,
+        1500,
+        695
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "html": "<table border=\"1\"><tr><td rowspan=\"2\">混凝土类别</td><td rowspan=\"2\">编号</td><td rowspan=\"2\">级配</td><td rowspan=\"2\">龄期(d)</td><td rowspan=\"2\">一元线性回归方程</td><td rowspan=\"2\">相关系数 r</td><td colspan=\"3\">抗压强度(MPa)</td></tr><tr><td>0.40</td><td>0.45</td><td>0.50</td></tr><tr><td rowspan=\"3\">粉煤灰25%</td><td rowspan=\"3\">SK-1~3</td><td rowspan=\"3\">二</td><td>7</td><td>y=16.6721x-15.2246</td><td>0.9929</td><td>26.2</td><td>22.4</td><td>17.8</td></tr><tr><td>14</td><td>y=20.6410x-17.1844</td><td>0.9929</td><td>34.1</td><td>29.4</td><td>23.7</td></tr><tr><td>28</td><td>y=21.7475x-14.6639</td><td>0.9993</td><td>39.6</td><td>33.9</td><td>28.7</td></tr></table>",
+      "bbox_pdf_pt": [
+        179.0,
+        487.0,
+        1500.0,
+        695.0
+      ],
+      "bbox_normalized": [
+        0.10822249,
+        0.20820864,
+        0.90689238,
+        0.29713553
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0004",
+      "type": "text",
+      "text": "5）混凝土强度与龄期的发展关系",
+      "bbox_image_px": [
+        255,
+        697,
+        749,
+        734
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        255.0,
+        697.0,
+        749.0,
+        734.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.29799059,
+        0.4528416,
+        0.31380932
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0005",
+      "type": "text",
+      "text": "混凝土强度与龄期有着密切相关的关系，在相同的条件下，混凝土强度随龄期的增长而增长，初期混凝土强度增长较快，后期逐渐缓慢。不同龄期混凝土强度发展关系见表2-143。",
+      "bbox_image_px": [
+        187,
+        760,
+        1470,
+        931
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        187.0,
+        760.0,
+        1470.0,
+        931.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.32492518,
+        0.88875453,
+        0.39803335
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0006",
+      "type": "table_caption",
+      "text": "表 2-143 不同龄期混凝土强度发展关系",
+      "bbox_image_px": [
+        538,
+        954,
+        1136,
+        996
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "parent_id": "candidate.block.p7.0007",
+      "bbox_pdf_pt": [
+        538.0,
+        954.0,
+        1136.0,
+        996.0
+      ],
+      "bbox_normalized": [
+        0.32527207,
+        0.40786661,
+        0.68681983,
+        0.425823
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0007",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td rowspan=\"2\">混凝土类别</td><td rowspan=\"2\">级配</td><td colspan=\"3\">水胶比:0.40</td><td colspan=\"3\">水胶比:0.45</td><td colspan=\"3\">水胶比:0.50</td></tr><tr><td>7d</td><td>14d</td><td>28d</td><td>7d</td><td>14d</td><td>28d</td><td>7d</td><td>14d</td><td>28d</td></tr><tr><td>粉煤灰25%</td><td>二</td><td>26.2</td><td>34.1</td><td>39.6</td><td>22.4</td><td>29.4</td><td>33.9</td><td>17.8</td><td>23.7</td><td>28.7</td></tr><tr><td colspan=\"2\">百分率(%)</td><td>0.70</td><td>0.90</td><td>1.00</td><td>0.68</td><td>0.89</td><td>1.00</td><td>0.62</td><td>0.90</td><td>1.00</td></tr></table>",
+      "bbox_image_px": [
+        179,
+        1015,
+        1500,
+        1207
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "html": "<table border=\"1\"><tr><td rowspan=\"2\">混凝土类别</td><td rowspan=\"2\">级配</td><td colspan=\"3\">水胶比:0.40</td><td colspan=\"3\">水胶比:0.45</td><td colspan=\"3\">水胶比:0.50</td></tr><tr><td>7d</td><td>14d</td><td>28d</td><td>7d</td><td>14d</td><td>28d</td><td>7d</td><td>14d</td><td>28d</td></tr><tr><td>粉煤灰25%</td><td>二</td><td>26.2</td><td>34.1</td><td>39.6</td><td>22.4</td><td>29.4</td><td>33.9</td><td>17.8</td><td>23.7</td><td>28.7</td></tr><tr><td colspan=\"2\">百分率(%)</td><td>0.70</td><td>0.90</td><td>1.00</td><td>0.68</td><td>0.89</td><td>1.00</td><td>0.62</td><td>0.90</td><td>1.00</td></tr></table>",
+      "bbox_pdf_pt": [
+        179.0,
+        1015.0,
+        1500.0,
+        1207.0
+      ],
+      "bbox_normalized": [
+        0.10822249,
+        0.43394613,
+        0.90689238,
+        0.51603249
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0008",
+      "type": "text",
+      "text": "（5）混凝土配合比试验",
+      "bbox_image_px": [
+        273,
+        1207,
+        617,
+        1247
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        273.0,
+        1207.0,
+        617.0,
+        1247.0
+      ],
+      "bbox_normalized": [
+        0.16505441,
+        0.51603249,
+        0.37303507,
+        0.53313382
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0009",
+      "type": "text",
+      "text": "本工程混凝土配合比包括常态混凝土和泵送混凝土。根据混凝土设计等级和技术指标，参考胶水比与混凝土抗压强度关系的试验结果，对本工程混凝土配合比设计参数进行优化试验。泵送混凝土配合比，除必须满足混凝土设计强度和耐久性的要求外，尚应使混凝土满足可泵性要求。泵送混凝土的水泥和矿物掺合料的总量不宜小于 $300 \\mathrm{kg} / \\mathrm{m}^{3}。$",
+      "bbox_image_px": [
+        187,
+        1270,
+        1470,
+        1511
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        187.0,
+        1270.0,
+        1470.0,
+        1511.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.54296708,
+        0.88875453,
+        0.64600257
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0010",
+      "type": "text",
+      "text": "试验条件：",
+      "bbox_image_px": [
+        256,
+        1530,
+        415,
+        1572
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        256.0,
+        1530.0,
+        415.0,
+        1572.0
+      ],
+      "bbox_normalized": [
+        0.1547763,
+        0.65412569,
+        0.25090689,
+        0.67208209
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0011",
+      "type": "text",
+      "text": "水泥 CHG-4和CHJ-4配合比采用河北太行水泥股份有限公司 P·O 32.5R水泥，其它配合比均采用河北太行水泥股份有限公司 P·O 42.5R水泥",
+      "bbox_image_px": [
+        187,
+        1595,
+        1447,
+        1703
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        187.0,
+        1595.0,
+        1447.0,
+        1703.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.68191535,
+        0.87484885,
+        0.72808893
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0012",
+      "type": "text",
+      "text": "粉煤灰 河北微水电厂I级粉煤灰",
+      "bbox_image_px": [
+        255,
+        1724,
+        764,
+        1766
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        255.0,
+        1724.0,
+        764.0,
+        1766.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.73706712,
+        0.46191052,
+        0.75502351
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0013",
+      "type": "text",
+      "text": "骨料 曲阳大沙河的天然砂、北淇料场的人工碎石",
+      "bbox_image_px": [
+        255,
+        1789,
+        1034,
+        1831
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        255.0,
+        1789.0,
+        1034.0,
+        1831.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.76485678,
+        0.62515115,
+        0.78281317
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0014",
+      "type": "text",
+      "text": "外加剂 河北省石家庄市长安育才建材有限公司的 GK-5A和GK-9A",
+      "bbox_image_px": [
+        255,
+        1855,
+        1274,
+        1897
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "bbox_pdf_pt": [
+        255.0,
+        1855.0,
+        1274.0,
+        1897.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.79307396,
+        0.77025393,
+        0.81103035
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0015",
+      "type": "text",
+      "text": "江苏博特新材料有限公司的JM-Ⅱ、JM-2000",
+      "bbox_image_px": [
+        255,
+        1920,
+        951,
+        1962
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "bbox_pdf_pt": [
+        255.0,
+        1920.0,
+        951.0,
+        1962.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.82086362,
+        0.57496977,
+        0.83882001
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0016",
+      "type": "text",
+      "text": "骨料级配 II级配小石：中石=40:60",
+      "bbox_image_px": [
+        255,
+        1983,
+        810,
+        2026
+      ],
+      "source_refs": [],
+      "reading_order": 15,
+      "bbox_pdf_pt": [
+        255.0,
+        1983.0,
+        810.0,
+        2026.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.8477982,
+        0.48972189,
+        0.86618213
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0017",
+      "type": "text",
+      "text": "Ⅲ级配小石：中石：大石=30：30：40",
+      "bbox_image_px": [
+        255,
+        2049,
+        819,
+        2091
+      ],
+      "source_refs": [],
+      "reading_order": 16,
+      "bbox_pdf_pt": [
+        255.0,
+        2049.0,
+        819.0,
+        2091.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.87601539,
+        0.49516324,
+        0.89397178
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0018",
+      "type": "text",
+      "text": "泵送混凝土级配小石：中石=60：40",
+      "bbox_image_px": [
+        255,
+        2114,
+        787,
+        2154
+      ],
+      "source_refs": [],
+      "reading_order": 17,
+      "bbox_pdf_pt": [
+        255.0,
+        2114.0,
+        787.0,
+        2154.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.90380504,
+        0.4758162,
+        0.92090637
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0019",
+      "type": "page_number",
+      "text": "-118-",
+      "bbox_image_px": [
+        804,
+        2192,
+        873,
+        2220
+      ],
+      "source_refs": [],
+      "reading_order": 18,
+      "bbox_pdf_pt": [
+        804.0,
+        2192.0,
+        873.0,
+        2220.0
+      ],
+      "bbox_normalized": [
+        0.48609432,
+        0.93715263,
+        0.52781137,
+        0.94912356
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p7.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0016": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0017": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0018": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0019": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

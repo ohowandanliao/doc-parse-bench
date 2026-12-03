@@ -1,0 +1,429 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "AQ1121煤矿安全评价_抽样部分1",
+  "page": 4,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-23T03:42:42+00:00",
+  "base_signature_at_write": "2767ee7906b79a76",
+  "signature": "2767ee7906b79a76",
+  "chain_blocks": 9,
+  "annotated_blocks": 9,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p4.0003",
+      "at": "2026-10-23T03:42:42+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p4.0001",
+      "type": "header",
+      "text": "AQ/T 1121—2023",
+      "bbox_image_px": [
+        170,
+        199,
+        412,
+        232
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        170.0,
+        199.0,
+        412.0,
+        232.0
+      ],
+      "bbox_normalized": [
+        0.10278114,
+        0.08507909,
+        0.24909311,
+        0.09918769
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0002",
+      "type": "title",
+      "text": "前言",
+      "bbox_image_px": [
+        724,
+        341,
+        906,
+        388
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "level": 2,
+      "bbox_pdf_pt": [
+        724.0,
+        341.0,
+        906.0,
+        388.0
+      ],
+      "bbox_normalized": [
+        0.43772672,
+        0.1457888,
+        0.547763,
+        0.16588286
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0003",
+      "type": "text",
+      "text": "本文件按照 GB/T 1.1—2020《标准化工作导则 第1部分：标准化文件的结构和起草规则》的规定起草。",
+      "bbox_image_px": [
+        167,
+        477,
+        1459,
+        554
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "cross_page_text": {
+        "status": "PASS",
+        "method": "manual_annotation_link",
+        "continues_block_id": null,
+        "continued_by_block_id": null
+      },
+      "bbox_pdf_pt": [
+        167.0,
+        477.0,
+        1459.0,
+        554.0
+      ],
+      "bbox_normalized": [
+        0.10096735,
+        0.2039333,
+        0.88210399,
+        0.23685336
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0004",
+      "type": "text",
+      "text": "请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。",
+      "bbox_image_px": [
+        225,
+        564,
+        1298,
+        599
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        225.0,
+        564.0,
+        1298.0,
+        599.0
+      ],
+      "bbox_normalized": [
+        0.13603386,
+        0.24112869,
+        0.78476421,
+        0.25609235
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0005",
+      "type": "text",
+      "text": "本文件由中华人民共和国应急管理部提出。",
+      "bbox_image_px": [
+        225,
+        608,
+        776,
+        641
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        225.0,
+        608.0,
+        776.0,
+        641.0
+      ],
+      "bbox_normalized": [
+        0.13603386,
+        0.25994015,
+        0.46916566,
+        0.27404874
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0006",
+      "type": "text",
+      "text": "本文件由全国安全生产标准化技术委员会煤矿安全分技术委员会(SAC/TC 288/SC 1)归口。",
+      "bbox_image_px": [
+        225,
+        653,
+        1391,
+        685
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        225.0,
+        653.0,
+        1391.0,
+        685.0
+      ],
+      "bbox_normalized": [
+        0.13603386,
+        0.27917914,
+        0.84099154,
+        0.2928602
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0007",
+      "type": "text",
+      "text": "本文件起草单位：应急管理部研究中心、中国煤炭工业协会生产力促进中心。",
+      "bbox_image_px": [
+        225,
+        695,
+        1181,
+        730
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        225.0,
+        695.0,
+        1181.0,
+        730.0
+      ],
+      "bbox_normalized": [
+        0.13603386,
+        0.29713553,
+        0.7140266,
+        0.31209919
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0008",
+      "type": "text",
+      "text": "本文件主要起草人：李大生、杨国栋、王震、赵浩、许鹏飞、蔡稳成、张兆庚、郑厚发、任志成、杨扬、张明。",
+      "bbox_image_px": [
+        167,
+        739,
+        1459,
+        819
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        167.0,
+        739.0,
+        1459.0,
+        819.0
+      ],
+      "bbox_normalized": [
+        0.10096735,
+        0.31594699,
+        0.88210399,
+        0.35014964
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0009",
+      "type": "page_number",
+      "text": "Ⅱ",
+      "bbox_image_px": [
+        187,
+        2152,
+        205,
+        2175
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        187.0,
+        2152.0,
+        205.0,
+        2175.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.9200513,
+        0.12394196,
+        0.92988457
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p4.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

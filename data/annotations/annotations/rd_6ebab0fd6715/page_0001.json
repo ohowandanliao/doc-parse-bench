@@ -1,0 +1,2680 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "标注_batch1",
+  "sample_id": "rd_6ebab0fd6715",
+  "page": 1,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-11-10T09:47:45+00:00",
+  "base_signature_at_write": "92ff53f14c0f032b",
+  "signature": "44dcacd9a05a6043",
+  "chain_blocks": 7,
+  "annotated_blocks": 7,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p1.0001",
+      "at": "2026-11-10T09:47:45+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p1.0000",
+      "type": "header",
+      "bbox_image_px": [
+        106.371,
+        103.791,
+        389.897,
+        120.458
+      ],
+      "reading_order": 0,
+      "source_refs": [
+        "pdf.line.p1.0000"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0003",
+        "paddle.block.p1.0000"
+      ],
+      "type_candidates": [
+        "header"
+      ],
+      "issues": [],
+      "text": "华鑫科技股份有限公司　经营分析附表",
+      "cross_page_role_evidence": {
+        "candidate_role": "header",
+        "repeat_count": 2,
+        "document_page_count": 2,
+        "at_expected_edge": true
+      },
+      "bbox_pdf_pt": [
+        51.0234,
+        49.8179,
+        187.0235,
+        57.8178
+      ],
+      "bbox_normalized": [
+        0.08571394,
+        0.05917389,
+        0.31417969,
+        0.06867617
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0001",
+      "type": "text",
+      "bbox_image_px": [
+        526.686,
+        145.063,
+        714.314,
+        163.814
+      ],
+      "reading_order": 1,
+      "source_refs": [
+        "pdf.line.p1.0001"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0000",
+        "paddle.block.p1.0001"
+      ],
+      "type_candidates": [
+        "header",
+        "title"
+      ],
+      "issues": [],
+      "text": "华鑫科技股份有限公司",
+      "bbox_pdf_pt": [
+        252.6376,
+        69.6277,
+        342.6379,
+        78.6279
+      ],
+      "bbox_normalized": [
+        0.42440451,
+        0.0827041,
+        0.57559549,
+        0.09339453
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0002",
+      "type": "title",
+      "bbox_image_px": [
+        423.491,
+        183.34,
+        817.509,
+        212.508
+      ],
+      "reading_order": 2,
+      "source_refs": [
+        "pdf.line.p1.0002"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0001",
+        "paddle.block.p1.0002"
+      ],
+      "type_candidates": [
+        "image_caption",
+        "table_caption",
+        "text",
+        "title"
+      ],
+      "issues": [],
+      "text": "2024—2025 年度经营分析附表",
+      "level": 2,
+      "bbox_pdf_pt": [
+        203.1377,
+        88.0,
+        392.1379,
+        102.0002
+      ],
+      "bbox_normalized": [
+        0.3412498,
+        0.1045268,
+        0.6587502,
+        0.12115621
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0003",
+      "type": "table_caption",
+      "bbox_image_px": [
+        439.127,
+        242.14,
+        801.873,
+        267.141
+      ],
+      "reading_order": 3,
+      "source_refs": [
+        "pdf.line.p1.0003"
+      ],
+      "support_refs": [
+        "paddle.block.p1.0003"
+      ],
+      "type_candidates": [
+        "image_caption",
+        "table_caption",
+        "text",
+        "title"
+      ],
+      "issues": [],
+      "text": "表 1 分区域季度销售收入明细表",
+      "parent_id": "candidate.block.p1.0005",
+      "bbox_pdf_pt": [
+        210.6379,
+        116.223,
+        384.6377,
+        128.2231
+      ],
+      "bbox_normalized": [
+        0.35384932,
+        0.13805017,
+        0.64615068,
+        0.15230388
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0004",
+      "type": "text",
+      "bbox_image_px": [
+        1005.374,
+        286.114,
+        1122.12,
+        302.781
+      ],
+      "reading_order": 4,
+      "source_refs": [
+        "pdf.line.p1.0004"
+      ],
+      "support_refs": [
+        "paddle.block.p1.0004"
+      ],
+      "type_candidates": [
+        "footnote"
+      ],
+      "issues": [],
+      "text": "（单位：万元）",
+      "bbox_pdf_pt": [
+        482.2519,
+        137.3298,
+        538.2519,
+        145.3297
+      ],
+      "bbox_normalized": [
+        0.81013215,
+        0.16312087,
+        0.90420629,
+        0.17262315
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0005",
+      "type": "table",
+      "bbox_image_px": [
+        159.558,
+        324.404,
+        1081.443,
+        924.427
+      ],
+      "reading_order": 5,
+      "source_refs": [
+        "pdf.line.p1.0005",
+        "pdf.line.p1.0006",
+        "pdf.line.p1.0007",
+        "pdf.line.p1.0008",
+        "pdf.line.p1.0009",
+        "pdf.line.p1.0010",
+        "pdf.line.p1.0011",
+        "pdf.line.p1.0012",
+        "pdf.line.p1.0013",
+        "pdf.line.p1.0014",
+        "pdf.line.p1.0015",
+        "pdf.line.p1.0016",
+        "pdf.line.p1.0017",
+        "pdf.line.p1.0018",
+        "pdf.line.p1.0019",
+        "pdf.line.p1.0020",
+        "pdf.line.p1.0021",
+        "pdf.line.p1.0022",
+        "pdf.line.p1.0023",
+        "pdf.line.p1.0024",
+        "pdf.line.p1.0025",
+        "pdf.line.p1.0026",
+        "pdf.line.p1.0027",
+        "pdf.line.p1.0028",
+        "pdf.line.p1.0029",
+        "pdf.line.p1.0030",
+        "pdf.line.p1.0031",
+        "pdf.line.p1.0032",
+        "pdf.line.p1.0033",
+        "pdf.line.p1.0034",
+        "pdf.line.p1.0035",
+        "pdf.line.p1.0036",
+        "pdf.line.p1.0037",
+        "pdf.line.p1.0038",
+        "pdf.line.p1.0039",
+        "pdf.line.p1.0040",
+        "pdf.line.p1.0041",
+        "pdf.line.p1.0042",
+        "pdf.line.p1.0043",
+        "pdf.line.p1.0044",
+        "pdf.line.p1.0045",
+        "pdf.line.p1.0046",
+        "pdf.line.p1.0047",
+        "pdf.line.p1.0048",
+        "pdf.line.p1.0049",
+        "pdf.line.p1.0050",
+        "pdf.line.p1.0051",
+        "pdf.line.p1.0052",
+        "pdf.line.p1.0053",
+        "pdf.line.p1.0054",
+        "pdf.line.p1.0055",
+        "pdf.line.p1.0056",
+        "pdf.line.p1.0057",
+        "pdf.line.p1.0058",
+        "pdf.line.p1.0059",
+        "pdf.line.p1.0060",
+        "pdf.line.p1.0061",
+        "pdf.line.p1.0062",
+        "pdf.line.p1.0063",
+        "pdf.line.p1.0064",
+        "pdf.line.p1.0065",
+        "pdf.line.p1.0066",
+        "pdf.line.p1.0067",
+        "pdf.line.p1.0068",
+        "pdf.line.p1.0069",
+        "pdf.line.p1.0070",
+        "pdf.line.p1.0071",
+        "pdf.line.p1.0072",
+        "pdf.line.p1.0073",
+        "pdf.line.p1.0074",
+        "pdf.line.p1.0075",
+        "pdf.line.p1.0076",
+        "pdf.line.p1.0077",
+        "pdf.line.p1.0078",
+        "pdf.line.p1.0079",
+        "pdf.line.p1.0080",
+        "pdf.line.p1.0081",
+        "pdf.line.p1.0082",
+        "pdf.line.p1.0083",
+        "pdf.line.p1.0084",
+        "pdf.line.p1.0085",
+        "pdf.line.p1.0086",
+        "pdf.line.p1.0087",
+        "pdf.line.p1.0088",
+        "pdf.line.p1.0089",
+        "pdf.line.p1.0090",
+        "pdf.line.p1.0091",
+        "pdf.line.p1.0092",
+        "pdf.line.p1.0093",
+        "pdf.line.p1.0094",
+        "pdf.line.p1.0095",
+        "pdf.line.p1.0096",
+        "pdf.line.p1.0097",
+        "pdf.line.p1.0098",
+        "pdf.line.p1.0099",
+        "pdf.line.p1.0100",
+        "pdf.line.p1.0101",
+        "pdf.line.p1.0102",
+        "pdf.line.p1.0103",
+        "pdf.line.p1.0104",
+        "pdf.line.p1.0105",
+        "pdf.line.p1.0106",
+        "pdf.line.p1.0107",
+        "pdf.line.p1.0108",
+        "pdf.line.p1.0109",
+        "pdf.line.p1.0110",
+        "pdf.line.p1.0111",
+        "pdf.line.p1.0112",
+        "pdf.line.p1.0113",
+        "pdf.line.p1.0114",
+        "pdf.line.p1.0115",
+        "pdf.line.p1.0116",
+        "pdf.line.p1.0117",
+        "pdf.line.p1.0118",
+        "pdf.line.p1.0119",
+        "pdf.line.p1.0120",
+        "pdf.line.p1.0121",
+        "pdf.line.p1.0122",
+        "pdf.line.p1.0123",
+        "pdf.line.p1.0124",
+        "pdf.line.p1.0125"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0002",
+        "paddle.block.p1.0005"
+      ],
+      "type_candidates": [
+        "table"
+      ],
+      "issues": [],
+      "html": "<table><tr><td rowspan=\"2\">统计维度</td><td colspan=\"3\">华东区域</td><td colspan=\"3\">华北区域</td></tr><tr><td>Q1</td><td>Q2</td><td>Q3</td><td>Q1</td><td>Q2</td><td>Q3</td></tr><tr><td>智能装备</td><td>118</td><td>132</td><td>141</td><td>86</td><td>89</td><td>94</td></tr><tr><td>消费电子</td><td>96</td><td>101</td><td>98</td><td>72</td><td>75</td><td>78</td></tr><tr><td>工业组件</td><td>64</td><td>69</td><td>71</td><td>58</td><td>60</td><td>62</td></tr><tr><td>小计(产品类)</td><td>278</td><td>302</td><td>310</td><td>216</td><td>224</td><td>234</td></tr><tr><td>线上渠道</td><td>52</td><td>55</td><td>59</td><td>41</td><td>43</td><td>44</td></tr><tr><td>线下经销</td><td>38</td><td>40</td><td>42</td><td>35</td><td>36</td><td>37</td></tr><tr><td>政企直销</td><td>45</td><td>48</td><td>51</td><td>33</td><td>34</td><td>36</td></tr><tr><td>工程配套</td><td>28</td><td>30</td><td>31</td><td>25</td><td>26</td><td>27</td></tr><tr><td>小计(渠道类)</td><td>163</td><td>173</td><td>183</td><td>134</td><td>139</td><td>144</td></tr><tr><td>境内小计</td><td>412</td><td>441</td><td>458</td><td>318</td><td>328</td><td>338</td></tr><tr><td>出口业务</td><td>39</td><td>42</td><td>45</td><td>118</td><td>111</td><td>114</td></tr><tr><td>区域仓配服务</td><td>22</td><td>24</td><td>25</td><td>18</td><td>19</td><td>20</td></tr><tr><td>增值服务</td><td>15</td><td>16</td><td>17</td><td>12</td><td>13</td><td>14</td></tr><tr><td>其他收入</td><td>8</td><td>9</td><td>9</td><td>7</td><td>7</td><td>8</td></tr><tr><td>分部间抵销</td><td>-35</td><td>-38</td><td>-41</td><td>-29</td><td>-30</td><td>-32</td></tr><tr><td>报表收入合计</td><td>461</td><td>494</td><td>513</td><td>446</td><td>449</td><td>452</td></tr></table>",
+      "text": "华东区域\n华北区域\n统计维度\nQ1\nQ2\nQ3\nQ1\nQ2\nQ3\n智能装备\n118\n132\n141\n86\n89\n94\n消费电子\n96\n101\n98\n72\n75\n78\n工业组件\n64\n69\n71\n58\n60\n62\n小计（产品类）\n278\n302\n310\n216\n224\n234\n线上渠道\n52\n55\n59\n41\n43\n44\n线下经销\n38\n40\n42\n35\n36\n37\n政企直销\n45\n48\n51\n33\n34\n36\n工程配套\n28\n30\n31\n25\n26\n27\n小计（渠道类）\n163\n173\n183\n134\n139\n144\n境内小计\n412\n441\n458\n318\n328\n338\n出口业务\n39\n42\n45\n118\n111\n114\n区域仓配服务\n22\n24\n25\n18\n19\n20\n增值服务\n15\n16\n17\n12\n13\n14\n其他收入\n8\n9\n9\n7\n7\n8\n分部间抵销\n-35\n-38\n-41\n-29\n-30\n-32\n报表收入合计\n461\n494\n513\n446\n449\n452",
+      "table_cell_geometry": [
+        {
+          "row": 0,
+          "col": 0,
+          "rowspan": 2,
+          "colspan": 1,
+          "bbox_image_px": [
+            159.5575,
+            324.4045,
+            336.8425,
+            391.07349999999997
+          ],
+          "text": ""
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 3,
+          "bbox_image_px": [
+            336.8425,
+            324.4045,
+            709.1424999999999,
+            357.7395
+          ],
+          "text": ""
+        },
+        {
+          "row": 0,
+          "col": 4,
+          "rowspan": 1,
+          "colspan": 3,
+          "bbox_image_px": [
+            709.1424999999999,
+            324.4045,
+            1081.4425,
+            357.7395
+          ],
+          "text": ""
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            336.8425,
+            357.7395,
+            460.9425,
+            391.07349999999997
+          ],
+          "text": ""
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            460.9425,
+            357.7395,
+            585.043,
+            391.07349999999997
+          ],
+          "text": ""
+        },
+        {
+          "row": 1,
+          "col": 3,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            585.043,
+            357.7395,
+            709.1424999999999,
+            391.07349999999997
+          ],
+          "text": ""
+        },
+        {
+          "row": 1,
+          "col": 4,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            709.1424999999999,
+            357.7395,
+            833.2425000000001,
+            391.07349999999997
+          ],
+          "text": ""
+        },
+        {
+          "row": 1,
+          "col": 5,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            833.2425000000001,
+            357.7395,
+            957.3430000000001,
+            391.07349999999997
+          ],
+          "text": ""
+        },
+        {
+          "row": 1,
+          "col": 6,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            957.3430000000001,
+            357.7395,
+            1081.4425,
+            391.07349999999997
+          ],
+          "text": ""
+        },
+        {
+          "row": 2,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            159.5575,
+            391.07349999999997,
+            336.8425,
+            424.4085
+          ],
+          "text": ""
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            336.8425,
+            391.07349999999997,
+            460.9425,
+            424.4085
+          ],
+          "text": ""
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            460.9425,
+            391.07349999999997,
+            585.043,
+            424.4085
+          ],
+          "text": ""
+        },
+        {
+          "row": 2,
+          "col": 3,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            585.043,
+            391.07349999999997,
+            709.1424999999999,
+            424.4085
+          ],
+          "text": ""
+        },
+        {
+          "row": 2,
+          "col": 4,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            709.1424999999999,
+            391.07349999999997,
+            833.2425000000001,
+            424.4085
+          ],
+          "text": ""
+        },
+        {
+          "row": 2,
+          "col": 5,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            833.2425000000001,
+            391.07349999999997,
+            957.3430000000001,
+            424.4085
+          ],
+          "text": ""
+        },
+        {
+          "row": 2,
+          "col": 6,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            957.3430000000001,
+            391.07349999999997,
+            1081.4425,
+            424.4085
+          ],
+          "text": ""
+        },
+        {
+          "row": 3,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            159.5575,
+            424.4085,
+            336.8425,
+            457.74300000000005
+          ],
+          "text": ""
+        },
+        {
+          "row": 3,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            336.8425,
+            424.4085,
+            460.9425,
+            457.74300000000005
+          ],
+          "text": ""
+        },
+        {
+          "row": 3,
+          "col": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            460.9425,
+            424.4085,
+            585.043,
+            457.74300000000005
+          ],
+          "text": ""
+        },
+        {
+          "row": 3,
+          "col": 3,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            585.043,
+            424.4085,
+            709.1424999999999,
+            457.74300000000005
+          ],
+          "text": ""
+        },
+        {
+          "row": 3,
+          "col": 4,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            709.1424999999999,
+            424.4085,
+            833.2425000000001,
+            457.74300000000005
+          ],
+          "text": ""
+        },
+        {
+          "row": 3,
+          "col": 5,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            833.2425000000001,
+            424.4085,
+            957.3430000000001,
+            457.74300000000005
+          ],
+          "text": ""
+        },
+        {
+          "row": 3,
+          "col": 6,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            957.3430000000001,
+            424.4085,
+            1081.4425,
+            457.74300000000005
+          ],
+          "text": ""
+        },
+        {
+          "row": 4,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            159.5575,
+            457.74300000000005,
+            336.8425,
+            491.0775
+          ],
+          "text": ""
+        },
+        {
+          "row": 4,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            336.8425,
+            457.74300000000005,
+            460.9425,
+            491.0775
+          ],
+          "text": ""
+        },
+        {
+          "row": 4,
+          "col": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            460.9425,
+            457.74300000000005,
+            585.043,
+            491.0775
+          ],
+          "text": ""
+        },
+        {
+          "row": 4,
+          "col": 3,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            585.043,
+            457.74300000000005,
+            709.1424999999999,
+            491.0775
+          ],
+          "text": ""
+        },
+        {
+          "row": 4,
+          "col": 4,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            709.1424999999999,
+            457.74300000000005,
+            833.2425000000001,
+            491.0775
+          ],
+          "text": ""
+        },
+        {
+          "row": 4,
+          "col": 5,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            833.2425000000001,
+            457.74300000000005,
+            957.3430000000001,
+            491.0775
+          ],
+          "text": ""
+        },
+        {
+          "row": 4,
+          "col": 6,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            957.3430000000001,
+            457.74300000000005,
+            1081.4425,
+            491.0775
+          ],
+          "text": ""
+        },
+        {
+          "row": 5,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            159.5575,
+            491.0775,
+            336.8425,
+            524.412
+          ],
+          "text": ""
+        },
+        {
+          "row": 5,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            336.8425,
+            491.0775,
+            460.9425,
+            524.412
+          ],
+          "text": ""
+        },
+        {
+          "row": 5,
+          "col": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            460.9425,
+            491.0775,
+            585.043,
+            524.412
+          ],
+          "text": ""
+        },
+        {
+          "row": 5,
+          "col": 3,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            585.043,
+            491.0775,
+            709.1424999999999,
+            524.412
+          ],
+          "text": ""
+        },
+        {
+          "row": 5,
+          "col": 4,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            709.1424999999999,
+            491.0775,
+            833.2425000000001,
+            524.412
+          ],
+          "text": ""
+        },
+        {
+          "row": 5,
+          "col": 5,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            833.2425000000001,
+            491.0775,
+            957.3430000000001,
+            524.412
+          ],
+          "text": ""
+        },
+        {
+          "row": 5,
+          "col": 6,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            957.3430000000001,
+            491.0775,
+            1081.4425,
+            524.412
+          ],
+          "text": ""
+        },
+        {
+          "row": 6,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            159.5575,
+            524.412,
+            336.8425,
+            557.7465
+          ],
+          "text": ""
+        },
+        {
+          "row": 6,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            336.8425,
+            524.412,
+            460.9425,
+            557.7465
+          ],
+          "text": ""
+        },
+        {
+          "row": 6,
+          "col": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            460.9425,
+            524.412,
+            585.043,
+            557.7465
+          ],
+          "text": ""
+        },
+        {
+          "row": 6,
+          "col": 3,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            585.043,
+            524.412,
+            709.1424999999999,
+            557.7465
+          ],
+          "text": ""
+        },
+        {
+          "row": 6,
+          "col": 4,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            709.1424999999999,
+            524.412,
+            833.2425000000001,
+            557.7465
+          ],
+          "text": ""
+        },
+        {
+          "row": 6,
+          "col": 5,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            833.2425000000001,
+            524.412,
+            957.3430000000001,
+            557.7465
+          ],
+          "text": ""
+        },
+        {
+          "row": 6,
+          "col": 6,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            957.3430000000001,
+            524.412,
+            1081.4425,
+            557.7465
+          ],
+          "text": ""
+        },
+        {
+          "row": 7,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            159.5575,
+            557.7465,
+            336.8425,
+            591.081
+          ],
+          "text": ""
+        },
+        {
+          "row": 7,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            336.8425,
+            557.7465,
+            460.9425,
+            591.081
+          ],
+          "text": ""
+        },
+        {
+          "row": 7,
+          "col": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            460.9425,
+            557.7465,
+            585.043,
+            591.081
+          ],
+          "text": ""
+        },
+        {
+          "row": 7,
+          "col": 3,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            585.043,
+            557.7465,
+            709.1424999999999,
+            591.081
+          ],
+          "text": ""
+        },
+        {
+          "row": 7,
+          "col": 4,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            709.1424999999999,
+            557.7465,
+            833.2425000000001,
+            591.081
+          ],
+          "text": ""
+        },
+        {
+          "row": 7,
+          "col": 5,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            833.2425000000001,
+            557.7465,
+            957.3430000000001,
+            591.081
+          ],
+          "text": ""
+        },
+        {
+          "row": 7,
+          "col": 6,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            957.3430000000001,
+            557.7465,
+            1081.4425,
+            591.081
+          ],
+          "text": ""
+        },
+        {
+          "row": 8,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            159.5575,
+            591.081,
+            336.8425,
+            624.4155000000001
+          ],
+          "text": ""
+        },
+        {
+          "row": 8,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            336.8425,
+            591.081,
+            460.9425,
+            624.4155000000001
+          ],
+          "text": ""
+        },
+        {
+          "row": 8,
+          "col": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            460.9425,
+            591.081,
+            585.043,
+            624.4155000000001
+          ],
+          "text": ""
+        },
+        {
+          "row": 8,
+          "col": 3,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            585.043,
+            591.081,
+            709.1424999999999,
+            624.4155000000001
+          ],
+          "text": ""
+        },
+        {
+          "row": 8,
+          "col": 4,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            709.1424999999999,
+            591.081,
+            833.2425000000001,
+            624.4155000000001
+          ],
+          "text": ""
+        },
+        {
+          "row": 8,
+          "col": 5,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            833.2425000000001,
+            591.081,
+            957.3430000000001,
+            624.4155000000001
+          ],
+          "text": ""
+        },
+        {
+          "row": 8,
+          "col": 6,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            957.3430000000001,
+            591.081,
+            1081.4425,
+            624.4155000000001
+          ],
+          "text": ""
+        },
+        {
+          "row": 9,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            159.5575,
+            624.4155000000001,
+            336.8425,
+            657.75
+          ],
+          "text": ""
+        },
+        {
+          "row": 9,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            336.8425,
+            624.4155000000001,
+            460.9425,
+            657.75
+          ],
+          "text": ""
+        },
+        {
+          "row": 9,
+          "col": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            460.9425,
+            624.4155000000001,
+            585.043,
+            657.75
+          ],
+          "text": ""
+        },
+        {
+          "row": 9,
+          "col": 3,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            585.043,
+            624.4155000000001,
+            709.1424999999999,
+            657.75
+          ],
+          "text": ""
+        },
+        {
+          "row": 9,
+          "col": 4,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            709.1424999999999,
+            624.4155000000001,
+            833.2425000000001,
+            657.75
+          ],
+          "text": ""
+        },
+        {
+          "row": 9,
+          "col": 5,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            833.2425000000001,
+            624.4155000000001,
+            957.3430000000001,
+            657.75
+          ],
+          "text": ""
+        },
+        {
+          "row": 9,
+          "col": 6,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            957.3430000000001,
+            624.4155000000001,
+            1081.4425,
+            657.75
+          ],
+          "text": ""
+        },
+        {
+          "row": 10,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            159.5575,
+            657.75,
+            336.8425,
+            691.0844999999999
+          ],
+          "text": ""
+        },
+        {
+          "row": 10,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            336.8425,
+            657.75,
+            460.9425,
+            691.0844999999999
+          ],
+          "text": ""
+        },
+        {
+          "row": 10,
+          "col": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            460.9425,
+            657.75,
+            585.043,
+            691.0844999999999
+          ],
+          "text": ""
+        },
+        {
+          "row": 10,
+          "col": 3,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            585.043,
+            657.75,
+            709.1424999999999,
+            691.0844999999999
+          ],
+          "text": ""
+        },
+        {
+          "row": 10,
+          "col": 4,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            709.1424999999999,
+            657.75,
+            833.2425000000001,
+            691.0844999999999
+          ],
+          "text": ""
+        },
+        {
+          "row": 10,
+          "col": 5,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            833.2425000000001,
+            657.75,
+            957.3430000000001,
+            691.0844999999999
+          ],
+          "text": ""
+        },
+        {
+          "row": 10,
+          "col": 6,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            957.3430000000001,
+            657.75,
+            1081.4425,
+            691.0844999999999
+          ],
+          "text": ""
+        },
+        {
+          "row": 11,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            159.5575,
+            691.0844999999999,
+            336.8425,
+            724.419
+          ],
+          "text": ""
+        },
+        {
+          "row": 11,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            336.8425,
+            691.0844999999999,
+            460.9425,
+            724.419
+          ],
+          "text": ""
+        },
+        {
+          "row": 11,
+          "col": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            460.9425,
+            691.0844999999999,
+            585.043,
+            724.419
+          ],
+          "text": ""
+        },
+        {
+          "row": 11,
+          "col": 3,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            585.043,
+            691.0844999999999,
+            709.1424999999999,
+            724.419
+          ],
+          "text": ""
+        },
+        {
+          "row": 11,
+          "col": 4,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            709.1424999999999,
+            691.0844999999999,
+            833.2425000000001,
+            724.419
+          ],
+          "text": ""
+        },
+        {
+          "row": 11,
+          "col": 5,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            833.2425000000001,
+            691.0844999999999,
+            957.3430000000001,
+            724.419
+          ],
+          "text": ""
+        },
+        {
+          "row": 11,
+          "col": 6,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            957.3430000000001,
+            691.0844999999999,
+            1081.4425,
+            724.419
+          ],
+          "text": ""
+        },
+        {
+          "row": 12,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            159.5575,
+            724.419,
+            336.8425,
+            757.7535
+          ],
+          "text": ""
+        },
+        {
+          "row": 12,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            336.8425,
+            724.419,
+            460.9425,
+            757.7535
+          ],
+          "text": ""
+        },
+        {
+          "row": 12,
+          "col": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            460.9425,
+            724.419,
+            585.043,
+            757.7535
+          ],
+          "text": ""
+        },
+        {
+          "row": 12,
+          "col": 3,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            585.043,
+            724.419,
+            709.1424999999999,
+            757.7535
+          ],
+          "text": ""
+        },
+        {
+          "row": 12,
+          "col": 4,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            709.1424999999999,
+            724.419,
+            833.2425000000001,
+            757.7535
+          ],
+          "text": ""
+        },
+        {
+          "row": 12,
+          "col": 5,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            833.2425000000001,
+            724.419,
+            957.3430000000001,
+            757.7535
+          ],
+          "text": ""
+        },
+        {
+          "row": 12,
+          "col": 6,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            957.3430000000001,
+            724.419,
+            1081.4425,
+            757.7535
+          ],
+          "text": ""
+        },
+        {
+          "row": 13,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            159.5575,
+            757.7535,
+            336.8425,
+            791.088
+          ],
+          "text": ""
+        },
+        {
+          "row": 13,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            336.8425,
+            757.7535,
+            460.9425,
+            791.088
+          ],
+          "text": ""
+        },
+        {
+          "row": 13,
+          "col": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            460.9425,
+            757.7535,
+            585.043,
+            791.088
+          ],
+          "text": ""
+        },
+        {
+          "row": 13,
+          "col": 3,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            585.043,
+            757.7535,
+            709.1424999999999,
+            791.088
+          ],
+          "text": ""
+        },
+        {
+          "row": 13,
+          "col": 4,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            709.1424999999999,
+            757.7535,
+            833.2425000000001,
+            791.088
+          ],
+          "text": ""
+        },
+        {
+          "row": 13,
+          "col": 5,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            833.2425000000001,
+            757.7535,
+            957.3430000000001,
+            791.088
+          ],
+          "text": ""
+        },
+        {
+          "row": 13,
+          "col": 6,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            957.3430000000001,
+            757.7535,
+            1081.4425,
+            791.088
+          ],
+          "text": ""
+        },
+        {
+          "row": 14,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            159.5575,
+            791.088,
+            336.8425,
+            824.4225
+          ],
+          "text": ""
+        },
+        {
+          "row": 14,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            336.8425,
+            791.088,
+            460.9425,
+            824.4225
+          ],
+          "text": ""
+        },
+        {
+          "row": 14,
+          "col": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            460.9425,
+            791.088,
+            585.043,
+            824.4225
+          ],
+          "text": ""
+        },
+        {
+          "row": 14,
+          "col": 3,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            585.043,
+            791.088,
+            709.1424999999999,
+            824.4225
+          ],
+          "text": ""
+        },
+        {
+          "row": 14,
+          "col": 4,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            709.1424999999999,
+            791.088,
+            833.2425000000001,
+            824.4225
+          ],
+          "text": ""
+        },
+        {
+          "row": 14,
+          "col": 5,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            833.2425000000001,
+            791.088,
+            957.3430000000001,
+            824.4225
+          ],
+          "text": ""
+        },
+        {
+          "row": 14,
+          "col": 6,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            957.3430000000001,
+            791.088,
+            1081.4425,
+            824.4225
+          ],
+          "text": ""
+        },
+        {
+          "row": 15,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            159.5575,
+            824.4225,
+            336.8425,
+            857.7574999999999
+          ],
+          "text": ""
+        },
+        {
+          "row": 15,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            336.8425,
+            824.4225,
+            460.9425,
+            857.7574999999999
+          ],
+          "text": ""
+        },
+        {
+          "row": 15,
+          "col": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            460.9425,
+            824.4225,
+            585.043,
+            857.7574999999999
+          ],
+          "text": ""
+        },
+        {
+          "row": 15,
+          "col": 3,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            585.043,
+            824.4225,
+            709.1424999999999,
+            857.7574999999999
+          ],
+          "text": ""
+        },
+        {
+          "row": 15,
+          "col": 4,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            709.1424999999999,
+            824.4225,
+            833.2425000000001,
+            857.7574999999999
+          ],
+          "text": ""
+        },
+        {
+          "row": 15,
+          "col": 5,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            833.2425000000001,
+            824.4225,
+            957.3430000000001,
+            857.7574999999999
+          ],
+          "text": ""
+        },
+        {
+          "row": 15,
+          "col": 6,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            957.3430000000001,
+            824.4225,
+            1081.4425,
+            857.7574999999999
+          ],
+          "text": ""
+        },
+        {
+          "row": 16,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            159.5575,
+            857.7574999999999,
+            336.8425,
+            891.0915
+          ],
+          "text": ""
+        },
+        {
+          "row": 16,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            336.8425,
+            857.7574999999999,
+            460.9425,
+            891.0915
+          ],
+          "text": ""
+        },
+        {
+          "row": 16,
+          "col": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            460.9425,
+            857.7574999999999,
+            585.043,
+            891.0915
+          ],
+          "text": ""
+        },
+        {
+          "row": 16,
+          "col": 3,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            585.043,
+            857.7574999999999,
+            709.1424999999999,
+            891.0915
+          ],
+          "text": ""
+        },
+        {
+          "row": 16,
+          "col": 4,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            709.1424999999999,
+            857.7574999999999,
+            833.2425000000001,
+            891.0915
+          ],
+          "text": ""
+        },
+        {
+          "row": 16,
+          "col": 5,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            833.2425000000001,
+            857.7574999999999,
+            957.3430000000001,
+            891.0915
+          ],
+          "text": ""
+        },
+        {
+          "row": 16,
+          "col": 6,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            957.3430000000001,
+            857.7574999999999,
+            1081.4425,
+            891.0915
+          ],
+          "text": ""
+        },
+        {
+          "row": 17,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            159.5575,
+            891.0915,
+            336.8425,
+            924.4265
+          ],
+          "text": ""
+        },
+        {
+          "row": 17,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            336.8425,
+            891.0915,
+            460.9425,
+            924.4265
+          ],
+          "text": ""
+        },
+        {
+          "row": 17,
+          "col": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            460.9425,
+            891.0915,
+            585.043,
+            924.4265
+          ],
+          "text": ""
+        },
+        {
+          "row": 17,
+          "col": 3,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            585.043,
+            891.0915,
+            709.1424999999999,
+            924.4265
+          ],
+          "text": ""
+        },
+        {
+          "row": 17,
+          "col": 4,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            709.1424999999999,
+            891.0915,
+            833.2425000000001,
+            924.4265
+          ],
+          "text": ""
+        },
+        {
+          "row": 17,
+          "col": 5,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            833.2425000000001,
+            891.0915,
+            957.3430000000001,
+            924.4265
+          ],
+          "text": ""
+        },
+        {
+          "row": 17,
+          "col": 6,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            957.3430000000001,
+            891.0915,
+            1081.4425,
+            924.4265
+          ],
+          "text": ""
+        }
+      ],
+      "table_grid_evidence": {
+        "rows": 18,
+        "cols": 7,
+        "physical_cells": 121,
+        "method": "pdf_ruled_line_segments"
+      },
+      "cross_page_table": {
+        "document_table_identity": null,
+        "continues_block_id": null,
+        "continued_by_block_id": null,
+        "truncated_at_page_end": false,
+        "truncated_at_page_start": null,
+        "repeated_header": null,
+        "has_closing_rule": true,
+        "status": "PASS",
+        "method": "pdf_ruled_grid_page_end_state",
+        "evidence_refs": [
+          "pdf.drawing.p1.0000",
+          "pdf.drawing.p1.0001",
+          "pdf.drawing.p1.0002",
+          "pdf.drawing.p1.0003",
+          "pdf.drawing.p1.0004",
+          "pdf.drawing.p1.0005",
+          "pdf.drawing.p1.0006",
+          "pdf.drawing.p1.0007",
+          "pdf.drawing.p1.0008",
+          "pdf.drawing.p1.0009",
+          "pdf.drawing.p1.0010",
+          "pdf.drawing.p1.0011"
+        ]
+      },
+      "bbox_pdf_pt": [
+        76.5358,
+        155.7083,
+        518.7402,
+        443.709
+      ],
+      "bbox_normalized": [
+        0.12857212,
+        0.18495097,
+        0.87142869,
+        0.52703934
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0006",
+      "type": "page_number",
+      "bbox_image_px": [
+        1001.205,
+        1668.808,
+        1134.629,
+        1685.475
+      ],
+      "reading_order": 6,
+      "source_refs": [
+        "pdf.line.p1.0126"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0004",
+        "paddle.block.p1.0006"
+      ],
+      "type_candidates": [
+        "page_number"
+      ],
+      "issues": [],
+      "text": "第 1 页　共 2 页",
+      "bbox_pdf_pt": [
+        480.2521,
+        800.9991,
+        544.2522,
+        808.999
+      ],
+      "bbox_normalized": [
+        0.80677276,
+        0.95142987,
+        0.91428606,
+        0.96093216
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p1.0000": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_page_repeated_marginal_role",
+          "evidence_refs": [
+            "mineru.block.p1.0003",
+            "paddle.block.p1.0000"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0003",
+          "evidence_refs": [
+            "pdf.line.p1.0000"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0000"
+          ]
+        }
+      },
+      "candidate.block.p1.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p1.0001"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p1.0001"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p1.0002",
+            "mineru.block.p1.0001"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0001",
+          "evidence_refs": [
+            "pdf.line.p1.0002"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0002"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p1.0002",
+            "mineru.block.p1.0001"
+          ]
+        }
+      },
+      "candidate.block.p1.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "semantic_task",
+          "evidence_refs": [
+            "pdf.line.p1.0003",
+            "paddle.block.p1.0003"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "paddle.block.p1.0003",
+          "evidence_refs": [
+            "pdf.line.p1.0003"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0003"
+          ]
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "caption_neighbour_binding",
+          "evidence_refs": [
+            "pdf.line.p1.0003",
+            "paddle.block.p1.0003"
+          ]
+        }
+      },
+      "candidate.block.p1.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "semantic_task",
+          "evidence_refs": [
+            "pdf.line.p1.0004",
+            "paddle.block.p1.0004"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "paddle.block.p1.0004",
+          "evidence_refs": [
+            "pdf.line.p1.0004"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0004"
+          ]
+        }
+      },
+      "candidate.block.p1.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "model_table_pdf_ruled_cell_matrix",
+          "evidence_refs": [
+            "mineru.block.p1.0002",
+            "paddle.block.p1.0005",
+            "pdf.line.p1.0005",
+            "pdf.line.p1.0006",
+            "pdf.line.p1.0007",
+            "pdf.line.p1.0008",
+            "pdf.line.p1.0009",
+            "pdf.line.p1.0010",
+            "pdf.line.p1.0011",
+            "pdf.line.p1.0012",
+            "pdf.line.p1.0013",
+            "pdf.line.p1.0014",
+            "pdf.line.p1.0015",
+            "pdf.line.p1.0016",
+            "pdf.line.p1.0017",
+            "pdf.line.p1.0018",
+            "pdf.line.p1.0019",
+            "pdf.line.p1.0020",
+            "pdf.line.p1.0021",
+            "pdf.line.p1.0022",
+            "pdf.line.p1.0023",
+            "pdf.line.p1.0024",
+            "pdf.line.p1.0025",
+            "pdf.line.p1.0026",
+            "pdf.line.p1.0027",
+            "pdf.line.p1.0028",
+            "pdf.line.p1.0029",
+            "pdf.line.p1.0030",
+            "pdf.line.p1.0031",
+            "pdf.line.p1.0032",
+            "pdf.line.p1.0033",
+            "pdf.line.p1.0034",
+            "pdf.line.p1.0035",
+            "pdf.line.p1.0036",
+            "pdf.line.p1.0037",
+            "pdf.line.p1.0038",
+            "pdf.line.p1.0039",
+            "pdf.line.p1.0040",
+            "pdf.line.p1.0041",
+            "pdf.line.p1.0042",
+            "pdf.line.p1.0043",
+            "pdf.line.p1.0044",
+            "pdf.line.p1.0045",
+            "pdf.line.p1.0046",
+            "pdf.line.p1.0047",
+            "pdf.line.p1.0048",
+            "pdf.line.p1.0049",
+            "pdf.line.p1.0050",
+            "pdf.line.p1.0051",
+            "pdf.line.p1.0052",
+            "pdf.line.p1.0053",
+            "pdf.line.p1.0054",
+            "pdf.line.p1.0055",
+            "pdf.line.p1.0056",
+            "pdf.line.p1.0057",
+            "pdf.line.p1.0058",
+            "pdf.line.p1.0059",
+            "pdf.line.p1.0060",
+            "pdf.line.p1.0061",
+            "pdf.line.p1.0062",
+            "pdf.line.p1.0063",
+            "pdf.line.p1.0064",
+            "pdf.line.p1.0065",
+            "pdf.line.p1.0066",
+            "pdf.line.p1.0067",
+            "pdf.line.p1.0068",
+            "pdf.line.p1.0069",
+            "pdf.line.p1.0070",
+            "pdf.line.p1.0071",
+            "pdf.line.p1.0072",
+            "pdf.line.p1.0073",
+            "pdf.line.p1.0074",
+            "pdf.line.p1.0075",
+            "pdf.line.p1.0076",
+            "pdf.line.p1.0077",
+            "pdf.line.p1.0078",
+            "pdf.line.p1.0079",
+            "pdf.line.p1.0080",
+            "pdf.line.p1.0081",
+            "pdf.line.p1.0082",
+            "pdf.line.p1.0083",
+            "pdf.line.p1.0084",
+            "pdf.line.p1.0085",
+            "pdf.line.p1.0086",
+            "pdf.line.p1.0087",
+            "pdf.line.p1.0088",
+            "pdf.line.p1.0089",
+            "pdf.line.p1.0090",
+            "pdf.line.p1.0091",
+            "pdf.line.p1.0092",
+            "pdf.line.p1.0093",
+            "pdf.line.p1.0094",
+            "pdf.line.p1.0095",
+            "pdf.line.p1.0096",
+            "pdf.line.p1.0097",
+            "pdf.line.p1.0098",
+            "pdf.line.p1.0099",
+            "pdf.line.p1.0100",
+            "pdf.line.p1.0101",
+            "pdf.line.p1.0102",
+            "pdf.line.p1.0103",
+            "pdf.line.p1.0104",
+            "pdf.line.p1.0105",
+            "pdf.line.p1.0106",
+            "pdf.line.p1.0107",
+            "pdf.line.p1.0108",
+            "pdf.line.p1.0109",
+            "pdf.line.p1.0110",
+            "pdf.line.p1.0111",
+            "pdf.line.p1.0112",
+            "pdf.line.p1.0113",
+            "pdf.line.p1.0114",
+            "pdf.line.p1.0115",
+            "pdf.line.p1.0116",
+            "pdf.line.p1.0117",
+            "pdf.line.p1.0118",
+            "pdf.line.p1.0119",
+            "pdf.line.p1.0120",
+            "pdf.line.p1.0121",
+            "pdf.line.p1.0122",
+            "pdf.line.p1.0123",
+            "pdf.line.p1.0124",
+            "pdf.line.p1.0125",
+            "pdf.drawing.p1.0004",
+            "pdf.drawing.p1.0005",
+            "pdf.drawing.p1.0008",
+            "pdf.drawing.p1.0009",
+            "pdf.drawing.p1.0010",
+            "pdf.drawing.p1.0011",
+            "pdf.drawing.p1.0012",
+            "pdf.drawing.p1.0013",
+            "pdf.drawing.p1.0014",
+            "pdf.drawing.p1.0015",
+            "pdf.drawing.p1.0016",
+            "pdf.drawing.p1.0017",
+            "pdf.drawing.p1.0018",
+            "pdf.drawing.p1.0019",
+            "pdf.drawing.p1.0020",
+            "pdf.drawing.p1.0021",
+            "pdf.drawing.p1.0022",
+            "pdf.drawing.p1.0023",
+            "pdf.drawing.p1.0024",
+            "pdf.drawing.p1.0006",
+            "pdf.drawing.p1.0007",
+            "pdf.drawing.p1.0025",
+            "pdf.drawing.p1.0026",
+            "pdf.drawing.p1.0027",
+            "pdf.drawing.p1.0028",
+            "pdf.drawing.p1.0029",
+            "pdf.drawing.p1.0030"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "pdf_ruled_line_segments_union",
+          "evidence_refs": [
+            "pdf.drawing.p1.0004",
+            "pdf.drawing.p1.0005",
+            "pdf.drawing.p1.0008",
+            "pdf.drawing.p1.0009",
+            "pdf.drawing.p1.0010",
+            "pdf.drawing.p1.0011",
+            "pdf.drawing.p1.0012",
+            "pdf.drawing.p1.0013",
+            "pdf.drawing.p1.0014",
+            "pdf.drawing.p1.0015",
+            "pdf.drawing.p1.0016",
+            "pdf.drawing.p1.0017",
+            "pdf.drawing.p1.0018",
+            "pdf.drawing.p1.0019",
+            "pdf.drawing.p1.0020",
+            "pdf.drawing.p1.0021",
+            "pdf.drawing.p1.0022",
+            "pdf.drawing.p1.0023",
+            "pdf.drawing.p1.0024",
+            "pdf.drawing.p1.0006",
+            "pdf.drawing.p1.0007",
+            "pdf.drawing.p1.0025",
+            "pdf.drawing.p1.0026",
+            "pdf.drawing.p1.0027",
+            "pdf.drawing.p1.0028",
+            "pdf.drawing.p1.0029",
+            "pdf.drawing.p1.0030"
+          ]
+        },
+        "html": {
+          "status": "PASS",
+          "method": "model_html_pdf_ruled_cell_matrix_exact",
+          "evidence_refs": [
+            "mineru.block.p1.0002",
+            "paddle.block.p1.0005",
+            "pdf.line.p1.0005",
+            "pdf.line.p1.0006",
+            "pdf.line.p1.0007",
+            "pdf.line.p1.0008",
+            "pdf.line.p1.0009",
+            "pdf.line.p1.0010",
+            "pdf.line.p1.0011",
+            "pdf.line.p1.0012",
+            "pdf.line.p1.0013",
+            "pdf.line.p1.0014",
+            "pdf.line.p1.0015",
+            "pdf.line.p1.0016",
+            "pdf.line.p1.0017",
+            "pdf.line.p1.0018",
+            "pdf.line.p1.0019",
+            "pdf.line.p1.0020",
+            "pdf.line.p1.0021",
+            "pdf.line.p1.0022",
+            "pdf.line.p1.0023",
+            "pdf.line.p1.0024",
+            "pdf.line.p1.0025",
+            "pdf.line.p1.0026",
+            "pdf.line.p1.0027",
+            "pdf.line.p1.0028",
+            "pdf.line.p1.0029",
+            "pdf.line.p1.0030",
+            "pdf.line.p1.0031",
+            "pdf.line.p1.0032",
+            "pdf.line.p1.0033",
+            "pdf.line.p1.0034",
+            "pdf.line.p1.0035",
+            "pdf.line.p1.0036",
+            "pdf.line.p1.0037",
+            "pdf.line.p1.0038",
+            "pdf.line.p1.0039",
+            "pdf.line.p1.0040",
+            "pdf.line.p1.0041",
+            "pdf.line.p1.0042",
+            "pdf.line.p1.0043",
+            "pdf.line.p1.0044",
+            "pdf.line.p1.0045",
+            "pdf.line.p1.0046",
+            "pdf.line.p1.0047",
+            "pdf.line.p1.0048",
+            "pdf.line.p1.0049",
+            "pdf.line.p1.0050",
+            "pdf.line.p1.0051",
+            "pdf.line.p1.0052",
+            "pdf.line.p1.0053",
+            "pdf.line.p1.0054",
+            "pdf.line.p1.0055",
+            "pdf.line.p1.0056",
+            "pdf.line.p1.0057",
+            "pdf.line.p1.0058",
+            "pdf.line.p1.0059",
+            "pdf.line.p1.0060",
+            "pdf.line.p1.0061",
+            "pdf.line.p1.0062",
+            "pdf.line.p1.0063",
+            "pdf.line.p1.0064",
+            "pdf.line.p1.0065",
+            "pdf.line.p1.0066",
+            "pdf.line.p1.0067",
+            "pdf.line.p1.0068",
+            "pdf.line.p1.0069",
+            "pdf.line.p1.0070",
+            "pdf.line.p1.0071",
+            "pdf.line.p1.0072",
+            "pdf.line.p1.0073",
+            "pdf.line.p1.0074",
+            "pdf.line.p1.0075",
+            "pdf.line.p1.0076",
+            "pdf.line.p1.0077",
+            "pdf.line.p1.0078",
+            "pdf.line.p1.0079",
+            "pdf.line.p1.0080",
+            "pdf.line.p1.0081",
+            "pdf.line.p1.0082",
+            "pdf.line.p1.0083",
+            "pdf.line.p1.0084",
+            "pdf.line.p1.0085",
+            "pdf.line.p1.0086",
+            "pdf.line.p1.0087",
+            "pdf.line.p1.0088",
+            "pdf.line.p1.0089",
+            "pdf.line.p1.0090",
+            "pdf.line.p1.0091",
+            "pdf.line.p1.0092",
+            "pdf.line.p1.0093",
+            "pdf.line.p1.0094",
+            "pdf.line.p1.0095",
+            "pdf.line.p1.0096",
+            "pdf.line.p1.0097",
+            "pdf.line.p1.0098",
+            "pdf.line.p1.0099",
+            "pdf.line.p1.0100",
+            "pdf.line.p1.0101",
+            "pdf.line.p1.0102",
+            "pdf.line.p1.0103",
+            "pdf.line.p1.0104",
+            "pdf.line.p1.0105",
+            "pdf.line.p1.0106",
+            "pdf.line.p1.0107",
+            "pdf.line.p1.0108",
+            "pdf.line.p1.0109",
+            "pdf.line.p1.0110",
+            "pdf.line.p1.0111",
+            "pdf.line.p1.0112",
+            "pdf.line.p1.0113",
+            "pdf.line.p1.0114",
+            "pdf.line.p1.0115",
+            "pdf.line.p1.0116",
+            "pdf.line.p1.0117",
+            "pdf.line.p1.0118",
+            "pdf.line.p1.0119",
+            "pdf.line.p1.0120",
+            "pdf.line.p1.0121",
+            "pdf.line.p1.0122",
+            "pdf.line.p1.0123",
+            "pdf.line.p1.0124",
+            "pdf.line.p1.0125",
+            "pdf.drawing.p1.0004",
+            "pdf.drawing.p1.0005",
+            "pdf.drawing.p1.0008",
+            "pdf.drawing.p1.0009",
+            "pdf.drawing.p1.0010",
+            "pdf.drawing.p1.0011",
+            "pdf.drawing.p1.0012",
+            "pdf.drawing.p1.0013",
+            "pdf.drawing.p1.0014",
+            "pdf.drawing.p1.0015",
+            "pdf.drawing.p1.0016",
+            "pdf.drawing.p1.0017",
+            "pdf.drawing.p1.0018",
+            "pdf.drawing.p1.0019",
+            "pdf.drawing.p1.0020",
+            "pdf.drawing.p1.0021",
+            "pdf.drawing.p1.0022",
+            "pdf.drawing.p1.0023",
+            "pdf.drawing.p1.0024",
+            "pdf.drawing.p1.0006",
+            "pdf.drawing.p1.0007",
+            "pdf.drawing.p1.0025",
+            "pdf.drawing.p1.0026",
+            "pdf.drawing.p1.0027",
+            "pdf.drawing.p1.0028",
+            "pdf.drawing.p1.0029",
+            "pdf.drawing.p1.0030"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0005",
+            "pdf.line.p1.0006",
+            "pdf.line.p1.0007",
+            "pdf.line.p1.0008",
+            "pdf.line.p1.0009",
+            "pdf.line.p1.0010",
+            "pdf.line.p1.0011",
+            "pdf.line.p1.0012",
+            "pdf.line.p1.0013",
+            "pdf.line.p1.0014",
+            "pdf.line.p1.0015",
+            "pdf.line.p1.0016",
+            "pdf.line.p1.0017",
+            "pdf.line.p1.0018",
+            "pdf.line.p1.0019",
+            "pdf.line.p1.0020",
+            "pdf.line.p1.0021",
+            "pdf.line.p1.0022",
+            "pdf.line.p1.0023",
+            "pdf.line.p1.0024",
+            "pdf.line.p1.0025",
+            "pdf.line.p1.0026",
+            "pdf.line.p1.0027",
+            "pdf.line.p1.0028",
+            "pdf.line.p1.0029",
+            "pdf.line.p1.0030",
+            "pdf.line.p1.0031",
+            "pdf.line.p1.0032",
+            "pdf.line.p1.0033",
+            "pdf.line.p1.0034",
+            "pdf.line.p1.0035",
+            "pdf.line.p1.0036",
+            "pdf.line.p1.0037",
+            "pdf.line.p1.0038",
+            "pdf.line.p1.0039",
+            "pdf.line.p1.0040",
+            "pdf.line.p1.0041",
+            "pdf.line.p1.0042",
+            "pdf.line.p1.0043",
+            "pdf.line.p1.0044",
+            "pdf.line.p1.0045",
+            "pdf.line.p1.0046",
+            "pdf.line.p1.0047",
+            "pdf.line.p1.0048",
+            "pdf.line.p1.0049",
+            "pdf.line.p1.0050",
+            "pdf.line.p1.0051",
+            "pdf.line.p1.0052",
+            "pdf.line.p1.0053",
+            "pdf.line.p1.0054",
+            "pdf.line.p1.0055",
+            "pdf.line.p1.0056",
+            "pdf.line.p1.0057",
+            "pdf.line.p1.0058",
+            "pdf.line.p1.0059",
+            "pdf.line.p1.0060",
+            "pdf.line.p1.0061",
+            "pdf.line.p1.0062",
+            "pdf.line.p1.0063",
+            "pdf.line.p1.0064",
+            "pdf.line.p1.0065",
+            "pdf.line.p1.0066",
+            "pdf.line.p1.0067",
+            "pdf.line.p1.0068",
+            "pdf.line.p1.0069",
+            "pdf.line.p1.0070",
+            "pdf.line.p1.0071",
+            "pdf.line.p1.0072",
+            "pdf.line.p1.0073",
+            "pdf.line.p1.0074",
+            "pdf.line.p1.0075",
+            "pdf.line.p1.0076",
+            "pdf.line.p1.0077",
+            "pdf.line.p1.0078",
+            "pdf.line.p1.0079",
+            "pdf.line.p1.0080",
+            "pdf.line.p1.0081",
+            "pdf.line.p1.0082",
+            "pdf.line.p1.0083",
+            "pdf.line.p1.0084",
+            "pdf.line.p1.0085",
+            "pdf.line.p1.0086",
+            "pdf.line.p1.0087",
+            "pdf.line.p1.0088",
+            "pdf.line.p1.0089",
+            "pdf.line.p1.0090",
+            "pdf.line.p1.0091",
+            "pdf.line.p1.0092",
+            "pdf.line.p1.0093",
+            "pdf.line.p1.0094",
+            "pdf.line.p1.0095",
+            "pdf.line.p1.0096",
+            "pdf.line.p1.0097",
+            "pdf.line.p1.0098",
+            "pdf.line.p1.0099",
+            "pdf.line.p1.0100",
+            "pdf.line.p1.0101",
+            "pdf.line.p1.0102",
+            "pdf.line.p1.0103",
+            "pdf.line.p1.0104",
+            "pdf.line.p1.0105",
+            "pdf.line.p1.0106",
+            "pdf.line.p1.0107",
+            "pdf.line.p1.0108",
+            "pdf.line.p1.0109",
+            "pdf.line.p1.0110",
+            "pdf.line.p1.0111",
+            "pdf.line.p1.0112",
+            "pdf.line.p1.0113",
+            "pdf.line.p1.0114",
+            "pdf.line.p1.0115",
+            "pdf.line.p1.0116",
+            "pdf.line.p1.0117",
+            "pdf.line.p1.0118",
+            "pdf.line.p1.0119",
+            "pdf.line.p1.0120",
+            "pdf.line.p1.0121",
+            "pdf.line.p1.0122",
+            "pdf.line.p1.0123",
+            "pdf.line.p1.0124",
+            "pdf.line.p1.0125"
+          ]
+        },
+        "cross_page_table": {
+          "status": "PASS",
+          "method": "pdf_ruled_grid_page_end_state",
+          "evidence_refs": [
+            "pdf.drawing.p1.0000",
+            "pdf.drawing.p1.0001",
+            "pdf.drawing.p1.0002",
+            "pdf.drawing.p1.0003",
+            "pdf.drawing.p1.0004",
+            "pdf.drawing.p1.0005",
+            "pdf.drawing.p1.0006",
+            "pdf.drawing.p1.0007",
+            "pdf.drawing.p1.0008",
+            "pdf.drawing.p1.0009",
+            "pdf.drawing.p1.0010",
+            "pdf.drawing.p1.0011"
+          ]
+        }
+      },
+      "candidate.block.p1.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_page_number_consensus",
+          "evidence_refs": [
+            "mineru.block.p1.0004",
+            "paddle.block.p1.0006"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "cross_model_page_number_consensus",
+          "evidence_refs": [
+            "mineru.block.p1.0004",
+            "paddle.block.p1.0006"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "cross_model_page_number_consensus",
+          "evidence_refs": [
+            "mineru.block.p1.0004",
+            "paddle.block.p1.0006"
+          ]
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

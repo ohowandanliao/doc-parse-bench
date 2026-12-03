@@ -1,0 +1,523 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "标注_batch1",
+  "sample_id": "rd_67c51d420056",
+  "page": 5,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-26T09:42:20+00:00",
+  "base_signature_at_write": "d01f6769d6e11636",
+  "signature": "43f0ad2cd95eb0c2",
+  "chain_blocks": 7,
+  "annotated_blocks": 7,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p5.0006",
+      "at": "2026-10-26T09:42:20+00:00",
+      "fields": [
+        "type",
+        "image→header"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p5.0006",
+      "type": "header",
+      "bbox_image_px": [
+        187.618,
+        12.919,
+        1047.432,
+        161.153
+      ],
+      "reading_order": 0,
+      "source_refs": [
+        "pdf.image.p5.0000"
+      ],
+      "support_refs": [
+        "mineru.block.p5.0002",
+        "mineru.block.p5.0003",
+        "mineru.block.p5.0004",
+        "mineru.block.p5.0005",
+        "paddle.block.p5.0000",
+        "paddle.block.p5.0001"
+      ],
+      "type_candidates": [
+        "image"
+      ],
+      "issues": [],
+      "text": "",
+      "bbox_pdf_pt": [
+        89.9998,
+        6.2009,
+        502.45,
+        77.3507
+      ],
+      "bbox_normalized": [
+        0.15118292,
+        0.00736545,
+        0.84402256,
+        0.09187742
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0000",
+      "type": "text",
+      "bbox_image_px": [
+        237.858,
+        165.049,
+        1051.551,
+        230.685
+      ],
+      "reading_order": 1,
+      "source_refs": [
+        "pdf.line.p5.0000",
+        "pdf.line.p5.0001"
+      ],
+      "support_refs": [
+        "mineru.block.p5.0000",
+        "paddle.block.p5.0002"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "软件。使用此类产品，将可能导致不可预测的风险，建议用户不要轻易下载、安装、\n使用，奇安信集团不承担任何由此产生的一切法律责任。",
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p4.0007",
+        "continued_by_block_id": null,
+        "confidence_basis": {
+          "edge_geometry": true,
+          "same_column": true,
+          "tail_open": true,
+          "head_not_new_section": true
+        },
+        "evidence_refs": [
+          "pdf.line.p4.0036",
+          "pdf.line.p4.0037",
+          "pdf.line.p4.0038",
+          "pdf.line.p5.0000",
+          "pdf.line.p5.0001"
+        ],
+        "status": "PASS",
+        "method": "model_cross_page_text_flow"
+      },
+      "bbox_pdf_pt": [
+        114.0998,
+        79.2207,
+        504.4258,
+        110.7248
+      ],
+      "bbox_normalized": [
+        0.1916664,
+        0.09409863,
+        0.84734166,
+        0.13151938
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0001",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        249.948,
+        1051.689,
+        349.543
+      ],
+      "reading_order": 2,
+      "source_refs": [
+        "pdf.line.p5.0002",
+        "pdf.line.p5.0003",
+        "pdf.line.p5.0004",
+        "pdf.line.p5.0005"
+      ],
+      "support_refs": [
+        "mineru.block.p5.0001.item000",
+        "paddle.block.p5.0003"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "6.\n上述免责声明适用于因任何性能故障、错误、遗漏、中断、删除、缺陷、操作或传输\n延迟、电脑病毒、通信线路故障、失窃、毁坏、未经授权的访问、篡改或使用（无论\n是出于违约、侵权、疏忽或任何其他诉因）而导致的任何损害、责任或伤害。",
+      "bbox_pdf_pt": [
+        90.1,
+        119.9707,
+        504.492,
+        167.7746
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.14250171,
+        0.84745286,
+        0.19928335
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0002",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        368.806,
+        1053.269,
+        468.402
+      ],
+      "reading_order": 3,
+      "source_refs": [
+        "pdf.line.p5.0006",
+        "pdf.line.p5.0007",
+        "pdf.line.p5.0008",
+        "pdf.line.p5.0009"
+      ],
+      "support_refs": [
+        "mineru.block.p5.0001.item001",
+        "paddle.block.p5.0004"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "7.\n奇安信集团保留在不发布通知的情况下随时采取以下行动的权利： 在执行常规或非常\n规维护、错误纠正或其他更改所必需时，中断或修改本产品的任何组成部分的运行或\n功能。",
+      "bbox_pdf_pt": [
+        90.1,
+        177.0205,
+        505.25,
+        224.8249
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.21026568,
+        0.84872603,
+        0.26704789
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0003",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        487.665,
+        741.301,
+        519.341
+      ],
+      "reading_order": 4,
+      "source_refs": [
+        "pdf.line.p5.0010",
+        "pdf.line.p5.0011"
+      ],
+      "support_refs": [
+        "mineru.block.p5.0001.item002",
+        "paddle.block.p5.0005"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "8.\n本声明受中华人民共和国法律的约束并依据其解释。",
+      "bbox_pdf_pt": [
+        90.1,
+        234.0708,
+        355.5999,
+        249.2747
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.27803022,
+        0.59734166,
+        0.29608951
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0004",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        538.604,
+        872.634,
+        570.28
+      ],
+      "reading_order": 5,
+      "source_refs": [
+        "pdf.line.p5.0012",
+        "pdf.line.p5.0013"
+      ],
+      "support_refs": [
+        "mineru.block.p5.0001.item003",
+        "paddle.block.p5.0006"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "9.\n在法律允许的最大范围内，本声明最终解释权归奇安信集团享有。",
+      "bbox_pdf_pt": [
+        90.1,
+        258.5206,
+        418.5999,
+        273.7246
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.30707184,
+        0.70317002,
+        0.32513113
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0005",
+      "type": "footer",
+      "bbox_image_px": [
+        388.996,
+        1618.206,
+        852.401,
+        1645.356
+      ],
+      "reading_order": 6,
+      "source_refs": [
+        "pdf.line.p5.0014"
+      ],
+      "support_refs": [
+        "mineru.block.p5.0006",
+        "paddle.block.p5.0007"
+      ],
+      "type_candidates": [
+        "footer"
+      ],
+      "issues": [],
+      "text": "© 奇安信集团 股票简称：奇安信 股票代码：688561",
+      "cross_page_role_evidence": {
+        "candidate_role": "footer",
+        "repeat_count": 19,
+        "document_page_count": 19,
+        "at_expected_edge": true
+      },
+      "bbox_pdf_pt": [
+        186.6002,
+        776.711,
+        408.8942,
+        789.7425
+      ],
+      "bbox_normalized": [
+        0.31345367,
+        0.92258039,
+        0.68686624,
+        0.93805929
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p5.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.image.p5.0000"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.image.p5.0000"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0000": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p5.0000",
+            "paddle.block.p5.0002"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p5.0000",
+          "evidence_refs": [
+            "pdf.line.p5.0000",
+            "pdf.line.p5.0001"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p5.0000",
+            "pdf.line.p5.0001"
+          ]
+        },
+        "cross_page_text": {
+          "status": "PASS",
+          "method": "model_cross_page_text_flow",
+          "evidence_refs": [
+            "pdf.line.p4.0036",
+            "pdf.line.p4.0037",
+            "pdf.line.p4.0038",
+            "pdf.line.p5.0000",
+            "pdf.line.p5.0001"
+          ]
+        }
+      },
+      "candidate.block.p5.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p5.0001.item000",
+            "paddle.block.p5.0003"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p5.0001.item000",
+          "evidence_refs": [
+            "pdf.line.p5.0002",
+            "pdf.line.p5.0003",
+            "pdf.line.p5.0004",
+            "pdf.line.p5.0005"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p5.0002",
+            "pdf.line.p5.0003",
+            "pdf.line.p5.0004",
+            "pdf.line.p5.0005"
+          ]
+        }
+      },
+      "candidate.block.p5.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p5.0001.item001",
+            "paddle.block.p5.0004"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p5.0001.item001",
+          "evidence_refs": [
+            "pdf.line.p5.0006",
+            "pdf.line.p5.0007",
+            "pdf.line.p5.0008",
+            "pdf.line.p5.0009"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p5.0006",
+            "pdf.line.p5.0007",
+            "pdf.line.p5.0008",
+            "pdf.line.p5.0009"
+          ]
+        }
+      },
+      "candidate.block.p5.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p5.0001.item002",
+            "paddle.block.p5.0005"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p5.0001.item002",
+          "evidence_refs": [
+            "pdf.line.p5.0010",
+            "pdf.line.p5.0011"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p5.0010",
+            "pdf.line.p5.0011"
+          ]
+        }
+      },
+      "candidate.block.p5.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p5.0001.item003",
+            "paddle.block.p5.0006"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p5.0001.item003",
+          "evidence_refs": [
+            "pdf.line.p5.0012",
+            "pdf.line.p5.0013"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p5.0012",
+            "pdf.line.p5.0013"
+          ]
+        }
+      },
+      "candidate.block.p5.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_page_repeated_marginal_role",
+          "evidence_refs": [
+            "mineru.block.p5.0006",
+            "paddle.block.p5.0007"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p5.0006",
+          "evidence_refs": [
+            "pdf.line.p5.0014"
+          ]
+        },
+        "text": {
+          "status": "CHECK",
+          "method": "pdf_text_unusable_model_text_kept",
+          "evidence_refs": [
+            "pdf.line.p5.0014"
+          ]
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 1,
+    "errors": []
+  }
+}

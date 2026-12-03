@@ -1,0 +1,405 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "AQ1121煤矿安全评价_抽样部分2",
+  "page": 5,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-22T14:49:25+00:00",
+  "base_signature_at_write": "261fd5d1293e9e12",
+  "signature": "c72ed5010357f53a",
+  "chain_blocks": 8,
+  "annotated_blocks": 8,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p5.0007",
+      "at": "2026-10-22T14:49:25+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p5.0001",
+      "type": "header",
+      "text": "AQ/T 1121—2023",
+      "bbox_image_px": [
+        1244,
+        196,
+        1480,
+        232
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        1244.0,
+        196.0,
+        1480.0,
+        232.0
+      ],
+      "bbox_normalized": [
+        0.75211608,
+        0.08379649,
+        0.89480048,
+        0.09918769
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0002",
+      "type": "title",
+      "text": "附录F",
+      "bbox_image_px": [
+        767,
+        341,
+        911,
+        372
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "level": 2,
+      "bbox_pdf_pt": [
+        767.0,
+        341.0,
+        911.0,
+        372.0
+      ],
+      "bbox_normalized": [
+        0.4637243,
+        0.1457888,
+        0.55078597,
+        0.15904233
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0003",
+      "type": "title",
+      "text": "(规范性)",
+      "bbox_image_px": [
+        777,
+        386,
+        896,
+        416
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "level": 2,
+      "bbox_pdf_pt": [
+        777.0,
+        386.0,
+        896.0,
+        416.0
+      ],
+      "bbox_normalized": [
+        0.46977025,
+        0.16502779,
+        0.54171705,
+        0.17785378
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0004",
+      "type": "title",
+      "text": "井工煤矿安全现状评价检查表",
+      "bbox_image_px": [
+        645,
+        428,
+        1027,
+        461
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "level": 2,
+      "bbox_pdf_pt": [
+        645.0,
+        428.0,
+        1027.0,
+        461.0
+      ],
+      "bbox_normalized": [
+        0.38996372,
+        0.18298418,
+        0.62091898,
+        0.19709277
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0005",
+      "type": "text",
+      "text": "井工煤矿安全现状评价检查表见表 F.1。",
+      "bbox_image_px": [
+        250,
+        494,
+        762,
+        529
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        250.0,
+        494.0,
+        762.0,
+        529.0
+      ],
+      "bbox_normalized": [
+        0.15114873,
+        0.21120137,
+        0.46070133,
+        0.22616503
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0006",
+      "type": "table_caption",
+      "text": "表 F.1 井工煤矿安全现状评价检查表",
+      "bbox_image_px": [
+        589,
+        559,
+        1085,
+        594
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "parent_id": "candidate.block.p5.0007",
+      "bbox_pdf_pt": [
+        589.0,
+        559.0,
+        1085.0,
+        594.0
+      ],
+      "bbox_normalized": [
+        0.35610641,
+        0.23899102,
+        0.65598549,
+        0.25395468
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0007",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>序号</td><td>项目</td><td>检查内容</td><td>检查依据</td><td>现状描述</td><td>存在问题</td><td>整改措施</td></tr><tr><td colspan=\"7\">一、安全管理单元</td></tr><tr><td>1</td><td>证照</td><td>采矿许可证、安全生产许可证、营业执照齐全、有效</td><td>《煤矿安全规程》第3条,《煤矿企业安全生产许可证实施办法》第2、7条</td><td></td><td></td><td></td></tr><tr><td>2</td><td rowspan=\"2\">机构人员</td><td>设置安全生产管理机构,配齐专职安全生产管理人员。建立总工程师为首的技术管理体系,落实技术管理职责;设置采掘技术管理、“一通三防”、地质防治水等安全技术管理机构,配齐专业技术管理人员;煤与瓦斯突出、水文地质类型复杂、有冲击地压的矿井设置专门防治管理机构</td><td>《煤矿安全规程》第194、228、283条,《防治煤与瓦斯突出细则》第4条,《煤矿重大生产安全事故隐患判定标准》第18条</td><td></td><td></td><td></td></tr><tr><td>3</td><td>煤矿企业设立地质测量部门,配备所需的相关专业技术人员和仪器设备,及时编绘反映煤矿实际的地质资料和图件,建立健全煤矿地质测量工作规章制度</td><td>《煤矿安全规程》第22条</td><td></td><td></td><td></td></tr><tr><td>4</td><td>责任落实</td><td>建立健全各级负责人、各部门、各岗位安全生产与职业病危害防治责任制,并落实</td><td>《煤矿安全规程》第4条</td><td></td><td></td><td></td></tr><tr><td>5</td><td>管理制度</td><td>建立健全安全生产与职业病危害防治目标管理、投入、奖惩、技术措施审批、培训、办公会议制度,安全检查制度,安全风险分级管控工作制度,事故隐患排查、治理、报告制度,事故报告与责任追究制度等;制定重要设备材料的查验制度,做好检查验收和记录;建立各种设备、设施检查维修制度,定期维修检查记录;制定本单位的作业规程和操作规程</td><td>《煤矿安全规程》第4条</td><td></td><td></td><td></td></tr><tr><td>6</td><td>托管煤矿管理</td><td>托管煤矿严格安全管理,落实安全责任</td><td>《国家安全监管总局 国家煤矿安监局关于加强托管煤矿安全监管监察工作的通知》(安监总煤监[2015]15号)</td><td></td><td></td><td></td></tr></table>",
+      "bbox_image_px": [
+        192,
+        625,
+        1482,
+        2143
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "html": "\n<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>煤矿安全检查表</title>\n  <style>\n    table {\n      width: 100%;\n      border-collapse: collapse;\n    }\n    th, td {\n      border: 1px solid #000;\n      padding: 8px;\n      line-height: 1.6;\n      vertical-align: middle;\n    }\n    .center {\n      text-align: center;\n    }\n  </style>\n</head>\n<body>\n  <table>\n    <thead>\n      <tr>\n        <th>序号</th>\n        <th>项目</th>\n        <th>检查内容</th>\n        <th>检查依据</th>\n        <th>现状描述</th>\n        <th>存在问题</th>\n        <th>整改措施</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td colspan=\"7\" class=\"center\">一、安全管理单元</td>\n      </tr>\n      <tr>\n        <td class=\"center\">1</td>\n        <td class=\"center\">证照</td>\n        <td>采矿许可证、安全生产许可证、营业执照齐全、有效</td>\n        <td>《煤矿安全规程》第3条；《煤矿企业安全生产许可证实施办法》第2、7条</td>\n        <td></td>\n        <td></td>\n        <td></td>\n      </tr>\n      <tr>\n        <td class=\"center\">2</td>\n        <td rowspan=\"2\" class=\"center\">机构人员</td>\n        <td>\n          设置安全生产管理机构，配齐专职安全生产管理人员。\n          <br>\n          建立总工程师为首的技术管理体系，落实技术管理职责；设置采掘技术管理、“一通三防”、地质防治水等安全技术管理机构，配齐专业技术管理人员；煤与瓦斯突出、水文地质类型复杂、有冲击地压的矿井设置专门防治管理机构\n        </td>\n        <td>\n          《煤矿安全规程》第194、228、283条；\n          《防治煤与瓦斯突出细则》第4条；\n          《煤矿重大生产安全事故隐患判定标准》第18条\n        </td>\n        <td></td>\n        <td></td>\n        <td></td>\n      </tr>\n      <tr>\n        <td class=\"center\">3</td>\n        <td>\n          煤矿企业设立地质测量部门，配备所需的相关专业技术人员和仪器设备，及时编绘反映煤矿实际的地质资料和图件，建立健全煤矿地质测量工作规章制度\n        </td>\n        <td>《煤矿安全规程》第22条</td>\n        <td></td>\n        <td></td>\n        <td></td>\n      </tr>\n      <tr>\n        <td class=\"center\">4</td>\n        <td class=\"center\">责任落实</td>\n        <td>\n          建立健全各级负责人、各部门、各岗位安全生产与职业病危害防治责任制，并落实\n        </td>\n        <td>《煤矿安全规程》第4条</td>\n        <td></td>\n        <td></td>\n        <td></td>\n      </tr>\n      <tr>\n        <td class=\"center\">5</td>\n        <td class=\"center\">管理制度</td>\n        <td>\n          建立健全安全生产与职业病危害防治目标管理、投入、奖惩、技术措施审批、培训、办公会议制度、安全检查制度、安全风险分级管控工作制度、事故隐患排查、治理、报告制度；事故报告与责任追究制度等；制定重要设备材料的查验制度，做好检查验收和记录；建立各种设备、设施检查维修制度，定期维修检查记录；制定本单位的作业规程和操作规程\n        </td>\n        <td>《煤矿安全规程》第4条</td>\n        <td></td>\n        <td></td>\n        <td></td>\n      </tr>\n      <tr>\n        <td class=\"center\">6</td>\n        <td class=\"center\">托管煤矿管理</td>\n        <td>托管煤矿严格安全管理，落实安全责任</td>\n        <td>\n          《国家安全监管总局 国家煤矿安监局关于加强托管煤矿安全监管监察工作的通知》（安监总煤监〔2015〕15号）\n        </td>\n        <td></td>\n        <td></td>\n        <td></td>\n      </tr>\n    </tbody>\n  </table>\n</body>\n</html>\n",
+      "bbox_pdf_pt": [
+        192.0,
+        625.0,
+        1482.0,
+        2143.0
+      ],
+      "bbox_normalized": [
+        0.11608222,
+        0.26720821,
+        0.89600967,
+        0.91620351
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0008",
+      "type": "page_number",
+      "text": "19",
+      "bbox_image_px": [
+        1434,
+        2157,
+        1459,
+        2180
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        1434.0,
+        2157.0,
+        1459.0,
+        2180.0
+      ],
+      "bbox_normalized": [
+        0.86698912,
+        0.92218897,
+        0.88210399,
+        0.93202223
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p5.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

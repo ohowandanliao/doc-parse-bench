@@ -1,0 +1,1550 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "标注_batch2",
+  "sample_id": "rd_e48436b42fb3",
+  "page": 2,
+  "annotator": "anonymous",
+  "revision": 36,
+  "updated_at": "2026-10-26T08:49:27+00:00",
+  "base_signature_at_write": "e8875911120cccbf",
+  "signature": "65c1713a544c26c3",
+  "chain_blocks": 26,
+  "annotated_blocks": 14,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0002",
+      "at": "2026-09-24T02:49:10+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p2.0003",
+      "at": "2026-09-24T02:49:18+00:00",
+      "fields": [
+        "order 5→4"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "move",
+      "block_id": "candidate.block.p2.0004",
+      "at": "2026-09-24T02:49:18+00:00",
+      "fields": [
+        "order 6→5"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p2.0004",
+      "at": "2026-09-24T02:49:25+00:00",
+      "fields": [
+        "bbox_image_px (resize)"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0004",
+      "at": "2026-09-24T02:49:30+00:00",
+      "fields": [
+        "text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p2.0007",
+      "at": "2026-09-24T02:49:33+00:00",
+      "fields": [
+        "order 8→6"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "delete",
+      "block_id": "candidate.block.p2.0010",
+      "at": "2026-09-24T02:49:41+00:00",
+      "fields": [
+        "deleted"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "delete",
+      "block_id": "candidate.block.p2.0009",
+      "at": "2026-09-24T02:49:41+00:00",
+      "fields": [
+        "deleted"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p2.0020",
+      "at": "2026-09-24T02:49:46+00:00",
+      "fields": [
+        "bbox_image_px (resize)"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "merge",
+      "block_id": "candidate.block.p2.0020",
+      "at": "2026-09-24T02:49:51+00:00",
+      "fields": [
+        "merged 3 blocks",
+        "candidate.block.p2.0022",
+        "candidate.block.p2.0023"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p2.0020",
+      "at": "2026-09-24T02:49:56+00:00",
+      "fields": [
+        "order 15→7"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p2.0024",
+      "at": "2026-09-24T02:50:01+00:00",
+      "fields": [
+        "order 19→8"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p2.0012",
+      "at": "2026-09-24T02:50:05+00:00",
+      "fields": [
+        "order 21→9"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "add",
+      "block_id": "manual.block.p2.0001",
+      "at": "2026-09-24T02:50:28+00:00",
+      "fields": [
+        "type",
+        "bbox_image_px",
+        "source_refs",
+        "reading_order=11"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "manual.block.p2.0001",
+      "at": "2026-09-24T02:50:36+00:00",
+      "fields": [
+        "type",
+        "text→image_caption"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "manual.block.p2.0001",
+      "at": "2026-09-24T02:50:36+00:00",
+      "fields": [
+        "parent_id"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00003",
+      "kind": "update",
+      "block_id": "manual.block.p2.0001",
+      "at": "2026-09-24T02:50:36+00:00",
+      "fields": [
+        "text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p2.0006",
+      "at": "2026-09-24T02:50:44+00:00",
+      "fields": [
+        "bbox_image_px (resize)"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0006",
+      "at": "2026-09-24T02:50:44+00:00",
+      "fields": [
+        "text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "delete",
+      "block_id": "candidate.block.p2.0014",
+      "at": "2026-09-24T02:50:52+00:00",
+      "fields": [
+        "deleted"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "delete",
+      "block_id": "candidate.block.p2.0015",
+      "at": "2026-09-24T02:50:52+00:00",
+      "fields": [
+        "deleted"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00003",
+      "kind": "delete",
+      "block_id": "candidate.block.p2.0016",
+      "at": "2026-09-24T02:50:52+00:00",
+      "fields": [
+        "deleted"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00004",
+      "kind": "delete",
+      "block_id": "candidate.block.p2.0017",
+      "at": "2026-09-24T02:50:52+00:00",
+      "fields": [
+        "deleted"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00005",
+      "kind": "delete",
+      "block_id": "candidate.block.p2.0013",
+      "at": "2026-09-24T02:50:52+00:00",
+      "fields": [
+        "deleted"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p2.0008",
+      "at": "2026-09-24T02:51:01+00:00",
+      "fields": [
+        "bbox_image_px (resize)"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "delete",
+      "block_id": "candidate.block.p2.0018",
+      "at": "2026-09-24T02:51:01+00:00",
+      "fields": [
+        "deleted"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00003",
+      "kind": "delete",
+      "block_id": "candidate.block.p2.0019",
+      "at": "2026-09-24T02:51:01+00:00",
+      "fields": [
+        "deleted"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p2.0021",
+      "at": "2026-09-24T02:51:09+00:00",
+      "fields": [
+        "bbox_image_px (resize)"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p2.0021",
+      "at": "2026-09-24T02:51:17+00:00",
+      "fields": [
+        "bbox_image_px (resize)"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0021",
+      "at": "2026-09-24T02:51:17+00:00",
+      "fields": [
+        "text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.auto.claim.0001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0008,candidate.block.p2.0020,candidate.block.p2.0021",
+      "at": "2026-10-12T03:29:59+00:00",
+      "fields": [
+        "source_refs",
+        "bbox_image_px"
+      ],
+      "note": "claim 17 covered unclaimed evidence (auto)",
+      "annotator": "claude-auto"
+    },
+    {
+      "op_id": "op.auto.cover3.0001",
+      "kind": "update",
+      "block_id": "multi",
+      "at": "2026-10-12T08:15:53+00:00",
+      "fields": [
+        "bbox_image_px"
+      ],
+      "note": "cover claimed evidence, overlap-free (auto v3)",
+      "annotator": "claude-auto"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p2.0004",
+      "at": "2026-10-13T03:03:00+00:00",
+      "fields": [
+        "bbox_image_px (resize)"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p2.0006",
+      "at": "2026-10-13T03:04:02+00:00",
+      "fields": [
+        "bbox_image_px (resize)"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p2.0025",
+      "at": "2026-10-13T03:04:54+00:00",
+      "fields": [
+        "type",
+        "image→chart"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p2.0025",
+      "at": "2026-10-13T03:05:15+00:00",
+      "fields": [
+        "type",
+        "chart→image"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "merge",
+      "block_id": "candidate.block.p2.0007",
+      "at": "2026-10-13T03:06:49+00:00",
+      "fields": [
+        "merged 2 blocks",
+        "candidate.block.p2.0020"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p2.0007",
+      "at": "2026-10-13T03:06:57+00:00",
+      "fields": [
+        "bbox_image_px (resize)"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "merge",
+      "block_id": "candidate.block.p2.0004",
+      "at": "2026-10-13T03:07:08+00:00",
+      "fields": [
+        "merged 2 blocks",
+        "candidate.block.p2.0007"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p2.0004",
+      "at": "2026-10-13T03:07:24+00:00",
+      "fields": [
+        "bbox_image_px (resize)"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p2.0021",
+      "at": "2026-10-13T03:08:14+00:00",
+      "fields": [
+        "bbox_image_px (resize)"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p2.0012",
+      "at": "2026-10-13T03:08:34+00:00",
+      "fields": [
+        "bbox_image_px (resize)"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0006",
+      "at": "2026-10-26T08:31:35+00:00",
+      "fields": [
+        "text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0008",
+      "at": "2026-10-26T08:31:47+00:00",
+      "fields": [
+        "text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0004",
+      "at": "2026-10-26T08:47:53+00:00",
+      "fields": [
+        "issues",
+        "cleared:contained_plain_text_flow_merged"
+      ],
+      "note": "人工确认后清除「文本流合并待确认」",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0021",
+      "at": "2026-10-26T08:48:32+00:00",
+      "fields": [
+        "issues",
+        "cleared:model_missed_pdf_text"
+      ],
+      "note": "人工确认后清除「疑似漏字」",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.auto.healref.0002",
+      "kind": "update",
+      "block_id": "multi",
+      "at": "2026-10-26T08:49:23+00:00",
+      "fields": [
+        "source_refs"
+      ],
+      "note": "report-page heal: candidate.block.p2.0004 drop pdf.line.p2.0005 (kept by manual.block.p2.0001); candidate.block.p2.0004 drop pdf.line.p2.0006 (kept by manual.block.p2.0001)",
+      "annotator": "claude-auto"
+    },
+    {
+      "op_id": "op.ignore.0002",
+      "kind": "update",
+      "block_id": "multi",
+      "at": "2026-10-26T08:49:27+00:00",
+      "fields": [
+        "source_refs"
+      ],
+      "note": "report-page ignore: candidate.block.p2.0004 drop pdf.line.p2.0026",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p2.0000",
+      "type": "header",
+      "bbox_image_px": [
+        395.491,
+        96.013,
+        866.001,
+        112.625
+      ],
+      "reading_order": 0,
+      "source_refs": [
+        "pdf.line.p2.0000"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0011",
+        "paddle.block.p2.0000"
+      ],
+      "type_candidates": [
+        "header"
+      ],
+      "issues": [],
+      "text": "S. Wang et al. / Journal of Alloys and Compounds 424 (2006) 304–306",
+      "cross_page_role_evidence": {
+        "candidate_role": "header",
+        "repeat_count": 2,
+        "document_page_count": 3,
+        "at_expected_edge": true
+      },
+      "bbox_pdf_pt": [
+        189.7719,
+        46.063,
+        415.5408,
+        54.0328
+      ],
+      "bbox_normalized": [
+        0.31894435,
+        0.0580139,
+        0.6983879,
+        0.06805136
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "page_number",
+      "bbox_image_px": [
+        1148.769,
+        96.181,
+        1173.684,
+        112.794
+      ],
+      "reading_order": 1,
+      "source_refs": [
+        "pdf.line.p2.0001"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0012",
+        "paddle.block.p2.0001"
+      ],
+      "type_candidates": [
+        "page_number"
+      ],
+      "issues": [],
+      "text": "305",
+      "bbox_pdf_pt": [
+        551.2238,
+        46.1436,
+        563.179,
+        54.1139
+      ],
+      "bbox_normalized": [
+        0.92642661,
+        0.05811541,
+        0.94651935,
+        0.06815347
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "text",
+      "bbox_image_px": [
+        88.846,
+        139.582,
+        612.062,
+        176.96
+      ],
+      "reading_order": 2,
+      "source_refs": [
+        "pdf.line.p2.0002",
+        "pdf.line.p2.0003"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0000",
+        "paddle.block.p2.0002"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "a Perkin-Elmer Lambda900 UV–VIS–NIR spectrophotometer. The emission\nspectra were obtained by a JASCO FP-6500 ﬂuorescence spectrophotometer.",
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p1.0017",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        42.6318,
+        66.9656,
+        293.691,
+        84.898
+      ],
+      "bbox_normalized": [
+        0.07165,
+        0.08433958,
+        0.49359839,
+        0.10692447
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0003",
+      "type": "title",
+      "bbox_image_px": [
+        88.846,
+        208.461,
+        313.246,
+        229.227
+      ],
+      "reading_order": 3,
+      "source_refs": [
+        "pdf.line.p2.0004"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0001",
+        "paddle.block.p2.0003"
+      ],
+      "type_candidates": [
+        "title"
+      ],
+      "issues": [],
+      "text": "3. Results and discussion",
+      "level": 2,
+      "bbox_pdf_pt": [
+        42.6318,
+        100.0109,
+        150.3076,
+        109.9736
+      ],
+      "bbox_normalized": [
+        0.07165,
+        0.12595831,
+        0.25261774,
+        0.13850574
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0004",
+      "type": "text",
+      "bbox_image_px": [
+        77.27186290714633,
+        248.9036094344952,
+        626.1075261707989,
+        1153.573
+      ],
+      "reading_order": 4,
+      "source_refs": [
+        "pdf.line.p2.0007",
+        "pdf.line.p2.0008",
+        "pdf.line.p2.0009",
+        "pdf.line.p2.0010",
+        "pdf.line.p2.0013",
+        "pdf.line.p2.0014",
+        "pdf.line.p2.0015",
+        "pdf.line.p2.0016",
+        "pdf.line.p2.0018",
+        "pdf.line.p2.0021",
+        "pdf.line.p2.0022",
+        "pdf.line.p2.0024",
+        "pdf.line.p2.0025",
+        "pdf.line.p2.0011",
+        "pdf.line.p2.0012",
+        "pdf.line.p2.0017",
+        "pdf.line.p2.0019",
+        "pdf.line.p2.0020",
+        "pdf.line.p2.0023",
+        "pdf.line.p2.0047",
+        "pdf.line.p2.0048",
+        "pdf.line.p2.0049",
+        "pdf.line.p2.0051",
+        "pdf.line.p2.0052",
+        "pdf.line.p2.0053",
+        "pdf.line.p2.0054",
+        "pdf.line.p2.0050",
+        "pdf.line.p2.0064",
+        "pdf.line.p2.0071",
+        "pdf.line.p2.0072",
+        "pdf.line.p2.0065",
+        "pdf.line.p2.0066",
+        "pdf.line.p2.0067",
+        "pdf.line.p2.0068",
+        "pdf.line.p2.0069"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0002",
+        "paddle.block.p2.0004",
+        "paddle.block.p2.0010",
+        "mineru.block.p2.0003",
+        "paddle.block.p2.0005"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "text": "Fig. 1 shows the XRD patterns of as-deposited ZnS ﬁlms and\nthe oxidized ZnO ﬁlms. The as-deposited ZnS ﬁlms exhibit a\ncubic crystal structure with a preferred (1 1 1) orientation, which\nis consistent with that of bulk ZnS crystal (JCPDS 77-2100).\nThe sample annealed at 300 ◦ C also shows the cubic ZnS ﬁlms.\nWhile the annealing temperature reaches 400 ◦ C, the sample has\na typical hexagonal wurtzite structure with a preferential c-axis\n(0 0 2) orientation (JCPDS 36-1451). No diffraction peak for\nZnS or other impurities has been found in the XRD patterns. It\nindicates that the ZnS ﬁlms begin to transform to ZnO ﬁlms in\nthe temperature between 300 and 400 ◦ C. The mean grain size\nof the ZnO ﬁlms can be estimated by the Scherrer formula [14]:\nd = 0.89 λ/ β cos θ, where λ is the X-ray wavelength of 0.1542 nm,\nβ the full width at half maximum, and θ is the Bragg diffraction\nangle. The calculated average grain sizes were 26, 28, 34 and\n39 nm for the ﬁlms annealed at temperature of 300, 400, 600 and\n700 ◦ C, respectively. As the annealing temperature increases,\nthe diffraction peaks of the samples become sharper due to the\ncoarsening of grains.\nThe transmittance spectra of ZnS and ZnO ﬁlms are shown in\nFig. 2. It can be seen that the as-deposited ZnS ﬁlm exhibits high\ntransmittance throughout the VIS–NIS band. In contrast, ZnO\nﬁlms annealed at 400–700 ◦ C show a relatively lower transmit-\ntance. Transmission falls very sharply in the UV region due to\nthe fundamental absorption. The absorption edge of ZnO ﬁlms\nshifts toward the longer wavelength, compared to ZnS ﬁlms. It\nindicates that ZnS ﬁlms have transformed to ZnO ﬁlms.\nAnnealing temperature has an important effect on the trans-\nmittance, R the reﬂectance and h ν is the photon energy. Fig. 3\nillustrates the plots of α 2 versus h ν for the annealed ZnO ﬁlms.",
+      "bbox_pdf_pt": [
+        37.078,
+        119.4136,
+        300.4306,
+        553.4362
+      ],
+      "bbox_normalized": [
+        0.06231602,
+        0.15039493,
+        0.50492542,
+        0.69702296
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0024",
+      "type": "image",
+      "bbox_image_px": [
+        116.075,
+        1188.592,
+        584.982,
+        1497.298
+      ],
+      "reading_order": 5,
+      "source_refs": [
+        "pdf.image.p2.0000"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0005",
+        "paddle.block.p2.0007"
+      ],
+      "type_candidates": [
+        "image"
+      ],
+      "issues": [],
+      "bbox_pdf_pt": [
+        55.6973,
+        570.2369,
+        280.697,
+        718.3412
+      ],
+      "bbox_normalized": [
+        0.09360887,
+        0.71818248,
+        0.47175968,
+        0.90471178
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0012",
+      "type": "image_caption",
+      "bbox_image_px": [
+        73.41381720952843,
+        1511.4661461040853,
+        612.071,
+        1555.017
+      ],
+      "reading_order": 6,
+      "source_refs": [
+        "pdf.line.p2.0075",
+        "pdf.line.p2.0076"
+      ],
+      "support_refs": [
+        "paddle.block.p2.0008"
+      ],
+      "type_candidates": [
+        "image_caption",
+        "table_caption",
+        "text",
+        "title"
+      ],
+      "issues": [],
+      "text": "Fig. 1. The XRD patterns of the as-deposited ZnS ﬁlms and the oxidized ZnO\nﬁlms.",
+      "parent_id": "candidate.block.p2.0024",
+      "bbox_pdf_pt": [
+        35.2268,
+        725.1384,
+        293.6954,
+        746.0323
+      ],
+      "bbox_normalized": [
+        0.05920469,
+        0.9132726,
+        0.49360565,
+        0.93958731
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0025",
+      "type": "image",
+      "bbox_image_px": [
+        678.312,
+        137.93,
+        1143.969,
+        483.404
+      ],
+      "reading_order": 7,
+      "source_refs": [
+        "pdf.image.p2.0001"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0006",
+        "paddle.block.p2.0009"
+      ],
+      "type_candidates": [
+        "image"
+      ],
+      "issues": [],
+      "bbox_pdf_pt": [
+        325.4804,
+        66.1731,
+        548.9206,
+        231.9171
+      ],
+      "bbox_normalized": [
+        0.54702581,
+        0.08334139,
+        0.92255565,
+        0.29208701
+      ]
+    },
+    {
+      "block_id": "manual.block.p2.0001",
+      "bbox_image_px": [
+        647.92,
+        493.05,
+        1184.16,
+        543.62
+      ],
+      "source_refs": [
+        "pdf.line.p2.0005",
+        "pdf.line.p2.0006"
+      ],
+      "support_refs": [],
+      "reading_order": 8,
+      "type": "image_caption",
+      "text": "Fig. 2. The transmittance spectra of as-deposited ZnS ﬁlms and the oxidized\nZnO ﬁlms.",
+      "parent_id": "candidate.block.p2.0025",
+      "bbox_pdf_pt": [
+        310.8971,
+        236.5448,
+        568.2058,
+        260.8062
+      ],
+      "bbox_normalized": [
+        0.52251613,
+        0.29791541,
+        0.95496774,
+        0.3284713
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0006",
+      "type": "text",
+      "bbox_image_px": [
+        640.429893372225,
+        564.6405577112006,
+        1177.957629566695,
+        841.517
+      ],
+      "reading_order": 9,
+      "source_refs": [
+        "pdf.line.p2.0027",
+        "pdf.line.p2.0030",
+        "pdf.line.p2.0031",
+        "pdf.line.p2.0033",
+        "pdf.line.p2.0034",
+        "pdf.line.p2.0035",
+        "pdf.line.p2.0036",
+        "pdf.line.p2.0028",
+        "pdf.line.p2.0029",
+        "pdf.line.p2.0032"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0007",
+        "paddle.block.p2.0011"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "By extrapolating the linear part of the plot $\\alpha = 0$, the band gap of ZnO films can be obtained. The band gap energy of ZnO films annealed at $400\\,^{\\circ}\\mathrm{C}$ is $3.28\\,\\mathrm{eV}$. It shifts to $3.24\\,\\mathrm{eV}$ for samples annealed at $700\\,^{\\circ}\\mathrm{C}$. Therefore, the band gap of ZnO films shifts towards longer wavelength with the increase of the annealing temperature. Similar behaviors have also been observed in $\\mathrm{TiO}_2$ and $\\mathrm{ZrO}_2\\!:\\!16\\%\\mathrm{Y}$ films [15,16]. It can be ascribed to the quantum confinement effect in nanocrystal materials. When the quantum confinement effect is present, the energy shift induced by the quantum confinement effect can be calculated by the following equation [2]:",
+      "bbox_pdf_pt": [
+        307.3031,
+        270.891,
+        565.2297,
+        403.7248
+      ],
+      "bbox_normalized": [
+        0.51647572,
+        0.34117254,
+        0.94996583,
+        0.50846949
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0008",
+      "type": "formula",
+      "bbox_image_px": [
+        649.43,
+        845.508,
+        983.4465471537809,
+        915.47
+      ],
+      "reading_order": 10,
+      "source_refs": [
+        "pdf.line.p2.0037",
+        "pdf.line.p2.0038",
+        "pdf.line.p2.0040",
+        "pdf.line.p2.0041",
+        "pdf.line.p2.0043",
+        "pdf.line.p2.0039",
+        "pdf.line.p2.0042",
+        "pdf.line.p2.0044",
+        "pdf.line.p2.0045",
+        "pdf.line.p2.0046"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0008",
+        "paddle.block.p2.0012"
+      ],
+      "type_candidates": [
+        "formula"
+      ],
+      "issues": [],
+      "text": "\\[\n\\Delta E_{\\mathrm{QC}}\n=\n\\frac{\\hbar^{2}\\pi^{2}}{2d_{g}^{2}}\n\\left(\n\\frac{1}{m_{e}^{*}}+\\frac{1}{m_{h}^{*}}\n\\right)\n-\n\\frac{1.8e^{2}}{\\varepsilon d_{g}}\n\\]",
+      "bbox_pdf_pt": [
+        311.6217,
+        405.6395,
+        471.8957,
+        439.2043
+      ],
+      "bbox_normalized": [
+        0.52373387,
+        0.51088097,
+        0.79310205,
+        0.55315408
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0021",
+      "type": "text",
+      "bbox_image_px": [
+        634.6806372132539,
+        926.919,
+        1183.45352795333,
+        1120.3492159183593
+      ],
+      "text": "where d g is the grain size, m ∗\ne and m ∗\nh the effective masses of\nthe electron and hole, e the charge of electron, ε is the dielectric\nconstant. For ZnO, the effective masses of electrons and holes\nare 0.38 m 0 and 1.80 m 0, respectively, and the dielectric constant\nis 8.75 [2]. It can be seen that the E QC is in inverse proportion\nto the grain size d g. Thus, the optical band gap E g decrease with\nthe increase of the grain size, as illustrated in Fig. 4.",
+      "reading_order": 11,
+      "source_refs": [
+        "pdf.line.p2.0057",
+        "pdf.line.p2.0055",
+        "pdf.line.p2.0056",
+        "pdf.line.p2.0059",
+        "pdf.line.p2.0060",
+        "pdf.line.p2.0061",
+        "pdf.line.p2.0062",
+        "pdf.line.p2.0063"
+      ],
+      "support_refs": [],
+      "type_candidates": [
+        "text"
+      ],
+      "bbox_pdf_pt": [
+        304.5443,
+        444.6971,
+        567.8668,
+        537.4968
+      ],
+      "bbox_normalized": [
+        0.51183922,
+        0.5600719,
+        0.95439801,
+        0.67694817
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0026",
+      "type": "image",
+      "bbox_image_px": [
+        679.738,
+        1140.894,
+        1142.392,
+        1494.472
+      ],
+      "reading_order": 12,
+      "source_refs": [
+        "pdf.image.p2.0002"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0010",
+        "paddle.block.p2.0014"
+      ],
+      "type_candidates": [
+        "image"
+      ],
+      "issues": [],
+      "bbox_pdf_pt": [
+        326.1646,
+        547.3534,
+        548.1639,
+        716.9854
+      ],
+      "bbox_normalized": [
+        0.54817581,
+        0.68936193,
+        0.92128387,
+        0.90300423
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0011",
+      "type": "image_caption",
+      "bbox_image_px": [
+        649.433,
+        1510.877,
+        1172.667,
+        1552.191
+      ],
+      "reading_order": 13,
+      "source_refs": [
+        "pdf.line.p2.0073",
+        "pdf.line.p2.0074"
+      ],
+      "support_refs": [
+        "paddle.block.p2.0015"
+      ],
+      "type_candidates": [
+        "image_caption",
+        "table_caption",
+        "text",
+        "title"
+      ],
+      "issues": [],
+      "text": "Fig. 3. The plot of square of the absorption coefﬁcient (α 2) vs. the photo energy\n(h ν) for the annealed ZnO ﬁlms.",
+      "parent_id": "candidate.block.p2.0026",
+      "bbox_pdf_pt": [
+        311.6231,
+        724.8558,
+        562.691,
+        744.6765
+      ],
+      "bbox_normalized": [
+        0.52373629,
+        0.91291662,
+        0.94569919,
+        0.93787976
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p2.0000": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_page_repeated_marginal_role",
+          "evidence_refs": [
+            "mineru.block.p2.0011",
+            "paddle.block.p2.0000"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0011",
+          "evidence_refs": [
+            "pdf.line.p2.0000"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0000"
+          ]
+        }
+      },
+      "candidate.block.p2.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0012",
+            "paddle.block.p2.0001"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0012",
+          "evidence_refs": [
+            "pdf.line.p2.0001"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0001"
+          ]
+        }
+      },
+      "candidate.block.p2.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0000",
+            "paddle.block.p2.0002"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0000",
+          "evidence_refs": [
+            "pdf.line.p2.0002",
+            "pdf.line.p2.0003"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0002",
+            "pdf.line.p2.0003"
+          ]
+        }
+      },
+      "candidate.block.p2.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "semantic_task",
+          "evidence_refs": [
+            "pdf.line.p2.0004",
+            "mineru.block.p2.0001",
+            "paddle.block.p2.0003"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0001",
+          "evidence_refs": [
+            "pdf.line.p2.0004"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0004"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "document_heading_sequence",
+          "evidence_refs": [
+            "pdf.line.p2.0004",
+            "mineru.block.p2.0001",
+            "paddle.block.p2.0003"
+          ]
+        }
+      },
+      "candidate.block.p2.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0007",
+            "pdf.line.p2.0008",
+            "pdf.line.p2.0009",
+            "pdf.line.p2.0010",
+            "pdf.line.p2.0013",
+            "pdf.line.p2.0014",
+            "pdf.line.p2.0015",
+            "pdf.line.p2.0016",
+            "pdf.line.p2.0018",
+            "pdf.line.p2.0021",
+            "pdf.line.p2.0022",
+            "pdf.line.p2.0024"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0007",
+            "pdf.line.p2.0008",
+            "pdf.line.p2.0009",
+            "pdf.line.p2.0010",
+            "pdf.line.p2.0013",
+            "pdf.line.p2.0014",
+            "pdf.line.p2.0015",
+            "pdf.line.p2.0016",
+            "pdf.line.p2.0018",
+            "pdf.line.p2.0021",
+            "pdf.line.p2.0022",
+            "pdf.line.p2.0024"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0024": {
+        "type": {
+          "status": "PASS",
+          "method": "pdf_image_object",
+          "evidence_refs": [
+            "pdf.image.p2.0000",
+            "mineru.block.p2.0005",
+            "paddle.block.p2.0007"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "pdf_image_object",
+          "evidence_refs": [
+            "pdf.image.p2.0000",
+            "mineru.block.p2.0005",
+            "paddle.block.p2.0007"
+          ]
+        }
+      },
+      "candidate.block.p2.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0075",
+            "pdf.line.p2.0076"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0075",
+            "pdf.line.p2.0076"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0025": {
+        "type": {
+          "status": "PASS",
+          "method": "pdf_image_object",
+          "evidence_refs": [
+            "pdf.image.p2.0001",
+            "mineru.block.p2.0006",
+            "paddle.block.p2.0009"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "pdf_image_object",
+          "evidence_refs": [
+            "pdf.image.p2.0001",
+            "mineru.block.p2.0006",
+            "paddle.block.p2.0009"
+          ]
+        }
+      },
+      "manual.block.p2.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0005",
+            "pdf.line.p2.0006"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0005",
+            "pdf.line.p2.0006"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0027",
+            "pdf.line.p2.0030",
+            "pdf.line.p2.0031",
+            "pdf.line.p2.0033",
+            "pdf.line.p2.0034",
+            "pdf.line.p2.0035",
+            "pdf.line.p2.0036",
+            "pdf.line.p2.0028",
+            "pdf.line.p2.0029",
+            "pdf.line.p2.0032"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0027",
+            "pdf.line.p2.0030",
+            "pdf.line.p2.0031",
+            "pdf.line.p2.0033",
+            "pdf.line.p2.0034",
+            "pdf.line.p2.0035",
+            "pdf.line.p2.0036",
+            "pdf.line.p2.0028",
+            "pdf.line.p2.0029",
+            "pdf.line.p2.0032"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0037",
+            "pdf.line.p2.0038",
+            "pdf.line.p2.0040",
+            "pdf.line.p2.0041",
+            "pdf.line.p2.0043",
+            "pdf.line.p2.0039",
+            "pdf.line.p2.0042",
+            "pdf.line.p2.0044",
+            "pdf.line.p2.0045",
+            "pdf.line.p2.0046"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0037",
+            "pdf.line.p2.0038",
+            "pdf.line.p2.0040",
+            "pdf.line.p2.0041",
+            "pdf.line.p2.0043",
+            "pdf.line.p2.0039",
+            "pdf.line.p2.0042",
+            "pdf.line.p2.0044",
+            "pdf.line.p2.0045",
+            "pdf.line.p2.0046"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0021": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0057",
+            "pdf.line.p2.0055",
+            "pdf.line.p2.0056",
+            "pdf.line.p2.0059",
+            "pdf.line.p2.0060",
+            "pdf.line.p2.0061",
+            "pdf.line.p2.0062",
+            "pdf.line.p2.0063"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0057",
+            "pdf.line.p2.0055",
+            "pdf.line.p2.0056",
+            "pdf.line.p2.0059",
+            "pdf.line.p2.0060",
+            "pdf.line.p2.0061",
+            "pdf.line.p2.0062",
+            "pdf.line.p2.0063"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0026": {
+        "type": {
+          "status": "PASS",
+          "method": "pdf_image_object",
+          "evidence_refs": [
+            "pdf.image.p2.0002",
+            "mineru.block.p2.0010",
+            "paddle.block.p2.0014"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "pdf_image_object",
+          "evidence_refs": [
+            "pdf.image.p2.0002",
+            "mineru.block.p2.0010",
+            "paddle.block.p2.0014"
+          ]
+        }
+      },
+      "candidate.block.p2.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "semantic_task",
+          "evidence_refs": [
+            "pdf.line.p2.0073",
+            "pdf.line.p2.0074",
+            "paddle.block.p2.0015"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "paddle.block.p2.0015",
+          "evidence_refs": [
+            "pdf.line.p2.0073",
+            "pdf.line.p2.0074"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0073",
+            "pdf.line.p2.0074"
+          ]
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "caption_neighbour_binding",
+          "evidence_refs": [
+            "pdf.line.p2.0073",
+            "pdf.line.p2.0074",
+            "paddle.block.p2.0015"
+          ]
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

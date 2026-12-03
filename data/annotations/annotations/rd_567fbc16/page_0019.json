@@ -1,0 +1,527 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_567fbc16",
+  "page": 19,
+  "annotator": "anonymous",
+  "revision": 6,
+  "updated_at": "2026-10-24T07:39:01+00:00",
+  "base_signature_at_write": "173e5c8b1811db2e",
+  "signature": "e764c3b45907d7b7",
+  "chain_blocks": 9,
+  "annotated_blocks": 9,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p19.0002",
+      "at": "2026-10-24T06:21:53+00:00",
+      "fields": [
+        "type",
+        "table_caption→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p19.0003",
+      "at": "2026-10-24T06:22:09+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p19.0006",
+      "at": "2026-10-24T06:22:25+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p19.0006",
+      "at": "2026-10-24T06:22:25+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p19.0008",
+      "at": "2026-10-24T06:30:31+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p19.0008",
+      "at": "2026-10-24T06:30:31+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p19.0005",
+      "at": "2026-10-24T06:30:40+00:00",
+      "fields": [
+        "type",
+        "table_caption→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "retype",
+      "block_id": "candidate.block.p19.0007",
+      "at": "2026-10-24T06:30:40+00:00",
+      "fields": [
+        "type",
+        "table_caption→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p19.0003",
+      "at": "2026-10-24T07:39:01+00:00",
+      "fields": [
+        "html",
+        "text"
+      ],
+      "note": "fix paste artifact: unwrap nested wrapper / drop empty table shell",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p19.0001",
+      "type": "header",
+      "text": "INNER MONGOLIA YILI INDUSTRIAL GROUP CO.,LTD.",
+      "bbox_image_px": [
+        78,
+        29,
+        794,
+        62
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        78.0,
+        29.0,
+        794.0,
+        62.0
+      ],
+      "bbox_normalized": [
+        0.04588235,
+        0.01318182,
+        0.46705882,
+        0.02818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p19.0002",
+      "type": "text",
+      "text": "10、固定资产",
+      "bbox_image_px": [
+        78,
+        189,
+        252,
+        222
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        78.0,
+        189.0,
+        252.0,
+        222.0
+      ],
+      "bbox_normalized": [
+        0.04588235,
+        0.08590909,
+        0.14823529,
+        0.10090909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p19.0003",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>资产项目</td><td>期初价值</td><td>本期增加</td><td>本期减少</td><td>期末价值</td></tr><tr><td>固定资产原值：</td><td></td><td></td><td></td><td></td></tr><tr><td>房屋建筑物</td><td>75,428,054.49</td><td>40,573,590.26</td><td>2,495,171.03</td><td>113,506,473.72</td></tr><tr><td>机器设备</td><td>137,714,345.76</td><td>93,506,866.23</td><td>552,887.61</td><td>230,668,324.38</td></tr><tr><td>运输设备</td><td>28,828,867.82</td><td>9,971,643.34</td><td>811,406.14</td><td>37,989,105.02</td></tr><tr><td>合 计</td><td>241,971,268.07</td><td>144,052,099.83</td><td>3,859,464.78</td><td>382,163,903.12</td></tr><tr><td>累计折旧：</td><td></td><td></td><td></td><td></td></tr><tr><td>房屋建筑物</td><td>8,951,690.13</td><td>6,650,435.16</td><td>1,916,409.24</td><td>13,685,716.05</td></tr><tr><td>机器设备</td><td>35,800,442.40</td><td>20,644,988.79</td><td>291,540.87</td><td>56,153,890.32</td></tr><tr><td>运输设备</td><td>12,354,115.44</td><td>5,163,221.66</td><td>537,384.44</td><td>16,979,952.66</td></tr><tr><td>合 计</td><td>57,106,247.97</td><td>32,458,645.61</td><td>2,745,334.55</td><td>86,819,559.03</td></tr><tr><td>固定资产净值：</td><td></td><td></td><td></td><td></td></tr><tr><td>房屋建筑物</td><td>66,476,364.36</td><td></td><td></td><td>99,820,757.67</td></tr><tr><td>机器设备</td><td>101,913,903.36</td><td></td><td></td><td>174,514,434.06</td></tr><tr><td>运输设备</td><td>16,474,752.38</td><td></td><td></td><td>21,009,152.36</td></tr><tr><td>合 计</td><td>184,865,020.10</td><td></td><td></td><td>295,344,344.09</td></tr></table>",
+      "bbox_image_px": [
+        76,
+        229,
+        1601,
+        935
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "html": "<table border=\"1\"><tr><td>资产项目</td><td>期初价值</td><td>本期增加</td><td>本期减少</td><td>期末价值</td></tr><tr><td>固定资产原值：</td><td></td><td></td><td></td><td></td></tr><tr><td>房屋建筑物</td><td>75,428,054.49</td><td>40,573,590.26</td><td>2,495,171.03</td><td>113,506,473.72</td></tr><tr><td>机器设备</td><td>137,714,345.76</td><td>93,506,866.23</td><td>552,887.61</td><td>230,668,324.38</td></tr><tr><td>运输设备</td><td>28,828,867.82</td><td>9,971,643.34</td><td>811,406.14</td><td>37,989,105.02</td></tr><tr><td>合 计</td><td>241,971,268.07</td><td>144,052,099.83</td><td>3,859,464.78</td><td>382,163,903.12</td></tr><tr><td>累计折旧：</td><td></td><td></td><td></td><td></td></tr><tr><td>房屋建筑物</td><td>8,951,690.13</td><td>6,650,435.16</td><td>1,916,409.24</td><td>13,685,716.05</td></tr><tr><td>机器设备</td><td>35,800,442.40</td><td>20,644,988.79</td><td>291,540.87</td><td>56,153,890.32</td></tr><tr><td>运输设备</td><td>12,354,115.44</td><td>5,163,221.66</td><td>537,384.44</td><td>16,979,952.66</td></tr><tr><td>合 计</td><td>57,106,247.97</td><td>32,458,645.61</td><td>2,745,334.55</td><td>86,819,559.03</td></tr><tr><td>固定资产净值：</td><td></td><td></td><td></td><td></td></tr><tr><td>房屋建筑物</td><td>66,476,364.36</td><td></td><td></td><td>99,820,757.67</td></tr><tr><td>机器设备</td><td>101,913,903.36</td><td></td><td></td><td>174,514,434.06</td></tr><tr><td>运输设备</td><td>16,474,752.38</td><td></td><td></td><td>21,009,152.36</td></tr><tr><td>合 计</td><td>184,865,020.10</td><td></td><td></td><td>295,344,344.09</td></tr></table>",
+      "bbox_pdf_pt": [
+        76.0,
+        229.0,
+        1601.0,
+        935.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.10409091,
+        0.94176471,
+        0.425
+      ]
+    },
+    {
+      "block_id": "candidate.block.p19.0004",
+      "type": "text",
+      "text": "本年新增固定资产均使用配股资金，无资本化利息；本年由在建工程转入固定资产金额为75,575,224.25元；子公司青山乳业有限责任公司短期借款11,250,000.00元由其固定资产抵押。",
+      "bbox_image_px": [
+        75,
+        944,
+        1627,
+        1025
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        75.0,
+        944.0,
+        1627.0,
+        1025.0
+      ],
+      "bbox_normalized": [
+        0.04411765,
+        0.42909091,
+        0.95705882,
+        0.46590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p19.0005",
+      "type": "text",
+      "text": "11、工程物资",
+      "bbox_image_px": [
+        78,
+        1078,
+        252,
+        1111
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        78.0,
+        1078.0,
+        252.0,
+        1111.0
+      ],
+      "bbox_normalized": [
+        0.04588235,
+        0.49,
+        0.14823529,
+        0.505
+      ]
+    },
+    {
+      "block_id": "candidate.block.p19.0006",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>工程名称</td><td>期初数</td><td>期末数</td></tr><tr><td>无菌奶项目</td><td>18,272,739.55</td><td>0.00</td></tr><tr><td>奶源基地及配套工程</td><td>3,645,914.36</td><td>0.00</td></tr><tr><td>办公楼工程</td><td>87,790.65</td><td>0.00</td></tr><tr><td>生活园工程</td><td>254,540.00</td><td>12,000.00</td></tr><tr><td>零星工程</td><td>185,638.00</td><td>0.00</td></tr><tr><td>合计</td><td>22,446,622.56</td><td>12,000.00</td></tr></table>",
+      "bbox_image_px": [
+        76,
+        1118,
+        1462,
+        1426
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "html": "<table border=\"1\"><tr><td>工 程 名 称</td><td>期初数</td><td>期末数</td></tr><tr><td>无菌奶项目</td><td>18,272,739.55</td><td>0.00</td></tr><tr><td>奶源基地及配套工程</td><td>3,645,914.36</td><td>0.00</td></tr><tr><td>办公楼工程</td><td>87,790.65</td><td>0.00</td></tr><tr><td>生活园工程</td><td>254,540.00</td><td>12,000.00</td></tr><tr><td>零星工程</td><td>185,638.00</td><td>0.00</td></tr><tr><td>合计</td><td>22,446,622.56</td><td>12,000.00</td></tr></table>\n",
+      "bbox_pdf_pt": [
+        76.0,
+        1118.0,
+        1462.0,
+        1426.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.50818182,
+        0.86,
+        0.64818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p19.0007",
+      "type": "text",
+      "text": "12、在建工程",
+      "bbox_image_px": [
+        78,
+        1478,
+        252,
+        1511
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        78.0,
+        1478.0,
+        252.0,
+        1511.0
+      ],
+      "bbox_normalized": [
+        0.04588235,
+        0.67181818,
+        0.14823529,
+        0.68681818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p19.0008",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>工程名称</td><td>期初数</td><td>本期增加数</td><td>本期转入</td><td>其他减少数</td><td>期末数</td><td>工程进度</td><td>资金来源</td></tr><tr><td colspan=\"4\">(%)</td><td colspan=\"4\">固定资产数</td></tr><tr><td>无菌奶项目</td><td>8,338,364.00</td><td>132,171,495.70</td><td>11,214,236.71</td><td>0.00</td><td>129,295,622.99</td><td>60</td><td>股票筹资</td></tr><tr><td>奶源基地及</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>配套工程</td><td>3,595,152.77</td><td>8,513,161.19</td><td>4,443,818.94</td><td>0.00</td><td>7,664,495.02</td><td>70</td><td>股票筹资</td></tr><tr><td>办公楼工程</td><td>6,901,367.52</td><td>2,347,420.65</td><td>8,922,788.17</td><td>0.00</td><td>326,000.00</td><td>已完工</td><td>股票筹资</td></tr><tr><td>生活园工程</td><td>5,948,397.80</td><td>7,024,089.70</td><td>10,780,184.89</td><td>0.00</td><td>2,192,302.61</td><td>已完工</td><td>公益金</td></tr></table>",
+      "bbox_image_px": [
+        76,
+        1518,
+        1617,
+        1916
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "html": "<table border=\"1\"><tr><td rowspan=\"2\">工程名称</td><td>期初数</td><td>本期增加数</td><td>本期转入</td><td>其他减少数</td><td>期末数</td><td>工程进度</td><td>资金来源</td></tr><tr><td>（%）</td><td></td><td></td><td></td><td>固定资产数</td><td></td><td></td></tr><tr><td>无菌奶项目</td><td>8,338,364.00</td><td>132,171,495.70</td><td>11,214,236.71</td><td>0.00</td><td>129,295,622.99</td><td>60</td><td>股票筹资</td></tr><tr><td>奶源基地及配套工程</td><td>3,595,152.77</td><td>8,513,161.19</td><td>4,443,818.94</td><td>0.00</td><td>7,664,495.02</td><td>70</td><td>股票筹资</td></tr><tr><td>办公楼工程</td><td>6,901,367.52</td><td>2,347,420.65</td><td>8,922,788.17</td><td>0.00</td><td>326,000.00</td><td>已完工</td><td>股票筹资</td></tr><tr><td>生活园工程</td><td>5,948,397.80</td><td>7,024,089.70</td><td>10,780,184.89</td><td>0.00</td><td>2,192,302.61</td><td>已完工</td><td>公益金</td></tr></table>\n",
+      "bbox_pdf_pt": [
+        76.0,
+        1518.0,
+        1617.0,
+        1916.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.69,
+        0.95117647,
+        0.87090909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p19.0009",
+      "type": "page_number",
+      "text": "[19]",
+      "bbox_image_px": [
+        818,
+        2147,
+        870,
+        2180
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        818.0,
+        2147.0,
+        870.0,
+        2180.0
+      ],
+      "bbox_normalized": [
+        0.48117647,
+        0.97590909,
+        0.51176471,
+        0.99090909
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p19.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p19.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p19.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p19.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p19.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p19.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p19.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p19.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p19.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

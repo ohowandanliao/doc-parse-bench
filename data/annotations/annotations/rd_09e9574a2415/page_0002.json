@@ -1,0 +1,567 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "标注_batch3",
+  "sample_id": "rd_09e9574a2415",
+  "page": 2,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-21T08:07:56+00:00",
+  "base_signature_at_write": "97231a9c7b99f245",
+  "signature": "97231a9c7b99f245",
+  "chain_blocks": 5,
+  "annotated_blocks": 5,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0000",
+      "at": "2026-10-21T08:07:42+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0004",
+      "at": "2026-10-21T08:07:56+00:00",
+      "fields": [
+        "cross_page_text.continued_by_block_id"
+      ],
+      "note": "reciprocal of candidate.block.p3.0000",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p2.0000",
+      "type": "text",
+      "bbox_image_px": [
+        150.303,
+        151.007,
+        1103.092,
+        524.72
+      ],
+      "reading_order": 0,
+      "source_refs": [
+        "pdf.line.p2.0000",
+        "pdf.line.p2.0001",
+        "pdf.line.p2.0002",
+        "pdf.line.p2.0003",
+        "pdf.line.p2.0004",
+        "pdf.line.p2.0005",
+        "pdf.line.p2.0006",
+        "pdf.line.p2.0007",
+        "pdf.line.p2.0008",
+        "pdf.line.p2.0009"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0000",
+        "paddle.block.p2.0000"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "合，多为温燥；深秋已凉，燥与寒合，多为凉燥。 6. 火（热）邪 火为热之极，热为\n火之渐。火邪的致病特点是： （1）火为阳邪，其性炎上：火邪致病出现高热、面红\n目赤、口舌生疮、牙龈肿痛等阳热症状，且多伤及人体上部。 （2）火易耗气伤津：\n火邪使津液耗伤，出现口渴喜冷饮、咽干舌燥、小便短赤、大便秘结等症状；同时耗\n伤正气，出现体倦乏力。 （3）火易生风动血：火邪燔灼肝经，出现高热惊厥、抽搐、\n角弓反张等肝风内动症状；迫血妄行，出现吐血、衄血、便血、尿血、皮肤发斑等出\n血症状。 （4）火易致肿疡：火邪入于血分，聚于局部，腐蚀血肉，发为痈肿疮疡。 \n（二）疠气 疠气是一类具有强烈传染性的外感病邪，又称\"瘟疫\"\"时毒\"等。疠气的致\n病特点是：发病急骤，病情危重，症状相似，传染性强，易于流行。 疠气的发生和流\n行与气候反常、环境污染、饮食不洁、预防隔离不当、社会因素等密切相关。",
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p1.0004",
+        "continued_by_block_id": null,
+        "confidence_basis": {
+          "edge_geometry": true,
+          "same_column": true,
+          "tail_open": true,
+          "head_not_new_section": true
+        },
+        "evidence_refs": [
+          "pdf.line.p1.0008",
+          "pdf.line.p1.0009",
+          "pdf.line.p1.0010",
+          "pdf.line.p1.0011",
+          "pdf.line.p1.0012",
+          "pdf.line.p1.0013",
+          "pdf.line.p1.0014",
+          "pdf.line.p1.0015",
+          "pdf.line.p1.0016",
+          "pdf.line.p1.0017",
+          "pdf.line.p1.0018",
+          "pdf.line.p1.0019",
+          "pdf.line.p1.0020",
+          "pdf.line.p1.0021",
+          "pdf.line.p1.0022",
+          "pdf.line.p1.0023",
+          "pdf.line.p1.0024",
+          "pdf.line.p1.0025",
+          "pdf.line.p1.0026",
+          "pdf.line.p1.0027",
+          "pdf.line.p1.0028",
+          "pdf.line.p1.0029",
+          "pdf.line.p1.0030",
+          "pdf.line.p1.0031",
+          "pdf.line.p1.0032",
+          "pdf.line.p1.0033",
+          "pdf.line.p1.0034",
+          "pdf.line.p2.0000",
+          "pdf.line.p2.0001",
+          "pdf.line.p2.0002",
+          "pdf.line.p2.0003",
+          "pdf.line.p2.0004",
+          "pdf.line.p2.0005",
+          "pdf.line.p2.0006",
+          "pdf.line.p2.0007",
+          "pdf.line.p2.0008",
+          "pdf.line.p2.0009"
+        ],
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        72.0999,
+        72.4808,
+        529.1499,
+        251.8566
+      ],
+      "bbox_normalized": [
+        0.12111442,
+        0.08609293,
+        0.88887349,
+        0.29915621
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "title",
+      "bbox_image_px": [
+        150.303,
+        556.313,
+        312.906,
+        595.531
+      ],
+      "reading_order": 1,
+      "source_refs": [
+        "pdf.line.p2.0010"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0001",
+        "paddle.block.p2.0001"
+      ],
+      "type_candidates": [
+        "title"
+      ],
+      "issues": [],
+      "text": "三、内伤病因",
+      "level": 2,
+      "bbox_pdf_pt": [
+        72.0999,
+        267.0207,
+        150.1001,
+        285.8446
+      ],
+      "bbox_normalized": [
+        0.12111442,
+        0.31716819,
+        0.25214021,
+        0.33952737
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "text",
+      "bbox_image_px": [
+        150.303,
+        617.378,
+        1100.695,
+        1178.598
+      ],
+      "reading_order": 2,
+      "source_refs": [
+        "pdf.line.p2.0011",
+        "pdf.line.p2.0012",
+        "pdf.line.p2.0013",
+        "pdf.line.p2.0014",
+        "pdf.line.p2.0015",
+        "pdf.line.p2.0016",
+        "pdf.line.p2.0017",
+        "pdf.line.p2.0018",
+        "pdf.line.p2.0019",
+        "pdf.line.p2.0020",
+        "pdf.line.p2.0021",
+        "pdf.line.p2.0022",
+        "pdf.line.p2.0023",
+        "pdf.line.p2.0024",
+        "pdf.line.p2.0025"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0002",
+        "paddle.block.p2.0002"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "内伤病因是指来源于人体内部，直接损伤脏腑气血的致病因素，包括七情内伤、\n饮食失宜、劳逸失度等。 （一）七情内伤 七情即喜、怒、忧、思、悲、恐、惊七种\n情志活动。在正常情况下，七情是人体对客观外界事物的正常反应，不会致病。但当\n情志刺激过于强烈、持久，或人体正气虚弱时，七情就会成为致病因素，称为\"七情内\n伤\"。 七情内伤的致病特点： （1）直接伤及内脏：不同的情志刺激伤及不同的脏腑。\n如怒伤肝、喜伤心、思伤脾、忧伤肺、恐伤肾。 （2）影响脏腑气机：七情致病主要\n影响脏腑的气机运行。如怒则气上，喜则气缓，悲则气消，恐则气下，惊则气乱，思\n则气结。 （3）影响病情变化：剧烈的情志波动可使病情加重或恶化。如高血压患者\n在暴怒之下可能发生脑出血。 （二）饮食失宜 1. 饮食不节：过饥则气血不足；过饱\n则损伤脾胃，食积内停。 2. 饮食不洁：食用腐败变质或被污染的食物，导致胃肠疾\n病或食物中毒。 3. 饮食偏嗜：偏食生冷损伤脾胃阳气；偏食辛辣助火生热；偏嗜肥\n甘厚味助湿生痰；偏食某种食物导致营养失衡。 （三）劳逸失度 1. 过劳：包括形体\n过劳（久立、久行、久视等损伤筋骨气血）、脑力过劳（思虑过度耗伤心脾）和房劳\n（房事过度耗伤肾精）。 2. 过逸：长期不从事体力劳动和体育锻炼，导致气血运行\n不畅，脾胃功能减弱，出现肢体软弱、精神萎靡、食少乏力等症状。",
+      "bbox_pdf_pt": [
+        72.0999,
+        296.3308,
+        528.0001,
+        565.7067
+      ],
+      "bbox_normalized": [
+        0.12111442,
+        0.3519829,
+        0.88694198,
+        0.67194869
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0003",
+      "type": "title",
+      "bbox_image_px": [
+        150.303,
+        1210.191,
+        394.207,
+        1249.409
+      ],
+      "reading_order": 3,
+      "source_refs": [
+        "pdf.line.p2.0026"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0003",
+        "paddle.block.p2.0003"
+      ],
+      "type_candidates": [
+        "title"
+      ],
+      "issues": [],
+      "text": "四、病理产物性病因",
+      "level": 2,
+      "bbox_pdf_pt": [
+        72.0999,
+        580.8708,
+        189.0999,
+        599.6948
+      ],
+      "bbox_normalized": [
+        0.12111442,
+        0.68996066,
+        0.3176527,
+        0.71231984
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0004",
+      "type": "text",
+      "bbox_image_px": [
+        150.303,
+        1271.256,
+        1112.16,
+        1569.966
+      ],
+      "reading_order": 4,
+      "source_refs": [
+        "pdf.line.p2.0027",
+        "pdf.line.p2.0028",
+        "pdf.line.p2.0029",
+        "pdf.line.p2.0030",
+        "pdf.line.p2.0031",
+        "pdf.line.p2.0032",
+        "pdf.line.p2.0033",
+        "pdf.line.p2.0034"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0004",
+        "paddle.block.p2.0004"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "病理产物性病因是指在疾病过程中形成的病理产物，又成为新的致病因素，导致\n病情加重或产生新的病变。主要包括痰饮、瘀血、结石等。 （一）痰饮 痰饮是水液\n代谢障碍所形成的病理产物。稠浊者为痰，清稀者为饮。 痰饮的形成原因：外感六淫、\n七情内伤、饮食不节、劳逸失度等导致肺、脾、肾、三焦等脏腑的气化功能失常，水\n液停聚而成。 痰饮的致病特点： （1）阻滞气机：痰饮停滞于脏腑经络，阻碍气机的\n升降出入，出现胸闷、脘痞、呕恶、眩晕等症状。 （2）致病广泛：痰饮可随气流行，\n无处不到，引起多种疾病，故有\"百病多由痰作祟\"\"怪病多痰\"之说。 （3）症状复杂：\n痰饮致病的症状复杂多样，如痰迷心窍则神昏癫狂，痰阻经络则肢体麻木，痰凝肌肤",
+      "cross_page_text": {
+        "continues_block_id": null,
+        "continued_by_block_id": "candidate.block.p3.0000",
+        "status": "CHECK",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        72.0999,
+        610.181,
+        533.4998,
+        753.5566
+      ],
+      "bbox_normalized": [
+        0.12111442,
+        0.72477537,
+        0.8961805,
+        0.89507754
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p2.0000": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0000",
+            "paddle.block.p2.0000"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "paddle.block.p2.0000",
+          "evidence_refs": [
+            "pdf.line.p2.0000",
+            "pdf.line.p2.0001",
+            "pdf.line.p2.0002",
+            "pdf.line.p2.0003",
+            "pdf.line.p2.0004",
+            "pdf.line.p2.0005",
+            "pdf.line.p2.0006",
+            "pdf.line.p2.0007",
+            "pdf.line.p2.0008",
+            "pdf.line.p2.0009"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0000",
+            "pdf.line.p2.0001",
+            "pdf.line.p2.0002",
+            "pdf.line.p2.0003",
+            "pdf.line.p2.0004",
+            "pdf.line.p2.0005",
+            "pdf.line.p2.0006",
+            "pdf.line.p2.0007",
+            "pdf.line.p2.0008",
+            "pdf.line.p2.0009"
+          ]
+        },
+        "cross_page_text": {
+          "status": "PASS",
+          "method": "model_cross_page_text_flow",
+          "evidence_refs": [
+            "pdf.line.p1.0008",
+            "pdf.line.p1.0009",
+            "pdf.line.p1.0010",
+            "pdf.line.p1.0011",
+            "pdf.line.p1.0012",
+            "pdf.line.p1.0013",
+            "pdf.line.p1.0014",
+            "pdf.line.p1.0015",
+            "pdf.line.p1.0016",
+            "pdf.line.p1.0017",
+            "pdf.line.p1.0018",
+            "pdf.line.p1.0019",
+            "pdf.line.p1.0020",
+            "pdf.line.p1.0021",
+            "pdf.line.p1.0022",
+            "pdf.line.p1.0023",
+            "pdf.line.p1.0024",
+            "pdf.line.p1.0025",
+            "pdf.line.p1.0026",
+            "pdf.line.p1.0027",
+            "pdf.line.p1.0028",
+            "pdf.line.p1.0029",
+            "pdf.line.p1.0030",
+            "pdf.line.p1.0031",
+            "pdf.line.p1.0032",
+            "pdf.line.p1.0033",
+            "pdf.line.p1.0034",
+            "pdf.line.p2.0000",
+            "pdf.line.p2.0001",
+            "pdf.line.p2.0002",
+            "pdf.line.p2.0003",
+            "pdf.line.p2.0004",
+            "pdf.line.p2.0005",
+            "pdf.line.p2.0006",
+            "pdf.line.p2.0007",
+            "pdf.line.p2.0008",
+            "pdf.line.p2.0009"
+          ]
+        }
+      },
+      "candidate.block.p2.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p2.0010",
+            "mineru.block.p2.0001",
+            "paddle.block.p2.0001"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0001",
+          "evidence_refs": [
+            "pdf.line.p2.0010"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0010"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p2.0010",
+            "mineru.block.p2.0001",
+            "paddle.block.p2.0001"
+          ]
+        }
+      },
+      "candidate.block.p2.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0002",
+            "paddle.block.p2.0002"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0002",
+          "evidence_refs": [
+            "pdf.line.p2.0011",
+            "pdf.line.p2.0012",
+            "pdf.line.p2.0013",
+            "pdf.line.p2.0014",
+            "pdf.line.p2.0015",
+            "pdf.line.p2.0016",
+            "pdf.line.p2.0017",
+            "pdf.line.p2.0018",
+            "pdf.line.p2.0019",
+            "pdf.line.p2.0020",
+            "pdf.line.p2.0021",
+            "pdf.line.p2.0022",
+            "pdf.line.p2.0023",
+            "pdf.line.p2.0024",
+            "pdf.line.p2.0025"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0011",
+            "pdf.line.p2.0012",
+            "pdf.line.p2.0013",
+            "pdf.line.p2.0014",
+            "pdf.line.p2.0015",
+            "pdf.line.p2.0016",
+            "pdf.line.p2.0017",
+            "pdf.line.p2.0018",
+            "pdf.line.p2.0019",
+            "pdf.line.p2.0020",
+            "pdf.line.p2.0021",
+            "pdf.line.p2.0022",
+            "pdf.line.p2.0023",
+            "pdf.line.p2.0024",
+            "pdf.line.p2.0025"
+          ]
+        }
+      },
+      "candidate.block.p2.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p2.0026",
+            "mineru.block.p2.0003",
+            "paddle.block.p2.0003"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0003",
+          "evidence_refs": [
+            "pdf.line.p2.0026"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0026"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p2.0026",
+            "mineru.block.p2.0003",
+            "paddle.block.p2.0003"
+          ]
+        }
+      },
+      "candidate.block.p2.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0004",
+            "paddle.block.p2.0004"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0004",
+          "evidence_refs": [
+            "pdf.line.p2.0027",
+            "pdf.line.p2.0028",
+            "pdf.line.p2.0029",
+            "pdf.line.p2.0030",
+            "pdf.line.p2.0031",
+            "pdf.line.p2.0032",
+            "pdf.line.p2.0033",
+            "pdf.line.p2.0034"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0027",
+            "pdf.line.p2.0028",
+            "pdf.line.p2.0029",
+            "pdf.line.p2.0030",
+            "pdf.line.p2.0031",
+            "pdf.line.p2.0032",
+            "pdf.line.p2.0033",
+            "pdf.line.p2.0034"
+          ]
+        },
+        "cross_page_text": {
+          "status": "PASS",
+          "method": "document_cross_page_text_flow_reverse",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

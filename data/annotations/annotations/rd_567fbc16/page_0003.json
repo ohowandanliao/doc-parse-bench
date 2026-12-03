@@ -1,0 +1,510 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_567fbc16",
+  "page": 3,
+  "annotator": "anonymous",
+  "revision": 4,
+  "updated_at": "2026-10-23T09:33:27+00:00",
+  "base_signature_at_write": "dfb37d04d395bff2",
+  "signature": "51305ca4dd6a72b3",
+  "chain_blocks": 9,
+  "annotated_blocks": 9,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p3.0003",
+      "at": "2026-10-23T09:31:58+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0002",
+      "at": "2026-10-23T09:31:58+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00003",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0004",
+      "at": "2026-10-23T09:31:58+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00004",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0008",
+      "at": "2026-10-23T09:31:58+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0005",
+      "at": "2026-10-23T09:33:13+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p3.0006",
+      "at": "2026-10-23T09:33:23+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p3.0007",
+      "at": "2026-10-23T09:33:27+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p3.0001",
+      "type": "header",
+      "text": "INNER MONGOLIA YILI INDUSTRIAL GROUP CO.,LTD.",
+      "bbox_image_px": [
+        78,
+        29,
+        794,
+        62
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        78.0,
+        29.0,
+        794.0,
+        62.0
+      ],
+      "bbox_normalized": [
+        0.04588235,
+        0.01318182,
+        0.46705882,
+        0.02818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0002",
+      "type": "table",
+      "text": "<table><tr><td>投资收益：</td><td>-30,695.08</td></tr><tr><td>补贴收入：</td><td>---</td></tr><tr><td>营业外收支净额：</td><td>769,363.23</td></tr><tr><td>经营活动产生的现金流量净额：</td><td>151,991,194.77</td></tr><tr><td>现金及现金等价物净增加额：</td><td>-161,422,965.18</td></tr></table>",
+      "bbox_image_px": [
+        74,
+        143,
+        984,
+        360
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "html": "\n<style>\n  table {\n    border-collapse: collapse;\n    width: 740px;\n    max-width: 100%;\n  }\n\n  td {\n    border: 1px dashed rgba(0, 0, 0, 0.25);\n    padding: 7px 8px;\n  }\n\n  td:first-child {\n    width: 65%;\n  }\n\n  td:last-child {\n    text-align: right;\n    white-space: nowrap;\n  }\n</style>\n\n<table>\n  <tbody>\n    <tr>\n      <td>投资收益：</td>\n      <td>-30,695.08</td>\n    </tr>\n    <tr>\n      <td>补贴收入：</td>\n      <td>---</td>\n    </tr>\n    <tr>\n      <td>营业外收支净额：</td>\n      <td>769,363.23</td>\n    </tr>\n    <tr>\n      <td>经营活动产生的现金流量净额：</td>\n      <td>151,991,194.77</td>\n    </tr>\n    <tr>\n      <td>现金及现金等价物净增加额：</td>\n      <td>-161,422,966.18</td>\n    </tr>\n  </tbody>\n</table>\n",
+      "bbox_pdf_pt": [
+        74.0,
+        143.0,
+        984.0,
+        360.0
+      ],
+      "bbox_normalized": [
+        0.04352941,
+        0.065,
+        0.57882353,
+        0.16363636
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0003",
+      "type": "text",
+      "text": "2、近三年主要会计数据和财务指标",
+      "bbox_image_px": [
+        76,
+        365,
+        536,
+        401
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        76.0,
+        365.0,
+        536.0,
+        401.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.16590909,
+        0.31529412,
+        0.18227273
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0004",
+      "type": "table",
+      "text": "<table><tr><td>项 目</td><td>1999年</td><td>1998年</td><td>1997年</td></tr><tr><td>主营业务收入</td><td>1,150,797,369.38</td><td>1,028,371,666.74</td><td>853,643,063.77</td></tr><tr><td>净利润</td><td>89,274,944.51</td><td>77,186,338.16</td><td>65,718,335.49</td></tr><tr><td>总资产</td><td>996,152,228.19</td><td>934,435,512.86</td><td>594,096,396.67</td></tr><tr><td>股东权益</td><td>723,009,877.22</td><td>674,802,832.31</td><td>399,058,617.35</td></tr><tr><td>每股收益</td><td>0.61</td><td>0.53</td><td>0.50</td></tr><tr><td>每股净资产</td><td>4.93</td><td>4.60</td><td>3.06</td></tr><tr><td>调整后每股净资产</td><td>4.81</td><td>4.52</td><td>3.00</td></tr><tr><td>每股经营活动产生的现金流量净额</td><td>1.04</td><td>1.20</td><td>---</td></tr><tr><td>净资产收益率(%)</td><td>12.35</td><td>11.44</td><td>16.47</td></tr></table>",
+      "bbox_image_px": [
+        76,
+        409,
+        1064,
+        894
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "html": "\n<style>\n  table {\n    border-collapse: collapse;\n    width: 960px;\n    max-width: 100%;\n  }\n  th, td {\n    border: 1px dashed rgba(0, 0, 0, 0.2);\n    padding: 7px 8px;\n  }\n  th:first-child, td:first-child {\n    text-align: left;\n  }\n  th:not(:first-child), td:not(:first-child) {\n    text-align: right;\n  }\n  td {\n    vertical-align: bottom;\n  }\n</style>\n\n<table>\n  <thead>\n    <tr>\n      <th>项　目</th>\n      <th>1999年</th>\n      <th>1998年</th>\n      <th>1997年</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td>主营业务收入</td>\n      <td>1,150,797,369.38</td>\n      <td>1,028,371,666.74</td>\n      <td>853,643,063.77</td>\n    </tr>\n    <tr>\n      <td>净利润</td>\n      <td>89,274,944.51</td>\n      <td>77,186,338.16</td>\n      <td>65,718,335.49</td>\n    </tr>\n    <tr>\n      <td>总资产</td>\n      <td>996,152,228.19</td>\n      <td>934,435,512.86</td>\n      <td>594,096,396.67</td>\n    </tr>\n    <tr>\n      <td>股东权益</td>\n      <td>723,009,877.22</td>\n      <td>674,802,832.31</td>\n      <td>399,058,617.35</td>\n    </tr>\n    <tr>\n      <td>每股收益</td>\n      <td>0.61</td>\n      <td>0.53</td>\n      <td>0.50</td>\n    </tr>\n    <tr>\n      <td>每股净资产</td>\n      <td>4.93</td>\n      <td>4.60</td>\n      <td>3.06</td>\n    </tr>\n    <tr>\n      <td>调整后每股净资产</td>\n      <td>4.81</td>\n      <td>4.52</td>\n      <td>3.00</td>\n    </tr>\n    <tr>\n      <td>每股经营活动产生的<br>现金流量净额</td>\n      <td>1.04</td>\n      <td>1.20</td>\n      <td>---</td>\n    </tr>\n    <tr>\n      <td>净资产收益率(%)</td>\n      <td>12.35</td>\n      <td>11.44</td>\n      <td>16.47</td>\n    </tr>\n  </tbody>\n</table>\n",
+      "bbox_pdf_pt": [
+        76.0,
+        409.0,
+        1064.0,
+        894.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.18590909,
+        0.62588235,
+        0.40636364
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0005",
+      "type": "title",
+      "text": "三、 股本变动及股东情况",
+      "bbox_image_px": [
+        78,
+        899,
+        397,
+        936
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "level": 3,
+      "bbox_pdf_pt": [
+        78.0,
+        899.0,
+        397.0,
+        936.0
+      ],
+      "bbox_normalized": [
+        0.04588235,
+        0.40863636,
+        0.23352941,
+        0.42545455
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0006",
+      "type": "text",
+      "text": "（一） 股本变动情况",
+      "bbox_image_px": [
+        84,
+        944,
+        342,
+        981
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        84.0,
+        944.0,
+        342.0,
+        981.0
+      ],
+      "bbox_normalized": [
+        0.04941176,
+        0.42909091,
+        0.20117647,
+        0.44590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0007",
+      "type": "text",
+      "text": "1、 股份变动情况表",
+      "bbox_image_px": [
+        77,
+        989,
+        342,
+        1027
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        77.0,
+        989.0,
+        342.0,
+        1027.0
+      ],
+      "bbox_normalized": [
+        0.04529412,
+        0.44954545,
+        0.20117647,
+        0.46681818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0008",
+      "type": "table",
+      "text": "<table><tr><td rowspan=\"2\"></td><td rowspan=\"2\">本次变动前</td><td colspan=\"5\">本次变动增减（+,-）</td><td>数量单位：股<br>本次变动后</td></tr><tr><td>配股</td><td>送股</td><td>公积金转股</td><td>增发</td><td>其他</td><td>小计</td></tr><tr><td>一、 未上市流通股份</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>1、 发起人股份</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>其中：</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>国家持有股份</td><td>33028743</td><td></td><td></td><td></td><td></td><td></td><td>33028743</td></tr><tr><td>境内法人持有股份</td><td>9710220</td><td></td><td></td><td></td><td></td><td></td><td>9710220</td></tr><tr><td>境外法人持有股份</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>其他</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>2、 募集法人股份</td><td>24038176</td><td></td><td></td><td></td><td></td><td></td><td>24038176</td></tr><tr><td>3、 内部职工股</td><td>8740232</td><td></td><td></td><td></td><td>-8740232</td><td>-8740232</td><td>0</td></tr><tr><td>4、 优先股或其他</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>其中：转配股</td><td>10313699</td><td></td><td></td><td></td><td></td><td></td><td>10313699</td></tr><tr><td>未上市流通股份合计</td><td>85831070</td><td></td><td></td><td></td><td>-8740232</td><td>-8740232</td><td>77090838</td></tr><tr><td>二、 已上市流通股份</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>1、 人民币普通股</td><td>60840000</td><td></td><td></td><td></td><td>+8740232</td><td>+8740232</td><td>69580232</td></tr><tr><td>2、 境内上市的外资股</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>3、 境外上市的外资股</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>",
+      "bbox_image_px": [
+        78,
+        1032,
+        1476,
+        1914
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "html": "\n<style>\n  .unit {\n    text-align: right;\n    margin-bottom: 6px;\n  }\n  table {\n    border-collapse: collapse;\n    width: 100%;\n    table-layout: fixed;\n  }\n  th, td {\n    border: 1px dashed rgba(0, 0, 0, 0.2);\n    padding: 8px 6px;\n    vertical-align: middle;\n  }\n  th {\n    text-align: center;\n  }\n  td {\n    text-align: right;\n  }\n  td:first-child {\n    text-align: left;\n  }\n  .indent {\n    padding-left: 30px;\n  }\n</style>\n\n<h3>1、股份变动情况表</h3>\n<div class=\"unit\">数量单位：股</div>\n\n<table>\n  <thead>\n    <tr>\n      <th rowspan=\"2\"></th>\n      <th rowspan=\"2\">本次变动前</th>\n      <th colspan=\"6\">本次变动增减（＋，－）</th>\n      <th rowspan=\"2\">本次变动后</th>\n    </tr>\n    <tr>\n      <th>配股</th>\n      <th>送股</th>\n      <th>公积金<br>转股</th>\n      <th>增发</th>\n      <th>其他</th>\n      <th>小计</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td>一、未上市流通股份</td>\n      <td></td><td></td><td></td><td></td>\n      <td></td><td></td><td></td><td></td>\n    </tr>\n    <tr>\n      <td>1、发起人股份</td>\n      <td></td><td></td><td></td><td></td>\n      <td></td><td></td><td></td><td></td>\n    </tr>\n    <tr>\n      <td class=\"indent\">其中：</td>\n      <td></td><td></td><td></td><td></td>\n      <td></td><td></td><td></td><td></td>\n    </tr>\n    <tr>\n      <td class=\"indent\">国家持有股份</td>\n      <td>33028743</td>\n      <td></td><td></td><td></td>\n      <td></td><td></td><td></td>\n      <td>33028743</td>\n    </tr>\n    <tr>\n      <td class=\"indent\">境内法人持有股份</td>\n      <td>9710220</td>\n      <td></td><td></td><td></td>\n      <td></td><td></td><td></td>\n      <td>9710220</td>\n    </tr>\n    <tr>\n      <td class=\"indent\">境外法人持有股份</td>\n      <td></td><td></td><td></td><td></td>\n      <td></td><td></td><td></td><td></td>\n    </tr>\n    <tr>\n      <td class=\"indent\">其他</td>\n      <td></td><td></td><td></td><td></td>\n      <td></td><td></td><td></td><td></td>\n    </tr>\n    <tr>\n      <td>2、募集法人股份</td>\n      <td>24038176</td>\n      <td></td><td></td><td></td>\n      <td></td><td></td><td></td>\n      <td>24038176</td>\n    </tr>\n    <tr>\n      <td>3、内部职工股</td>\n      <td>8740232</td>\n      <td></td><td></td><td></td>\n      <td></td>\n      <td>-8740232</td>\n      <td>-8740232</td>\n      <td>0</td>\n    </tr>\n    <tr>\n      <td>4、优先股或其他</td>\n      <td></td><td></td><td></td><td></td>\n      <td></td><td></td><td></td><td></td>\n    </tr>\n    <tr>\n      <td>其中：转配股</td>\n      <td>10313699</td>\n      <td></td><td></td><td></td>\n      <td></td><td></td><td></td>\n      <td>10313699</td>\n    </tr>\n    <tr>\n      <td>未上市流通股份合计</td>\n      <td>85831070</td>\n      <td></td><td></td><td></td>\n      <td></td>\n      <td>-8740232</td>\n      <td>-8740232</td>\n      <td>77090838</td>\n    </tr>\n    <tr>\n      <td>二、已上市流通股份</td>\n      <td></td><td></td><td></td><td></td>\n      <td></td><td></td><td></td><td></td>\n    </tr>\n    <tr>\n      <td>1、人民币普通股</td>\n      <td>60840000</td>\n      <td></td><td></td><td></td>\n      <td></td>\n      <td>+8740232</td>\n      <td>+8740232</td>\n      <td>69580232</td>\n    </tr>\n    <tr>\n      <td>2、境内上市的外资股</td>\n      <td></td><td></td><td></td><td></td>\n      <td></td><td></td><td></td><td></td>\n    </tr>\n    <tr>\n      <td>3、境外上市的外资股</td>\n      <td></td><td></td><td></td><td></td>\n      <td></td><td></td><td></td><td></td>\n    </tr>\n  </tbody>\n</table>\n",
+      "bbox_pdf_pt": [
+        78.0,
+        1032.0,
+        1476.0,
+        1914.0
+      ],
+      "bbox_normalized": [
+        0.04588235,
+        0.46909091,
+        0.86823529,
+        0.87
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0009",
+      "type": "page_number",
+      "text": "[3]",
+      "bbox_image_px": [
+        818,
+        2147,
+        855,
+        2180
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        818.0,
+        2147.0,
+        855.0,
+        2180.0
+      ],
+      "bbox_normalized": [
+        0.48117647,
+        0.97590909,
+        0.50294118,
+        0.99090909
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p3.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

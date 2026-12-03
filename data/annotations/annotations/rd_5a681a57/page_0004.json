@@ -1,0 +1,937 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_5a681a57",
+  "page": 4,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-26T15:13:17+00:00",
+  "base_signature_at_write": "9d2ca9921f0f7ab9",
+  "signature": "b1a400b039f0dded",
+  "chain_blocks": 20,
+  "annotated_blocks": 20,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p4.0006",
+      "at": "2026-10-26T15:11:39+00:00",
+      "fields": [
+        "order 6→5"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p4.0019",
+      "at": "2026-10-26T15:13:17+00:00",
+      "fields": [
+        "cross_page_text.continued_by_block_id"
+      ],
+      "note": "reciprocal of candidate.block.p5.0003",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p4.0001",
+      "type": "header",
+      "text": "0",
+      "bbox_image_px": [
+        147,
+        70,
+        207,
+        124
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        147.0,
+        70.0,
+        207.0,
+        124.0
+      ],
+      "bbox_normalized": [
+        0.08887545,
+        0.02992732,
+        0.12515115,
+        0.05301411
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0002",
+      "type": "header",
+      "text": "Statistical Communique",
+      "bbox_image_px": [
+        243,
+        87,
+        450,
+        112
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        243.0,
+        87.0,
+        450.0,
+        112.0
+      ],
+      "bbox_normalized": [
+        0.14691657,
+        0.03719538,
+        0.27206771,
+        0.04788371
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0003",
+      "type": "title",
+      "text": "六、固定资产投资",
+      "bbox_image_px": [
+        359,
+        150,
+        590,
+        185
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "level": 2,
+      "bbox_pdf_pt": [
+        359.0,
+        150.0,
+        590.0,
+        185.0
+      ],
+      "bbox_normalized": [
+        0.21704958,
+        0.06412997,
+        0.356711,
+        0.07909363
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0004",
+      "type": "text",
+      "text": "全年固定资产投资（不含农户）比上年增长 5.2%，三次产业投资构成为 1.6 : 38.1 : 60.3。重点投资领域中，制造业投资增长 11.5%，占全部投资的比重为 30.9%；基础设施投资增长 22.9%，占全部投资的比重为 23.4%；高新技术产业投资增长 22.8%，占全部投资的比重为 20.3%。",
+      "bbox_image_px": [
+        141,
+        246,
+        807,
+        533
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        141.0,
+        246.0,
+        807.0,
+        533.0
+      ],
+      "bbox_normalized": [
+        0.08524788,
+        0.10517315,
+        0.4879081,
+        0.22787516
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0006",
+      "type": "chart",
+      "text": "",
+      "bbox_image_px": [
+        273,
+        585,
+        681,
+        884
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        273.0,
+        585.0,
+        681.0,
+        884.0
+      ],
+      "bbox_normalized": [
+        0.16505441,
+        0.25010688,
+        0.41172914,
+        0.37793929
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0005",
+      "type": "image_caption",
+      "text": "图 7 2023 年三次产业投资占固定资产投资（不含农户）比重",
+      "bbox_image_px": [
+        160,
+        917,
+        789,
+        952
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "parent_id": "candidate.block.p4.0006",
+      "bbox_pdf_pt": [
+        160.0,
+        917.0,
+        789.0,
+        952.0
+      ],
+      "bbox_normalized": [
+        0.09673519,
+        0.39204788,
+        0.47702539,
+        0.40701154
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0007",
+      "type": "text",
+      "text": "房地产开发投资8168.9亿元，比上年下降 10.2% ，其中住宅投资6562.3亿元，下降 8.1% 。商品房施工面积71308.2万平方米，下降 5.8% ，其中住宅施工面积 52050.7万平方米，下降 5.8% 。商品房销售面积11286.8万平方米，下降 3.4% ，其中住宅销售面积9443.7万平方米，下降 3.8% 。商品房销售额9541.5亿元，下降 2.7% ，其中住宅销售额8174.2亿元，下降 3.6%。",
+      "bbox_image_px": [
+        141,
+        985,
+        807,
+        1326
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        141.0,
+        985.0,
+        807.0,
+        1326.0
+      ],
+      "bbox_normalized": [
+        0.08524788,
+        0.42112014,
+        0.4879081,
+        0.56690894
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0008",
+      "type": "text",
+      "text": "新改建城市道路1130公里，新增综合管廊58公里、海绵城市216平方公里。改造雨污合流管网1793公里，新增67个县（市、区）实现清零，城市建成区黑臭水体动态清零，污水处理厂提标改造率49%。更新改造燃气老化管道1040公里。新建各类公园及街头游园1013个、城市绿道572公里。",
+      "bbox_image_px": [
+        141,
+        1343,
+        807,
+        1633
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        141.0,
+        1343.0,
+        807.0,
+        1633.0
+      ],
+      "bbox_normalized": [
+        0.08524788,
+        0.574177,
+        0.4879081,
+        0.69816161
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0009",
+      "type": "text",
+      "text": "开工改造老旧小区72.51万户。筹建保障性租赁住房8.45万套（间），发放租赁补贴8.2万户。棚户区改造开工9.3万套、基本建成18.3万套。缴存住房公积金1990亿元，发放个人贷款897亿元。深化提升“齐鲁红色物业”建设行动，专业化物业服务覆盖率达到90%。",
+      "bbox_image_px": [
+        141,
+        1649,
+        807,
+        1888
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        141.0,
+        1649.0,
+        807.0,
+        1888.0
+      ],
+      "bbox_normalized": [
+        0.08524788,
+        0.70500214,
+        0.4879081,
+        0.80718256
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0010",
+      "type": "title",
+      "text": "七、对外经济",
+      "bbox_image_px": [
+        389,
+        1951,
+        562,
+        1986
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "level": 2,
+      "bbox_pdf_pt": [
+        389.0,
+        1951.0,
+        562.0,
+        1986.0
+      ],
+      "bbox_normalized": [
+        0.23518742,
+        0.83411714,
+        0.33978235,
+        0.8490808
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0011",
+      "type": "text",
+      "text": "全年货物进出口总值3.26万亿元。其中，出口1.94万亿元；进口1.32万亿元。出口商品中，机电产品出",
+      "bbox_image_px": [
+        142,
+        2044,
+        807,
+        2131
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        142.0,
+        2044.0,
+        807.0,
+        2131.0
+      ],
+      "bbox_normalized": [
+        0.08585248,
+        0.87387773,
+        0.4879081,
+        0.91107311
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0012",
+      "type": "text",
+      "text": "☐ 8938.3 亿元，占出口总值的比重为 46.0%。民营企业进出口 2.42 万亿元，占进出口总值的比重为 74.3%。",
+      "bbox_image_px": [
+        842,
+        147,
+        1507,
+        236
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        842.0,
+        147.0,
+        1507.0,
+        236.0
+      ],
+      "bbox_normalized": [
+        0.50906892,
+        0.06284737,
+        0.91112455,
+        0.10089782
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0013",
+      "type": "table_caption",
+      "text": "表 4 2023 年货物进出口总值",
+      "bbox_image_px": [
+        994,
+        264,
+        1353,
+        299
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "parent_id": "candidate.block.p4.0014",
+      "bbox_pdf_pt": [
+        994.0,
+        264.0,
+        1353.0,
+        299.0
+      ],
+      "bbox_normalized": [
+        0.60096735,
+        0.11286875,
+        0.81801693,
+        0.12783241
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0014",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>指标</td><td>金额（亿元）</td></tr><tr><td>货物进出口总值</td><td>32642.6</td></tr><tr><td>货物出口值</td><td>19430.2</td></tr><tr><td>其中：一般贸易</td><td>14077.1</td></tr><tr><td>加工贸易</td><td>3737.5</td></tr><tr><td>其中：机电产品</td><td>8938.3</td></tr><tr><td>高新技术产品</td><td>1425.7</td></tr><tr><td>货物进口值</td><td>13212.4</td></tr><tr><td>其中：一般贸易</td><td>7196.7</td></tr><tr><td>加工贸易</td><td>1406.2</td></tr><tr><td>其中：机电产品</td><td>2521.8</td></tr><tr><td>高新技术产品</td><td>1826.5</td></tr></table>",
+      "bbox_image_px": [
+        855,
+        325,
+        1497,
+        919
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "html": "<table border=\"1\"><tr><td>指标</td><td>金额（亿元）</td></tr><tr><td>货物进出口总值</td><td>32642.6</td></tr><tr><td>货物出口值</td><td>19430.2</td></tr><tr><td>其中：一般贸易</td><td>14077.1</td></tr><tr><td>加工贸易</td><td>3737.5</td></tr><tr><td>其中：机电产品</td><td>8938.3</td></tr><tr><td>高新技术产品</td><td>1425.7</td></tr><tr><td>货物进口值</td><td>13212.4</td></tr><tr><td>其中：一般贸易</td><td>7196.7</td></tr><tr><td>加工贸易</td><td>1406.2</td></tr><tr><td>其中：机电产品</td><td>2521.8</td></tr><tr><td>高新技术产品</td><td>1826.5</td></tr></table>",
+      "bbox_pdf_pt": [
+        855.0,
+        325.0,
+        1497.0,
+        919.0
+      ],
+      "bbox_normalized": [
+        0.51692866,
+        0.13894827,
+        0.9050786,
+        0.39290295
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0015",
+      "type": "table_caption",
+      "text": "表 5 2023 年对主要国家和地区货物进出口总值",
+      "bbox_image_px": [
+        885,
+        938,
+        1462,
+        973
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "parent_id": "candidate.block.p4.0016",
+      "bbox_pdf_pt": [
+        885.0,
+        938.0,
+        1462.0,
+        973.0
+      ],
+      "bbox_normalized": [
+        0.53506651,
+        0.40102608,
+        0.88391778,
+        0.41598974
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0016",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>国家和地区</td><td>进出口总值 (亿元)</td><td>出口总值 (亿元)</td><td>进口总值 (亿元)</td></tr><tr><td>合 计</td><td>32642.6</td><td>19430.2</td><td>13212.4</td></tr><tr><td>东 盟</td><td>6498.6</td><td>2948.7</td><td>3549.9</td></tr><tr><td>美 国</td><td>3269.4</td><td>2519.9</td><td>749.5</td></tr><tr><td>欧 盟</td><td>2975.9</td><td>2351.1</td><td>624.7</td></tr><tr><td>韩 国</td><td>2621.8</td><td>1755.2</td><td>866.5</td></tr><tr><td>日 本</td><td>1874.0</td><td>1396.5</td><td>477.5</td></tr></table>",
+      "bbox_image_px": [
+        855,
+        999,
+        1497,
+        1401
+      ],
+      "source_refs": [],
+      "reading_order": 15,
+      "html": "<table border=\"1\"><tr><td>国家和地区</td><td>进出口总值 (亿元)</td><td>出口总值 (亿元)</td><td>进口总值 (亿元)</td></tr><tr><td>合 计</td><td>32642.6</td><td>19430.2</td><td>13212.4</td></tr><tr><td>东 盟</td><td>6498.6</td><td>2948.7</td><td>3549.9</td></tr><tr><td>美 国</td><td>3269.4</td><td>2519.9</td><td>749.5</td></tr><tr><td>欧 盟</td><td>2975.9</td><td>2351.1</td><td>624.7</td></tr><tr><td>韩 国</td><td>2621.8</td><td>1755.2</td><td>866.5</td></tr><tr><td>日 本</td><td>1874.0</td><td>1396.5</td><td>477.5</td></tr></table>",
+      "bbox_pdf_pt": [
+        855.0,
+        999.0,
+        1497.0,
+        1401.0
+      ],
+      "bbox_normalized": [
+        0.51692866,
+        0.4271056,
+        0.9050786,
+        0.59897392
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0017",
+      "type": "text",
+      "text": "实际使用外资175.3亿美元，占全国实际使用外资的比重为 11.0%。全省重大招商活动签约重点外资项目272个，总投资101.7亿美元。到资过亿美元项目26个，比上年增加4个。制造业实际使用外资66.5亿美元，占全省实际使用外资的比重为 38.0%。高技术产业实际使用外资59.6亿美元，占全省实际使用外资的比重为 34.0% 。截至2023年底，有235家世界500强企业在鲁投资929家企业。",
+      "bbox_image_px": [
+        839,
+        1406,
+        1507,
+        1801
+      ],
+      "source_refs": [],
+      "reading_order": 16,
+      "bbox_pdf_pt": [
+        839.0,
+        1406.0,
+        1507.0,
+        1801.0
+      ],
+      "bbox_normalized": [
+        0.50725514,
+        0.60111159,
+        0.91112455,
+        0.76998717
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0018",
+      "type": "text",
+      "text": "实际对外投资 94.5 亿美元，规模居全国第 4 位，增长 16.5% 。对外承包工程完成营业额 92.5 亿美元，增长 2.8% ，规模居全国第 2 位。8 家企业上榜 “全球最大 250 家国际承包商”。",
+      "bbox_image_px": [
+        840,
+        1815,
+        1505,
+        2005
+      ],
+      "source_refs": [],
+      "reading_order": 17,
+      "bbox_pdf_pt": [
+        840.0,
+        1815.0,
+        1505.0,
+        2005.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.77597264,
+        0.90991536,
+        0.85720393
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0019",
+      "type": "text",
+      "text": "对共建“一带一路”国家和地区进出口总值 1.84万亿元，占全省进出口总值的比重为 56.3% ，比上年提升 0.8个百分点，规模和占比均为“一带一路”倡议提",
+      "bbox_image_px": [
+        840,
+        2021,
+        1507,
+        2159
+      ],
+      "source_refs": [],
+      "reading_order": 18,
+      "cross_page_text": {
+        "continued_by_block_id": "candidate.block.p5.0003",
+        "status": "CHECK",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        840.0,
+        2021.0,
+        1507.0,
+        2159.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.86404446,
+        0.91112455,
+        0.92304404
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0020",
+      "type": "page_number",
+      "text": "592",
+      "bbox_image_px": [
+        227,
+        2194,
+        273,
+        2222
+      ],
+      "source_refs": [],
+      "reading_order": 19,
+      "bbox_pdf_pt": [
+        227.0,
+        2194.0,
+        273.0,
+        2222.0
+      ],
+      "bbox_normalized": [
+        0.13724305,
+        0.9380077,
+        0.16505441,
+        0.94997862
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p4.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0016": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0017": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0018": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0019": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0020": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

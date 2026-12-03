@@ -1,0 +1,999 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_567fbc16",
+  "page": 12,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-10-24T06:07:30+00:00",
+  "base_signature_at_write": "8018c7958cdb1cec",
+  "signature": "3903226ea56f4607",
+  "chain_blocks": 22,
+  "annotated_blocks": 22,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p12.0012",
+      "at": "2026-10-23T11:46:10+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p12.0015",
+      "at": "2026-10-23T11:46:34+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p12.0013",
+      "at": "2026-10-24T06:07:30+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p12.0001",
+      "type": "header",
+      "text": "INNER MONGOLIA YILI INDUSTRIAL GROUP CO.,LTD.",
+      "bbox_image_px": [
+        76,
+        29,
+        794,
+        62
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        76.0,
+        29.0,
+        794.0,
+        62.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.01318182,
+        0.46705882,
+        0.02818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0002",
+      "type": "title",
+      "text": "审计报告及会计报表附注（境内）",
+      "bbox_image_px": [
+        491,
+        99,
+        1193,
+        154
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "level": 2,
+      "bbox_pdf_pt": [
+        491.0,
+        99.0,
+        1193.0,
+        154.0
+      ],
+      "bbox_normalized": [
+        0.28882353,
+        0.045,
+        0.70176471,
+        0.07
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0003",
+      "type": "text",
+      "text": "审计报告",
+      "bbox_image_px": [
+        75,
+        271,
+        284,
+        306
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        75.0,
+        271.0,
+        284.0,
+        306.0
+      ],
+      "bbox_normalized": [
+        0.04411765,
+        0.12318182,
+        0.16705882,
+        0.13909091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0004",
+      "type": "text",
+      "text": "内国正发审字（2000）第45号",
+      "bbox_image_px": [
+        75,
+        361,
+        478,
+        396
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        75.0,
+        361.0,
+        478.0,
+        396.0
+      ],
+      "bbox_normalized": [
+        0.04411765,
+        0.16409091,
+        0.28117647,
+        0.18
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0005",
+      "type": "text",
+      "text": "内蒙古伊利实业集团股份有限公司：",
+      "bbox_image_px": [
+        75,
+        449,
+        522,
+        484
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        75.0,
+        449.0,
+        522.0,
+        484.0
+      ],
+      "bbox_normalized": [
+        0.04411765,
+        0.20409091,
+        0.30705882,
+        0.22
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0006",
+      "type": "text",
+      "text": "我们接受委托，审计了贵公司1999年12月31日的资产负债表和合并资产负债表，1999年度利润及利润分配表，1999年度现金流量表和合并现金流量表。这些会计报表由贵公司负责，我们的责任是对这些会计报表发表审计意见。我们的审计是依据《中国注册会计师独立审计准则》进行的。在审计过程中，我们结合贵公司的实际情况，实施了包括抽查会计记录等我们认为必要的审计程序。",
+      "bbox_image_px": [
+        73,
+        537,
+        1617,
+        706
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        73.0,
+        537.0,
+        1617.0,
+        706.0
+      ],
+      "bbox_normalized": [
+        0.04294118,
+        0.24409091,
+        0.95117647,
+        0.32090909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0007",
+      "type": "text",
+      "text": "我们认为，上述会计报表符合《企业会计准则》和《股份有限公司会计制度》的有关规定，在所有重大方面公允地反映了贵公司1999年12月31日的财务状况及该年度的经营成果和资金变动情况，会计处理方法的选用遵循了一贯性原则。",
+      "bbox_image_px": [
+        73,
+        715,
+        1615,
+        796
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        73.0,
+        715.0,
+        1615.0,
+        796.0
+      ],
+      "bbox_normalized": [
+        0.04294118,
+        0.325,
+        0.95,
+        0.36181818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0008",
+      "type": "text",
+      "text": "内蒙古国正会计师事务所",
+      "bbox_image_px": [
+        75,
+        849,
+        394,
+        884
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        75.0,
+        849.0,
+        394.0,
+        884.0
+      ],
+      "bbox_normalized": [
+        0.04411765,
+        0.38590909,
+        0.23176471,
+        0.40181818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0009",
+      "type": "text",
+      "text": "中国注册会计师",
+      "bbox_image_px": [
+        578,
+        849,
+        782,
+        884
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        578.0,
+        849.0,
+        782.0,
+        884.0
+      ],
+      "bbox_normalized": [
+        0.34,
+        0.38590909,
+        0.46,
+        0.40181818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0010",
+      "type": "text",
+      "text": "中国·呼和浩特",
+      "bbox_image_px": [
+        75,
+        983,
+        282,
+        1016
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        75.0,
+        983.0,
+        282.0,
+        1016.0
+      ],
+      "bbox_normalized": [
+        0.04411765,
+        0.44681818,
+        0.16588235,
+        0.46181818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0011",
+      "type": "text",
+      "text": "二000年三月二十六日",
+      "bbox_image_px": [
+        495,
+        983,
+        765,
+        1016
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        495.0,
+        983.0,
+        765.0,
+        1016.0
+      ],
+      "bbox_normalized": [
+        0.29117647,
+        0.44681818,
+        0.45,
+        0.46181818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0012",
+      "type": "text",
+      "text": "财务报表注",
+      "bbox_image_px": [
+        688,
+        1115,
+        838,
+        1151
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        688.0,
+        1115.0,
+        838.0,
+        1151.0
+      ],
+      "bbox_normalized": [
+        0.40470588,
+        0.50681818,
+        0.49294118,
+        0.52318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0013",
+      "type": "title",
+      "text": "一、公司简介",
+      "bbox_image_px": [
+        75,
+        1206,
+        269,
+        1239
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "level": 3,
+      "bbox_pdf_pt": [
+        75.0,
+        1206.0,
+        269.0,
+        1239.0
+      ],
+      "bbox_normalized": [
+        0.04411765,
+        0.54818182,
+        0.15823529,
+        0.56318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0014",
+      "type": "text",
+      "text": "内蒙古伊利实业集团股份有限公司（以下简称公司），是于1993年2月由原呼和浩特市回民奶食品总厂改组并发起设立的乳制品综合性加工企业。公司股票于1996年3月在上交所挂牌交易，股票代码为\"600887\"。97年正式控股青山乳业公司，集团公司宣告成立。之后又分别控股矿泉饮料公司、企业发展公司、扎兰屯乳业有限公司等多家子公司。公司地处内蒙古自治区大草原，主要产品为乳制品深加工产品，包括雪糕冰淇淋、奶粉、液体奶和乳饮料，还有速冻食品、面食和矿泉水等其它产品。多年来，伊利公司利用内蒙古自治区大草原纯天然无污染的牛奶资源优势，为全国消费者奉献了高品质的乳制品，赢得了广大消费者的厚爱。从93年股改以来，保持了良好的增长态势。为了促进公司进一步发展，为广大股东谋取更丰厚的回报，也为了满足广大消费者的需求，公司严格执行股东大会通过的筹资计划和投资计划。目前，股票募集资金正按计划投入或正在运作，投入生产的项目已见成效。这些新增的生产能力将给广大消费者贡献品质更加优良的产品，同时也会给股东带来更加丰厚的回报。",
+      "bbox_image_px": [
+        71,
+        1247,
+        1627,
+        1599
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "bbox_pdf_pt": [
+        71.0,
+        1247.0,
+        1627.0,
+        1599.0
+      ],
+      "bbox_normalized": [
+        0.04176471,
+        0.56681818,
+        0.95705882,
+        0.72681818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0015",
+      "type": "text",
+      "text": "二、主要会计政策、会计估计和合并会计报表的编制方法",
+      "bbox_image_px": [
+        75,
+        1650,
+        840,
+        1685
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "bbox_pdf_pt": [
+        75.0,
+        1650.0,
+        840.0,
+        1685.0
+      ],
+      "bbox_normalized": [
+        0.04411765,
+        0.75,
+        0.49411765,
+        0.76590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0016",
+      "type": "text",
+      "text": "1、会计制度：公司执行《企业会计准则》、《股份有限公司会计制度》及补充规定和财政部颁布的相关企业具体会计准则。",
+      "bbox_image_px": [
+        75,
+        1692,
+        1612,
+        1731
+      ],
+      "source_refs": [],
+      "reading_order": 15,
+      "bbox_pdf_pt": [
+        75.0,
+        1692.0,
+        1612.0,
+        1731.0
+      ],
+      "bbox_normalized": [
+        0.04411765,
+        0.76909091,
+        0.94823529,
+        0.78681818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0017",
+      "type": "text",
+      "text": "2、会计年度：公历1月1日至12月31日。",
+      "bbox_image_px": [
+        75,
+        1782,
+        583,
+        1817
+      ],
+      "source_refs": [],
+      "reading_order": 16,
+      "bbox_pdf_pt": [
+        75.0,
+        1782.0,
+        583.0,
+        1817.0
+      ],
+      "bbox_normalized": [
+        0.04411765,
+        0.81,
+        0.34294118,
+        0.82590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0018",
+      "type": "text",
+      "text": "3、记帐本位币：人民币。",
+      "bbox_image_px": [
+        75,
+        1828,
+        416,
+        1863
+      ],
+      "source_refs": [],
+      "reading_order": 17,
+      "bbox_pdf_pt": [
+        75.0,
+        1828.0,
+        416.0,
+        1863.0
+      ],
+      "bbox_normalized": [
+        0.04411765,
+        0.83090909,
+        0.24470588,
+        0.84681818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0019",
+      "type": "text",
+      "text": "4、记帐基础：权责发生制。",
+      "bbox_image_px": [
+        75,
+        1872,
+        444,
+        1907
+      ],
+      "source_refs": [],
+      "reading_order": 18,
+      "bbox_pdf_pt": [
+        75.0,
+        1872.0,
+        444.0,
+        1907.0
+      ],
+      "bbox_normalized": [
+        0.04411765,
+        0.85090909,
+        0.26117647,
+        0.86681818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0020",
+      "type": "text",
+      "text": "计价原则：历史成本（实际成本）。",
+      "bbox_image_px": [
+        133,
+        1916,
+        568,
+        1951
+      ],
+      "source_refs": [],
+      "reading_order": 19,
+      "bbox_pdf_pt": [
+        133.0,
+        1916.0,
+        568.0,
+        1951.0
+      ],
+      "bbox_normalized": [
+        0.07823529,
+        0.87090909,
+        0.33411765,
+        0.88681818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0021",
+      "type": "text",
+      "text": "5、外币业务核算方法：按外币业务发生当月1日的汇率（中间价）折算，期末如有外币余额，按当月月末的汇率（中间价）",
+      "bbox_image_px": [
+        73,
+        1960,
+        1606,
+        1995
+      ],
+      "source_refs": [],
+      "reading_order": 20,
+      "bbox_pdf_pt": [
+        73.0,
+        1960.0,
+        1606.0,
+        1995.0
+      ],
+      "bbox_normalized": [
+        0.04294118,
+        0.89090909,
+        0.94470588,
+        0.90681818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0022",
+      "type": "page_number",
+      "text": "[12]",
+      "bbox_image_px": [
+        818,
+        2147,
+        872,
+        2180
+      ],
+      "source_refs": [],
+      "reading_order": 21,
+      "bbox_pdf_pt": [
+        818.0,
+        2147.0,
+        872.0,
+        2180.0
+      ],
+      "bbox_normalized": [
+        0.48117647,
+        0.97590909,
+        0.51294118,
+        0.99090909
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p12.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0016": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0017": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0018": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0019": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0020": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0021": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0022": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

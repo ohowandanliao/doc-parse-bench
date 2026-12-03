@@ -1,0 +1,434 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_545b7a21",
+  "page": 29,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-26T11:46:51+00:00",
+  "base_signature_at_write": "3ecf0d26b174242e",
+  "signature": "af79927590ac4167",
+  "chain_blocks": 9,
+  "annotated_blocks": 9,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p29.0005",
+      "at": "2026-10-26T11:46:51+00:00",
+      "fields": [
+        "cross_page_table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p29.0001",
+      "type": "header",
+      "text": "PDF-XChange Viewer\n\nClick to buy NOW\n\nwww.docu-track.com",
+      "bbox_image_px": [
+        0,
+        0,
+        203,
+        203
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        0.0,
+        0.0,
+        203.0,
+        203.0
+      ],
+      "bbox_normalized": [
+        0.0,
+        0.0,
+        0.12273277,
+        0.08682635
+      ]
+    },
+    {
+      "block_id": "candidate.block.p29.0002",
+      "type": "header",
+      "text": "PDF-XChange Viewer\n\nClick to buy NOW!\n\nwww.docu-track.com",
+      "bbox_image_px": [
+        1447,
+        2,
+        1652,
+        201
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1447.0,
+        2.0,
+        1652.0,
+        201.0
+      ],
+      "bbox_normalized": [
+        0.87484885,
+        0.00085543,
+        0.99879081,
+        0.08597092
+      ]
+    },
+    {
+      "block_id": "candidate.block.p29.0003",
+      "type": "header",
+      "text": "AQ 1017—2005",
+      "bbox_image_px": [
+        1305,
+        208,
+        1513,
+        243
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        1305.0,
+        208.0,
+        1513.0,
+        243.0
+      ],
+      "bbox_normalized": [
+        0.78899637,
+        0.08896493,
+        0.91475212,
+        0.10393499
+      ]
+    },
+    {
+      "block_id": "candidate.block.p29.0004",
+      "type": "table_caption",
+      "text": "表 8 (续)",
+      "bbox_image_px": [
+        804,
+        306,
+        926,
+        344
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "parent_id": "candidate.block.p29.0005",
+      "bbox_pdf_pt": [
+        804.0,
+        306.0,
+        926.0,
+        344.0
+      ],
+      "bbox_normalized": [
+        0.48609432,
+        0.13088109,
+        0.5598549,
+        0.1471343
+      ]
+    },
+    {
+      "block_id": "candidate.block.p29.0005",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>编号</td><td colspan=\"3\">符号</td><td>名称</td><td>设置地点</td><td>说明</td></tr><tr><td>8-13</td><td></td><td>XX水平XX石门</td><td>→XX石门</td><td>路标</td><td>自行设置</td><td>引用GB 14161</td></tr><tr><td>8-14</td><td colspan=\"3\">避火灾、瓦斯爆炸路线</td><td>避火灾、瓦斯爆炸路线</td><td>井下躲避火灾、瓦斯、煤尘爆炸的通道上</td><td></td></tr><tr><td>8-15</td><td colspan=\"3\">避水灾路线</td><td>避水灾路线</td><td>井下躲避水灾的通道上</td><td></td></tr></table>",
+      "bbox_image_px": [
+        228,
+        355,
+        1520,
+        2100
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "html": "<table border=\"1\"><tr><td>编号</td><td colspan=\"3\">符号</td><td>名称</td><td>设置地点</td><td>说明</td></tr><tr><td>8-13</td><td></td><td>XX水平XX石门</td><td>→XX石门</td><td>路标</td><td>自行设置</td><td>引用GB 14161</td></tr><tr><td>8-14</td><td colspan=\"3\">避火灾、瓦斯爆炸路线</td><td>避火灾、瓦斯爆炸路线</td><td>井下躲避火灾、瓦斯、煤尘爆炸的通道上</td><td></td></tr><tr><td>8-15</td><td colspan=\"3\">避水灾路线</td><td>避水灾路线</td><td>井下躲避水灾的通道上</td><td></td></tr></table>",
+      "cross_page_table": {
+        "continues_block_id": "manual.block.p28.0001",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        228.0,
+        355.0,
+        1520.0,
+        2100.0
+      ],
+      "bbox_normalized": [
+        0.13784764,
+        0.15183918,
+        0.91898428,
+        0.89820359
+      ]
+    },
+    {
+      "block_id": "candidate.block.p29.0006",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        364,
+        608,
+        935,
+        865
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        364.0,
+        608.0,
+        935.0,
+        865.0
+      ],
+      "bbox_normalized": [
+        0.22007255,
+        0.26005133,
+        0.56529625,
+        0.36997434
+      ]
+    },
+    {
+      "block_id": "candidate.block.p29.0007",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        372,
+        1094,
+        935,
+        1492
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        372.0,
+        1094.0,
+        935.0,
+        1492.0
+      ],
+      "bbox_normalized": [
+        0.22490931,
+        0.4679213,
+        0.56529625,
+        0.63815227
+      ]
+    },
+    {
+      "block_id": "candidate.block.p29.0008",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        372,
+        1625,
+        935,
+        2022
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        372.0,
+        1625.0,
+        935.0,
+        2022.0
+      ],
+      "bbox_normalized": [
+        0.22490931,
+        0.69503849,
+        0.56529625,
+        0.86484175
+      ]
+    },
+    {
+      "block_id": "candidate.block.p29.0009",
+      "type": "page_number",
+      "text": "141",
+      "bbox_image_px": [
+        1469,
+        2186,
+        1507,
+        2212
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        1469.0,
+        2186.0,
+        1507.0,
+        2212.0
+      ],
+      "bbox_normalized": [
+        0.88814994,
+        0.93498717,
+        0.91112455,
+        0.94610778
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p29.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p29.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p29.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p29.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p29.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p29.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p29.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p29.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p29.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

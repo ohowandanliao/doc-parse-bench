@@ -1,0 +1,351 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_0d47b140",
+  "page": 13,
+  "annotator": "anonymous",
+  "revision": 4,
+  "updated_at": "2026-10-22T15:41:50+00:00",
+  "base_signature_at_write": "771373bcac0c07ab",
+  "signature": "8945b376d306a9ea",
+  "chain_blocks": 6,
+  "annotated_blocks": 6,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "delete",
+      "block_id": "candidate.block.p13.0002",
+      "at": "2026-10-22T15:41:26+00:00",
+      "fields": [
+        "deleted"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "add",
+      "block_id": "manual.block.p13.0001",
+      "at": "2026-10-22T15:41:42+00:00",
+      "fields": [
+        "type",
+        "bbox_image_px",
+        "reading_order=2"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "move",
+      "block_id": "manual.block.p13.0001",
+      "at": "2026-10-22T15:41:42+00:00",
+      "fields": [
+        "bbox_image_px (resize)"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00003",
+      "kind": "retype",
+      "block_id": "manual.block.p13.0001",
+      "at": "2026-10-22T15:41:42+00:00",
+      "fields": [
+        "type",
+        "text→image"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p13.0003",
+      "at": "2026-10-22T15:41:45+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p13.0004",
+      "at": "2026-10-22T15:41:50+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p13.0001",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        192,
+        185,
+        1464,
+        1097.900740574077
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        192.0,
+        185.0,
+        1464.0,
+        1097.9007
+      ],
+      "bbox_normalized": [
+        0.11608222,
+        0.07909363,
+        0.88512696,
+        0.46938894
+      ]
+    },
+    {
+      "block_id": "manual.block.p13.0001",
+      "bbox_image_px": [
+        181.33439886676018,
+        1096.8158272759272,
+        1485.05,
+        1726.45
+      ],
+      "source_refs": [],
+      "support_refs": [],
+      "reading_order": 1,
+      "type": "image",
+      "bbox_pdf_pt": [
+        181.3344,
+        1096.8158,
+        1485.05,
+        1726.45
+      ],
+      "bbox_normalized": [
+        0.10963386,
+        0.46892511,
+        0.89785369,
+        0.73811458
+      ]
+    },
+    {
+      "block_id": "candidate.block.p13.0003",
+      "type": "title",
+      "text": "1.10 标签打印",
+      "bbox_image_px": [
+        195,
+        1773,
+        475,
+        1824
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "level": 3,
+      "bbox_pdf_pt": [
+        195.0,
+        1773.0,
+        475.0,
+        1824.0
+      ],
+      "bbox_normalized": [
+        0.11789601,
+        0.75801625,
+        0.28718259,
+        0.77982044
+      ]
+    },
+    {
+      "block_id": "candidate.block.p13.0004",
+      "type": "text",
+      "text": "1. 电脑打印机设置",
+      "bbox_image_px": [
+        195,
+        1862,
+        518,
+        1906
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        195.0,
+        1862.0,
+        518.0,
+        1906.0
+      ],
+      "bbox_normalized": [
+        0.11789601,
+        0.7960667,
+        0.31318017,
+        0.81487815
+      ]
+    },
+    {
+      "block_id": "candidate.block.p13.0005",
+      "type": "text",
+      "text": "(仅需第一次设置，后期默认)",
+      "bbox_image_px": [
+        203,
+        1948,
+        615,
+        1986
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        203.0,
+        1948.0,
+        615.0,
+        1986.0
+      ],
+      "bbox_normalized": [
+        0.12273277,
+        0.83283454,
+        0.37182588,
+        0.8490808
+      ]
+    },
+    {
+      "block_id": "candidate.block.p13.0006",
+      "type": "text",
+      "text": "1）打开电脑Windows 右键-设置",
+      "bbox_image_px": [
+        195,
+        2002,
+        633,
+        2042
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        195.0,
+        2002.0,
+        633.0,
+        2042.0
+      ],
+      "bbox_normalized": [
+        0.11789601,
+        0.85592133,
+        0.38270859,
+        0.87302266
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p13.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "manual.block.p13.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p13.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p13.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p13.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p13.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

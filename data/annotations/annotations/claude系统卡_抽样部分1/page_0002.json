@@ -1,0 +1,572 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "claude系统卡_抽样部分1",
+  "page": 2,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-22T15:09:39+00:00",
+  "base_signature_at_write": "00eeb446af3d405b",
+  "signature": "eb955cf71927a1fa",
+  "chain_blocks": 12,
+  "annotated_blocks": 12,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0002",
+      "at": "2026-10-22T15:09:37+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0007",
+      "at": "2026-10-22T15:09:39+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "title",
+      "text": "Changelog",
+      "bbox_image_px": [
+        194,
+        211,
+        454,
+        266
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "level": 2,
+      "bbox_pdf_pt": [
+        194.0,
+        211.0,
+        454.0,
+        266.0
+      ],
+      "bbox_normalized": [
+        0.11411765,
+        0.09590909,
+        0.26705882,
+        0.12090909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "title",
+      "text": "April 8, 2026",
+      "bbox_image_px": [
+        192,
+        277,
+        388,
+        315
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "level": 3,
+      "bbox_pdf_pt": [
+        192.0,
+        277.0,
+        388.0,
+        315.0
+      ],
+      "bbox_normalized": [
+        0.11294118,
+        0.12590909,
+        0.22823529,
+        0.14318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0003",
+      "type": "text",
+      "text": "- Corrected two model name typos.",
+      "bbox_image_px": [
+        243,
+        323,
+        784,
+        363
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        243.0,
+        323.0,
+        784.0,
+        363.0
+      ],
+      "bbox_normalized": [
+        0.14294118,
+        0.14681818,
+        0.46117647,
+        0.165
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0004",
+      "type": "text",
+      "text": "- Removed a quote from Section 7.9 that was attributed to Claude Mythos Preview but actually came from Claude Opus 4.6.",
+      "bbox_image_px": [
+        241,
+        367,
+        1496,
+        451
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        241.0,
+        367.0,
+        1496.0,
+        451.0
+      ],
+      "bbox_normalized": [
+        0.14176471,
+        0.16681818,
+        0.88,
+        0.205
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0005",
+      "type": "text",
+      "text": "- Revised naming in Section 2.3.6 to disambiguate Anthropic's internal fork of ECI from the public leaderboard.",
+      "bbox_image_px": [
+        243,
+        458,
+        1431,
+        539
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        243.0,
+        458.0,
+        1431.0,
+        539.0
+      ],
+      "bbox_normalized": [
+        0.14294118,
+        0.20818182,
+        0.84176471,
+        0.245
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0006",
+      "type": "text",
+      "text": "- Corrected findings from Eleos AI Research in Sections 5.1.2 and 5.9 to reflect the most recent version of their report.",
+      "bbox_image_px": [
+        243,
+        548,
+        1436,
+        631
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        243.0,
+        548.0,
+        1436.0,
+        631.0
+      ],
+      "bbox_normalized": [
+        0.14294118,
+        0.24909091,
+        0.84470588,
+        0.28681818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0007",
+      "type": "title",
+      "text": "April 14, 2026",
+      "bbox_image_px": [
+        192,
+        682,
+        400,
+        722
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "level": 3,
+      "bbox_pdf_pt": [
+        192.0,
+        682.0,
+        400.0,
+        722.0
+      ],
+      "bbox_normalized": [
+        0.11294118,
+        0.31,
+        0.23529412,
+        0.32818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0008",
+      "type": "text",
+      "text": "- Removed a note about AI-enabled acceleration in Section 2.3.6. The previous version argued that AI-enabled acceleration leading to the development of Claude Mythos Preview would reflect on the capabilities of earlier models, rather than those of Mythos Preview itself. Although this is accurate, it was cited incorrectly: it is not an argument that Mythos Preview fails to meet our second Autonomy threshold. We have added related language in Sections 1.2.2 and 2.3.1 to clarify this.",
+      "bbox_image_px": [
+        241,
+        726,
+        1496,
+        992
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        241.0,
+        726.0,
+        1496.0,
+        992.0
+      ],
+      "bbox_normalized": [
+        0.14176471,
+        0.33,
+        0.88,
+        0.45090909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0009",
+      "type": "text",
+      "text": "- Slightly adjusted the absolute AECI values in Section 2.3.6 for consistency with Epoch AI's procedure; this is an affine transform of the raw scores and does not affect our estimates of slope ratios.",
+      "bbox_image_px": [
+        243,
+        997,
+        1430,
+        1126
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        243.0,
+        997.0,
+        1430.0,
+        1126.0
+      ],
+      "bbox_normalized": [
+        0.14294118,
+        0.45318182,
+        0.84117647,
+        0.51181818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0010",
+      "type": "text",
+      "text": "- CharXiv Reasoning scores for Claude Opus 4.6 have been revised upward (no tools: $61.5\\% \\to 69.1\\%$ ; with tools: $78.9\\% \\to 84.7\\%$ ). This was after fixing an evaluation-harness bug in which the automated grader scored a subset of correct responses from Claude Opus 4.6 as incorrect. The bug was specific to Opus 4.6 and CharXiv Reasoning and did not affect other models or other evaluations. Model behavior is unchanged and scores are now consistent with scores previously reported on the Claude Opus 4.6 System Card.",
+      "bbox_image_px": [
+        243,
+        1131,
+        1477,
+        1441
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        243.0,
+        1131.0,
+        1477.0,
+        1441.0
+      ],
+      "bbox_normalized": [
+        0.14294118,
+        0.51409091,
+        0.86882353,
+        0.655
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0011",
+      "type": "text",
+      "text": "- Adjusted the score for Claude Opus 4.6 on USAMO 2026 to report scores with an unlimited thinking budget (consistent with how we evaluated Mythos Preview). This improved the model's performance from 42.3% to 66.2%.",
+      "bbox_image_px": [
+        243,
+        1448,
+        1488,
+        1575
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        243.0,
+        1448.0,
+        1488.0,
+        1575.0
+      ],
+      "bbox_normalized": [
+        0.14294118,
+        0.65818182,
+        0.87529412,
+        0.71590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0012",
+      "type": "page_number",
+      "text": "2",
+      "bbox_image_px": [
+        1396,
+        2066,
+        1418,
+        2090
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        1396.0,
+        2066.0,
+        1418.0,
+        2090.0
+      ],
+      "bbox_normalized": [
+        0.82117647,
+        0.93909091,
+        0.83411765,
+        0.95
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p2.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "claude系统卡_抽样部分2",
+  "page": 3,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-10-22T15:17:06+00:00",
+  "base_signature_at_write": "c080d3600665f1bf",
+  "signature": "51d4a405a487f210",
+  "chain_blocks": 5,
+  "annotated_blocks": 5,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p3.0004",
+      "at": "2026-10-22T15:15:43+00:00",
+      "fields": [
+        "order 4→3"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0001",
+      "at": "2026-10-22T15:16:22+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0003",
+      "at": "2026-10-22T15:17:06+00:00",
+      "fields": [
+        "cross_page_text.continued_by_block_id"
+      ],
+      "note": "reciprocal of candidate.block.p4.0001",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p3.0001",
+      "type": "text",
+      "text": "to Ho et al. We focus only on the highest-AECI configuration for each model across thinking and effort levels, and ignore models that do not monotonically advance the frontier. As such, our trendline only observes a small number of datapoints, but we note that the historical trendline has been steady enough that a meaningful departure from the trend should be detectable. We select a breakpoint in the frontier to define the early and late segments of the trend, and divide the late slope with the early slope for the slope ratio. We perform this slope ratio test at three different breakpoints, corresponding to the three models prior to our latest release.",
+      "bbox_image_px": [
+        189,
+        200,
+        1491,
+        557
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p2.0005",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        189.0,
+        200.0,
+        1491.0,
+        557.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.09090909,
+        0.87705882,
+        0.25318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0002",
+      "type": "text",
+      "text": "Validation and uncertainties. We ran ablation experiments removing benchmark families and model cohorts to confirm the relative stability of the slope ratio. We also ran a walk-forward analysis, where we refit the full IRT model at each historical release date using only data available at that time, to check whether every new model looks like a trend break in its own moment or whether Claude Mythos Preview's departure is unusual. Our greatest uncertainty lies in benchmark selection: the IRT method is sensitive to the composition of benchmarks used, and a different reasonable selection of benchmarks can emphasize or de-emphasize Claude Mythos Preview's strengths in the final AECI score. In our reported results, we stay true to the \"natural\" distribution of capability benchmarks that are regularly tracked internally, but note that itself has a selection effect.",
+      "bbox_image_px": [
+        189,
+        605,
+        1486,
+        1052
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        189.0,
+        605.0,
+        1486.0,
+        1052.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.275,
+        0.87411765,
+        0.47818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0004",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        204,
+        1089,
+        1499,
+        1837
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        204.0,
+        1089.0,
+        1499.0,
+        1837.0
+      ],
+      "bbox_normalized": [
+        0.12,
+        0.495,
+        0.88176471,
+        0.835
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0003",
+      "type": "image_caption",
+      "text": "[Figure 2.3.6.B] The Epoch Capabilities Index (ECI) synthesizes performance across many benchmarks into one number per model. Our version of this metric, the Anthropic ECI, is powered by internal benchmark results so scores are not directly comparable to Epoch's public ECI leaderboard. Orange dots are the Anthropic capability",
+      "bbox_image_px": [
+        189,
+        1859,
+        1499,
+        1971
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "parent_id": "candidate.block.p3.0004",
+      "cross_page_text": {
+        "continued_by_block_id": "candidate.block.p4.0001",
+        "status": "CHECK",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        189.0,
+        1859.0,
+        1499.0,
+        1971.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.845,
+        0.88176471,
+        0.89590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0005",
+      "type": "page_number",
+      "text": "43",
+      "bbox_image_px": [
+        1397,
+        2066,
+        1430,
+        2090
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        1397.0,
+        2066.0,
+        1430.0,
+        2090.0
+      ],
+      "bbox_normalized": [
+        0.82176471,
+        0.93909091,
+        0.84117647,
+        0.95
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p3.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

@@ -1,0 +1,1252 @@
+{
+  "status": "CHECK",
+  "sample_id": "rd_67c51d420056",
+  "page": 14,
+  "task_count": 1,
+  "trace_count": 0,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_67c51d420056",
+    "page": 14,
+    "revision": 1,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p14.0002",
+        "type": "image",
+        "bbox_image_px": [
+          187.618,
+          12.919,
+          1047.432,
+          161.153
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.image.p14.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p14.0001",
+          "mineru.block.p14.0002",
+          "mineru.block.p14.0003",
+          "mineru.block.p14.0004",
+          "paddle.block.p14.0000",
+          "paddle.block.p14.0001"
+        ],
+        "type_candidates": [
+          "image"
+        ],
+        "issues": [],
+        "bbox_pdf_pt": [
+          89.9998,
+          6.2009,
+          502.45,
+          77.3507
+        ],
+        "bbox_normalized": [
+          0.15118292,
+          0.00736545,
+          0.84402256,
+          0.09187742
+        ]
+      },
+      {
+        "block_id": "candidate.block.p14.0000",
+        "type": "table",
+        "bbox_image_px": [
+          183.0,
+          159.0,
+          1054.0,
+          1557.766
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p14.0000",
+          "pdf.line.p14.0001",
+          "pdf.line.p14.0002",
+          "pdf.line.p14.0003",
+          "pdf.line.p14.0004",
+          "pdf.line.p14.0005",
+          "pdf.line.p14.0006",
+          "pdf.line.p14.0007",
+          "pdf.line.p14.0008",
+          "pdf.line.p14.0009",
+          "pdf.line.p14.0010",
+          "pdf.line.p14.0011",
+          "pdf.line.p14.0012",
+          "pdf.line.p14.0013",
+          "pdf.line.p14.0014",
+          "pdf.line.p14.0015",
+          "pdf.line.p14.0016",
+          "pdf.line.p14.0017",
+          "pdf.line.p14.0018",
+          "pdf.line.p14.0019",
+          "pdf.line.p14.0020",
+          "pdf.line.p14.0021",
+          "pdf.line.p14.0022",
+          "pdf.line.p14.0023",
+          "pdf.line.p14.0024",
+          "pdf.line.p14.0025",
+          "pdf.line.p14.0026",
+          "pdf.line.p14.0027",
+          "pdf.line.p14.0028",
+          "pdf.line.p14.0029",
+          "pdf.line.p14.0030",
+          "pdf.line.p14.0031",
+          "pdf.line.p14.0032",
+          "pdf.line.p14.0033",
+          "pdf.line.p14.0034",
+          "pdf.line.p14.0035",
+          "pdf.line.p14.0036",
+          "pdf.line.p14.0037",
+          "pdf.line.p14.0038",
+          "pdf.line.p14.0039",
+          "pdf.line.p14.0040",
+          "pdf.line.p14.0041",
+          "pdf.line.p14.0042",
+          "pdf.line.p14.0043",
+          "pdf.line.p14.0044",
+          "pdf.line.p14.0045",
+          "pdf.line.p14.0046",
+          "pdf.line.p14.0047",
+          "pdf.line.p14.0048",
+          "pdf.line.p14.0049",
+          "pdf.line.p14.0050",
+          "pdf.line.p14.0051",
+          "pdf.line.p14.0052",
+          "pdf.line.p14.0053",
+          "pdf.line.p14.0054",
+          "pdf.line.p14.0055",
+          "pdf.line.p14.0056",
+          "pdf.line.p14.0057",
+          "pdf.line.p14.0058",
+          "pdf.line.p14.0059",
+          "pdf.line.p14.0060",
+          "pdf.line.p14.0061",
+          "pdf.line.p14.0062",
+          "pdf.line.p14.0063",
+          "pdf.line.p14.0064",
+          "pdf.line.p14.0065",
+          "pdf.line.p14.0066",
+          "pdf.line.p14.0067",
+          "pdf.line.p14.0068",
+          "pdf.line.p14.0069",
+          "pdf.line.p14.0070",
+          "pdf.line.p14.0071"
+        ],
+        "support_refs": [
+          "mineru.block.p14.0000",
+          "paddle.block.p14.0002",
+          "word.table.0001"
+        ],
+        "type_candidates": [
+          "table"
+        ],
+        "issues": [],
+        "html": "<table><tr><td rowspan=\"8\"></td><td>应用识别</td><td>可精确识别5000 余种互联网应用，700 余种移动应用，支持应用云识\n别。</td></tr><tr><td>行为管控</td><td>支持对HTTP、SMTP、POP3、IMAP、FTP、TELNET 协议进行细粒度的\n控制，过滤不受信任的网络行为。</td></tr><tr><td>用户认证</td><td>支持基于web的无客户端方式的用户认证，具备集成AD活动目\n录、LDAP、RADIUS 的第三方认证</td></tr><tr><td>文件过滤</td><td>不基于后缀名方式实现对文档、压缩、归档三大类共30 多种常用文档类\n型过滤</td></tr><tr><td>邮件过滤</td><td>支持对邮件收发件人进行过滤，基于RBL 黑名单及自定义IP 地址黑名单\n两种方式的反垃圾邮件支持</td></tr><tr><td>URL 过滤</td><td>预置86 大类URL 资源库，可手动离线或自动在线进行更新升级，支持\nURL 云查询，支持云端URL 查询分析，支持自定义URL 过滤。</td></tr><tr><td>内容过滤</td><td>实现HTTP、FTP、POP3、SMTP、IMAP 五种应用协议的双向内容传输\n过滤，支持预定义敏感信息库及自定义敏感信息库两种方式进行敏感信息\n定义</td></tr><tr><td>带宽管理</td><td>支持根据IP 地址、用户、服务、应用、时间等信息划分虚拟QoS 通道进\n行带宽管理，支持多层级调度类嵌套的最大带宽限制和最小带宽保证</td></tr><tr><td rowspan=\"3\">一\n体\n化\n威\n胁\n防\n护</td><td>攻击防护</td><td>支持攻击防护类型包括：Flood （SYN Flood 、ICMP Flood 、UDP\nFlood、IP Flood）、恶意扫描（禁止tracert、IP 地址扫描攻击、端口扫\n描）、欺骗防护（IP 欺骗、DHCP 监控辅助检查）、异常包攻击（Ping\n、\n、\n选\n项\n、\n异\nof Death\nTeardrop\nIP\nTCP\n常、Smurf、Fraggle、Land、Winnuke、DNS 异常、IP 分片、ICMP\n管控（禁止ICMP 分片、禁止路由重定向报文、禁止不可达报文、禁止超\n时报文、ICMP 报文大小限制）、应用层Flood（DNS Flood、HTTP\nFlood）、SYN Cookie。</td></tr><tr><td>病毒防护</td><td>搭载人工智能引擎，能免疫90%以上的加壳和变种病毒，并支持病毒云\n查杀技术对HTTP、FTP、SMTP、POP3 和IMAP 流量进行病毒查杀。</td></tr><tr><td>入侵防御</td><td>可识别并阻断2000 余种漏洞入侵和间谍软件，支持对拒绝服务、缓冲区\n溢出、恶意扫描、木马后门、病毒蠕虫、僵尸网络、跨站脚本、SQL 注\n入、WEB 攻击、弱口令扫描等入侵行为防御，支持生成动态策略。</td></tr><tr><td rowspan=\"3\">可\n视\n化\n智\n能\n管\n理</td><td>设备管理</td><td>Web 界面（Http、Https）、命令行界面（SSH、Console、CLI）</td></tr><tr><td>管理权限</td><td>支持超级管理员、策略管理员和审计管理员三权分立管理，支持自定义管\n理员权限。</td></tr><tr><td>网络分析</td><td>以应用程序、用户、IP 地址、国家/地区为主视角，通过字节数、会话、\n威胁、内容、URL 五个维度排名统计，展示用户网络当前的活动状态及策</td></tr></table>",
+        "text": "应用识别\n可精确识别5000 余种互联网应用，700 余种移动应用，支持应用云识\n别。\n行为管控\n支持对HTTP、SMTP、POP3、IMAP、FTP、TELNET 协议进行细粒度的\n控制，过滤不受信任的网络行为。\n用户认证\n支持基于web的无客户端方式的用户认证，具备集成AD活动目\n录、LDAP、RADIUS 的第三方认证\n文件过滤\n不基于后缀名方式实现对文档、压缩、归档三大类共30 多种常用文档类\n型过滤\n邮件过滤\n支持对邮件收发件人进行过滤，基于RBL 黑名单及自定义IP 地址黑名单\n两种方式的反垃圾邮件支持\nURL 过滤\n预置86 大类URL 资源库，可手动离线或自动在线进行更新升级，支持\nURL 云查询，支持云端URL 查询分析，支持自定义URL 过滤。\n内容过滤\n实现HTTP、FTP、POP3、SMTP、IMAP 五种应用协议的双向内容传输\n过滤，支持预定义敏感信息库及自定义敏感信息库两种方式进行敏感信息\n定义\n带宽管理\n支持根据IP 地址、用户、服务、应用、时间等信息划分虚拟QoS 通道进\n行带宽管理，支持多层级调度类嵌套的最大带宽限制和最小带宽保证\n攻击防护\n支持攻击防护类型包括：Flood （SYN Flood 、ICMP Flood 、UDP \nFlood、IP Flood）、恶意扫描（禁止tracert、IP 地址扫描攻击、端口扫\n描）、欺骗防护（IP 欺骗、DHCP 监控辅助检查）、异常包攻击（Ping \nof Death\n、\nTeardrop\n、\nIP\n选\n项\n、\nTCP\n异\n常、Smurf、Fraggle、Land、Winnuke、DNS 异常、IP 分片、ICMP\n管控（禁止ICMP 分片、禁止路由重定向报文、禁止不可达报文、禁止超\n时报文、ICMP 报文大小限制）、应用层Flood（DNS Flood、HTTP \nFlood）、SYN Cookie。\n一\n体\n化\n威\n胁\n防\n护\n病毒防护\n搭载人工智能引擎，能免疫90%以上的加壳和变种病毒，并支持病毒云\n查杀技术对HTTP、FTP、SMTP、POP3 和IMAP 流量进行病毒查杀。\n入侵防御\n可识别并阻断2000 余种漏洞入侵和间谍软件，支持对拒绝服务、缓冲区\n溢出、恶意扫描、木马后门、病毒蠕虫、僵尸网络、跨站脚本、SQL 注\n入、WEB 攻击、弱口令扫描等入侵行为防御，支持生成动态策略。\n设备管理\nWeb 界面（Http、Https）、命令行界面（SSH、Console、CLI）\n管理权限\n支持超级管理员、策略管理员和审计管理员三权分立管理，支持自定义管\n理员权限。\n网络分析\n以应用程序、用户、IP 地址、国家/地区为主视角，通过字节数、会话、\n可\n视\n化\n智\n能\n管\n理\n威胁、内容、URL 五个维度排名统计，展示用户网络当前的活动状态及策",
+        "bbox_pdf_pt": [
+          87.7845,
+          76.3173,
+          505.6006,
+          747.7008
+        ],
+        "bbox_normalized": [
+          0.14746172,
+          0.09064994,
+          0.84931507,
+          0.88812201
+        ],
+        "table_cell_geometry": [
+          {
+            "row": 0,
+            "col": 0,
+            "rowspan": 8,
+            "colspan": 1,
+            "bbox_image_px": [
+              188.6605,
+              165.0075,
+              258.0795,
+              858.991
+            ],
+            "text": ""
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              258.0795,
+              165.0075,
+              422.9755,
+              247.51049999999998
+            ],
+            "text": "应用识别"
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              422.9755,
+              165.0075,
+              1052.3310000000001,
+              247.51049999999998
+            ],
+            "text": "可精确识别5000 余种互联网应用，700 余种移动应用，支持应用云识\n别。"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              258.0795,
+              247.51049999999998,
+              422.9755,
+              330.0135
+            ],
+            "text": "行为管控"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              422.9755,
+              247.51049999999998,
+              1052.3310000000001,
+              330.0135
+            ],
+            "text": "支持对HTTP、SMTP、POP3、IMAP、FTP、TELNET 协议进行细粒度的\n控制，过滤不受信任的网络行为。"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              258.0795,
+              330.0135,
+              422.9755,
+              412.5165
+            ],
+            "text": "用户认证"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              422.9755,
+              330.0135,
+              1052.3310000000001,
+              412.5165
+            ],
+            "text": "支持基于web的无客户端方式的用户认证，具备集成AD活动目\n录、LDAP、RADIUS 的第三方认证"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              258.0795,
+              412.5165,
+              422.9755,
+              495.0195
+            ],
+            "text": "文件过滤"
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              422.9755,
+              412.5165,
+              1052.3310000000001,
+              495.0195
+            ],
+            "text": "不基于后缀名方式实现对文档、压缩、归档三大类共30 多种常用文档类\n型过滤"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              258.0795,
+              495.0195,
+              422.9755,
+              577.5225
+            ],
+            "text": "邮件过滤"
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              422.9755,
+              495.0195,
+              1052.3310000000001,
+              577.5225
+            ],
+            "text": "支持对邮件收发件人进行过滤，基于RBL 黑名单及自定义IP 地址黑名单\n两种方式的反垃圾邮件支持"
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              258.0795,
+              577.5225,
+              422.9755,
+              660.0255
+            ],
+            "text": "URL 过滤"
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              422.9755,
+              577.5225,
+              1052.3310000000001,
+              660.0255
+            ],
+            "text": "预置86 大类URL 资源库，可手动离线或自动在线进行更新升级，支持\nURL 云查询，支持云端URL 查询分析，支持自定义URL 过滤。"
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              258.0795,
+              660.0255,
+              422.9755,
+              776.488
+            ],
+            "text": "内容过滤"
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              422.9755,
+              660.0255,
+              1052.3310000000001,
+              776.488
+            ],
+            "text": "实现HTTP、FTP、POP3、SMTP、IMAP 五种应用协议的双向内容传输\n过滤，支持预定义敏感信息库及自定义敏感信息库两种方式进行敏感信息\n定义"
+          },
+          {
+            "row": 7,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              258.0795,
+              776.488,
+              422.9755,
+              858.991
+            ],
+            "text": "带宽管理"
+          },
+          {
+            "row": 7,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              422.9755,
+              776.488,
+              1052.3310000000001,
+              858.991
+            ],
+            "text": "支持根据IP 地址、用户、服务、应用、时间等信息划分虚拟QoS 通道进\n行带宽管理，支持多层级调度类嵌套的最大带宽限制和最小带宽保证"
+          },
+          {
+            "row": 8,
+            "col": 0,
+            "rowspan": 3,
+            "colspan": 1,
+            "bbox_image_px": [
+              188.6605,
+              858.991,
+              258.0795,
+              1344.2165
+            ],
+            "text": "一\n体\n化\n威\n胁\n防\n护"
+          },
+          {
+            "row": 8,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              258.0795,
+              858.991,
+              422.9755,
+              1145.251
+            ],
+            "text": "攻击防护"
+          },
+          {
+            "row": 8,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              422.9755,
+              858.991,
+              1052.3310000000001,
+              1145.251
+            ],
+            "text": "支持攻击防护类型包括：Flood （SYN Flood 、ICMP Flood 、UDP\nFlood、IP Flood）、恶意扫描（禁止tracert、IP 地址扫描攻击、端口扫\n描）、欺骗防护（IP 欺骗、DHCP 监控辅助检查）、异常包攻击（Ping\n、\n、\n选\n项\n、\n异\nof Death\nTeardrop\nIP\nTCP\n常、Smurf、Fraggle、Land、Winnuke、DNS 异常、IP 分片、ICMP\n管控（禁止ICMP 分片、禁止路由重定向报文、禁止不可达报文、禁止超\n时报文、ICMP 报文大小限制）、应用层Flood（DNS Flood、HTTP\nFlood）、SYN Cookie。"
+          },
+          {
+            "row": 9,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              258.0795,
+              1145.251,
+              422.9755,
+              1227.754
+            ],
+            "text": "病毒防护"
+          },
+          {
+            "row": 9,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              422.9755,
+              1145.251,
+              1052.3310000000001,
+              1227.754
+            ],
+            "text": "搭载人工智能引擎，能免疫90%以上的加壳和变种病毒，并支持病毒云\n查杀技术对HTTP、FTP、SMTP、POP3 和IMAP 流量进行病毒查杀。"
+          },
+          {
+            "row": 10,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              258.0795,
+              1227.754,
+              422.9755,
+              1344.2165
+            ],
+            "text": "入侵防御"
+          },
+          {
+            "row": 10,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              422.9755,
+              1227.754,
+              1052.3310000000001,
+              1344.2165
+            ],
+            "text": "可识别并阻断2000 余种漏洞入侵和间谍软件，支持对拒绝服务、缓冲区\n溢出、恶意扫描、木马后门、病毒蠕虫、僵尸网络、跨站脚本、SQL 注\n入、WEB 攻击、弱口令扫描等入侵行为防御，支持生成动态策略。"
+          },
+          {
+            "row": 11,
+            "col": 0,
+            "rowspan": 3,
+            "colspan": 1,
+            "bbox_image_px": [
+              188.6605,
+              1344.2165,
+              258.0795,
+              1557.766
+            ],
+            "text": "可\n视\n化\n智\n能\n管\n理"
+          },
+          {
+            "row": 11,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              258.0795,
+              1344.2165,
+              422.9755,
+              1392.76
+            ],
+            "text": "设备管理"
+          },
+          {
+            "row": 11,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              422.9755,
+              1344.2165,
+              1052.3310000000001,
+              1392.76
+            ],
+            "text": "Web 界面（Http、Https）、命令行界面（SSH、Console、CLI）"
+          },
+          {
+            "row": 12,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              258.0795,
+              1392.76,
+              422.9755,
+              1475.263
+            ],
+            "text": "管理权限"
+          },
+          {
+            "row": 12,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              422.9755,
+              1392.76,
+              1052.3310000000001,
+              1475.263
+            ],
+            "text": "支持超级管理员、策略管理员和审计管理员三权分立管理，支持自定义管\n理员权限。"
+          },
+          {
+            "row": 13,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              258.0795,
+              1475.263,
+              422.9755,
+              1557.766
+            ],
+            "text": "网络分析"
+          },
+          {
+            "row": 13,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              422.9755,
+              1475.263,
+              1052.3310000000001,
+              1557.766
+            ],
+            "text": "以应用程序、用户、IP 地址、国家/地区为主视角，通过字节数、会话、\n威胁、内容、URL 五个维度排名统计，展示用户网络当前的活动状态及策"
+          }
+        ],
+        "table_grid_evidence": {
+          "rows": 14,
+          "cols": 3,
+          "physical_cells": 31,
+          "method": "pdf_ruled_line_segments_rebuild"
+        },
+        "word_table_ref": "word.table.0001",
+        "word_table_match_score": 0.9869,
+        "word_table_shape": [
+          32,
+          3
+        ],
+        "word_table_binding_scope": "table_fragment",
+        "word_row_range": [
+          11,
+          24
+        ],
+        "word_row_match_score": 0.9818,
+        "document_table_identity": "rd_67c51d420056.table.candidate.block.p13.0002",
+        "cross_page_table": {
+          "document_table_identity": "rd_67c51d420056.table.candidate.block.p13.0002",
+          "continues_block_id": "candidate.block.p13.0002",
+          "continued_by_block_id": "candidate.block.p15.0000",
+          "truncated_at_page_end": true,
+          "truncated_at_page_start": true,
+          "repeated_header": null,
+          "has_closing_rule": true,
+          "status": "PASS",
+          "method": "word_table_contiguous_row_ranges_cross_page",
+          "evidence_refs": [
+            "pdf.drawing.p14.0000",
+            "pdf.drawing.p14.0001",
+            "pdf.drawing.p14.0002",
+            "pdf.drawing.p14.0003",
+            "pdf.drawing.p14.0004",
+            "pdf.drawing.p14.0005",
+            "pdf.drawing.p14.0006",
+            "pdf.drawing.p14.0007",
+            "pdf.drawing.p14.0008",
+            "pdf.drawing.p14.0009",
+            "pdf.drawing.p14.0010",
+            "pdf.drawing.p14.0011"
+          ],
+          "part_index": 2,
+          "part_count": 3
+        }
+      },
+      {
+        "block_id": "candidate.block.p14.0001",
+        "type": "footer",
+        "bbox_image_px": [
+          388.996,
+          1618.206,
+          852.401,
+          1645.356
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p14.0072"
+        ],
+        "support_refs": [
+          "mineru.block.p14.0005",
+          "paddle.block.p14.0003"
+        ],
+        "type_candidates": [
+          "footer"
+        ],
+        "issues": [],
+        "text": "© 奇安信集团 股票简称：奇安信 股票代码：688561",
+        "bbox_pdf_pt": [
+          186.6002,
+          776.711,
+          408.8942,
+          789.7425
+        ],
+        "bbox_normalized": [
+          0.31345367,
+          0.92258039,
+          0.68686624,
+          0.93805929
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "footer",
+          "repeat_count": 19,
+          "document_page_count": 19,
+          "at_expected_edge": true
+        }
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p14.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "model_table_pdf_ruled_cell_matrix_rebuild",
+            "evidence_refs": [
+              "mineru.block.p14.0000",
+              "paddle.block.p14.0002",
+              "pdf.line.p14.0000",
+              "pdf.line.p14.0001",
+              "pdf.line.p14.0002",
+              "pdf.line.p14.0003",
+              "pdf.line.p14.0004",
+              "pdf.line.p14.0005",
+              "pdf.line.p14.0006",
+              "pdf.line.p14.0007",
+              "pdf.line.p14.0008",
+              "pdf.line.p14.0009",
+              "pdf.line.p14.0010",
+              "pdf.line.p14.0011",
+              "pdf.line.p14.0012",
+              "pdf.line.p14.0013",
+              "pdf.line.p14.0014",
+              "pdf.line.p14.0015",
+              "pdf.line.p14.0016",
+              "pdf.line.p14.0017",
+              "pdf.line.p14.0018",
+              "pdf.line.p14.0019",
+              "pdf.line.p14.0020",
+              "pdf.line.p14.0021",
+              "pdf.line.p14.0022",
+              "pdf.line.p14.0023",
+              "pdf.line.p14.0024",
+              "pdf.line.p14.0025",
+              "pdf.line.p14.0026",
+              "pdf.line.p14.0027",
+              "pdf.line.p14.0028",
+              "pdf.line.p14.0029",
+              "pdf.line.p14.0030",
+              "pdf.line.p14.0031",
+              "pdf.line.p14.0032",
+              "pdf.line.p14.0033",
+              "pdf.line.p14.0034",
+              "pdf.line.p14.0035",
+              "pdf.line.p14.0036",
+              "pdf.line.p14.0037",
+              "pdf.line.p14.0038",
+              "pdf.line.p14.0039",
+              "pdf.line.p14.0040",
+              "pdf.line.p14.0041",
+              "pdf.line.p14.0042",
+              "pdf.line.p14.0043",
+              "pdf.line.p14.0044",
+              "pdf.line.p14.0045",
+              "pdf.line.p14.0046",
+              "pdf.line.p14.0047",
+              "pdf.line.p14.0048",
+              "pdf.line.p14.0049",
+              "pdf.line.p14.0050",
+              "pdf.line.p14.0051",
+              "pdf.line.p14.0052",
+              "pdf.line.p14.0053",
+              "pdf.line.p14.0054",
+              "pdf.line.p14.0055",
+              "pdf.line.p14.0056",
+              "pdf.line.p14.0057",
+              "pdf.line.p14.0058",
+              "pdf.line.p14.0059",
+              "pdf.line.p14.0060",
+              "pdf.line.p14.0061",
+              "pdf.line.p14.0062",
+              "pdf.line.p14.0063",
+              "pdf.line.p14.0064",
+              "pdf.line.p14.0065",
+              "pdf.line.p14.0066",
+              "pdf.line.p14.0067",
+              "pdf.line.p14.0068",
+              "pdf.line.p14.0069",
+              "pdf.line.p14.0070",
+              "pdf.line.p14.0071",
+              "pdf.drawing.p14.0000",
+              "pdf.drawing.p14.0001",
+              "pdf.drawing.p14.0002",
+              "pdf.drawing.p14.0003",
+              "pdf.drawing.p14.0004",
+              "pdf.drawing.p14.0005",
+              "pdf.drawing.p14.0006",
+              "pdf.drawing.p14.0007",
+              "pdf.drawing.p14.0008",
+              "pdf.drawing.p14.0009",
+              "pdf.drawing.p14.0010",
+              "pdf.drawing.p14.0011",
+              "pdf.drawing.p14.0012",
+              "pdf.drawing.p14.0013",
+              "pdf.drawing.p14.0014",
+              "pdf.drawing.p14.0015",
+              "pdf.drawing.p14.0016",
+              "pdf.drawing.p14.0017",
+              "pdf.drawing.p14.0018"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_ruled_line_segments_union_rebuild",
+            "evidence_refs": [
+              "pdf.drawing.p14.0000",
+              "pdf.drawing.p14.0001",
+              "pdf.drawing.p14.0002",
+              "pdf.drawing.p14.0003",
+              "pdf.drawing.p14.0004",
+              "pdf.drawing.p14.0005",
+              "pdf.drawing.p14.0006",
+              "pdf.drawing.p14.0007",
+              "pdf.drawing.p14.0008",
+              "pdf.drawing.p14.0009",
+              "pdf.drawing.p14.0010",
+              "pdf.drawing.p14.0011",
+              "pdf.drawing.p14.0012",
+              "pdf.drawing.p14.0013",
+              "pdf.drawing.p14.0014",
+              "pdf.drawing.p14.0015",
+              "pdf.drawing.p14.0016",
+              "pdf.drawing.p14.0017",
+              "pdf.drawing.p14.0018"
+            ]
+          },
+          "html": {
+            "status": "PASS",
+            "method": "pdf_ruled_cell_matrix_rebuild_char_conserved",
+            "evidence_refs": [
+              "mineru.block.p14.0000",
+              "paddle.block.p14.0002",
+              "pdf.line.p14.0000",
+              "pdf.line.p14.0001",
+              "pdf.line.p14.0002",
+              "pdf.line.p14.0003",
+              "pdf.line.p14.0004",
+              "pdf.line.p14.0005",
+              "pdf.line.p14.0006",
+              "pdf.line.p14.0007",
+              "pdf.line.p14.0008",
+              "pdf.line.p14.0009",
+              "pdf.line.p14.0010",
+              "pdf.line.p14.0011",
+              "pdf.line.p14.0012",
+              "pdf.line.p14.0013",
+              "pdf.line.p14.0014",
+              "pdf.line.p14.0015",
+              "pdf.line.p14.0016",
+              "pdf.line.p14.0017",
+              "pdf.line.p14.0018",
+              "pdf.line.p14.0019",
+              "pdf.line.p14.0020",
+              "pdf.line.p14.0021",
+              "pdf.line.p14.0022",
+              "pdf.line.p14.0023",
+              "pdf.line.p14.0024",
+              "pdf.line.p14.0025",
+              "pdf.line.p14.0026",
+              "pdf.line.p14.0027",
+              "pdf.line.p14.0028",
+              "pdf.line.p14.0029",
+              "pdf.line.p14.0030",
+              "pdf.line.p14.0031",
+              "pdf.line.p14.0032",
+              "pdf.line.p14.0033",
+              "pdf.line.p14.0034",
+              "pdf.line.p14.0035",
+              "pdf.line.p14.0036",
+              "pdf.line.p14.0037",
+              "pdf.line.p14.0038",
+              "pdf.line.p14.0039",
+              "pdf.line.p14.0040",
+              "pdf.line.p14.0041",
+              "pdf.line.p14.0042",
+              "pdf.line.p14.0043",
+              "pdf.line.p14.0044",
+              "pdf.line.p14.0045",
+              "pdf.line.p14.0046",
+              "pdf.line.p14.0047",
+              "pdf.line.p14.0048",
+              "pdf.line.p14.0049",
+              "pdf.line.p14.0050",
+              "pdf.line.p14.0051",
+              "pdf.line.p14.0052",
+              "pdf.line.p14.0053",
+              "pdf.line.p14.0054",
+              "pdf.line.p14.0055",
+              "pdf.line.p14.0056",
+              "pdf.line.p14.0057",
+              "pdf.line.p14.0058",
+              "pdf.line.p14.0059",
+              "pdf.line.p14.0060",
+              "pdf.line.p14.0061",
+              "pdf.line.p14.0062",
+              "pdf.line.p14.0063",
+              "pdf.line.p14.0064",
+              "pdf.line.p14.0065",
+              "pdf.line.p14.0066",
+              "pdf.line.p14.0067",
+              "pdf.line.p14.0068",
+              "pdf.line.p14.0069",
+              "pdf.line.p14.0070",
+              "pdf.line.p14.0071",
+              "pdf.drawing.p14.0000",
+              "pdf.drawing.p14.0001",
+              "pdf.drawing.p14.0002",
+              "pdf.drawing.p14.0003",
+              "pdf.drawing.p14.0004",
+              "pdf.drawing.p14.0005",
+              "pdf.drawing.p14.0006",
+              "pdf.drawing.p14.0007",
+              "pdf.drawing.p14.0008",
+              "pdf.drawing.p14.0009",
+              "pdf.drawing.p14.0010",
+              "pdf.drawing.p14.0011",
+              "pdf.drawing.p14.0012",
+              "pdf.drawing.p14.0013",
+              "pdf.drawing.p14.0014",
+              "pdf.drawing.p14.0015",
+              "pdf.drawing.p14.0016",
+              "pdf.drawing.p14.0017",
+              "pdf.drawing.p14.0018"
+            ],
+            "model_html_chars": 1042,
+            "char_delta": {
+              "lost": 0,
+              "gained": 0
+            }
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p14.0000",
+              "pdf.line.p14.0001",
+              "pdf.line.p14.0002",
+              "pdf.line.p14.0003",
+              "pdf.line.p14.0004",
+              "pdf.line.p14.0005",
+              "pdf.line.p14.0006",
+              "pdf.line.p14.0007",
+              "pdf.line.p14.0008",
+              "pdf.line.p14.0009",
+              "pdf.line.p14.0010",
+              "pdf.line.p14.0011",
+              "pdf.line.p14.0012",
+              "pdf.line.p14.0013",
+              "pdf.line.p14.0014",
+              "pdf.line.p14.0015",
+              "pdf.line.p14.0016",
+              "pdf.line.p14.0017",
+              "pdf.line.p14.0018",
+              "pdf.line.p14.0019",
+              "pdf.line.p14.0020",
+              "pdf.line.p14.0021",
+              "pdf.line.p14.0022",
+              "pdf.line.p14.0023",
+              "pdf.line.p14.0024",
+              "pdf.line.p14.0025",
+              "pdf.line.p14.0026",
+              "pdf.line.p14.0027",
+              "pdf.line.p14.0028",
+              "pdf.line.p14.0029",
+              "pdf.line.p14.0030",
+              "pdf.line.p14.0031",
+              "pdf.line.p14.0032",
+              "pdf.line.p14.0033",
+              "pdf.line.p14.0034",
+              "pdf.line.p14.0035",
+              "pdf.line.p14.0036",
+              "pdf.line.p14.0037",
+              "pdf.line.p14.0038",
+              "pdf.line.p14.0039",
+              "pdf.line.p14.0040",
+              "pdf.line.p14.0041",
+              "pdf.line.p14.0042",
+              "pdf.line.p14.0043",
+              "pdf.line.p14.0044",
+              "pdf.line.p14.0045",
+              "pdf.line.p14.0046",
+              "pdf.line.p14.0047",
+              "pdf.line.p14.0048",
+              "pdf.line.p14.0049",
+              "pdf.line.p14.0050",
+              "pdf.line.p14.0051",
+              "pdf.line.p14.0052",
+              "pdf.line.p14.0053",
+              "pdf.line.p14.0054",
+              "pdf.line.p14.0055",
+              "pdf.line.p14.0056",
+              "pdf.line.p14.0057",
+              "pdf.line.p14.0058",
+              "pdf.line.p14.0059",
+              "pdf.line.p14.0060",
+              "pdf.line.p14.0061",
+              "pdf.line.p14.0062",
+              "pdf.line.p14.0063",
+              "pdf.line.p14.0064",
+              "pdf.line.p14.0065",
+              "pdf.line.p14.0066",
+              "pdf.line.p14.0067",
+              "pdf.line.p14.0068",
+              "pdf.line.p14.0069",
+              "pdf.line.p14.0070",
+              "pdf.line.p14.0071"
+            ]
+          },
+          "cross_page_table": {
+            "status": "PASS",
+            "method": "word_table_contiguous_row_ranges_cross_page",
+            "evidence_refs": [
+              "pdf.drawing.p14.0000",
+              "pdf.drawing.p14.0001",
+              "pdf.drawing.p14.0002",
+              "pdf.drawing.p14.0003",
+              "pdf.drawing.p14.0004",
+              "pdf.drawing.p14.0005",
+              "pdf.drawing.p14.0006",
+              "pdf.drawing.p14.0007",
+              "pdf.drawing.p14.0008",
+              "pdf.drawing.p14.0009",
+              "pdf.drawing.p14.0010",
+              "pdf.drawing.p14.0011"
+            ]
+          }
+        },
+        "candidate.block.p14.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": [
+              "mineru.block.p14.0005",
+              "paddle.block.p14.0003"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p14.0005",
+            "evidence_refs": [
+              "pdf.line.p14.0072"
+            ]
+          },
+          "text": {
+            "status": "CHECK",
+            "method": "pdf_text_unusable_model_text_kept",
+            "evidence_refs": [
+              "pdf.line.p14.0072"
+            ]
+          }
+        },
+        "candidate.block.p14.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p14.0000",
+              "mineru.block.p14.0001",
+              "mineru.block.p14.0002",
+              "mineru.block.p14.0003",
+              "mineru.block.p14.0004",
+              "paddle.block.p14.0000",
+              "paddle.block.p14.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p14.0000",
+              "mineru.block.p14.0001",
+              "mineru.block.p14.0002",
+              "mineru.block.p14.0003",
+              "mineru.block.p14.0004",
+              "paddle.block.p14.0000",
+              "paddle.block.p14.0001"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [],
+    "document_relations": [
+      {
+        "task_id": "rd_67c51d420056.p14.document_relation.1",
+        "relation": "continuation",
+        "previous_block_id": "candidate.block.p13.0002",
+        "current_block_ids": [
+          "candidate.block.p14.0000"
+        ],
+        "reason": "same word.table.0001 with contiguous bound Word row ranges [0, 10] -> [11, 24]",
+        "method": "word_table_contiguous_row_ranges",
+        "table_identity": "rd_67c51d420056.table.candidate.block.p13.0002"
+      }
+    ],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "CHECK",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 1,
+    "unresolved_fields": [
+      {
+        "block_id": "candidate.block.p14.0001",
+        "field": "text",
+        "status": "CHECK"
+      }
+    ],
+    "required_evidence": 73,
+    "claimed_required_evidence": 73,
+    "errors": []
+  },
+  "input_sha256": "ceabffa68931c31a2e5fb7ca9349fbddb2ef9e7ea56161364b9ab157203536c8",
+  "first_pass_title_context": {
+    "confirmed": [],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p14.0002",
+      "type": "image",
+      "type_candidates": [
+        "image"
+      ],
+      "level": null,
+      "text": "",
+      "text_tail": "",
+      "reading_order": 0,
+      "bbox_image_px": [
+        187.618,
+        12.919,
+        1047.432,
+        161.153
+      ],
+      "source_refs": [
+        "pdf.image.p14.0000"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p14.0000",
+      "type": "table",
+      "type_candidates": [
+        "table"
+      ],
+      "level": null,
+      "text": "应用识别\n可精确识别5000 余种互联网应用，700 余种移动应用，支持应用云识\n别。\n行为管控\n支持对HTTP、SMTP、POP3、IMAP、FTP、TELNET 协议进行细粒度的\n控制，过滤不受信任的网络行为。\n用户认证\n支持基于web的无客户端方式的用户认证，具备集成AD活动目\n录、LDAP、RADIUS 的第三方认证\n文件过滤\n不基于后缀名方式实现对文档、压缩、归档三大类共30 多种常用文档类\n型过滤\n邮件过滤\n支持对邮件收发件人进行过滤，基于RBL 黑名单及自定义I",
+      "text_tail": "扫描、木马后门、病毒蠕虫、僵尸网络、跨站脚本、SQL 注\n入、WEB 攻击、弱口令扫描等入侵行为防御，支持生成动态策略。\n设备管理\nWeb 界面（Http、Https）、命令行界面（SSH、Console、CLI）\n管理权限\n支持超级管理员、策略管理员和审计管理员三权分立管理，支持自定义管\n理员权限。\n网络分析\n以应用程序、用户、IP 地址、国家/地区为主视角，通过字节数、会话、\n可\n视\n化\n智\n能\n管\n理\n威胁、内容、URL 五个维度排名统计，展示用户网络当前的活动状态及策",
+      "reading_order": 1,
+      "bbox_image_px": [
+        183.0,
+        159.0,
+        1054.0,
+        1557.766
+      ],
+      "source_refs": [
+        "pdf.line.p14.0000",
+        "pdf.line.p14.0001",
+        "pdf.line.p14.0002",
+        "pdf.line.p14.0003",
+        "pdf.line.p14.0004",
+        "pdf.line.p14.0005",
+        "pdf.line.p14.0006",
+        "pdf.line.p14.0007",
+        "pdf.line.p14.0008",
+        "pdf.line.p14.0009",
+        "pdf.line.p14.0010",
+        "pdf.line.p14.0011",
+        "pdf.line.p14.0012",
+        "pdf.line.p14.0013",
+        "pdf.line.p14.0014",
+        "pdf.line.p14.0015",
+        "pdf.line.p14.0016",
+        "pdf.line.p14.0017",
+        "pdf.line.p14.0018",
+        "pdf.line.p14.0019",
+        "pdf.line.p14.0020",
+        "pdf.line.p14.0021",
+        "pdf.line.p14.0022",
+        "pdf.line.p14.0023",
+        "pdf.line.p14.0024",
+        "pdf.line.p14.0025",
+        "pdf.line.p14.0026",
+        "pdf.line.p14.0027",
+        "pdf.line.p14.0028",
+        "pdf.line.p14.0029",
+        "pdf.line.p14.0030",
+        "pdf.line.p14.0031",
+        "pdf.line.p14.0032",
+        "pdf.line.p14.0033",
+        "pdf.line.p14.0034",
+        "pdf.line.p14.0035",
+        "pdf.line.p14.0036",
+        "pdf.line.p14.0037",
+        "pdf.line.p14.0038",
+        "pdf.line.p14.0039",
+        "pdf.line.p14.0040",
+        "pdf.line.p14.0041",
+        "pdf.line.p14.0042",
+        "pdf.line.p14.0043",
+        "pdf.line.p14.0044",
+        "pdf.line.p14.0045",
+        "pdf.line.p14.0046",
+        "pdf.line.p14.0047",
+        "pdf.line.p14.0048",
+        "pdf.line.p14.0049",
+        "pdf.line.p14.0050",
+        "pdf.line.p14.0051",
+        "pdf.line.p14.0052",
+        "pdf.line.p14.0053",
+        "pdf.line.p14.0054",
+        "pdf.line.p14.0055",
+        "pdf.line.p14.0056",
+        "pdf.line.p14.0057",
+        "pdf.line.p14.0058",
+        "pdf.line.p14.0059",
+        "pdf.line.p14.0060",
+        "pdf.line.p14.0061",
+        "pdf.line.p14.0062",
+        "pdf.line.p14.0063",
+        "pdf.line.p14.0064",
+        "pdf.line.p14.0065",
+        "pdf.line.p14.0066",
+        "pdf.line.p14.0067",
+        "pdf.line.p14.0068",
+        "pdf.line.p14.0069",
+        "pdf.line.p14.0070",
+        "pdf.line.p14.0071"
+      ],
+      "cross_page_table": {
+        "document_table_identity": "rd_67c51d420056.table.candidate.block.p13.0002",
+        "continues_block_id": "candidate.block.p13.0002",
+        "continued_by_block_id": null,
+        "truncated_at_page_end": true,
+        "truncated_at_page_start": true,
+        "repeated_header": null,
+        "has_closing_rule": true,
+        "status": "PASS",
+        "method": "word_table_contiguous_row_ranges_cross_page",
+        "evidence_refs": [
+          "pdf.drawing.p14.0000",
+          "pdf.drawing.p14.0001",
+          "pdf.drawing.p14.0002",
+          "pdf.drawing.p14.0003",
+          "pdf.drawing.p14.0004",
+          "pdf.drawing.p14.0005",
+          "pdf.drawing.p14.0006",
+          "pdf.drawing.p14.0007",
+          "pdf.drawing.p14.0008",
+          "pdf.drawing.p14.0009",
+          "pdf.drawing.p14.0010",
+          "pdf.drawing.p14.0011"
+        ]
+      },
+      "document_table_identity": "rd_67c51d420056.table.candidate.block.p13.0002",
+      "word_table_ref": "word.table.0001",
+      "word_row_range": [
+        11,
+        24
+      ],
+      "word_table_shape": [
+        32,
+        3
+      ],
+      "table_content": [
+        "<table><tr><td rowspan=\"8\"></td><td>应用识别</td><td>可精确识别 5000 余种互联网应用，700 余种移动应用，支持应用云识别。</td></tr><tr><td>行为管控</td><td>支持对 HTTP、SMTP、POP3、IMAP、FTP、TELNET 协议进行细粒度的控制，过滤不受信任的网络行为。</td></tr><tr><td>用户认证</td><td>支持基于 web 的无客户端方式的用户认证，具备集成 AD 活动目录、LDAP、RADIUS 的第三方认证</td></tr><tr><td>文件过滤</td><td>不基于后缀名方式实现对文档、压缩、归档三大类共 30 多种常用文档类型过滤</td></tr><tr><td>邮件过滤</td><td>支持对邮件收发件人进行过滤，基于 RBL 黑名单及自定义 IP 地址黑名单两种方式的反垃圾邮件支持</td></tr><tr><td>URL 过滤</td><td>预置 86 大类 URL 资源库，可手动离线或自动在线进行更新升级，支持 URL 云查询，支持云端 URL 查询分析，支持自定义 URL 过滤。</td></tr><tr><td>内容过滤</td><td>实现 HTTP、FTP、POP3、SMTP、IMAP 五种应用协议的双向内容传输过滤，支持预定义敏感信息库及自定义敏感信息库两种方式进行敏感信息定义</td></tr><tr><td>带宽管理</td><td>支持根据 IP 地址、用户、服务、应用、时间等信息划分虚拟 QoS 通道进行带宽管理，支持多层级调度类嵌套的最大带宽限制和最小带宽保证</td></tr><tr><td rowspan=\"3\">一体化威胁防护</td><td>攻击防护</td><td>支持攻击防护类型包括：Flood（SYN Flood、ICMP Flood、UDP Flood、IP Flood）、恶意扫描（禁止 tracert、IP 地址扫描攻击、端口扫描）、欺骗防护（IP 欺骗、DHCP 监控辅助检查）、异常包攻击（Ping of Death、Teardrop、IP 选项、TCP 异常、Smurf、Fraggle、Land、Winnuke、DNS 异常、IP 分片、ICMP 管控（禁止 ICMP 分片、禁止路由重定向报文、禁止不可达报文、禁止超时报文、ICMP 报文大小限制）、应用层 Flood（DNS Flood、HTTP Flood）、SYN Cookie。</td></tr><tr><td>病毒防护</td><td>搭载人工智能引擎，能免疫 90%以上的加壳和变种病毒，并支持病毒云查杀技术对 HTTP、FTP、SMTP、POP3 和 IMAP 流量进行病毒查杀。</td></tr><tr><td>入侵防御</td><td>可识别并阻断 2000 余种漏洞入侵和间谍软件，支持对拒绝服务、缓冲区溢出、恶意扫描、木马后门、病毒蠕虫、僵尸网络、跨站脚本、SQL 注入、WEB 攻击、弱口令扫描等入侵行为防御，支持生成动态策略。</td></tr><tr><td rowspan=\"3\">可视化智能管理</td><td>设备管理</td><td>Web 界面（Http、Https）、命令行界面（SSH、Console、CLI）</td></tr><tr><td>管理权限</td><td>支持超级管理员、策略管理员和审计管理员三权分立管理，支持自定义管理员权限。</td></tr><tr><td>网络分析</td><td>以应用程序、用户、IP 地址、国家/地区为主视角，通过字节数、会话、威胁、内容、URL 五个维度排名统计，展示用户网络当前的活动状态及策</td></tr></table>"
+      ],
+      "column_boundaries": [
+        188.7,
+        258.1,
+        423.0,
+        1052.3
+      ]
+    },
+    {
+      "block_id": "candidate.block.p14.0001",
+      "type": "footer",
+      "type_candidates": [
+        "footer"
+      ],
+      "level": null,
+      "text": "© 奇安信集团 股票简称：奇安信 股票代码：688561",
+      "text_tail": "© 奇安信集团 股票简称：奇安信 股票代码：688561",
+      "reading_order": 2,
+      "bbox_image_px": [
+        388.996,
+        1618.206,
+        852.401,
+        1645.356
+      ],
+      "source_refs": [
+        "pdf.line.p14.0072"
+      ]
+    }
+  ]
+}

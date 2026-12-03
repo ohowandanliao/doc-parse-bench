@@ -1,0 +1,382 @@
+{
+  "status": "PASS",
+  "sample_id": "rd_5fbe7400833f",
+  "page": 1,
+  "task_count": 0,
+  "trace_count": 0,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_5fbe7400833f",
+    "page": 1,
+    "revision": 0,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p1.0002",
+        "type": "image",
+        "bbox_image_px": [
+          187.618,
+          161.882,
+          1052.748,
+          547.313
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.image.p1.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0000",
+          "paddle.block.p1.0000",
+          "paddle.block.p1.0001",
+          "paddle.block.p1.0002"
+        ],
+        "type_candidates": [
+          "image"
+        ],
+        "issues": [],
+        "bbox_pdf_pt": [
+          89.9998,
+          77.7006,
+          505.0,
+          262.7008
+        ],
+        "bbox_normalized": [
+          0.15118292,
+          0.09229304,
+          0.8483062,
+          0.31203706
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0003",
+        "type": "image",
+        "bbox_image_px": [
+          187.618,
+          584.502,
+          1052.539,
+          955.244
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.image.p1.0001"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0001",
+          "paddle.block.p1.0003",
+          "paddle.block.p1.0004",
+          "paddle.block.p1.0005"
+        ],
+        "type_candidates": [
+          "image"
+        ],
+        "issues": [],
+        "bbox_pdf_pt": [
+          89.9998,
+          280.5509,
+          504.8998,
+          458.5007
+        ],
+        "bbox_normalized": [
+          0.15118292,
+          0.33323945,
+          0.84813779,
+          0.54460889
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0000",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          1023.038,
+          1049.621,
+          1276.543
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p1.0000",
+          "pdf.line.p1.0001",
+          "pdf.line.p1.0002",
+          "pdf.line.p1.0003"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0002.item000",
+          "paddle.block.p1.0006"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "1、项目组对实验室反馈的附件1、2（节选截图如上）具体需求，根据技术相关\n度进行分类，对分类后的需求进行针对性检索。例如，附件1 的序号6（记为附件1-\n6，下同）、附件2 的序号3、附件2 的序号5 所示需求，均涉及极靴相关结构，因此\n将该3 项需求归为一类，由同一组员进行检索分析。",
+        "bbox_pdf_pt": [
+          90.1,
+          491.0406,
+          503.5,
+          612.7186
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.58325998,
+          0.84578646,
+          0.72778962
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0001",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          1333.466,
+          1050.872,
+          1513.531
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.line.p1.0004",
+          "pdf.line.p1.0005",
+          "pdf.line.p1.0006"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0002.item001",
+          "paddle.block.p1.0007"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "2、由于检索针对的技术方案较多，为便于查找，采用在检索结果文件名中标注对\n应需求的方式。例如，检索结果文件名为“检索结果：附件1-6、附件2-3”，则表明\n该检索结果对应附件1 的序号6、附件2 的序号3 所示需求。",
+        "bbox_pdf_pt": [
+          90.1,
+          640.0407,
+          504.1001,
+          726.4688
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.76024287,
+          0.84679452,
+          0.86290251
+        ]
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p1.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0002.item000",
+              "paddle.block.p1.0006"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0002.item000",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "pdf.line.p1.0001",
+              "pdf.line.p1.0002",
+              "pdf.line.p1.0003"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "pdf.line.p1.0001",
+              "pdf.line.p1.0002",
+              "pdf.line.p1.0003"
+            ]
+          }
+        },
+        "candidate.block.p1.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0002.item001",
+              "paddle.block.p1.0007"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0002.item001",
+            "evidence_refs": [
+              "pdf.line.p1.0004",
+              "pdf.line.p1.0005",
+              "pdf.line.p1.0006"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0004",
+              "pdf.line.p1.0005",
+              "pdf.line.p1.0006"
+            ]
+          }
+        },
+        "candidate.block.p1.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000",
+              "paddle.block.p1.0001",
+              "paddle.block.p1.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000",
+              "paddle.block.p1.0001",
+              "paddle.block.p1.0002"
+            ]
+          }
+        },
+        "candidate.block.p1.0003": {
+          "type": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p1.0001",
+              "mineru.block.p1.0001",
+              "paddle.block.p1.0003",
+              "paddle.block.p1.0004",
+              "paddle.block.p1.0005"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p1.0001",
+              "mineru.block.p1.0001",
+              "paddle.block.p1.0003",
+              "paddle.block.p1.0004",
+              "paddle.block.p1.0005"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "PASS",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 0,
+    "unresolved_fields": [],
+    "required_evidence": 9,
+    "claimed_required_evidence": 9,
+    "errors": []
+  },
+  "input_sha256": "4b07d899e077360ddda574861ad50e69b5d511606a741a55ed4d2a96547502d1",
+  "first_pass_title_context": {
+    "confirmed": [],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p1.0002",
+      "type": "image",
+      "type_candidates": [
+        "image"
+      ],
+      "level": null,
+      "text": "",
+      "text_tail": "",
+      "reading_order": 0,
+      "bbox_image_px": [
+        187.618,
+        161.882,
+        1052.748,
+        547.313
+      ],
+      "source_refs": [
+        "pdf.image.p1.0000"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0003",
+      "type": "image",
+      "type_candidates": [
+        "image"
+      ],
+      "level": null,
+      "text": "",
+      "text_tail": "",
+      "reading_order": 1,
+      "bbox_image_px": [
+        187.618,
+        584.502,
+        1052.539,
+        955.244
+      ],
+      "source_refs": [
+        "pdf.image.p1.0001"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0000",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "1、项目组对实验室反馈的附件1、2（节选截图如上）具体需求，根据技术相关\n度进行分类，对分类后的需求进行针对性检索。例如，附件1 的序号6（记为附件1-\n6，下同）、附件2 的序号3、附件2 的序号5 所示需求，均涉及极靴相关结构，因此\n将该3 项需求归为一类，由同一组员进行检索分析。",
+      "text_tail": "1、项目组对实验室反馈的附件1、2（节选截图如上）具体需求，根据技术相关\n度进行分类，对分类后的需求进行针对性检索。例如，附件1 的序号6（记为附件1-\n6，下同）、附件2 的序号3、附件2 的序号5 所示需求，均涉及极靴相关结构，因此\n将该3 项需求归为一类，由同一组员进行检索分析。",
+      "reading_order": 2,
+      "bbox_image_px": [
+        187.827,
+        1023.038,
+        1049.621,
+        1276.543
+      ],
+      "source_refs": [
+        "pdf.line.p1.0000",
+        "pdf.line.p1.0001",
+        "pdf.line.p1.0002",
+        "pdf.line.p1.0003"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0001",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "2、由于检索针对的技术方案较多，为便于查找，采用在检索结果文件名中标注对\n应需求的方式。例如，检索结果文件名为“检索结果：附件1-6、附件2-3”，则表明\n该检索结果对应附件1 的序号6、附件2 的序号3 所示需求。",
+      "text_tail": "2、由于检索针对的技术方案较多，为便于查找，采用在检索结果文件名中标注对\n应需求的方式。例如，检索结果文件名为“检索结果：附件1-6、附件2-3”，则表明\n该检索结果对应附件1 的序号6、附件2 的序号3 所示需求。",
+      "reading_order": 3,
+      "bbox_image_px": [
+        187.827,
+        1333.466,
+        1050.872,
+        1513.531
+      ],
+      "source_refs": [
+        "pdf.line.p1.0004",
+        "pdf.line.p1.0005",
+        "pdf.line.p1.0006"
+      ]
+    }
+  ]
+}

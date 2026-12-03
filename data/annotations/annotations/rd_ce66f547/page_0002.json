@@ -1,0 +1,567 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_ce66f547",
+  "page": 2,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-26T06:57:52+00:00",
+  "base_signature_at_write": "b52cf9adfb37f626",
+  "signature": "2d98420c1247ab3b",
+  "chain_blocks": 12,
+  "annotated_blocks": 12,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p2.0010",
+      "at": "2026-10-26T06:54:18+00:00",
+      "fields": [
+        "type",
+        "table_caption→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0011",
+      "at": "2026-10-26T06:57:52+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "text",
+      "text": "甲方：贵州省农村信用社联合社",
+      "bbox_image_px": [
+        288,
+        727,
+        2359,
+        893
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        288.0,
+        727.0,
+        2359.0,
+        893.0
+      ],
+      "bbox_normalized": [
+        0.04993931,
+        0.08302878,
+        0.4090515,
+        0.10198721
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "text",
+      "text": "住所：贵州省贵阳市观山湖区长岭北路51号金融城8号楼",
+      "bbox_image_px": [
+        294,
+        981,
+        3812,
+        1156
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        294.0,
+        981.0,
+        3812.0,
+        1156.0
+      ],
+      "bbox_normalized": [
+        0.05097971,
+        0.11203746,
+        0.66100225,
+        0.13202376
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0003",
+      "type": "text",
+      "text": "法定代表人：蔡湘",
+      "bbox_image_px": [
+        300,
+        1261,
+        1349,
+        1427
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        300.0,
+        1261.0,
+        1349.0,
+        1427.0
+      ],
+      "bbox_normalized": [
+        0.05202011,
+        0.14401553,
+        0.23391711,
+        0.16297396
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0004",
+      "type": "text",
+      "text": "乙方：中铁信弘远（北京）软件科技有限责任公司",
+      "bbox_image_px": [
+        334,
+        2040,
+        3408,
+        2215
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        334.0,
+        2040.0,
+        3408.0,
+        2215.0
+      ],
+      "bbox_normalized": [
+        0.05791573,
+        0.2329831,
+        0.5909485,
+        0.25296939
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0005",
+      "type": "text",
+      "text": "住所：北京市海淀区复兴路10号",
+      "bbox_image_px": [
+        340,
+        2303,
+        2463,
+        2478
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        340.0,
+        2303.0,
+        2463.0,
+        2478.0
+      ],
+      "bbox_normalized": [
+        0.05895613,
+        0.26301964,
+        0.42708514,
+        0.28300594
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0006",
+      "type": "text",
+      "text": "法定代表人：胡小宁",
+      "bbox_image_px": [
+        346,
+        2574,
+        1534,
+        2749
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        346.0,
+        2574.0,
+        1534.0,
+        2749.0
+      ],
+      "bbox_normalized": [
+        0.05999653,
+        0.29396985,
+        0.26599619,
+        0.31395614
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0007",
+      "type": "title",
+      "text": "第一条 总则",
+      "bbox_image_px": [
+        629,
+        3354,
+        1355,
+        3511
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "level": 2,
+      "bbox_pdf_pt": [
+        629.0,
+        3354.0,
+        1355.0,
+        3511.0
+      ],
+      "bbox_normalized": [
+        0.10906884,
+        0.38305162,
+        0.23495752,
+        0.40098218
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0008",
+      "type": "text",
+      "text": "根据《中华人民共和国合同法》及其他法律、法规的有关规定，甲、乙双方在平等互利的基础上，遵循平等、自愿、公平及诚信的原则，经友好协商，同意按照以下条款和条件，签署本合同，并由双方共同恪守。",
+      "bbox_image_px": [
+        398,
+        3590,
+        4798,
+        4282
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        398.0,
+        3590.0,
+        4798.0,
+        4282.0
+      ],
+      "bbox_normalized": [
+        0.06901335,
+        0.41000457,
+        0.83197503,
+        0.48903609
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0009",
+      "type": "text",
+      "text": "第二条 合同标的（合同设备的名称、品牌、规格型号、数量及金额）",
+      "bbox_image_px": [
+        657,
+        4360,
+        4475,
+        4536
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        657.0,
+        4360.0,
+        4475.0,
+        4536.0
+      ],
+      "bbox_normalized": [
+        0.11392405,
+        0.49794427,
+        0.77596671,
+        0.51804477
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0010",
+      "type": "text",
+      "text": "单位：人民币（元）",
+      "bbox_image_px": [
+        3645,
+        4614,
+        4740,
+        4763
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        3645.0,
+        4614.0,
+        4740.0,
+        4763.0
+      ],
+      "bbox_normalized": [
+        0.63204439,
+        0.52695295,
+        0.82191781,
+        0.54396985
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0011",
+      "type": "table",
+      "text": "<table border=1><tr><td>序号</td><td>品牌</td><td>产品名称</td><td>产品型号</td><td>产品描述</td><td>单价</td><td>数量</td><td>合计金额</td></tr><tr><td>1</td><td>锐捷</td><td>无线控制器</td><td>RG-WS6512</td><td>下一代无线控制器,自带8个光电复用口和4个SFP+万兆口;默认支持128个AP,可通过扩展License最大控制1152个AP;标配1个开关电源模块(PA70I),支持冗余热备功能。70W交流电源模块,支持1+1电源冗余,升级许可证License。</td><td></td><td></td><td></td></tr><tr><td>2</td><td>锐捷</td><td>无线AP</td><td>RG-AP820-L(V2)</td><td>802.11ax双路双频通用级放装型无线接入点;整机最大支持4条空间流,整机最高接入速率</td><td></td><td></td><td></td></tr></table>",
+      "bbox_image_px": [
+        156,
+        4807,
+        5156,
+        7942
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "html": "<!-- rd_ce66f547 p2 -->\n<!-- 表: 设备清单（跨页2-4，单位：人民币（元）；本页为表头及序号1-2行，单价/数量/合计金额各页均空白） -->\n<table border=\"1\">\n<tr><td>序号</td><td>品牌</td><td>产品名称</td><td>产品型号</td><td>产品描述</td><td>单价</td><td>数量</td><td>合计金额</td></tr>\n<tr><td>1</td><td>锐捷</td><td>无线控制器</td><td>RG-WS6512</td><td>下一代无线控制器，自带8个光电复用口和4个SFP+万兆口；默认支持128个AP，可通过扩展License最大控制1152个AP；标配1个开关电源模块(PA70I)，支持冗余热备功能。70W交流电源模块，支持1+1电源冗余，升级许可证License。</td><td></td><td></td><td></td></tr>\n<tr><td>2</td><td>锐捷</td><td>无线AP</td><td>RG-AP820-L(V2)</td><td>802.11ax双路双频通用级放装型无线接入点；整机最大支持4条空间流，整机最高接入速率</td><td></td><td></td><td></td></tr>\n</table>\n",
+      "bbox_pdf_pt": [
+        156.0,
+        4807.0,
+        5156.0,
+        7942.0
+      ],
+      "bbox_normalized": [
+        0.02705046,
+        0.54899497,
+        0.89405237,
+        0.90703518
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0012",
+      "type": "page_number",
+      "text": "1/22",
+      "bbox_image_px": [
+        2589,
+        7968,
+        2855,
+        8099
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        2589.0,
+        7968.0,
+        2855.0,
+        8099.0
+      ],
+      "bbox_normalized": [
+        0.44893359,
+        0.91000457,
+        0.49505809,
+        0.92496574
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p2.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

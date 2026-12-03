@@ -1,0 +1,289 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "标注_batch1",
+  "sample_id": "rd_67c51d420056",
+  "page": 2,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-26T03:59:24+00:00",
+  "base_signature_at_write": "9a36ea0913ad95da",
+  "signature": "3ace18f7cc037f7c",
+  "chain_blocks": 4,
+  "annotated_blocks": 4,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p2.0003",
+      "at": "2026-10-26T03:59:24+00:00",
+      "fields": [
+        "type",
+        "image→header"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p2.0003",
+      "type": "header",
+      "bbox_image_px": [
+        187.618,
+        12.815,
+        1047.432,
+        161.049
+      ],
+      "reading_order": 0,
+      "source_refs": [
+        "pdf.image.p2.0000"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0002",
+        "mineru.block.p2.0003",
+        "mineru.block.p2.0004",
+        "mineru.block.p2.0005",
+        "mineru.block.p2.0006",
+        "mineru.block.p2.0007",
+        "mineru.block.p2.0008",
+        "paddle.block.p2.0000",
+        "paddle.block.p2.0001"
+      ],
+      "type_candidates": [
+        "image"
+      ],
+      "issues": [],
+      "text": "",
+      "bbox_pdf_pt": [
+        89.9998,
+        6.151,
+        502.45,
+        77.3007
+      ],
+      "bbox_normalized": [
+        0.15118292,
+        0.00730616,
+        0.84402256,
+        0.09181813
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0000",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        179.654,
+        705.862,
+        215.855
+      ],
+      "reading_order": 1,
+      "source_refs": [
+        "pdf.line.p2.0000"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0000",
+        "paddle.block.p2.0002"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "地址：北京市西城区西直门外南路26 号院1 号",
+      "bbox_pdf_pt": [
+        90.1,
+        86.2308,
+        338.5999,
+        103.6067
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.10242531,
+        0.56878485,
+        0.12306442
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        294.241,
+        358.335,
+        330.443
+      ],
+      "reading_order": 2,
+      "source_refs": [
+        "pdf.line.p2.0001"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0001",
+        "paddle.block.p2.0003"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "邮编：100044",
+      "bbox_pdf_pt": [
+        90.1,
+        141.2306,
+        171.8922,
+        158.6069
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.16775428,
+        0.28874698,
+        0.18839396
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "footer",
+      "bbox_image_px": [
+        388.996,
+        1618.206,
+        852.401,
+        1645.356
+      ],
+      "reading_order": 3,
+      "source_refs": [
+        "pdf.line.p2.0002"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0009",
+        "paddle.block.p2.0004"
+      ],
+      "type_candidates": [
+        "footer"
+      ],
+      "issues": [],
+      "text": "© 奇安信集团 股票简称：奇安信 股票代码：688561",
+      "cross_page_role_evidence": {
+        "candidate_role": "footer",
+        "repeat_count": 19,
+        "document_page_count": 19,
+        "at_expected_edge": true
+      },
+      "bbox_pdf_pt": [
+        186.6002,
+        776.711,
+        408.8942,
+        789.7425
+      ],
+      "bbox_normalized": [
+        0.31345367,
+        0.92258039,
+        0.68686624,
+        0.93805929
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p2.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.image.p2.0000"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.image.p2.0000"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0000": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0000",
+            "paddle.block.p2.0002"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0000",
+          "evidence_refs": [
+            "pdf.line.p2.0000"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0000"
+          ]
+        }
+      },
+      "candidate.block.p2.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0001",
+            "paddle.block.p2.0003"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0001",
+          "evidence_refs": [
+            "pdf.line.p2.0001"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0001"
+          ]
+        }
+      },
+      "candidate.block.p2.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_page_repeated_marginal_role",
+          "evidence_refs": [
+            "mineru.block.p2.0009",
+            "paddle.block.p2.0004"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0009",
+          "evidence_refs": [
+            "pdf.line.p2.0002"
+          ]
+        },
+        "text": {
+          "status": "CHECK",
+          "method": "pdf_text_unusable_model_text_kept",
+          "evidence_refs": [
+            "pdf.line.p2.0002"
+          ]
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 1,
+    "errors": []
+  }
+}

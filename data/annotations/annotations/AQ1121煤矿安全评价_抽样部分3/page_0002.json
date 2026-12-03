@@ -1,0 +1,268 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "AQ1121煤矿安全评价_抽样部分3",
+  "page": 2,
+  "annotator": "anonymous",
+  "revision": 5,
+  "updated_at": "2026-10-22T15:08:23+00:00",
+  "base_signature_at_write": "604adc7cf4fb25c6",
+  "signature": "9bb2e43921f0d075",
+  "chain_blocks": 5,
+  "annotated_blocks": 4,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0002",
+      "at": "2026-10-22T15:07:44+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0002",
+      "at": "2026-10-22T15:08:00+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "delete",
+      "block_id": "candidate.block.p2.0003",
+      "at": "2026-10-22T15:08:06+00:00",
+      "fields": [
+        "deleted"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p2.0005",
+      "at": "2026-10-22T15:08:16+00:00",
+      "fields": [
+        "order 4→2"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0002",
+      "at": "2026-10-22T15:08:23+00:00",
+      "fields": [
+        "cross_page_table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "header",
+      "text": "AQ/T 1121—2023",
+      "bbox_image_px": [
+        1244,
+        196,
+        1480,
+        232
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        1244.0,
+        196.0,
+        1480.0,
+        232.0
+      ],
+      "bbox_normalized": [
+        0.75211608,
+        0.08379649,
+        0.89480048,
+        0.09918769
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0005",
+      "type": "table_caption",
+      "text": "表 G.1 (续)",
+      "bbox_image_px": [
+        756,
+        295,
+        915,
+        330
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "parent_id": "candidate.block.p2.0002",
+      "bbox_pdf_pt": [
+        756.0,
+        295.0,
+        915.0,
+        330.0
+      ],
+      "bbox_normalized": [
+        0.45707376,
+        0.12612227,
+        0.55320435,
+        0.14108593
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "table",
+      "text": "<table><tr><td>序号</td><td>项目</td><td>检查内容</td><td>检查依据</td><td>现状描述</td><td>存在问题</td><td>整改措施</td></tr><tr><td>173</td><td>职业危害检测评价</td><td>开展职业病危害因素日常监测，配备监测人员及设备；每年进行1次作业场所职业病危害因素检测，每3年进行1次职业病危害现状评价。检测、评价结果存入煤矿企业职业卫生档案，定期向从业人员公布</td><td>《煤矿安全规程》第638条</td><td></td><td></td><td></td></tr><tr><td>174</td><td>健康监护</td><td>按照国家有关规定，对从业人员上岗前、在岗期间和离岗时进行职业健康检查，建立职业健康档案，并将检查结果书面告知从业人员</td><td>《煤矿安全规程》第663条</td><td></td><td></td><td></td></tr><tr><td>175</td><td>治疗安置</td><td>对检查出职业禁忌证和职业相关健康损害的从业人员，调离接害岗位，妥善安置；对已确诊的职业病人，及时给予治理、康复和定期检查，做好职业病报告工作</td><td>《煤矿安全规程》第665条</td><td></td><td></td><td></td></tr></table>",
+      "bbox_image_px": [
+        190,
+        360,
+        1482,
+        1020
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "html": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>煤矿安全检查表</title>\n  <style>\n    table {\n      width: 100%;\n      border-collapse: collapse;\n    }\n    th, td {\n      border: 1px solid #333;\n      padding: 8px;\n      vertical-align: middle;\n    }\n    th, caption {\n      text-align: center;\n    }\n    .center {\n      text-align: center;\n    }\n  </style>\n</head>\n<body>\n<table>\n  \n  <thead>\n    <tr>\n      <th>序号</th>\n      <th>项目</th>\n      <th>检查内容</th>\n      <th>检查依据</th>\n      <th>现状描述</th>\n      <th>存在问题</th>\n      <th>整改措施</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td class=\"center\">173</td>\n      <td class=\"center\">职业危害检测评价</td>\n      <td>开展职业病危害因素日常监测，配备监测人员及设备；每年进行1次作业场所职业病危害因素检测，每3年进行1次职业病危害现状评价。检测、评价结果存入煤矿企业职业卫生档案，定期向从业人员公布</td>\n      <td>《煤矿安全规程》第638条</td>\n      <td></td>\n      <td></td>\n      <td></td>\n    </tr>\n    <tr>\n      <td class=\"center\">174</td>\n      <td class=\"center\">健康监护</td>\n      <td>按照国家有关规定，对从业人员上岗前、在岗期间和离岗时进行职业健康检查，建立职业健康档案，并将检查结果书面告知从业人员</td>\n      <td>《煤矿安全规程》第663条</td>\n      <td></td>\n      <td></td>\n      <td></td>\n    </tr>\n    <tr>\n      <td class=\"center\">175</td>\n      <td class=\"center\">治疗安置</td>\n      <td>对检查出职业禁忌证和职业相关健康损害的从业人员，调离接害岗位，妥善安置；对已确诊的职业病人，及时给予治疗、康复和定期检查，做好职业病报告工作</td>\n      <td>《煤矿安全规程》第665条</td>\n      <td></td>\n      <td></td>\n      <td></td>\n    </tr>\n  </tbody>\n</table>\n</body>\n</html>\n",
+      "cross_page_table": {
+        "continues_block_id": "candidate.block.p1.0003",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        190.0,
+        360.0,
+        1482.0,
+        1020.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.15391193,
+        0.89600967,
+        0.4360838
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0004",
+      "type": "page_number",
+      "text": "67",
+      "bbox_image_px": [
+        1432,
+        2154,
+        1459,
+        2178
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        1432.0,
+        2154.0,
+        1459.0,
+        2178.0
+      ],
+      "bbox_normalized": [
+        0.86577993,
+        0.92090637,
+        0.88210399,
+        0.93116717
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p2.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

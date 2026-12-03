@@ -1,0 +1,908 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "AQ1121煤矿安全评价_抽样部分2",
+  "page": 4,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-22T14:42:40+00:00",
+  "base_signature_at_write": "505a823c788b4542",
+  "signature": "d661344b0c95f08c",
+  "chain_blocks": 20,
+  "annotated_blocks": 20,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p4.0003",
+      "at": "2026-10-22T14:42:37+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p4.0004",
+      "at": "2026-10-22T14:42:40+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p4.0001",
+      "type": "header",
+      "text": "AQ/T 1121—2023",
+      "bbox_image_px": [
+        170,
+        196,
+        412,
+        232
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        170.0,
+        196.0,
+        412.0,
+        232.0
+      ],
+      "bbox_normalized": [
+        0.10278114,
+        0.08379649,
+        0.24909311,
+        0.09918769
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0002",
+      "type": "title",
+      "text": "附录 E",
+      "bbox_image_px": [
+        744,
+        339,
+        890,
+        372
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "level": 2,
+      "bbox_pdf_pt": [
+        744.0,
+        339.0,
+        890.0,
+        372.0
+      ],
+      "bbox_normalized": [
+        0.44981862,
+        0.14493373,
+        0.53808948,
+        0.15904233
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0003",
+      "type": "title",
+      "text": "(规范性)",
+      "bbox_image_px": [
+        754,
+        384,
+        875,
+        416
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "level": 2,
+      "bbox_pdf_pt": [
+        754.0,
+        384.0,
+        875.0,
+        416.0
+      ],
+      "bbox_normalized": [
+        0.45586457,
+        0.16417272,
+        0.52902056,
+        0.17785378
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0004",
+      "type": "title",
+      "text": "露天煤矿安全现状评价单元划分",
+      "bbox_image_px": [
+        607,
+        426,
+        1022,
+        461
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "level": 2,
+      "bbox_pdf_pt": [
+        607.0,
+        426.0,
+        1022.0,
+        461.0
+      ],
+      "bbox_normalized": [
+        0.36698912,
+        0.18212912,
+        0.61789601,
+        0.19709277
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0005",
+      "type": "text",
+      "text": "E.1 安全管理单元。",
+      "bbox_image_px": [
+        167,
+        494,
+        445,
+        529
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        167.0,
+        494.0,
+        445.0,
+        529.0
+      ],
+      "bbox_normalized": [
+        0.10096735,
+        0.21120137,
+        0.26904474,
+        0.22616503
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0006",
+      "type": "text",
+      "text": "E.2 地质勘探与地质灾害防治单元",
+      "bbox_image_px": [
+        169,
+        538,
+        640,
+        571
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        169.0,
+        538.0,
+        640.0,
+        571.0
+      ],
+      "bbox_normalized": [
+        0.10217654,
+        0.23001283,
+        0.38694075,
+        0.24412142
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0007",
+      "type": "text",
+      "text": "E.3 采剥单元。",
+      "bbox_image_px": [
+        169,
+        580,
+        384,
+        615
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        169.0,
+        580.0,
+        384.0,
+        615.0
+      ],
+      "bbox_normalized": [
+        0.10217654,
+        0.24796922,
+        0.23216445,
+        0.26293288
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0008",
+      "type": "text",
+      "text": "E.4 运输单元。",
+      "bbox_image_px": [
+        169,
+        627,
+        384,
+        660
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        169.0,
+        627.0,
+        384.0,
+        660.0
+      ],
+      "bbox_normalized": [
+        0.10217654,
+        0.26806327,
+        0.23216445,
+        0.28217187
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0009",
+      "type": "text",
+      "text": "E. 5 排土单元。",
+      "bbox_image_px": [
+        169,
+        669,
+        384,
+        704
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        169.0,
+        669.0,
+        384.0,
+        704.0
+      ],
+      "bbox_normalized": [
+        0.10217654,
+        0.28601967,
+        0.23216445,
+        0.30098333
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0010",
+      "type": "text",
+      "text": "E.6 边坡稳定单元。",
+      "bbox_image_px": [
+        169,
+        713,
+        440,
+        746
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        169.0,
+        713.0,
+        440.0,
+        746.0
+      ],
+      "bbox_normalized": [
+        0.10217654,
+        0.30483112,
+        0.26602177,
+        0.31893972
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0011",
+      "type": "text",
+      "text": "E.7 防治水单元。",
+      "bbox_image_px": [
+        169,
+        755,
+        410,
+        791
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        169.0,
+        755.0,
+        410.0,
+        791.0
+      ],
+      "bbox_normalized": [
+        0.10217654,
+        0.32278752,
+        0.24788392,
+        0.33817871
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0012",
+      "type": "text",
+      "text": "E.8 防灭火单元。",
+      "bbox_image_px": [
+        169,
+        800,
+        414,
+        833
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        169.0,
+        800.0,
+        414.0,
+        833.0
+      ],
+      "bbox_normalized": [
+        0.10217654,
+        0.34202651,
+        0.2503023,
+        0.3561351
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0013",
+      "type": "text",
+      "text": "E.9 粉尘防治单元。",
+      "bbox_image_px": [
+        169,
+        844,
+        440,
+        877
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        169.0,
+        844.0,
+        440.0,
+        877.0
+      ],
+      "bbox_normalized": [
+        0.10217654,
+        0.36083796,
+        0.26602177,
+        0.37494656
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0014",
+      "type": "text",
+      "text": "E. 10 爆炸物品贮存运输与使用单元。",
+      "bbox_image_px": [
+        169,
+        886,
+        658,
+        919
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "bbox_pdf_pt": [
+        169.0,
+        886.0,
+        658.0,
+        919.0
+      ],
+      "bbox_normalized": [
+        0.10217654,
+        0.37879436,
+        0.39782346,
+        0.39290295
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0015",
+      "type": "text",
+      "text": "E. 11 电气单元(含通信)。",
+      "bbox_image_px": [
+        169,
+        931,
+        514,
+        966
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "bbox_pdf_pt": [
+        169.0,
+        931.0,
+        514.0,
+        966.0
+      ],
+      "bbox_normalized": [
+        0.10217654,
+        0.39803335,
+        0.31076179,
+        0.41299701
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0016",
+      "type": "text",
+      "text": "E. 12 设备检修单元。",
+      "bbox_image_px": [
+        169,
+        973,
+        455,
+        1008
+      ],
+      "source_refs": [],
+      "reading_order": 15,
+      "bbox_pdf_pt": [
+        169.0,
+        973.0,
+        455.0,
+        1008.0
+      ],
+      "bbox_normalized": [
+        0.10217654,
+        0.41598974,
+        0.27509069,
+        0.4309534
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0017",
+      "type": "text",
+      "text": "E. 13 总平面布置单元(含生产系统)",
+      "bbox_image_px": [
+        169,
+        1017,
+        658,
+        1053
+      ],
+      "source_refs": [],
+      "reading_order": 16,
+      "bbox_pdf_pt": [
+        169.0,
+        1017.0,
+        658.0,
+        1053.0
+      ],
+      "bbox_normalized": [
+        0.10217654,
+        0.4348012,
+        0.39782346,
+        0.45019239
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0018",
+      "type": "text",
+      "text": "E. 14 应急救援单元。",
+      "bbox_image_px": [
+        169,
+        1062,
+        455,
+        1097
+      ],
+      "source_refs": [],
+      "reading_order": 17,
+      "bbox_pdf_pt": [
+        169.0,
+        1062.0,
+        455.0,
+        1097.0
+      ],
+      "bbox_normalized": [
+        0.10217654,
+        0.45404019,
+        0.27509069,
+        0.46900385
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0019",
+      "type": "text",
+      "text": "E. 15 职业病危害防治单元",
+      "bbox_image_px": [
+        169,
+        1106,
+        549,
+        1139
+      ],
+      "source_refs": [],
+      "reading_order": 18,
+      "bbox_pdf_pt": [
+        169.0,
+        1106.0,
+        549.0,
+        1139.0
+      ],
+      "bbox_normalized": [
+        0.10217654,
+        0.47285165,
+        0.33192261,
+        0.48696024
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0020",
+      "type": "page_number",
+      "text": "18",
+      "bbox_image_px": [
+        192,
+        2154,
+        220,
+        2178
+      ],
+      "source_refs": [],
+      "reading_order": 19,
+      "bbox_pdf_pt": [
+        192.0,
+        2154.0,
+        220.0,
+        2178.0
+      ],
+      "bbox_normalized": [
+        0.11608222,
+        0.92090637,
+        0.13301088,
+        0.93116717
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p4.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0016": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0017": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0018": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0019": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0020": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

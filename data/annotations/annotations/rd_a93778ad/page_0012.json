@@ -1,0 +1,423 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_a93778ad",
+  "page": 12,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-26T08:47:16+00:00",
+  "base_signature_at_write": "5abd0324ae0d4896",
+  "signature": "e38ed129769850d4",
+  "chain_blocks": 9,
+  "annotated_blocks": 9,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p12.0006",
+      "at": "2026-10-26T08:47:16+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p12.0001",
+      "type": "text",
+      "text": "要为空",
+      "bbox_image_px": [
+        303,
+        203,
+        405,
+        239
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        303.0,
+        203.0,
+        405.0,
+        239.0
+      ],
+      "bbox_normalized": [
+        0.18319226,
+        0.08678923,
+        0.24486094,
+        0.10218042
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0002",
+      "type": "text",
+      "text": "上述确认完后 查下面的 sql",
+      "bbox_image_px": [
+        303,
+        276,
+        685,
+        318
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        303.0,
+        276.0,
+        685.0,
+        318.0
+      ],
+      "bbox_normalized": [
+        0.18319226,
+        0.11799914,
+        0.41414752,
+        0.13595554
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0003",
+      "type": "text",
+      "text": "-- 2. 再用上面 sql 的 id 查设备通道关系",
+      "bbox_image_px": [
+        303,
+        372,
+        877,
+        414
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        303.0,
+        372.0,
+        877.0,
+        414.0
+      ],
+      "bbox_normalized": [
+        0.18319226,
+        0.15904233,
+        0.53022975,
+        0.17699872
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0004",
+      "type": "text",
+      "text": "select id,td_name,td_code,dev_id,dev_item_id,dev_code,subsystem_code\n\nfrom np_bas_device_passage where dev_id = 84694628 and status = 1;",
+      "bbox_image_px": [
+        241,
+        496,
+        1413,
+        627
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        241.0,
+        496.0,
+        1413.0,
+        627.0
+      ],
+      "bbox_normalized": [
+        0.14570738,
+        0.21205643,
+        0.85429262,
+        0.26806327
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0005",
+      "type": "text",
+      "text": "注意：dev_id = 84694628 dev_id 是语句 1 查到的通道 id，如果查出来发现旧项目车道已经被删除，或者 3.x 服务器异常无法解绑的情况，只能转单让天启集中管控研发删除。",
+      "bbox_image_px": [
+        301,
+        709,
+        1413,
+        912
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        301.0,
+        709.0,
+        1413.0,
+        912.0
+      ],
+      "bbox_normalized": [
+        0.18198307,
+        0.30312099,
+        0.85429262,
+        0.38991022
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0006",
+      "type": "title",
+      "text": "12、云停车的项目，如何配置第三方二维码（第三方支付链接怎么配置）",
+      "bbox_image_px": [
+        245,
+        975,
+        1323,
+        1017
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "level": 1,
+      "bbox_pdf_pt": [
+        245.0,
+        975.0,
+        1323.0,
+        1017.0
+      ],
+      "bbox_normalized": [
+        0.14812576,
+        0.41684481,
+        0.79987908,
+        0.4348012
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0007",
+      "type": "text",
+      "text": "云停车第三方支付二维码链接配置如下：",
+      "bbox_image_px": [
+        349,
+        1076,
+        892,
+        1113
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        349.0,
+        1076.0,
+        892.0,
+        1113.0
+      ],
+      "bbox_normalized": [
+        0.21100363,
+        0.46002565,
+        0.53929867,
+        0.47584438
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0008",
+      "type": "text",
+      "text": "1、使用第三方支付，客户那边提供链接，我们需要提供设备 ID 这种情况，云停车的项目，需要去车场管理-对应的通道下面，找到设备编号（运维平台和天启平台都可以查），如下图所示(图 1 是运维平台，图 2 是天启平台)：这种格式提供给客户，\n\n如:29010000189919846200101100000000",
+      "bbox_image_px": [
+        347,
+        1144,
+        1403,
+        1443
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        347.0,
+        1144.0,
+        1403.0,
+        1443.0
+      ],
+      "bbox_normalized": [
+        0.20979444,
+        0.48909791,
+        0.84824667,
+        0.61693031
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0009",
+      "type": "text",
+      "text": "图1",
+      "bbox_image_px": [
+        867,
+        1483,
+        936,
+        1520
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        867.0,
+        1483.0,
+        936.0,
+        1520.0
+      ],
+      "bbox_normalized": [
+        0.5241838,
+        0.63403164,
+        0.56590085,
+        0.64985036
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p12.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

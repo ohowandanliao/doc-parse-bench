@@ -1,0 +1,2237 @@
+{
+  "status": "PASS",
+  "sample_id": "rd_76d1c727d47d",
+  "page": 28,
+  "task_count": 2,
+  "trace_count": 2,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_76d1c727d47d",
+    "page": 28,
+    "revision": 2,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p28.0086",
+        "type": "header",
+        "bbox_image_px": [
+          1648.021,
+          27.604,
+          1933.646,
+          70.625
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.image.p28.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p28.0005",
+          "paddle.block.p28.0001"
+        ],
+        "type_candidates": [
+          "header"
+        ],
+        "issues": [],
+        "bbox_pdf_pt": [
+          791.0501,
+          13.2499,
+          928.1501,
+          33.9
+        ],
+        "bbox_normalized": [
+          0.8240105,
+          0.02453689,
+          0.966823,
+          0.06277778
+        ],
+        "text": "ITG 国贸期货",
+        "cross_page_role_evidence": {
+          "candidate_role": "header",
+          "repeat_count": 8,
+          "document_page_count": 38,
+          "at_expected_edge": true
+        }
+      },
+      {
+        "block_id": "candidate.block.p28.0000",
+        "type": "title",
+        "bbox_image_px": [
+          59.0,
+          28.454,
+          334.0,
+          94.004
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p28.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p28.0004",
+          "paddle.block.p28.0000"
+        ],
+        "type_candidates": [
+          "header",
+          "title"
+        ],
+        "issues": [],
+        "text": "仓单及交割",
+        "bbox_pdf_pt": [
+          28.32,
+          13.6579,
+          160.32,
+          45.1219
+        ],
+        "bbox_normalized": [
+          0.0295,
+          0.02529244,
+          0.167,
+          0.08355911
+        ],
+        "level": 2
+      },
+      {
+        "block_id": "candidate.block.p28.0001",
+        "type": "image_caption",
+        "bbox_image_px": [
+          387.042,
+          158.592,
+          638.104,
+          191.367
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p28.0001"
+        ],
+        "support_refs": [
+          "paddle.block.p28.0002"
+        ],
+        "type_candidates": [
+          "image_caption",
+          "table_caption",
+          "text",
+          "title"
+        ],
+        "issues": [],
+        "text": "LPG期货持仓总量：手",
+        "bbox_pdf_pt": [
+          185.7802,
+          76.1242,
+          306.2899,
+          91.8562
+        ],
+        "bbox_normalized": [
+          0.193521,
+          0.14097067,
+          0.319052,
+          0.170104
+        ],
+        "parent_id": "candidate.block.p28.0003"
+      },
+      {
+        "block_id": "candidate.block.p28.0003",
+        "type": "chart",
+        "bbox_image_px": [
+          54.921,
+          199.604,
+          970.275,
+          596.312
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.drawing.p28.0006",
+          "pdf.drawing.p28.0057",
+          "pdf.drawing.p28.0058",
+          "pdf.drawing.p28.0059",
+          "pdf.drawing.p28.0060",
+          "pdf.drawing.p28.0061",
+          "pdf.drawing.p28.0062",
+          "pdf.drawing.p28.0063",
+          "pdf.drawing.p28.0064",
+          "pdf.drawing.p28.0065",
+          "pdf.drawing.p28.0066",
+          "pdf.drawing.p28.0067"
+        ],
+        "support_refs": [
+          "mineru.block.p28.0000",
+          "paddle.block.p28.0003"
+        ],
+        "type_candidates": [
+          "chart"
+        ],
+        "issues": [],
+        "bbox_pdf_pt": [
+          26.3621,
+          95.8099,
+          465.732,
+          286.2298
+        ],
+        "bbox_normalized": [
+          0.0274605,
+          0.17742578,
+          0.4851375,
+          0.53005511
+        ]
+      },
+      {
+        "block_id": "candidate.block.p28.0006",
+        "type": "image_caption",
+        "bbox_image_px": [
+          412.104,
+          601.592,
+          613.104,
+          634.367
+        ],
+        "reading_order": 4,
+        "source_refs": [
+          "pdf.line.p28.0040"
+        ],
+        "support_refs": [
+          "paddle.block.p28.0004"
+        ],
+        "type_candidates": [
+          "image_caption",
+          "table_caption",
+          "text",
+          "title"
+        ],
+        "issues": [],
+        "text": "LPG仓单数量：手",
+        "bbox_pdf_pt": [
+          197.8099,
+          288.7642,
+          294.2899,
+          304.4962
+        ],
+        "bbox_normalized": [
+          0.206052,
+          0.53474844,
+          0.306552,
+          0.56388178
+        ],
+        "parent_id": "candidate.block.p28.0007"
+      },
+      {
+        "block_id": "candidate.block.p28.0007",
+        "type": "chart",
+        "bbox_image_px": [
+          54.921,
+          642.521,
+          971.313,
+          1038.19
+        ],
+        "reading_order": 5,
+        "source_refs": [
+          "pdf.drawing.p28.0010",
+          "pdf.drawing.p28.0042",
+          "pdf.drawing.p28.0043",
+          "pdf.drawing.p28.0044",
+          "pdf.drawing.p28.0045",
+          "pdf.drawing.p28.0046",
+          "pdf.drawing.p28.0047",
+          "pdf.drawing.p28.0048",
+          "pdf.drawing.p28.0049",
+          "pdf.drawing.p28.0050",
+          "pdf.drawing.p28.0051",
+          "pdf.drawing.p28.0052"
+        ],
+        "support_refs": [
+          "mineru.block.p28.0001",
+          "paddle.block.p28.0005"
+        ],
+        "type_candidates": [
+          "chart"
+        ],
+        "issues": [],
+        "bbox_pdf_pt": [
+          26.3621,
+          308.4101,
+          466.2302,
+          498.3312
+        ],
+        "bbox_normalized": [
+          0.0274605,
+          0.57112978,
+          0.4856565,
+          0.92283556
+        ]
+      },
+      {
+        "block_id": "candidate.block.p28.0070",
+        "type": "footer",
+        "bbox_image_px": [
+          99.281,
+          1004.55,
+          107.915,
+          1020.588
+        ],
+        "text": "0",
+        "reading_order": 6,
+        "source_refs": [
+          "pdf.line.p28.0064"
+        ],
+        "support_refs": [],
+        "type_candidates": [
+          "footer"
+        ],
+        "issues": [
+          "model_missed_pdf_text"
+        ],
+        "bbox_pdf_pt": [
+          47.6549,
+          482.184,
+          51.7992,
+          489.8822
+        ],
+        "bbox_normalized": [
+          0.0496405,
+          0.89293333,
+          0.0539575,
+          0.90718933
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "footer",
+          "repeat_count": 23,
+          "document_page_count": 38,
+          "at_expected_edge": true
+        }
+      },
+      {
+        "block_id": "candidate.block.p28.0072",
+        "type": "footer",
+        "bbox_image_px": [
+          102.084,
+          1020.887,
+          144.475,
+          1035.375
+        ],
+        "text": "01-01",
+        "reading_order": 7,
+        "source_refs": [
+          "pdf.line.p28.0066"
+        ],
+        "support_refs": [],
+        "type_candidates": [
+          "footer"
+        ],
+        "issues": [
+          "model_missed_pdf_text"
+        ],
+        "bbox_pdf_pt": [
+          49.0003,
+          490.0258,
+          69.348,
+          496.98
+        ],
+        "bbox_normalized": [
+          0.051042,
+          0.90745511,
+          0.0722375,
+          0.92033333
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "footer",
+          "repeat_count": 52,
+          "document_page_count": 38,
+          "at_expected_edge": true
+        }
+      },
+      {
+        "block_id": "candidate.block.p28.0073",
+        "type": "footer",
+        "bbox_image_px": [
+          232.863,
+          1020.887,
+          275.461,
+          1035.375
+        ],
+        "text": "03-02",
+        "reading_order": 8,
+        "source_refs": [
+          "pdf.line.p28.0067"
+        ],
+        "support_refs": [],
+        "type_candidates": [
+          "footer"
+        ],
+        "issues": [
+          "model_missed_pdf_text"
+        ],
+        "bbox_pdf_pt": [
+          111.7742,
+          490.0258,
+          132.2213,
+          496.98
+        ],
+        "bbox_normalized": [
+          0.1164315,
+          0.90745511,
+          0.1377305,
+          0.92033333
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "footer",
+          "repeat_count": 53,
+          "document_page_count": 38,
+          "at_expected_edge": true
+        }
+      },
+      {
+        "block_id": "candidate.block.p28.0074",
+        "type": "footer",
+        "bbox_image_px": [
+          363.692,
+          1020.887,
+          406.082,
+          1035.375
+        ],
+        "text": "05-01",
+        "reading_order": 9,
+        "source_refs": [
+          "pdf.line.p28.0068"
+        ],
+        "support_refs": [],
+        "type_candidates": [
+          "footer"
+        ],
+        "issues": [
+          "model_missed_pdf_text"
+        ],
+        "bbox_pdf_pt": [
+          174.5722,
+          490.0258,
+          194.9194,
+          496.98
+        ],
+        "bbox_normalized": [
+          0.181846,
+          0.90745511,
+          0.203041,
+          0.92033333
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "footer",
+          "repeat_count": 53,
+          "document_page_count": 38,
+          "at_expected_edge": true
+        }
+      },
+      {
+        "block_id": "candidate.block.p28.0075",
+        "type": "footer",
+        "bbox_image_px": [
+          494.461,
+          1020.887,
+          536.851,
+          1035.375
+        ],
+        "text": "06-30",
+        "reading_order": 10,
+        "source_refs": [
+          "pdf.line.p28.0069"
+        ],
+        "support_refs": [],
+        "type_candidates": [
+          "footer"
+        ],
+        "issues": [
+          "model_missed_pdf_text"
+        ],
+        "bbox_pdf_pt": [
+          237.3413,
+          490.0258,
+          257.6885,
+          496.98
+        ],
+        "bbox_normalized": [
+          0.2472305,
+          0.90745511,
+          0.2684255,
+          0.92033333
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "footer",
+          "repeat_count": 53,
+          "document_page_count": 38,
+          "at_expected_edge": true
+        }
+      },
+      {
+        "block_id": "candidate.block.p28.0076",
+        "type": "footer",
+        "bbox_image_px": [
+          625.249,
+          1020.887,
+          667.64,
+          1035.375
+        ],
+        "text": "08-29",
+        "reading_order": 11,
+        "source_refs": [
+          "pdf.line.p28.0070"
+        ],
+        "support_refs": [],
+        "type_candidates": [
+          "footer"
+        ],
+        "issues": [
+          "model_missed_pdf_text"
+        ],
+        "bbox_pdf_pt": [
+          300.1195,
+          490.0258,
+          320.4672,
+          496.98
+        ],
+        "bbox_normalized": [
+          0.3126245,
+          0.90745511,
+          0.33382,
+          0.92033333
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "footer",
+          "repeat_count": 53,
+          "document_page_count": 38,
+          "at_expected_edge": true
+        }
+      },
+      {
+        "block_id": "candidate.block.p28.0077",
+        "type": "footer",
+        "bbox_image_px": [
+          756.078,
+          1020.887,
+          798.469,
+          1035.375
+        ],
+        "text": "10-28",
+        "reading_order": 12,
+        "source_refs": [
+          "pdf.line.p28.0071"
+        ],
+        "support_refs": [],
+        "type_candidates": [
+          "footer"
+        ],
+        "issues": [
+          "model_missed_pdf_text"
+        ],
+        "bbox_pdf_pt": [
+          362.9174,
+          490.0258,
+          383.2651,
+          496.98
+        ],
+        "bbox_normalized": [
+          0.378039,
+          0.90745511,
+          0.3992345,
+          0.92033333
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "footer",
+          "repeat_count": 53,
+          "document_page_count": 38,
+          "at_expected_edge": true
+        }
+      },
+      {
+        "block_id": "candidate.block.p28.0078",
+        "type": "footer",
+        "bbox_image_px": [
+          886.847,
+          1020.887,
+          929.238,
+          1035.375
+        ],
+        "text": "12-27",
+        "reading_order": 13,
+        "source_refs": [
+          "pdf.line.p28.0072"
+        ],
+        "support_refs": [],
+        "type_candidates": [
+          "footer"
+        ],
+        "issues": [
+          "model_missed_pdf_text"
+        ],
+        "bbox_pdf_pt": [
+          425.6866,
+          490.0258,
+          446.0342,
+          496.98
+        ],
+        "bbox_normalized": [
+          0.4434235,
+          0.90745511,
+          0.464619,
+          0.92033333
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "footer",
+          "repeat_count": 51,
+          "document_page_count": 38,
+          "at_expected_edge": true
+        }
+      },
+      {
+        "block_id": "candidate.block.p28.0087",
+        "type": "image",
+        "bbox_image_px": [
+          56.458,
+          1044.271,
+          314.688,
+          1107.083
+        ],
+        "reading_order": 14,
+        "source_refs": [
+          "pdf.image.p28.0001"
+        ],
+        "support_refs": [
+          "mineru.block.p28.0006",
+          "mineru.block.p28.0007",
+          "mineru.block.p28.0008",
+          "paddle.block.p28.0010"
+        ],
+        "type_candidates": [
+          "image"
+        ],
+        "issues": [],
+        "content_role": "footer",
+        "bbox_pdf_pt": [
+          27.0998,
+          501.2501,
+          151.0502,
+          531.3998
+        ],
+        "bbox_normalized": [
+          0.028229,
+          0.92824089,
+          0.157344,
+          0.98407378
+        ]
+      },
+      {
+        "block_id": "candidate.block.p28.0002",
+        "type": "image_caption",
+        "bbox_image_px": [
+          1349.104,
+          158.592,
+          1625.104,
+          191.367
+        ],
+        "reading_order": 15,
+        "source_refs": [
+          "pdf.line.p28.0002"
+        ],
+        "support_refs": [
+          "paddle.block.p28.0006"
+        ],
+        "type_candidates": [
+          "image_caption",
+          "table_caption",
+          "text",
+          "title"
+        ],
+        "issues": [],
+        "text": "LPG主力合约持仓量：手",
+        "bbox_pdf_pt": [
+          647.5699,
+          76.1242,
+          780.0499,
+          91.8562
+        ],
+        "bbox_normalized": [
+          0.674552,
+          0.14097067,
+          0.812552,
+          0.170104
+        ],
+        "parent_id": "candidate.block.p28.0004"
+      },
+      {
+        "block_id": "candidate.block.p28.0004",
+        "type": "chart",
+        "bbox_image_px": [
+          1029.333,
+          199.604,
+          1944.688,
+          596.312
+        ],
+        "reading_order": 16,
+        "source_refs": [
+          "pdf.drawing.p28.0007",
+          "pdf.drawing.p28.0072",
+          "pdf.drawing.p28.0073",
+          "pdf.drawing.p28.0074",
+          "pdf.drawing.p28.0075",
+          "pdf.drawing.p28.0076",
+          "pdf.drawing.p28.0077",
+          "pdf.drawing.p28.0078",
+          "pdf.drawing.p28.0079",
+          "pdf.drawing.p28.0080",
+          "pdf.drawing.p28.0081",
+          "pdf.drawing.p28.0082"
+        ],
+        "support_refs": [
+          "mineru.block.p28.0002",
+          "paddle.block.p28.0007"
+        ],
+        "type_candidates": [
+          "chart"
+        ],
+        "issues": [],
+        "bbox_pdf_pt": [
+          494.0798,
+          95.8099,
+          933.4502,
+          286.2298
+        ],
+        "bbox_normalized": [
+          0.5146665,
+          0.17742578,
+          0.972344,
+          0.53005511
+        ]
+      },
+      {
+        "block_id": "candidate.block.p28.0005",
+        "type": "image_caption",
+        "bbox_image_px": [
+          1374.104,
+          601.592,
+          1600.104,
+          634.367
+        ],
+        "reading_order": 17,
+        "source_refs": [
+          "pdf.line.p28.0041"
+        ],
+        "support_refs": [
+          "paddle.block.p28.0008"
+        ],
+        "type_candidates": [
+          "image_caption",
+          "table_caption",
+          "text",
+          "title"
+        ],
+        "issues": [],
+        "text": "LPG当月交割量：手",
+        "bbox_pdf_pt": [
+          659.5699,
+          288.7642,
+          768.0499,
+          304.4962
+        ],
+        "bbox_normalized": [
+          0.687052,
+          0.53474844,
+          0.800052,
+          0.56388178
+        ],
+        "parent_id": "candidate.block.p28.0008"
+      },
+      {
+        "block_id": "candidate.block.p28.0008",
+        "type": "chart",
+        "bbox_image_px": [
+          1028.292,
+          642.521,
+          1944.687,
+          1038.19
+        ],
+        "reading_order": 18,
+        "source_refs": [
+          "pdf.drawing.p28.0011",
+          "pdf.drawing.p28.0028",
+          "pdf.drawing.p28.0029",
+          "pdf.drawing.p28.0030",
+          "pdf.drawing.p28.0031",
+          "pdf.drawing.p28.0032",
+          "pdf.drawing.p28.0033",
+          "pdf.drawing.p28.0034",
+          "pdf.drawing.p28.0035",
+          "pdf.drawing.p28.0036",
+          "pdf.drawing.p28.0037",
+          "pdf.drawing.p28.0038"
+        ],
+        "support_refs": [
+          "mineru.block.p28.0003",
+          "paddle.block.p28.0009"
+        ],
+        "type_candidates": [
+          "chart"
+        ],
+        "issues": [],
+        "bbox_pdf_pt": [
+          493.5802,
+          308.4101,
+          933.4498,
+          498.3312
+        ],
+        "bbox_normalized": [
+          0.514146,
+          0.57112978,
+          0.9723435,
+          0.92283556
+        ]
+      },
+      {
+        "block_id": "candidate.block.p28.0071",
+        "type": "footer",
+        "bbox_image_px": [
+          1065.382,
+          1004.55,
+          1073.975,
+          1020.588
+        ],
+        "text": "0",
+        "reading_order": 19,
+        "source_refs": [
+          "pdf.line.p28.0065"
+        ],
+        "support_refs": [],
+        "type_candidates": [
+          "footer"
+        ],
+        "issues": [
+          "model_missed_pdf_text"
+        ],
+        "bbox_pdf_pt": [
+          511.3834,
+          482.184,
+          515.508,
+          489.8822
+        ],
+        "bbox_normalized": [
+          0.532691,
+          0.89293333,
+          0.5369875,
+          0.90718933
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "footer",
+          "repeat_count": 23,
+          "document_page_count": 38,
+          "at_expected_edge": true
+        }
+      },
+      {
+        "block_id": "candidate.block.p28.0079",
+        "type": "footer",
+        "bbox_image_px": [
+          1068.172,
+          1020.887,
+          1110.363,
+          1035.375
+        ],
+        "text": "01-01",
+        "reading_order": 20,
+        "source_refs": [
+          "pdf.line.p28.0073"
+        ],
+        "support_refs": [],
+        "type_candidates": [
+          "footer"
+        ],
+        "issues": [
+          "model_missed_pdf_text"
+        ],
+        "bbox_pdf_pt": [
+          512.7226,
+          490.0258,
+          532.9742,
+          496.98
+        ],
+        "bbox_normalized": [
+          0.534086,
+          0.90745511,
+          0.5551815,
+          0.92033333
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "footer",
+          "repeat_count": 52,
+          "document_page_count": 38,
+          "at_expected_edge": true
+        }
+      },
+      {
+        "block_id": "candidate.block.p28.0080",
+        "type": "footer",
+        "bbox_image_px": [
+          1200.378,
+          1020.887,
+          1242.569,
+          1035.375
+        ],
+        "text": "03-02",
+        "reading_order": 21,
+        "source_refs": [
+          "pdf.line.p28.0074"
+        ],
+        "support_refs": [],
+        "type_candidates": [
+          "footer"
+        ],
+        "issues": [
+          "model_missed_pdf_text"
+        ],
+        "bbox_pdf_pt": [
+          576.1814,
+          490.0258,
+          596.4331,
+          496.98
+        ],
+        "bbox_normalized": [
+          0.600189,
+          0.90745511,
+          0.6212845,
+          0.92033333
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "footer",
+          "repeat_count": 53,
+          "document_page_count": 38,
+          "at_expected_edge": true
+        }
+      },
+      {
+        "block_id": "candidate.block.p28.0081",
+        "type": "footer",
+        "bbox_image_px": [
+          1332.585,
+          1020.887,
+          1374.776,
+          1035.375
+        ],
+        "text": "05-01",
+        "reading_order": 22,
+        "source_refs": [
+          "pdf.line.p28.0075"
+        ],
+        "support_refs": [],
+        "type_candidates": [
+          "footer"
+        ],
+        "issues": [
+          "model_missed_pdf_text"
+        ],
+        "bbox_pdf_pt": [
+          639.6408,
+          490.0258,
+          659.8925,
+          496.98
+        ],
+        "bbox_normalized": [
+          0.6662925,
+          0.90745511,
+          0.687388,
+          0.92033333
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "footer",
+          "repeat_count": 53,
+          "document_page_count": 38,
+          "at_expected_edge": true
+        }
+      },
+      {
+        "block_id": "candidate.block.p28.0082",
+        "type": "footer",
+        "bbox_image_px": [
+          1464.791,
+          1020.887,
+          1506.982,
+          1035.375
+        ],
+        "text": "06-30",
+        "reading_order": 23,
+        "source_refs": [
+          "pdf.line.p28.0076"
+        ],
+        "support_refs": [],
+        "type_candidates": [
+          "footer"
+        ],
+        "issues": [
+          "model_missed_pdf_text"
+        ],
+        "bbox_pdf_pt": [
+          703.0997,
+          490.0258,
+          723.3514,
+          496.98
+        ],
+        "bbox_normalized": [
+          0.7323955,
+          0.90745511,
+          0.753491,
+          0.92033333
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "footer",
+          "repeat_count": 53,
+          "document_page_count": 38,
+          "at_expected_edge": true
+        }
+      },
+      {
+        "block_id": "candidate.block.p28.0083",
+        "type": "footer",
+        "bbox_image_px": [
+          1596.998,
+          1020.887,
+          1639.189,
+          1035.375
+        ],
+        "text": "08-29",
+        "reading_order": 24,
+        "source_refs": [
+          "pdf.line.p28.0077"
+        ],
+        "support_refs": [],
+        "type_candidates": [
+          "footer"
+        ],
+        "issues": [
+          "model_missed_pdf_text"
+        ],
+        "bbox_pdf_pt": [
+          766.559,
+          490.0258,
+          786.8107,
+          496.98
+        ],
+        "bbox_normalized": [
+          0.798499,
+          0.90745511,
+          0.8195945,
+          0.92033333
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "footer",
+          "repeat_count": 53,
+          "document_page_count": 38,
+          "at_expected_edge": true
+        }
+      },
+      {
+        "block_id": "candidate.block.p28.0084",
+        "type": "footer",
+        "bbox_image_px": [
+          1729.204,
+          1020.887,
+          1771.601,
+          1035.375
+        ],
+        "text": "10-28",
+        "reading_order": 25,
+        "source_refs": [
+          "pdf.line.p28.0078"
+        ],
+        "support_refs": [],
+        "type_candidates": [
+          "footer"
+        ],
+        "issues": [
+          "model_missed_pdf_text"
+        ],
+        "bbox_pdf_pt": [
+          830.0179,
+          490.0258,
+          850.3685,
+          496.98
+        ],
+        "bbox_normalized": [
+          0.864602,
+          0.90745511,
+          0.8858005,
+          0.92033333
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "footer",
+          "repeat_count": 53,
+          "document_page_count": 38,
+          "at_expected_edge": true
+        }
+      },
+      {
+        "block_id": "candidate.block.p28.0085",
+        "type": "footer",
+        "bbox_image_px": [
+          1861.41,
+          1020.887,
+          1903.808,
+          1035.375
+        ],
+        "text": "12-27",
+        "reading_order": 26,
+        "source_refs": [
+          "pdf.line.p28.0079"
+        ],
+        "support_refs": [],
+        "type_candidates": [
+          "footer"
+        ],
+        "issues": [
+          "model_missed_pdf_text"
+        ],
+        "bbox_pdf_pt": [
+          893.4768,
+          490.0258,
+          913.8278,
+          496.98
+        ],
+        "bbox_normalized": [
+          0.930705,
+          0.90745511,
+          0.951904,
+          0.92033333
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "footer",
+          "repeat_count": 51,
+          "document_page_count": 38,
+          "at_expected_edge": true
+        }
+      },
+      {
+        "block_id": "candidate.block.p28.0009",
+        "type": "footer",
+        "bbox_image_px": [
+          1583.854,
+          1077.013,
+          1929.896,
+          1101.594
+        ],
+        "reading_order": 27,
+        "source_refs": [
+          "pdf.line.p28.0081"
+        ],
+        "support_refs": [
+          "mineru.block.p28.0010",
+          "paddle.block.p28.0012"
+        ],
+        "type_candidates": [
+          "footer"
+        ],
+        "issues": [],
+        "text": "资料来源：Wind、钢联、国贸期货研究院",
+        "bbox_pdf_pt": [
+          760.2499,
+          516.9662,
+          926.3501,
+          528.7651
+        ],
+        "bbox_normalized": [
+          0.791927,
+          0.95734489,
+          0.964948,
+          0.97919467
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "footer",
+          "repeat_count": 21,
+          "document_page_count": 38,
+          "at_expected_edge": true
+        }
+      },
+      {
+        "block_id": "candidate.block.p28.0010",
+        "type": "footer",
+        "bbox_image_px": [
+          353.042,
+          1077.778,
+          1203.774,
+          1099.738
+        ],
+        "reading_order": 28,
+        "source_refs": [
+          "pdf.line.p28.0080"
+        ],
+        "support_refs": [
+          "mineru.block.p28.0009",
+          "paddle.block.p28.0011"
+        ],
+        "type_candidates": [
+          "footer"
+        ],
+        "issues": [],
+        "text": "本报告非期货交易咨询业务项下服务，其中的观点和信息仅供参考，不构成任何投资建议，期市有风险，投资需谨慎",
+        "bbox_pdf_pt": [
+          169.4602,
+          517.3334,
+          577.8115,
+          527.8742
+        ],
+        "bbox_normalized": [
+          0.176521,
+          0.95802489,
+          0.601887,
+          0.97754489
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "footer",
+          "repeat_count": 38,
+          "document_page_count": 38,
+          "at_expected_edge": true
+        }
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p28.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p28.0000",
+              "paddle.block.p28.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p28.0004",
+            "evidence_refs": [
+              "pdf.line.p28.0000"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p28.0000"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p28.0000",
+              "paddle.block.p28.0000"
+            ]
+          }
+        },
+        "candidate.block.p28.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p28.0001",
+              "paddle.block.p28.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "paddle.block.p28.0002",
+            "evidence_refs": [
+              "pdf.line.p28.0001"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p28.0001"
+            ]
+          },
+          "parent_id": {
+            "status": "PASS",
+            "method": "caption_neighbour_binding",
+            "evidence_refs": [
+              "pdf.line.p28.0001",
+              "paddle.block.p28.0002"
+            ]
+          }
+        },
+        "candidate.block.p28.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p28.0002",
+              "paddle.block.p28.0006"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "paddle.block.p28.0006",
+            "evidence_refs": [
+              "pdf.line.p28.0002"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p28.0002"
+            ]
+          },
+          "parent_id": {
+            "status": "PASS",
+            "method": "caption_neighbour_binding",
+            "evidence_refs": [
+              "pdf.line.p28.0002",
+              "paddle.block.p28.0006"
+            ]
+          }
+        },
+        "candidate.block.p28.0003": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p28.0000",
+              "paddle.block.p28.0003"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_evidence_containment_union",
+            "evidence_refs": [
+              "pdf.drawing.p28.0006",
+              "pdf.drawing.p28.0057",
+              "pdf.drawing.p28.0058",
+              "pdf.drawing.p28.0059",
+              "pdf.drawing.p28.0060",
+              "pdf.drawing.p28.0061",
+              "pdf.drawing.p28.0062",
+              "pdf.drawing.p28.0063",
+              "pdf.drawing.p28.0064",
+              "pdf.drawing.p28.0065",
+              "pdf.drawing.p28.0066",
+              "pdf.drawing.p28.0067"
+            ]
+          },
+          "nested_native_text": {
+            "status": "PASS",
+            "method": "diagram_labels_belong_to_image",
+            "evidence_refs": [
+              "pdf.line.p28.0003",
+              "pdf.line.p28.0004",
+              "pdf.line.p28.0005",
+              "pdf.line.p28.0006",
+              "pdf.line.p28.0007",
+              "pdf.line.p28.0013",
+              "pdf.line.p28.0015",
+              "pdf.line.p28.0017",
+              "pdf.line.p28.0019",
+              "pdf.line.p28.0021",
+              "pdf.line.p28.0023",
+              "pdf.line.p28.0024",
+              "pdf.line.p28.0026",
+              "pdf.line.p28.0027",
+              "pdf.line.p28.0028",
+              "pdf.line.p28.0029",
+              "pdf.line.p28.0030",
+              "pdf.line.p28.0031",
+              "pdf.line.p28.0032"
+            ]
+          }
+        },
+        "candidate.block.p28.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p28.0002",
+              "paddle.block.p28.0007"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_evidence_containment_union",
+            "evidence_refs": [
+              "pdf.drawing.p28.0007",
+              "pdf.drawing.p28.0072",
+              "pdf.drawing.p28.0073",
+              "pdf.drawing.p28.0074",
+              "pdf.drawing.p28.0075",
+              "pdf.drawing.p28.0076",
+              "pdf.drawing.p28.0077",
+              "pdf.drawing.p28.0078",
+              "pdf.drawing.p28.0079",
+              "pdf.drawing.p28.0080",
+              "pdf.drawing.p28.0081",
+              "pdf.drawing.p28.0082"
+            ]
+          },
+          "nested_native_text": {
+            "status": "PASS",
+            "method": "diagram_labels_belong_to_image",
+            "evidence_refs": [
+              "pdf.line.p28.0008",
+              "pdf.line.p28.0009",
+              "pdf.line.p28.0010",
+              "pdf.line.p28.0011",
+              "pdf.line.p28.0012",
+              "pdf.line.p28.0014",
+              "pdf.line.p28.0016",
+              "pdf.line.p28.0018",
+              "pdf.line.p28.0020",
+              "pdf.line.p28.0022",
+              "pdf.line.p28.0025",
+              "pdf.line.p28.0033",
+              "pdf.line.p28.0034",
+              "pdf.line.p28.0035",
+              "pdf.line.p28.0036",
+              "pdf.line.p28.0037",
+              "pdf.line.p28.0038",
+              "pdf.line.p28.0039"
+            ]
+          }
+        },
+        "candidate.block.p28.0005": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p28.0041",
+              "paddle.block.p28.0008"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "paddle.block.p28.0008",
+            "evidence_refs": [
+              "pdf.line.p28.0041"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p28.0041"
+            ]
+          },
+          "parent_id": {
+            "status": "PASS",
+            "method": "caption_neighbour_binding",
+            "evidence_refs": [
+              "pdf.line.p28.0041",
+              "paddle.block.p28.0008"
+            ]
+          }
+        },
+        "candidate.block.p28.0006": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p28.0040",
+              "paddle.block.p28.0004"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "paddle.block.p28.0004",
+            "evidence_refs": [
+              "pdf.line.p28.0040"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p28.0040"
+            ]
+          },
+          "parent_id": {
+            "status": "PASS",
+            "method": "caption_neighbour_binding",
+            "evidence_refs": [
+              "pdf.line.p28.0040",
+              "paddle.block.p28.0004"
+            ]
+          }
+        },
+        "candidate.block.p28.0007": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p28.0001",
+              "paddle.block.p28.0005"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_evidence_containment_union",
+            "evidence_refs": [
+              "pdf.drawing.p28.0010",
+              "pdf.drawing.p28.0042",
+              "pdf.drawing.p28.0043",
+              "pdf.drawing.p28.0044",
+              "pdf.drawing.p28.0045",
+              "pdf.drawing.p28.0046",
+              "pdf.drawing.p28.0047",
+              "pdf.drawing.p28.0048",
+              "pdf.drawing.p28.0049",
+              "pdf.drawing.p28.0050",
+              "pdf.drawing.p28.0051",
+              "pdf.drawing.p28.0052"
+            ]
+          },
+          "nested_native_text": {
+            "status": "PASS",
+            "method": "diagram_labels_belong_to_image",
+            "evidence_refs": [
+              "pdf.line.p28.0042",
+              "pdf.line.p28.0043",
+              "pdf.line.p28.0044",
+              "pdf.line.p28.0045",
+              "pdf.line.p28.0046",
+              "pdf.line.p28.0052",
+              "pdf.line.p28.0054",
+              "pdf.line.p28.0056",
+              "pdf.line.p28.0058",
+              "pdf.line.p28.0060",
+              "pdf.line.p28.0062"
+            ]
+          }
+        },
+        "candidate.block.p28.0008": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p28.0003",
+              "paddle.block.p28.0009"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_evidence_containment_union",
+            "evidence_refs": [
+              "pdf.drawing.p28.0011",
+              "pdf.drawing.p28.0028",
+              "pdf.drawing.p28.0029",
+              "pdf.drawing.p28.0030",
+              "pdf.drawing.p28.0031",
+              "pdf.drawing.p28.0032",
+              "pdf.drawing.p28.0033",
+              "pdf.drawing.p28.0034",
+              "pdf.drawing.p28.0035",
+              "pdf.drawing.p28.0036",
+              "pdf.drawing.p28.0037",
+              "pdf.drawing.p28.0038"
+            ]
+          },
+          "nested_native_text": {
+            "status": "PASS",
+            "method": "diagram_labels_belong_to_image",
+            "evidence_refs": [
+              "pdf.line.p28.0047",
+              "pdf.line.p28.0048",
+              "pdf.line.p28.0049",
+              "pdf.line.p28.0050",
+              "pdf.line.p28.0051",
+              "pdf.line.p28.0053",
+              "pdf.line.p28.0055",
+              "pdf.line.p28.0057",
+              "pdf.line.p28.0059",
+              "pdf.line.p28.0061",
+              "pdf.line.p28.0063"
+            ]
+          }
+        },
+        "candidate.block.p28.0009": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": [
+              "mineru.block.p28.0010",
+              "paddle.block.p28.0012"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p28.0010",
+            "evidence_refs": [
+              "pdf.line.p28.0081"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p28.0081"
+            ]
+          }
+        },
+        "candidate.block.p28.0010": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": [
+              "mineru.block.p28.0009",
+              "paddle.block.p28.0011"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p28.0009",
+            "evidence_refs": [
+              "pdf.line.p28.0080"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p28.0080"
+            ]
+          }
+        },
+        "candidate.block.p28.0070": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": []
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_span_union",
+            "evidence_refs": [
+              "pdf.line.p28.0064"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p28.0064"
+            ]
+          }
+        },
+        "candidate.block.p28.0071": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": []
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_span_union",
+            "evidence_refs": [
+              "pdf.line.p28.0065"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p28.0065"
+            ]
+          }
+        },
+        "candidate.block.p28.0072": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": []
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_span_union",
+            "evidence_refs": [
+              "pdf.line.p28.0066"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p28.0066"
+            ]
+          }
+        },
+        "candidate.block.p28.0073": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": []
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_span_union",
+            "evidence_refs": [
+              "pdf.line.p28.0067"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p28.0067"
+            ]
+          }
+        },
+        "candidate.block.p28.0074": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": []
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_span_union",
+            "evidence_refs": [
+              "pdf.line.p28.0068"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p28.0068"
+            ]
+          }
+        },
+        "candidate.block.p28.0075": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": []
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_span_union",
+            "evidence_refs": [
+              "pdf.line.p28.0069"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p28.0069"
+            ]
+          }
+        },
+        "candidate.block.p28.0076": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": []
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_span_union",
+            "evidence_refs": [
+              "pdf.line.p28.0070"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p28.0070"
+            ]
+          }
+        },
+        "candidate.block.p28.0077": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": []
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_span_union",
+            "evidence_refs": [
+              "pdf.line.p28.0071"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p28.0071"
+            ]
+          }
+        },
+        "candidate.block.p28.0078": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": []
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_span_union",
+            "evidence_refs": [
+              "pdf.line.p28.0072"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p28.0072"
+            ]
+          }
+        },
+        "candidate.block.p28.0079": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": []
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_span_union",
+            "evidence_refs": [
+              "pdf.line.p28.0073"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p28.0073"
+            ]
+          }
+        },
+        "candidate.block.p28.0080": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": []
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_span_union",
+            "evidence_refs": [
+              "pdf.line.p28.0074"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p28.0074"
+            ]
+          }
+        },
+        "candidate.block.p28.0081": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": []
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_span_union",
+            "evidence_refs": [
+              "pdf.line.p28.0075"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p28.0075"
+            ]
+          }
+        },
+        "candidate.block.p28.0082": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": []
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_span_union",
+            "evidence_refs": [
+              "pdf.line.p28.0076"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p28.0076"
+            ]
+          }
+        },
+        "candidate.block.p28.0083": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": []
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_span_union",
+            "evidence_refs": [
+              "pdf.line.p28.0077"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p28.0077"
+            ]
+          }
+        },
+        "candidate.block.p28.0084": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": []
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_span_union",
+            "evidence_refs": [
+              "pdf.line.p28.0078"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p28.0078"
+            ]
+          }
+        },
+        "candidate.block.p28.0085": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": []
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_span_union",
+            "evidence_refs": [
+              "pdf.line.p28.0079"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p28.0079"
+            ]
+          }
+        },
+        "candidate.block.p28.0086": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": [
+              "mineru.block.p28.0005",
+              "paddle.block.p28.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "textual_content_image_promoted_cross_model",
+            "evidence_refs": [
+              "pdf.image.p28.0000",
+              "mineru.block.p28.0005",
+              "paddle.block.p28.0001"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "textual_content_image_promoted_cross_model",
+            "evidence_refs": [
+              "pdf.image.p28.0000",
+              "mineru.block.p28.0005",
+              "paddle.block.p28.0001"
+            ]
+          }
+        },
+        "candidate.block.p28.0087": {
+          "type": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p28.0001",
+              "mineru.block.p28.0006",
+              "mineru.block.p28.0007",
+              "mineru.block.p28.0008",
+              "paddle.block.p28.0010"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p28.0001",
+              "mineru.block.p28.0006",
+              "mineru.block.p28.0007",
+              "mineru.block.p28.0008",
+              "paddle.block.p28.0010"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [
+      {
+        "task_id": "rd_76d1c727d47d.p28.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p28.0000",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p28.0000",
+              "paddle.block.p28.0000"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p28.0001",
+            "type": "image_caption",
+            "parent_id": "candidate.block.p28.0003",
+            "evidence_refs": [
+              "pdf.line.p28.0001",
+              "paddle.block.p28.0002"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p28.0006",
+            "type": "image_caption",
+            "parent_id": "candidate.block.p28.0007",
+            "evidence_refs": [
+              "pdf.line.p28.0040",
+              "paddle.block.p28.0004"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p28.0002",
+            "type": "image_caption",
+            "parent_id": "candidate.block.p28.0004",
+            "evidence_refs": [
+              "pdf.line.p28.0002",
+              "paddle.block.p28.0006"
+            ]
+          }
+        ],
+        "unresolved": []
+      },
+      {
+        "task_id": "rd_76d1c727d47d.p28.semantic.2",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p28.0005",
+            "type": "image_caption",
+            "parent_id": "candidate.block.p28.0008",
+            "evidence_refs": [
+              "pdf.line.p28.0041",
+              "paddle.block.p28.0008"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "PASS",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 0,
+    "unresolved_fields": [],
+    "required_evidence": 25,
+    "claimed_required_evidence": 25,
+    "errors": []
+  },
+  "input_sha256": "4323091d09e9701f262f9156db08d96482ddb24ea4da5e76db64bfdd70ff1eea",
+  "first_pass_title_context": {
+    "confirmed": [
+      {
+        "block_id": "candidate.block.p28.0000",
+        "page": 28,
+        "text": "仓单及交割",
+        "level": 2,
+        "status": "provisional_model_decision"
+      }
+    ],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p28.0080",
+      "type": "footer",
+      "type_candidates": [
+        "footer"
+      ],
+      "level": null,
+      "text": "03-02",
+      "text_tail": "03-02",
+      "reading_order": 21,
+      "bbox_image_px": [
+        1200.378,
+        1020.887,
+        1242.569,
+        1035.375
+      ],
+      "source_refs": [
+        "pdf.line.p28.0074"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p28.0081",
+      "type": "footer",
+      "type_candidates": [
+        "footer"
+      ],
+      "level": null,
+      "text": "05-01",
+      "text_tail": "05-01",
+      "reading_order": 22,
+      "bbox_image_px": [
+        1332.585,
+        1020.887,
+        1374.776,
+        1035.375
+      ],
+      "source_refs": [
+        "pdf.line.p28.0075"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p28.0082",
+      "type": "footer",
+      "type_candidates": [
+        "footer"
+      ],
+      "level": null,
+      "text": "06-30",
+      "text_tail": "06-30",
+      "reading_order": 23,
+      "bbox_image_px": [
+        1464.791,
+        1020.887,
+        1506.982,
+        1035.375
+      ],
+      "source_refs": [
+        "pdf.line.p28.0076"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p28.0083",
+      "type": "footer",
+      "type_candidates": [
+        "footer"
+      ],
+      "level": null,
+      "text": "08-29",
+      "text_tail": "08-29",
+      "reading_order": 24,
+      "bbox_image_px": [
+        1596.998,
+        1020.887,
+        1639.189,
+        1035.375
+      ],
+      "source_refs": [
+        "pdf.line.p28.0077"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p28.0084",
+      "type": "footer",
+      "type_candidates": [
+        "footer"
+      ],
+      "level": null,
+      "text": "10-28",
+      "text_tail": "10-28",
+      "reading_order": 25,
+      "bbox_image_px": [
+        1729.204,
+        1020.887,
+        1771.601,
+        1035.375
+      ],
+      "source_refs": [
+        "pdf.line.p28.0078"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p28.0085",
+      "type": "footer",
+      "type_candidates": [
+        "footer"
+      ],
+      "level": null,
+      "text": "12-27",
+      "text_tail": "12-27",
+      "reading_order": 26,
+      "bbox_image_px": [
+        1861.41,
+        1020.887,
+        1903.808,
+        1035.375
+      ],
+      "source_refs": [
+        "pdf.line.p28.0079"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p28.0009",
+      "type": "footer",
+      "type_candidates": [
+        "footer"
+      ],
+      "level": null,
+      "text": "资料来源：Wind、钢联、国贸期货研究院",
+      "text_tail": "资料来源：Wind、钢联、国贸期货研究院",
+      "reading_order": 27,
+      "bbox_image_px": [
+        1583.854,
+        1077.013,
+        1929.896,
+        1101.594
+      ],
+      "source_refs": [
+        "pdf.line.p28.0081"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p28.0010",
+      "type": "footer",
+      "type_candidates": [
+        "footer"
+      ],
+      "level": null,
+      "text": "本报告非期货交易咨询业务项下服务，其中的观点和信息仅供参考，不构成任何投资建议，期市有风险，投资需谨慎",
+      "text_tail": "本报告非期货交易咨询业务项下服务，其中的观点和信息仅供参考，不构成任何投资建议，期市有风险，投资需谨慎",
+      "reading_order": 28,
+      "bbox_image_px": [
+        353.042,
+        1077.778,
+        1203.774,
+        1099.738
+      ],
+      "source_refs": [
+        "pdf.line.p28.0080"
+      ]
+    }
+  ]
+}

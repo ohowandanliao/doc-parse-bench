@@ -1,0 +1,947 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "长鑫存储招股书_抽样30页",
+  "page": 30,
+  "annotator": "anonymous",
+  "revision": 6,
+  "updated_at": "2026-10-26T03:10:41+00:00",
+  "base_signature_at_write": "cd68ac28904cfd5a",
+  "signature": "39022a67370d51aa",
+  "chain_blocks": 19,
+  "annotated_blocks": 19,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p30.0003",
+      "at": "2026-10-26T02:45:29+00:00",
+      "fields": [
+        "type",
+        "text→footnote"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "retype",
+      "block_id": "candidate.block.p30.0004",
+      "at": "2026-10-26T02:45:29+00:00",
+      "fields": [
+        "type",
+        "text→footnote"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00003",
+      "kind": "update",
+      "block_id": "candidate.block.p30.0006",
+      "at": "2026-10-26T02:45:29+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00004",
+      "kind": "update",
+      "block_id": "candidate.block.p30.0010",
+      "at": "2026-10-26T02:45:29+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p30.0006",
+      "at": "2026-10-26T03:09:27+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p30.0006",
+      "at": "2026-10-26T03:09:31+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p30.0008",
+      "at": "2026-10-26T03:09:40+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p30.0019",
+      "at": "2026-10-26T03:10:06+00:00",
+      "fields": [
+        "order 19→10"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p30.0015",
+      "at": "2026-10-26T03:10:41+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p30.0001",
+      "type": "header",
+      "text": "长鑫科技集团股份有限公司",
+      "bbox_image_px": [
+        195,
+        119,
+        549,
+        154
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        195.0,
+        119.0,
+        549.0,
+        154.0
+      ],
+      "bbox_normalized": [
+        0.11789601,
+        0.05087644,
+        0.33192261,
+        0.0658401
+      ]
+    },
+    {
+      "block_id": "candidate.block.p30.0002",
+      "type": "header",
+      "text": "招股说明书",
+      "bbox_image_px": [
+        1297,
+        119,
+        1451,
+        152
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1297.0,
+        119.0,
+        1451.0,
+        152.0
+      ],
+      "bbox_normalized": [
+        0.78415961,
+        0.05087644,
+        0.87726723,
+        0.06498504
+      ]
+    },
+    {
+      "block_id": "candidate.block.p30.0003",
+      "type": "footnote",
+      "text": "注1：2025年7-9月财务数据已经发行人会计师审阅。",
+      "bbox_image_px": [
+        190,
+        199,
+        882,
+        234
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        190.0,
+        199.0,
+        882.0,
+        234.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.08507909,
+        0.53325272,
+        0.10004275
+      ]
+    },
+    {
+      "block_id": "candidate.block.p30.0004",
+      "type": "footnote",
+      "text": "注2：对于利润类指标为负时的变动幅度，以正值表示亏损金额收窄，负值表示亏损金额增加。",
+      "bbox_image_px": [
+        190,
+        236,
+        1403,
+        274
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        190.0,
+        236.0,
+        1403.0,
+        274.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.10089782,
+        0.84824667,
+        0.11714408
+      ]
+    },
+    {
+      "block_id": "candidate.block.p30.0005",
+      "type": "text",
+      "text": "2025 年 7-9 月，在 DRAM 产品市场价格上涨、公司产销规模持续提升等因素的带动下，公司营业收入较 2024 年 7-9 月同比大幅增长 148.80% ，综合毛利率上升至 35.00% ，营业利润、利润总额及净利润的亏损金额收窄，收窄幅度小于营业收入增长幅度，主要系研发投入增加、新增折旧及摊销、新增股份支付等因素的影响。",
+      "bbox_image_px": [
+        190,
+        292,
+        1457,
+        529
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        190.0,
+        292.0,
+        1457.0,
+        529.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.12483968,
+        0.8808948,
+        0.22616503
+      ]
+    },
+    {
+      "block_id": "candidate.block.p30.0006",
+      "type": "text",
+      "text": "3、现金流分析",
+      "bbox_image_px": [
+        258,
+        568,
+        490,
+        608
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        258.0,
+        568.0,
+        490.0,
+        608.0
+      ],
+      "bbox_normalized": [
+        0.15598549,
+        0.24283882,
+        0.29625151,
+        0.25994015
+      ]
+    },
+    {
+      "block_id": "candidate.block.p30.0007",
+      "type": "text",
+      "text": "2025 年 1-9 月，公司经营活动产生的现金流量净额较 2024 年 1-9 月同比增长 483.36% ，主要由于销售商品、提供劳务收到的现金随着公司收入快速增长而大幅增加。",
+      "bbox_image_px": [
+        190,
+        650,
+        1456,
+        758
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        190.0,
+        650.0,
+        1456.0,
+        758.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.27789654,
+        0.88029021,
+        0.32407012
+      ]
+    },
+    {
+      "block_id": "candidate.block.p30.0008",
+      "type": "text",
+      "text": "（三）2025年全年业绩预计情况",
+      "bbox_image_px": [
+        210,
+        795,
+        678,
+        837
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        210.0,
+        795.0,
+        678.0,
+        837.0
+      ],
+      "bbox_normalized": [
+        0.12696493,
+        0.33988884,
+        0.40991536,
+        0.35784523
+      ]
+    },
+    {
+      "block_id": "candidate.block.p30.0009",
+      "type": "text",
+      "text": "基于公司目前的经营状况和市场环境，公司预计2025年度主要财务数据如下：",
+      "bbox_image_px": [
+        258,
+        877,
+        1399,
+        919
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        258.0,
+        877.0,
+        1399.0,
+        919.0
+      ],
+      "bbox_normalized": [
+        0.15598549,
+        0.37494656,
+        0.8458283,
+        0.39290295
+      ]
+    },
+    {
+      "block_id": "candidate.block.p30.0019",
+      "type": "table_caption",
+      "text": "单位：万元",
+      "bbox_image_px": [
+        1303,
+        943,
+        1456,
+        975
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "parent_id": "candidate.block.p30.0010",
+      "bbox_pdf_pt": [
+        1303.0,
+        943.0,
+        1456.0,
+        975.0
+      ],
+      "bbox_normalized": [
+        0.78778718,
+        0.40316375,
+        0.88029021,
+        0.41684481
+      ]
+    },
+    {
+      "block_id": "candidate.block.p30.0010",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>项目</td><td>2025 年度</td><td>2024 年度</td><td>变动幅度</td></tr><tr><td>营业收入</td><td>5,500,000~5,800,000</td><td>2,417,824.87</td><td>127.48%~139.89%</td></tr><tr><td>净利润</td><td>200,000~350,000</td><td>-905,100.04</td><td>122.10%~138.67%</td></tr><tr><td>归属于母公司所有者的净利润</td><td>-160,000~-60,000</td><td>-714,488.72</td><td>77.61%~91.60%</td></tr><tr><td>扣除非经常性损益后归属于母公司所有者的净利润</td><td>280,000~300,000</td><td>-787,003.23</td><td>135.58%~138.12%</td></tr></table>",
+      "bbox_image_px": [
+        190,
+        978,
+        1485,
+        1291
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "html": "<table border=\"1\"><tr><td>项目</td><td>2025 年度</td><td>2024 年度</td><td>变动幅度</td></tr><tr><td>营业收入</td><td>5,500,000~5,800,000</td><td>2,417,824.87</td><td>127.48%~139.89%</td></tr><tr><td>净利润</td><td>200,000~350,000</td><td>-905,100.04</td><td>122.10%~138.67%</td></tr><tr><td>归属于母公司所有者的净利润</td><td>-160,000~-60,000</td><td>-714,488.72</td><td>77.61%~91.60%</td></tr><tr><td>扣除非经常性损益后归属于母公司所有者的净利润</td><td>280,000~300,000</td><td>-787,003.23</td><td>135.58%~138.12%</td></tr></table>",
+      "bbox_pdf_pt": [
+        190.0,
+        978.0,
+        1485.0,
+        1291.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.4181274,
+        0.89782346,
+        0.55194528
+      ]
+    },
+    {
+      "block_id": "candidate.block.p30.0011",
+      "type": "footnote",
+      "text": "注 1：2025 年度的业绩预计情况未经发行人会计师审计或审阅，2024 年度经营业绩为经发行人会计师审计数据。",
+      "bbox_image_px": [
+        190,
+        1291,
+        1456,
+        1364
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        190.0,
+        1291.0,
+        1456.0,
+        1364.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.55194528,
+        0.88029021,
+        0.58315519
+      ]
+    },
+    {
+      "block_id": "candidate.block.p30.0012",
+      "type": "footnote",
+      "text": "注2：对于利润类指标为负时的变动幅度，以正值表示亏损金额收窄，负值表示亏损金额增加。",
+      "bbox_image_px": [
+        190,
+        1366,
+        1403,
+        1403
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        190.0,
+        1366.0,
+        1403.0,
+        1403.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.58401026,
+        0.84824667,
+        0.59982899
+      ]
+    },
+    {
+      "block_id": "candidate.block.p30.0013",
+      "type": "text",
+      "text": "2025 年，随着公司产销规模的持续增长、产品结构的持续优化，以及 2025 年下半年以来 DRAM 产品价格的快速上涨，公司预计实现营业收入较上年同期大幅增加，净利润实现转正，归属于母公司所有者的净利润亏损金额较上年同比大幅收窄。",
+      "bbox_image_px": [
+        190,
+        1422,
+        1457,
+        1591
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "bbox_pdf_pt": [
+        190.0,
+        1422.0,
+        1457.0,
+        1591.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.60795212,
+        0.8808948,
+        0.68020522
+      ]
+    },
+    {
+      "block_id": "candidate.block.p30.0014",
+      "type": "text",
+      "text": "上述 2025 年度业绩预计仅为公司管理层对经营业绩的合理估计，未经发行人会计师审计或审阅，不构成对公司的盈利预测或业绩承诺。",
+      "bbox_image_px": [
+        190,
+        1633,
+        1456,
+        1738
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "bbox_pdf_pt": [
+        190.0,
+        1633.0,
+        1456.0,
+        1738.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.69816161,
+        0.88029021,
+        0.74305259
+      ]
+    },
+    {
+      "block_id": "candidate.block.p30.0015",
+      "type": "title",
+      "text": "八、发行人选择的具体上市标准",
+      "bbox_image_px": [
+        192,
+        1780,
+        748,
+        1827
+      ],
+      "source_refs": [],
+      "reading_order": 15,
+      "level": 3,
+      "bbox_pdf_pt": [
+        192.0,
+        1780.0,
+        748.0,
+        1827.0
+      ],
+      "bbox_normalized": [
+        0.11608222,
+        0.76100898,
+        0.452237,
+        0.78110304
+      ]
+    },
+    {
+      "block_id": "candidate.block.p30.0016",
+      "type": "text",
+      "text": "公司选择的具体上市标准为《上市规则》第2.1.2条的第四套标准，即“预计市值不低于人民币30亿元，且最近一年营业收入不低于人民币3亿元”。",
+      "bbox_image_px": [
+        190,
+        1871,
+        1456,
+        1976
+      ],
+      "source_refs": [],
+      "reading_order": 16,
+      "bbox_pdf_pt": [
+        190.0,
+        1871.0,
+        1456.0,
+        1976.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.79991449,
+        0.88029021,
+        0.84480547
+      ]
+    },
+    {
+      "block_id": "candidate.block.p30.0017",
+      "type": "text",
+      "text": "发行人2024年度营业收入为241.78亿元，结合最近一次外部股权融资情况，以及可比公司的估值情况，发行人预计将满足《上市规则》第2.1.2条的第四套标准。",
+      "bbox_image_px": [
+        192,
+        2019,
+        1456,
+        2124
+      ],
+      "source_refs": [],
+      "reading_order": 17,
+      "bbox_pdf_pt": [
+        192.0,
+        2019.0,
+        1456.0,
+        2124.0
+      ],
+      "bbox_normalized": [
+        0.11608222,
+        0.8631894,
+        0.88029021,
+        0.90808038
+      ]
+    },
+    {
+      "block_id": "candidate.block.p30.0018",
+      "type": "page_number",
+      "text": "1-1-29",
+      "bbox_image_px": [
+        791,
+        2171,
+        862,
+        2199
+      ],
+      "source_refs": [],
+      "reading_order": 18,
+      "bbox_pdf_pt": [
+        791.0,
+        2171.0,
+        862.0,
+        2199.0
+      ],
+      "bbox_normalized": [
+        0.47823458,
+        0.92817443,
+        0.52116082,
+        0.94014536
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p30.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p30.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p30.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p30.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p30.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p30.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p30.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p30.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p30.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p30.0019": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p30.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p30.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p30.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p30.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p30.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p30.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p30.0016": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p30.0017": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p30.0018": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

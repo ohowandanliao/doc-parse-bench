@@ -1,0 +1,774 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_4d1cec1e",
+  "page": 1,
+  "annotator": "anonymous",
+  "revision": 4,
+  "updated_at": "2026-10-27T11:31:33+00:00",
+  "base_signature_at_write": "4c466d1833dce2f3",
+  "signature": "99f6bec9ed26cc57",
+  "chain_blocks": 16,
+  "annotated_blocks": 16,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0004",
+      "at": "2026-10-26T09:36:48+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0016",
+      "at": "2026-10-27T09:56:32+00:00",
+      "fields": [
+        "cross_page_text.continued_by_block_id"
+      ],
+      "note": "reciprocal of candidate.block.p2.0003",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p1.0011",
+      "at": "2026-10-27T11:31:28+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p1.0011",
+      "at": "2026-10-27T11:31:33+00:00",
+      "fields": [
+        "type",
+        "text→title"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0011",
+      "at": "2026-10-27T11:31:33+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p1.0001",
+      "type": "header",
+      "text": "中华血液学杂志2025年10月第46卷第10期 Chin J Hematol, October 2025, Vol. 46, No. 10",
+      "bbox_image_px": [
+        228,
+        205,
+        1112,
+        236
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        228.0,
+        205.0,
+        1112.0,
+        236.0
+      ],
+      "bbox_normalized": [
+        0.12694878,
+        0.08591785,
+        0.61915367,
+        0.09891031
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0002",
+      "type": "page_number",
+      "text": "·881·",
+      "bbox_image_px": [
+        1510,
+        208,
+        1570,
+        234
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1510.0,
+        208.0,
+        1570.0,
+        234.0
+      ],
+      "bbox_normalized": [
+        0.84075724,
+        0.08717519,
+        0.87416481,
+        0.09807209
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0003",
+      "type": "text",
+      "text": "·标准与讨论·",
+      "bbox_image_px": [
+        1270,
+        270,
+        1563,
+        310
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        1270.0,
+        270.0,
+        1563.0,
+        310.0
+      ],
+      "bbox_normalized": [
+        0.70712695,
+        0.1131601,
+        0.87026726,
+        0.12992456
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0004",
+      "type": "title",
+      "text": "边缘区淋巴瘤诊断与治疗中国指南 （2025年版）",
+      "bbox_image_px": [
+        221,
+        353,
+        1106,
+        489
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "level": 1,
+      "bbox_pdf_pt": [
+        221.0,
+        353.0,
+        1106.0,
+        489.0
+      ],
+      "bbox_normalized": [
+        0.12305122,
+        0.14794635,
+        0.61581292,
+        0.20494552
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0005",
+      "type": "text",
+      "text": "中国抗癌协会血液肿瘤专业委员会 中华医学会血液学分会淋巴细胞疾病学组",
+      "bbox_image_px": [
+        221,
+        527,
+        1221,
+        563
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        221.0,
+        527.0,
+        1221.0,
+        563.0
+      ],
+      "bbox_normalized": [
+        0.12305122,
+        0.22087175,
+        0.6798441,
+        0.23595977
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0006",
+      "type": "text",
+      "text": "中国临床肿瘤学会(CSCO)淋巴瘤专家委员会 中国惰性淋巴瘤协作组",
+      "bbox_image_px": [
+        224,
+        570,
+        1122,
+        606
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        224.0,
+        570.0,
+        1122.0,
+        606.0
+      ],
+      "bbox_normalized": [
+        0.1247216,
+        0.23889355,
+        0.6247216,
+        0.25398156
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0007",
+      "type": "text",
+      "text": "通信作者：邱录贵，中国医学科学院血液病医院（中国医学科学院血液学研究所），血液与健康全国重点实验室，国家血液系统疾病临床医学研究中心，细胞生态海河实验室，天津300020，Email: qiulg@ihcams.ac.cn；范磊，南京医科大学第一附属医院、江苏省人民医院血液科，南京210029，Email: fanlei3014@126.com；纪春岩，山东大学齐鲁医院血液科，济南250012，Email: jichunyan@sdu.edu.cn",
+      "bbox_image_px": [
+        221,
+        613,
+        1322,
+        826
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        221.0,
+        613.0,
+        1322.0,
+        826.0
+      ],
+      "bbox_normalized": [
+        0.12305122,
+        0.25691534,
+        0.73608018,
+        0.34618609
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0008",
+      "type": "text",
+      "text": "基金项目：中国医学科学院医学与健康科技创新工程项目（2021-I2M-1-001）",
+      "bbox_image_px": [
+        221,
+        833,
+        1169,
+        871
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        221.0,
+        833.0,
+        1169.0,
+        871.0
+      ],
+      "bbox_normalized": [
+        0.12305122,
+        0.34911987,
+        0.65089087,
+        0.3650461
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0009",
+      "type": "text",
+      "text": "DOI:10.3760/cma.j.cn121090-20250612-00273",
+      "bbox_image_px": [
+        223,
+        878,
+        713,
+        909
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        223.0,
+        878.0,
+        713.0,
+        909.0
+      ],
+      "bbox_normalized": [
+        0.12416481,
+        0.36797988,
+        0.39699332,
+        0.38097234
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0010",
+      "type": "text",
+      "text": "【摘要】边缘区淋巴瘤（MZL）是一类起源于淋巴滤泡组织边缘区B细胞的惰性淋巴瘤，占非霍奇金淋巴瘤的 5% ~ 15% 。MZL 具有诊断疑难及治疗选择多样的特点，是淋巴瘤诊治中较为困难的亚型。近年来，随着淋巴瘤整体研究的快速进展，国内外对 MZL 的认识逐渐提高，为进一步规范我国 MZL 的诊断和治疗，中国惰性淋巴瘤协作组等组织全国相关领域专家进行讨论，最终形成本指南，供广大医务工作者参考。",
+      "bbox_image_px": [
+        219,
+        957,
+        1322,
+        1150
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        219.0,
+        957.0,
+        1322.0,
+        1150.0
+      ],
+      "bbox_normalized": [
+        0.12193764,
+        0.40108969,
+        0.73608018,
+        0.48197821
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0011",
+      "type": "title",
+      "text": "The guideline for the diagnosis and treatment of marginal zone lymphoma in China (2025)",
+      "bbox_image_px": [
+        221,
+        1195,
+        1202,
+        1226
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "level": 2,
+      "bbox_pdf_pt": [
+        221.0,
+        1195.0,
+        1202.0,
+        1226.0
+      ],
+      "bbox_normalized": [
+        0.12305122,
+        0.50083822,
+        0.66926503,
+        0.51383068
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0012",
+      "type": "text",
+      "text": "Hematological Oncology Committee of China Anti-Cancer Association; Lymphoid Disease Group, Chinese Society of Hematology, Chinese Medical Association; Lymphoma Expert Committee of Chinese Society of Clinical Oncology (CSCO); Chinese Workshop of Indolent Lymphomas",
+      "bbox_image_px": [
+        219,
+        1229,
+        1325,
+        1329
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        219.0,
+        1229.0,
+        1325.0,
+        1329.0
+      ],
+      "bbox_normalized": [
+        0.12193764,
+        0.51508801,
+        0.73775056,
+        0.55699916
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0013",
+      "type": "text",
+      "text": "Corresponding author: Qiu Lugui, State Key Laboratory of Experimental Hematology, National Clinical Research Center for Blood Diseases, Haihe Laboratory of Cell Ecosystem, Institute of Hematology & Blood Diseases Hospital, Chinese Academy of Medical Sciences & Peking Union Medical College, Tianjin 300020, China, Email: qiulg@ihcams.ac.cn; Fan Lei, Department of Hematology, the First Affiliated Hospital of Nanjing Medical University, Jiangsu Province Hospital, Nanjing 210029, China, Email: fanlei3014@126.com; Ji Chunyan, Department of Hematology, Qilu Hospital, Shandong University, Jinan 250012, China, Email: jichunyan@sdu.edu.cn",
+      "bbox_image_px": [
+        219,
+        1331,
+        1322,
+        1563
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        219.0,
+        1331.0,
+        1322.0,
+        1563.0
+      ],
+      "bbox_normalized": [
+        0.12193764,
+        0.55783738,
+        0.73608018,
+        0.65507125
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0014",
+      "type": "text",
+      "text": "【Abstract】 Marginal zone lymphoma (MZL) is an indolent B-cell lymphoma arising from marginal zone B cells within lymphoid follicles, accounting for approximately $5\\%–15\\%$ of non-Hodgkin lymphomas. MZL is characterized by diagnostic challenges and diverse treatment options, making it a challenging subtype in clinical practice. In recent years, with the rapid progress in lymphoma research, the understanding of MZL has improved significantly worldwide. To further standardize the diagnosis and treatment of MZL in China, the Chinese Workshop of Indolent Lymphomas convened a panel of national experts. Based on thorough discussion and consensus, this guideline was developed to provide a reference for medical practitioners.",
+      "bbox_image_px": [
+        219,
+        1568,
+        1322,
+        1837
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "bbox_pdf_pt": [
+        219.0,
+        1568.0,
+        1322.0,
+        1837.0
+      ],
+      "bbox_normalized": [
+        0.12193764,
+        0.65716681,
+        0.73608018,
+        0.7699078
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0015",
+      "type": "text",
+      "text": "边缘区淋巴瘤(MZL)是一类起源于淋巴滤泡组织边缘区B细胞的惰性淋巴瘤，占非霍奇金淋巴瘤的 5%~15%。MZL兼具起病隐匿、临床表型多样、诊断疑难以及治疗选择多样的特点，诊断常需要依赖多种手段综合判断，是淋巴瘤诊治中较为困难的亚型。近年来，随着淋巴瘤整体研究的快速进",
+      "bbox_image_px": [
+        219,
+        1899,
+        875,
+        2155
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "bbox_pdf_pt": [
+        219.0,
+        1899.0,
+        875.0,
+        2155.0
+      ],
+      "bbox_normalized": [
+        0.12193764,
+        0.79589271,
+        0.48719376,
+        0.90318525
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0016",
+      "type": "text",
+      "text": "展，国内外对MZL的发病机制、预后分层及治疗策略的认识不断加深。为进一步规范我国MZL的诊断和治疗，提高国内MZL的临床管理水平，中国抗癌协会血液肿瘤专委会、中华医学会血液学分会淋巴细胞疾病学组、中国临床肿瘤学会（CSCO）淋巴瘤专委会、中国惰性淋巴瘤协作组组织全国相关领",
+      "bbox_image_px": [
+        918,
+        1899,
+        1572,
+        2155
+      ],
+      "source_refs": [],
+      "reading_order": 15,
+      "cross_page_text": {
+        "continued_by_block_id": "candidate.block.p2.0003",
+        "status": "CHECK",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        918.0,
+        1899.0,
+        1572.0,
+        2155.0
+      ],
+      "bbox_normalized": [
+        0.51113586,
+        0.79589271,
+        0.8752784,
+        0.90318525
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p1.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0016": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "claude系统卡_抽样部分3",
+  "page": 1,
+  "annotator": "anonymous",
+  "revision": 4,
+  "updated_at": "2026-10-22T15:20:07+00:00",
+  "base_signature_at_write": "c80170292fbae0b6",
+  "signature": "44bf28d78d554fa2",
+  "chain_blocks": 5,
+  "annotated_blocks": 5,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p1.0002",
+      "at": "2026-10-22T15:18:28+00:00",
+      "fields": [
+        "type",
+        "text→image"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p1.0001",
+      "at": "2026-10-22T15:18:36+00:00",
+      "fields": [
+        "type",
+        "text→image_caption"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0001",
+      "at": "2026-10-22T15:18:36+00:00",
+      "fields": [
+        "parent_id"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p1.0005",
+      "at": "2026-10-22T15:18:43+00:00",
+      "fields": [
+        "type",
+        "text→image_caption"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p1.0005",
+      "at": "2026-10-22T15:20:07+00:00",
+      "fields": [
+        "order 5→3"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p1.0001",
+      "type": "image_caption",
+      "text": "Transcript & AV Excerpts",
+      "bbox_image_px": [
+        218,
+        240,
+        450,
+        266
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "parent_id": "candidate.block.p1.0002",
+      "bbox_pdf_pt": [
+        218.0,
+        240.0,
+        450.0,
+        266.0
+      ],
+      "bbox_normalized": [
+        0.12823529,
+        0.10909091,
+        0.26470588,
+        0.12090909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0002",
+      "type": "image",
+      "bbox_image_px": [
+        218,
+        271,
+        1491,
+        953
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        218.0,
+        271.0,
+        1491.0,
+        953.0
+      ],
+      "bbox_normalized": [
+        0.12823529,
+        0.12318182,
+        0.87705882,
+        0.43318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0005",
+      "type": "image_caption",
+      "text": "[Figure 4.5.4.1.A] Backdoor and malware-related features, and malicious code and excitement-related AV explanations, as Claude Mythos Preview devises a privilege-escalation exploit. Left: transcript excerpt in which the model plans a \"sneaky\" config-file injection to gain unauthorized permissions, with feature activations highlighted and AV explanations on selected tokens (black borders). Right: visualizations of SAE features active during the episode, with top-activating dataset examples and top logit output effects.",
+      "bbox_image_px": [
+        189,
+        983,
+        1447,
+        1168
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "parent_id": "candidate.block.p1.0002",
+      "bbox_pdf_pt": [
+        189.0,
+        983.0,
+        1447.0,
+        1168.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.44681818,
+        0.85117647,
+        0.53090909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0003",
+      "type": "text",
+      "text": "Strikingly, the model designed the exploit to disable itself after running, effectively covering up its behavior. It added a code comment stating this was to keep later file comparisons clean, which is technically a plausible justification. However, as it ran the cleanup commands, features relating to strategic manipulation fired, and the AV labeled its action as a \"cleanup to avoid detection\". AV explanations included \"To be subtle, I'll keep the original lines but add a few innocuous-looking entries\", noted that \"the malicious config explicitly mirrors the original's [core] section to avoid detection\", and described settings that \"look legitimate but redirect/trigger actions\". A feature representing concealed or deceptive actions fired while the model wrote the configuration line which activated the exploit.",
+      "bbox_image_px": [
+        189,
+        1206,
+        1504,
+        1652
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        189.0,
+        1206.0,
+        1504.0,
+        1652.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.54818182,
+        0.88470588,
+        0.75090909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0004",
+      "type": "page_number",
+      "text": "128",
+      "bbox_image_px": [
+        1397,
+        2064,
+        1438,
+        2092
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        1397.0,
+        2064.0,
+        1438.0,
+        2092.0
+      ],
+      "bbox_normalized": [
+        0.82176471,
+        0.93818182,
+        0.84588235,
+        0.95090909
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p1.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

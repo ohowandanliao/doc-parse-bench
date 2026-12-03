@@ -1,0 +1,1485 @@
+{
+  "status": "CHECK",
+  "sample_id": "rd_67c51d420056",
+  "page": 17,
+  "task_count": 2,
+  "trace_count": 1,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_67c51d420056",
+    "page": 17,
+    "revision": 2,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p17.0005",
+        "type": "image",
+        "bbox_image_px": [
+          187.618,
+          12.919,
+          1047.432,
+          161.153
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.image.p17.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p17.0003",
+          "mineru.block.p17.0004",
+          "mineru.block.p17.0005",
+          "mineru.block.p17.0006",
+          "mineru.block.p17.0007",
+          "mineru.block.p17.0008",
+          "mineru.block.p17.0009",
+          "mineru.block.p17.0010",
+          "paddle.block.p17.0000",
+          "paddle.block.p17.0001"
+        ],
+        "type_candidates": [
+          "image"
+        ],
+        "issues": [],
+        "bbox_pdf_pt": [
+          89.9998,
+          6.2009,
+          502.45,
+          77.3507
+        ],
+        "bbox_normalized": [
+          0.15118292,
+          0.00736545,
+          0.84402256,
+          0.09187742
+        ]
+      },
+      {
+        "block_id": "candidate.block.p17.0000",
+        "type": "table",
+        "bbox_image_px": [
+          177.404,
+          164.486,
+          1063.796,
+          522.0
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p17.0000",
+          "pdf.line.p17.0001",
+          "pdf.line.p17.0002",
+          "pdf.line.p17.0003",
+          "pdf.line.p17.0004",
+          "pdf.line.p17.0005",
+          "pdf.line.p17.0006",
+          "pdf.line.p17.0007"
+        ],
+        "support_refs": [
+          "mineru.block.p17.0000",
+          "paddle.block.p17.0002",
+          "word.table.0002"
+        ],
+        "type_candidates": [
+          "table"
+        ],
+        "issues": [],
+        "html": "<table><tr><td></td><td></td></tr><tr><td>温度和湿度</td><td>工作温度:0~40°C，存储温度:-25~70°C，相对湿度:5~90%不凝结</td></tr><tr><td>电源</td><td>单电源，输入电压:100-240VAC，最大输出功率:30W</td></tr><tr><td>可选模块</td><td>VPN模块\\nIPS/APP/AV/URL/IOC</td></tr></table>",
+        "text": "温度和湿度\n工作温度:0~40℃，存储温度:-25~70℃，相对湿度：5~90%\n不凝结\n电源\n单电源，输入电压：100-240VAC，最大输出功率：30W\n可选模块\nVPN 模块\nIPS/APP/AV/URL/IOC",
+        "bbox_pdf_pt": [
+          85.1002,
+          78.9504,
+          510.2997,
+          250.551
+        ],
+        "bbox_normalized": [
+          0.14295246,
+          0.09377765,
+          0.8572087,
+          0.29760547
+        ],
+        "table_cell_geometry": [
+          {
+            "row": 0,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              177.4035,
+              164.48649999999998,
+              505.52750000000003,
+              240.531
+            ],
+            "text": ""
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              505.52750000000003,
+              164.48649999999998,
+              1063.7965,
+              240.531
+            ],
+            "text": ""
+          },
+          {
+            "row": 1,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              177.4035,
+              240.531,
+              505.52750000000003,
+              369.0775
+            ],
+            "text": ""
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              505.52750000000003,
+              240.531,
+              1063.7965,
+              369.0775
+            ],
+            "text": ""
+          },
+          {
+            "row": 2,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              177.4035,
+              369.0775,
+              505.52750000000003,
+              428.0375
+            ],
+            "text": ""
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              505.52750000000003,
+              369.0775,
+              1063.7965,
+              428.0375
+            ],
+            "text": ""
+          },
+          {
+            "row": 3,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              177.4035,
+              428.0375,
+              505.52750000000003,
+              521.9995
+            ],
+            "text": ""
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              505.52750000000003,
+              428.0375,
+              1063.7965,
+              521.9995
+            ],
+            "text": ""
+          }
+        ],
+        "table_grid_evidence": {
+          "rows": 4,
+          "cols": 2,
+          "physical_cells": 8,
+          "method": "pdf_ruled_line_segments"
+        },
+        "word_table_ref": "word.table.0002",
+        "word_table_match_score": 1.0,
+        "word_table_shape": [
+          25,
+          2
+        ],
+        "word_table_binding_scope": "table_fragment",
+        "word_row_range": [
+          22,
+          24
+        ],
+        "word_row_match_score": 1.0,
+        "document_table_identity": "rd_67c51d420056.table.candidate.block.p16.0002",
+        "cross_page_table": {
+          "document_table_identity": "rd_67c51d420056.table.candidate.block.p16.0002",
+          "continues_block_id": "candidate.block.p16.0002",
+          "continued_by_block_id": null,
+          "truncated_at_page_end": false,
+          "truncated_at_page_start": true,
+          "repeated_header": null,
+          "has_closing_rule": true,
+          "status": "PASS",
+          "method": "word_table_contiguous_row_ranges_cross_page",
+          "evidence_refs": [
+            "pdf.drawing.p17.0000",
+            "pdf.drawing.p17.0001",
+            "pdf.drawing.p17.0002",
+            "pdf.drawing.p17.0003",
+            "pdf.drawing.p17.0004",
+            "pdf.drawing.p17.0005",
+            "pdf.drawing.p17.0006",
+            "pdf.drawing.p17.0007"
+          ],
+          "part_index": 2,
+          "part_count": 2
+        }
+      },
+      {
+        "block_id": "candidate.block.p17.0001",
+        "type": "title",
+        "bbox_image_px": [
+          187.827,
+          587.523,
+          625.603,
+          632.774
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p17.0008"
+        ],
+        "support_refs": [
+          "mineru.block.p17.0001",
+          "paddle.block.p17.0003"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "产品功能模块与特征库升级服务",
+        "level": 3,
+        "bbox_pdf_pt": [
+          90.1,
+          282.0009,
+          300.0999,
+          303.7206
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.3349618,
+          0.50411201,
+          0.36076055
+        ]
+      },
+      {
+        "block_id": "candidate.block.p17.0002",
+        "type": "table_caption",
+        "bbox_image_px": [
+          434.232,
+          680.38,
+          807.176,
+          712.056
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.line.p17.0009"
+        ],
+        "support_refs": [
+          "paddle.block.p17.0004"
+        ],
+        "type_candidates": [
+          "image_caption",
+          "table_caption",
+          "text",
+          "title"
+        ],
+        "issues": [],
+        "text": "表3 产品功能模块与特征库升级服务表",
+        "bbox_pdf_pt": [
+          208.2998,
+          326.5707,
+          387.1999,
+          341.7746
+        ],
+        "bbox_normalized": [
+          0.34990492,
+          0.38790194,
+          0.65042385,
+          0.40596123
+        ],
+        "parent_id": "candidate.block.p17.0003"
+      },
+      {
+        "block_id": "candidate.block.p17.0003",
+        "type": "table",
+        "bbox_image_px": [
+          195.123,
+          721.59,
+          1081.516,
+          1571.62
+        ],
+        "reading_order": 4,
+        "source_refs": [
+          "pdf.line.p17.0010",
+          "pdf.line.p17.0011",
+          "pdf.line.p17.0012",
+          "pdf.line.p17.0013",
+          "pdf.line.p17.0014",
+          "pdf.line.p17.0015",
+          "pdf.line.p17.0016",
+          "pdf.line.p17.0017",
+          "pdf.line.p17.0018",
+          "pdf.line.p17.0019",
+          "pdf.line.p17.0020",
+          "pdf.line.p17.0021",
+          "pdf.line.p17.0022",
+          "pdf.line.p17.0023",
+          "pdf.line.p17.0024",
+          "pdf.line.p17.0025",
+          "pdf.line.p17.0026",
+          "pdf.line.p17.0027",
+          "pdf.line.p17.0028",
+          "pdf.line.p17.0029",
+          "pdf.line.p17.0030",
+          "pdf.line.p17.0031",
+          "pdf.line.p17.0032",
+          "pdf.line.p17.0033"
+        ],
+        "support_refs": [
+          "mineru.block.p17.0002",
+          "paddle.block.p17.0005",
+          "word.table.0003"
+        ],
+        "type_candidates": [
+          "table"
+        ],
+        "issues": [],
+        "html": "<table><tr><td>UP-IPS-NSG2000-1Y</td><td>1年入侵防护模块与特征库升级服务</td></tr><tr><td>UP-AV-NSG2000-1Y</td><td>1年病毒防护模块与特征库升级服务</td></tr><tr><td>UP-APP-NSG2000-1Y</td><td>1年APP应用过滤特征库模块与升级服务</td></tr><tr><td>UP-URL-NSG2000-1Y</td><td>1年URL过滤分类库模块与特征库升级服务</td></tr><tr><td>UP-IOC-NSG2000-1Y</td><td>1年威胁情报检测模块升级服务</td></tr><tr><td>UP-BDL-NSG2000-1Y</td><td>1年全功能模块升级服务(APP/URL/AV/IPS/IOC)</td></tr><tr><td>UP-IPS-NSG2000-3Y</td><td>3年入侵防护模块与特征库升级服务</td></tr><tr><td>UP-AV-NSG2000-3Y</td><td>3年病毒防护模块与特征库升级服务</td></tr><tr><td>UP-APP-NSG2000-3Y</td><td>3年APP应用过滤特征库模块与升级服务</td></tr><tr><td>UP-URL-NSG2000-3Y</td><td>3年URL过滤分类库模块与特征库升级服务</td></tr><tr><td>UP-IOC-NSG2000-3Y</td><td>3年威胁情报检测模块升级服务</td></tr><tr><td>UP-BDL-NSG2000-3Y</td><td>3年全功能模块升级服务(APP/URL/AV/IPS/IOC)</td></tr></table>",
+        "text": "UP-IPS-NSG2000-1Y\n1 年入侵防护模块与特征库升级服务\nUP-AV-NSG2000-1Y\n1 年病毒防护模块与特征库升级服务\nUP-APP-NSG2000-1Y\n1 年APP 应用过滤特征库模块与升级服务\nUP-URL-NSG2000-1Y\n1 年URL 过滤分类库模块与特征库升级服务\nUP-IOC-NSG2000-1Y\n1 年威胁情报检测模块升级服务\nUP-BDL-NSG2000-1Y\n1 年全功能模块升级服务（APP/URL/AV/IPS/IOC）\nUP-IPS-NSG2000-3Y\n3 年入侵防护模块与特征库升级服务\nUP-AV-NSG2000-3Y\n3 年病毒防护模块与特征库升级服务\nUP-APP-NSG2000-3Y\n3 年APP 应用过滤特征库模块与升级服务\nUP-URL-NSG2000-3Y\n3 年URL 过滤分类库模块与特征库升级服务\nUP-IOC-NSG2000-3Y\n3 年威胁情报检测模块升级服务\nUP-BDL-NSG2000-3Y\n3 年全功能模块升级服务（APP/URL/AV/IPS/IOC）",
+        "bbox_pdf_pt": [
+          93.5999,
+          346.3508,
+          518.8,
+          754.3505
+        ],
+        "bbox_normalized": [
+          0.15723046,
+          0.41139681,
+          0.87148751,
+          0.89602052
+        ],
+        "table_cell_geometry": [
+          {
+            "row": 0,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              195.12349999999998,
+              721.5899999999999,
+              483.2215,
+              792.4259999999999
+            ],
+            "text": ""
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              483.2215,
+              721.5899999999999,
+              1081.516,
+              792.4259999999999
+            ],
+            "text": ""
+          },
+          {
+            "row": 1,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              195.12349999999998,
+              792.4259999999999,
+              483.2215,
+              863.2615000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              483.2215,
+              792.4259999999999,
+              1081.516,
+              863.2615000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 2,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              195.12349999999998,
+              863.2615000000001,
+              483.2215,
+              934.0975000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              483.2215,
+              863.2615000000001,
+              1081.516,
+              934.0975000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 3,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              195.12349999999998,
+              934.0975000000001,
+              483.2215,
+              1004.9335000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              483.2215,
+              934.0975000000001,
+              1081.516,
+              1004.9335000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 4,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              195.12349999999998,
+              1004.9335000000001,
+              483.2215,
+              1075.7694999999999
+            ],
+            "text": ""
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              483.2215,
+              1004.9335000000001,
+              1081.516,
+              1075.7694999999999
+            ],
+            "text": ""
+          },
+          {
+            "row": 5,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              195.12349999999998,
+              1075.7694999999999,
+              483.2215,
+              1146.6055000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              483.2215,
+              1075.7694999999999,
+              1081.516,
+              1146.6055000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 6,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              195.12349999999998,
+              1146.6055000000001,
+              483.2215,
+              1217.4409999999998
+            ],
+            "text": ""
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              483.2215,
+              1146.6055000000001,
+              1081.516,
+              1217.4409999999998
+            ],
+            "text": ""
+          },
+          {
+            "row": 7,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              195.12349999999998,
+              1217.4409999999998,
+              483.2215,
+              1288.277
+            ],
+            "text": ""
+          },
+          {
+            "row": 7,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              483.2215,
+              1217.4409999999998,
+              1081.516,
+              1288.277
+            ],
+            "text": ""
+          },
+          {
+            "row": 8,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              195.12349999999998,
+              1288.277,
+              483.2215,
+              1359.1129999999998
+            ],
+            "text": ""
+          },
+          {
+            "row": 8,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              483.2215,
+              1288.277,
+              1081.516,
+              1359.1129999999998
+            ],
+            "text": ""
+          },
+          {
+            "row": 9,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              195.12349999999998,
+              1359.1129999999998,
+              483.2215,
+              1429.9485
+            ],
+            "text": ""
+          },
+          {
+            "row": 9,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              483.2215,
+              1359.1129999999998,
+              1081.516,
+              1429.9485
+            ],
+            "text": ""
+          },
+          {
+            "row": 10,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              195.12349999999998,
+              1429.9485,
+              483.2215,
+              1500.7845
+            ],
+            "text": ""
+          },
+          {
+            "row": 10,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              483.2215,
+              1429.9485,
+              1081.516,
+              1500.7845
+            ],
+            "text": ""
+          },
+          {
+            "row": 11,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              195.12349999999998,
+              1500.7845,
+              483.2215,
+              1571.6205
+            ],
+            "text": ""
+          },
+          {
+            "row": 11,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              483.2215,
+              1500.7845,
+              1081.516,
+              1571.6205
+            ],
+            "text": ""
+          }
+        ],
+        "table_grid_evidence": {
+          "rows": 12,
+          "cols": 2,
+          "physical_cells": 24,
+          "method": "pdf_ruled_line_segments"
+        },
+        "word_table_ref": "word.table.0003",
+        "word_table_match_score": 1.0,
+        "word_table_shape": [
+          12,
+          2
+        ],
+        "word_table_binding_scope": "table_fragment",
+        "word_row_range": [
+          0,
+          11
+        ],
+        "word_row_match_score": 1.0,
+        "cross_page_table": {
+          "document_table_identity": null,
+          "continues_block_id": null,
+          "continued_by_block_id": null,
+          "truncated_at_page_end": false,
+          "truncated_at_page_start": false,
+          "repeated_header": null,
+          "has_closing_rule": true,
+          "status": "PASS",
+          "method": "word_table_row_coverage_page_state",
+          "evidence_refs": [
+            "pdf.drawing.p17.0008",
+            "pdf.drawing.p17.0009",
+            "pdf.drawing.p17.0010",
+            "pdf.drawing.p17.0011",
+            "pdf.drawing.p17.0012",
+            "pdf.drawing.p17.0013",
+            "pdf.drawing.p17.0014",
+            "pdf.drawing.p17.0015",
+            "pdf.drawing.p17.0016",
+            "pdf.drawing.p17.0017",
+            "pdf.drawing.p17.0018",
+            "pdf.drawing.p17.0019"
+          ]
+        }
+      },
+      {
+        "block_id": "candidate.block.p17.0004",
+        "type": "footer",
+        "bbox_image_px": [
+          388.996,
+          1618.206,
+          852.401,
+          1645.356
+        ],
+        "reading_order": 5,
+        "source_refs": [
+          "pdf.line.p17.0034"
+        ],
+        "support_refs": [
+          "mineru.block.p17.0011",
+          "paddle.block.p17.0006"
+        ],
+        "type_candidates": [
+          "footer"
+        ],
+        "issues": [],
+        "text": "© 奇安信集团 股票简称：奇安信 股票代码：688561",
+        "bbox_pdf_pt": [
+          186.6002,
+          776.711,
+          408.8942,
+          789.7425
+        ],
+        "bbox_normalized": [
+          0.31345367,
+          0.92258039,
+          0.68686624,
+          0.93805929
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "footer",
+          "repeat_count": 19,
+          "document_page_count": 19,
+          "at_expected_edge": true
+        }
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p17.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "model_table_pdf_ruled_cell_matrix",
+            "evidence_refs": [
+              "mineru.block.p17.0000",
+              "paddle.block.p17.0002",
+              "pdf.line.p17.0000",
+              "pdf.line.p17.0001",
+              "pdf.line.p17.0002",
+              "pdf.line.p17.0003",
+              "pdf.line.p17.0004",
+              "pdf.line.p17.0005",
+              "pdf.line.p17.0006",
+              "pdf.line.p17.0007",
+              "pdf.drawing.p17.0000",
+              "pdf.drawing.p17.0001",
+              "pdf.drawing.p17.0002",
+              "pdf.drawing.p17.0003",
+              "pdf.drawing.p17.0004",
+              "pdf.drawing.p17.0005",
+              "pdf.drawing.p17.0006",
+              "pdf.drawing.p17.0007"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_ruled_line_segments_union",
+            "evidence_refs": [
+              "pdf.drawing.p17.0000",
+              "pdf.drawing.p17.0001",
+              "pdf.drawing.p17.0002",
+              "pdf.drawing.p17.0003",
+              "pdf.drawing.p17.0004",
+              "pdf.drawing.p17.0005",
+              "pdf.drawing.p17.0006",
+              "pdf.drawing.p17.0007"
+            ]
+          },
+          "html": {
+            "status": "PASS",
+            "method": "model_html_pdf_ruled_cell_matrix_exact",
+            "evidence_refs": [
+              "mineru.block.p17.0000",
+              "paddle.block.p17.0002",
+              "pdf.line.p17.0000",
+              "pdf.line.p17.0001",
+              "pdf.line.p17.0002",
+              "pdf.line.p17.0003",
+              "pdf.line.p17.0004",
+              "pdf.line.p17.0005",
+              "pdf.line.p17.0006",
+              "pdf.line.p17.0007",
+              "pdf.drawing.p17.0000",
+              "pdf.drawing.p17.0001",
+              "pdf.drawing.p17.0002",
+              "pdf.drawing.p17.0003",
+              "pdf.drawing.p17.0004",
+              "pdf.drawing.p17.0005",
+              "pdf.drawing.p17.0006",
+              "pdf.drawing.p17.0007"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p17.0000",
+              "pdf.line.p17.0001",
+              "pdf.line.p17.0002",
+              "pdf.line.p17.0003",
+              "pdf.line.p17.0004",
+              "pdf.line.p17.0005",
+              "pdf.line.p17.0006",
+              "pdf.line.p17.0007"
+            ]
+          },
+          "cross_page_table": {
+            "status": "PASS",
+            "method": "word_table_contiguous_row_ranges_cross_page",
+            "evidence_refs": [
+              "pdf.drawing.p17.0000",
+              "pdf.drawing.p17.0001",
+              "pdf.drawing.p17.0002",
+              "pdf.drawing.p17.0003",
+              "pdf.drawing.p17.0004",
+              "pdf.drawing.p17.0005",
+              "pdf.drawing.p17.0006",
+              "pdf.drawing.p17.0007"
+            ]
+          }
+        },
+        "candidate.block.p17.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p17.0008",
+              "mineru.block.p17.0001",
+              "paddle.block.p17.0003"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p17.0001",
+            "evidence_refs": [
+              "pdf.line.p17.0008"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p17.0008"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p17.0008",
+              "mineru.block.p17.0001",
+              "paddle.block.p17.0003"
+            ]
+          }
+        },
+        "candidate.block.p17.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p17.0009",
+              "paddle.block.p17.0004"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "paddle.block.p17.0004",
+            "evidence_refs": [
+              "pdf.line.p17.0009"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p17.0009"
+            ]
+          },
+          "parent_id": {
+            "status": "PASS",
+            "method": "caption_neighbour_binding",
+            "evidence_refs": [
+              "pdf.line.p17.0009",
+              "paddle.block.p17.0004"
+            ]
+          }
+        },
+        "candidate.block.p17.0003": {
+          "type": {
+            "status": "PASS",
+            "method": "model_table_pdf_ruled_cell_matrix",
+            "evidence_refs": [
+              "mineru.block.p17.0002",
+              "paddle.block.p17.0005",
+              "pdf.line.p17.0010",
+              "pdf.line.p17.0011",
+              "pdf.line.p17.0012",
+              "pdf.line.p17.0013",
+              "pdf.line.p17.0014",
+              "pdf.line.p17.0015",
+              "pdf.line.p17.0016",
+              "pdf.line.p17.0017",
+              "pdf.line.p17.0018",
+              "pdf.line.p17.0019",
+              "pdf.line.p17.0020",
+              "pdf.line.p17.0021",
+              "pdf.line.p17.0022",
+              "pdf.line.p17.0023",
+              "pdf.line.p17.0024",
+              "pdf.line.p17.0025",
+              "pdf.line.p17.0026",
+              "pdf.line.p17.0027",
+              "pdf.line.p17.0028",
+              "pdf.line.p17.0029",
+              "pdf.line.p17.0030",
+              "pdf.line.p17.0031",
+              "pdf.line.p17.0032",
+              "pdf.line.p17.0033",
+              "pdf.drawing.p17.0008",
+              "pdf.drawing.p17.0009",
+              "pdf.drawing.p17.0010",
+              "pdf.drawing.p17.0011",
+              "pdf.drawing.p17.0012",
+              "pdf.drawing.p17.0013",
+              "pdf.drawing.p17.0014",
+              "pdf.drawing.p17.0015",
+              "pdf.drawing.p17.0016",
+              "pdf.drawing.p17.0017",
+              "pdf.drawing.p17.0018",
+              "pdf.drawing.p17.0019",
+              "pdf.drawing.p17.0020",
+              "pdf.drawing.p17.0021",
+              "pdf.drawing.p17.0022",
+              "pdf.drawing.p17.0023"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_ruled_line_segments_union",
+            "evidence_refs": [
+              "pdf.drawing.p17.0008",
+              "pdf.drawing.p17.0009",
+              "pdf.drawing.p17.0010",
+              "pdf.drawing.p17.0011",
+              "pdf.drawing.p17.0012",
+              "pdf.drawing.p17.0013",
+              "pdf.drawing.p17.0014",
+              "pdf.drawing.p17.0015",
+              "pdf.drawing.p17.0016",
+              "pdf.drawing.p17.0017",
+              "pdf.drawing.p17.0018",
+              "pdf.drawing.p17.0019",
+              "pdf.drawing.p17.0020",
+              "pdf.drawing.p17.0021",
+              "pdf.drawing.p17.0022",
+              "pdf.drawing.p17.0023"
+            ]
+          },
+          "html": {
+            "status": "PASS",
+            "method": "model_html_pdf_ruled_cell_matrix_exact",
+            "evidence_refs": [
+              "mineru.block.p17.0002",
+              "paddle.block.p17.0005",
+              "pdf.line.p17.0010",
+              "pdf.line.p17.0011",
+              "pdf.line.p17.0012",
+              "pdf.line.p17.0013",
+              "pdf.line.p17.0014",
+              "pdf.line.p17.0015",
+              "pdf.line.p17.0016",
+              "pdf.line.p17.0017",
+              "pdf.line.p17.0018",
+              "pdf.line.p17.0019",
+              "pdf.line.p17.0020",
+              "pdf.line.p17.0021",
+              "pdf.line.p17.0022",
+              "pdf.line.p17.0023",
+              "pdf.line.p17.0024",
+              "pdf.line.p17.0025",
+              "pdf.line.p17.0026",
+              "pdf.line.p17.0027",
+              "pdf.line.p17.0028",
+              "pdf.line.p17.0029",
+              "pdf.line.p17.0030",
+              "pdf.line.p17.0031",
+              "pdf.line.p17.0032",
+              "pdf.line.p17.0033",
+              "pdf.drawing.p17.0008",
+              "pdf.drawing.p17.0009",
+              "pdf.drawing.p17.0010",
+              "pdf.drawing.p17.0011",
+              "pdf.drawing.p17.0012",
+              "pdf.drawing.p17.0013",
+              "pdf.drawing.p17.0014",
+              "pdf.drawing.p17.0015",
+              "pdf.drawing.p17.0016",
+              "pdf.drawing.p17.0017",
+              "pdf.drawing.p17.0018",
+              "pdf.drawing.p17.0019",
+              "pdf.drawing.p17.0020",
+              "pdf.drawing.p17.0021",
+              "pdf.drawing.p17.0022",
+              "pdf.drawing.p17.0023"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p17.0010",
+              "pdf.line.p17.0011",
+              "pdf.line.p17.0012",
+              "pdf.line.p17.0013",
+              "pdf.line.p17.0014",
+              "pdf.line.p17.0015",
+              "pdf.line.p17.0016",
+              "pdf.line.p17.0017",
+              "pdf.line.p17.0018",
+              "pdf.line.p17.0019",
+              "pdf.line.p17.0020",
+              "pdf.line.p17.0021",
+              "pdf.line.p17.0022",
+              "pdf.line.p17.0023",
+              "pdf.line.p17.0024",
+              "pdf.line.p17.0025",
+              "pdf.line.p17.0026",
+              "pdf.line.p17.0027",
+              "pdf.line.p17.0028",
+              "pdf.line.p17.0029",
+              "pdf.line.p17.0030",
+              "pdf.line.p17.0031",
+              "pdf.line.p17.0032",
+              "pdf.line.p17.0033"
+            ]
+          },
+          "cross_page_table": {
+            "status": "PASS",
+            "method": "word_table_row_coverage_page_state",
+            "evidence_refs": [
+              "pdf.drawing.p17.0008",
+              "pdf.drawing.p17.0009",
+              "pdf.drawing.p17.0010",
+              "pdf.drawing.p17.0011",
+              "pdf.drawing.p17.0012",
+              "pdf.drawing.p17.0013",
+              "pdf.drawing.p17.0014",
+              "pdf.drawing.p17.0015",
+              "pdf.drawing.p17.0016",
+              "pdf.drawing.p17.0017",
+              "pdf.drawing.p17.0018",
+              "pdf.drawing.p17.0019"
+            ]
+          }
+        },
+        "candidate.block.p17.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": [
+              "mineru.block.p17.0011",
+              "paddle.block.p17.0006"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p17.0011",
+            "evidence_refs": [
+              "pdf.line.p17.0034"
+            ]
+          },
+          "text": {
+            "status": "CHECK",
+            "method": "pdf_text_unusable_model_text_kept",
+            "evidence_refs": [
+              "pdf.line.p17.0034"
+            ]
+          }
+        },
+        "candidate.block.p17.0005": {
+          "type": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p17.0000",
+              "mineru.block.p17.0003",
+              "mineru.block.p17.0004",
+              "mineru.block.p17.0005",
+              "mineru.block.p17.0006",
+              "mineru.block.p17.0007",
+              "mineru.block.p17.0008",
+              "mineru.block.p17.0009",
+              "mineru.block.p17.0010",
+              "paddle.block.p17.0000",
+              "paddle.block.p17.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p17.0000",
+              "mineru.block.p17.0003",
+              "mineru.block.p17.0004",
+              "mineru.block.p17.0005",
+              "mineru.block.p17.0006",
+              "mineru.block.p17.0007",
+              "mineru.block.p17.0008",
+              "mineru.block.p17.0009",
+              "mineru.block.p17.0010",
+              "paddle.block.p17.0000",
+              "paddle.block.p17.0001"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [
+      {
+        "task_id": "rd_67c51d420056.p17.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p17.0001",
+            "type": "title",
+            "level": 3,
+            "evidence_refs": [
+              "pdf.line.p17.0008",
+              "mineru.block.p17.0001",
+              "paddle.block.p17.0003"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p17.0002",
+            "type": "table_caption",
+            "parent_id": "candidate.block.p17.0003",
+            "evidence_refs": [
+              "pdf.line.p17.0009",
+              "paddle.block.p17.0004"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [
+      {
+        "task_id": "rd_67c51d420056.p17.document_relation.1",
+        "relation": "continuation",
+        "previous_block_id": "candidate.block.p16.0002",
+        "current_block_ids": [
+          "candidate.block.p17.0000"
+        ],
+        "reason": "same word.table.0002 with contiguous bound Word row ranges [0, 21] -> [22, 24]",
+        "method": "word_table_contiguous_row_ranges",
+        "table_identity": "rd_67c51d420056.table.candidate.block.p16.0002"
+      }
+    ],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "CHECK",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 1,
+    "unresolved_fields": [
+      {
+        "block_id": "candidate.block.p17.0004",
+        "field": "text",
+        "status": "CHECK"
+      }
+    ],
+    "required_evidence": 35,
+    "claimed_required_evidence": 35,
+    "errors": []
+  },
+  "input_sha256": "ee87d246eba8835b98f7a461bb3a534dad949cdbf94ab15cdd6c28d42e5d4739",
+  "first_pass_title_context": {
+    "confirmed": [
+      {
+        "block_id": "candidate.block.p17.0001",
+        "page": 17,
+        "text": "产品功能模块与特征库升级服务",
+        "level": 3,
+        "status": "provisional_model_decision"
+      }
+    ],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p17.0005",
+      "type": "image",
+      "type_candidates": [
+        "image"
+      ],
+      "level": null,
+      "text": "",
+      "text_tail": "",
+      "reading_order": 0,
+      "bbox_image_px": [
+        187.618,
+        12.919,
+        1047.432,
+        161.153
+      ],
+      "source_refs": [
+        "pdf.image.p17.0000"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p17.0000",
+      "type": "table",
+      "type_candidates": [
+        "table"
+      ],
+      "level": null,
+      "text": "温度和湿度\n工作温度:0~40℃，存储温度:-25~70℃，相对湿度：5~90%\n不凝结\n电源\n单电源，输入电压：100-240VAC，最大输出功率：30W\n可选模块\nVPN 模块\nIPS/APP/AV/URL/IOC",
+      "text_tail": "温度和湿度\n工作温度:0~40℃，存储温度:-25~70℃，相对湿度：5~90%\n不凝结\n电源\n单电源，输入电压：100-240VAC，最大输出功率：30W\n可选模块\nVPN 模块\nIPS/APP/AV/URL/IOC",
+      "reading_order": 1,
+      "bbox_image_px": [
+        177.404,
+        164.486,
+        1063.796,
+        522.0
+      ],
+      "source_refs": [
+        "pdf.line.p17.0000",
+        "pdf.line.p17.0001",
+        "pdf.line.p17.0002",
+        "pdf.line.p17.0003",
+        "pdf.line.p17.0004",
+        "pdf.line.p17.0005",
+        "pdf.line.p17.0006",
+        "pdf.line.p17.0007"
+      ],
+      "cross_page_table": {
+        "document_table_identity": "rd_67c51d420056.table.candidate.block.p16.0002",
+        "continues_block_id": "candidate.block.p16.0002",
+        "continued_by_block_id": null,
+        "truncated_at_page_end": false,
+        "truncated_at_page_start": true,
+        "repeated_header": null,
+        "has_closing_rule": true,
+        "status": "PASS",
+        "method": "word_table_contiguous_row_ranges_cross_page",
+        "evidence_refs": [
+          "pdf.drawing.p17.0000",
+          "pdf.drawing.p17.0001",
+          "pdf.drawing.p17.0002",
+          "pdf.drawing.p17.0003",
+          "pdf.drawing.p17.0004",
+          "pdf.drawing.p17.0005",
+          "pdf.drawing.p17.0006",
+          "pdf.drawing.p17.0007"
+        ]
+      },
+      "document_table_identity": "rd_67c51d420056.table.candidate.block.p16.0002",
+      "word_table_ref": "word.table.0002",
+      "word_row_range": [
+        22,
+        24
+      ],
+      "word_table_shape": [
+        25,
+        2
+      ],
+      "table_content": [
+        "<table><tr><td></td><td></td></tr><tr><td>温度和湿度</td><td>工作温度:0~40°C，存储温度:-25~70°C，相对湿度:5~90%不凝结</td></tr><tr><td>电源</td><td>单电源，输入电压:100-240VAC，最大输出功率:30W</td></tr><tr><td>可选模块</td><td>VPN模块\\nIPS/APP/AV/URL/IOC</td></tr></table>"
+      ],
+      "column_boundaries": [
+        177.4,
+        505.5,
+        1063.8
+      ]
+    },
+    {
+      "block_id": "candidate.block.p17.0001",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 3,
+      "text": "产品功能模块与特征库升级服务",
+      "text_tail": "产品功能模块与特征库升级服务",
+      "reading_order": 2,
+      "bbox_image_px": [
+        187.827,
+        587.523,
+        625.603,
+        632.774
+      ],
+      "source_refs": [
+        "pdf.line.p17.0008"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p17.0002",
+      "type": "table_caption",
+      "type_candidates": [
+        "image_caption",
+        "table_caption",
+        "text",
+        "title"
+      ],
+      "level": null,
+      "text": "表3 产品功能模块与特征库升级服务表",
+      "text_tail": "表3 产品功能模块与特征库升级服务表",
+      "reading_order": 3,
+      "bbox_image_px": [
+        434.232,
+        680.38,
+        807.176,
+        712.056
+      ],
+      "source_refs": [
+        "pdf.line.p17.0009"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p17.0003",
+      "type": "table",
+      "type_candidates": [
+        "table"
+      ],
+      "level": null,
+      "text": "UP-IPS-NSG2000-1Y\n1 年入侵防护模块与特征库升级服务\nUP-AV-NSG2000-1Y\n1 年病毒防护模块与特征库升级服务\nUP-APP-NSG2000-1Y\n1 年APP 应用过滤特征库模块与升级服务\nUP-URL-NSG2000-1Y\n1 年URL 过滤分类库模块与特征库升级服务\nUP-IOC-NSG2000-1Y\n1 年威胁情报检测模块升级服务\nUP-BDL-NSG2000-1Y\n1 年全功能模块升级服务（APP/URL/AV/IPS/IOC）\nUP-",
+      "text_tail": "OC）\nUP-IPS-NSG2000-3Y\n3 年入侵防护模块与特征库升级服务\nUP-AV-NSG2000-3Y\n3 年病毒防护模块与特征库升级服务\nUP-APP-NSG2000-3Y\n3 年APP 应用过滤特征库模块与升级服务\nUP-URL-NSG2000-3Y\n3 年URL 过滤分类库模块与特征库升级服务\nUP-IOC-NSG2000-3Y\n3 年威胁情报检测模块升级服务\nUP-BDL-NSG2000-3Y\n3 年全功能模块升级服务（APP/URL/AV/IPS/IOC）",
+      "reading_order": 4,
+      "bbox_image_px": [
+        195.123,
+        721.59,
+        1081.516,
+        1571.62
+      ],
+      "source_refs": [
+        "pdf.line.p17.0010",
+        "pdf.line.p17.0011",
+        "pdf.line.p17.0012",
+        "pdf.line.p17.0013",
+        "pdf.line.p17.0014",
+        "pdf.line.p17.0015",
+        "pdf.line.p17.0016",
+        "pdf.line.p17.0017",
+        "pdf.line.p17.0018",
+        "pdf.line.p17.0019",
+        "pdf.line.p17.0020",
+        "pdf.line.p17.0021",
+        "pdf.line.p17.0022",
+        "pdf.line.p17.0023",
+        "pdf.line.p17.0024",
+        "pdf.line.p17.0025",
+        "pdf.line.p17.0026",
+        "pdf.line.p17.0027",
+        "pdf.line.p17.0028",
+        "pdf.line.p17.0029",
+        "pdf.line.p17.0030",
+        "pdf.line.p17.0031",
+        "pdf.line.p17.0032",
+        "pdf.line.p17.0033"
+      ],
+      "cross_page_table": {
+        "document_table_identity": null,
+        "continues_block_id": null,
+        "continued_by_block_id": null,
+        "truncated_at_page_end": false,
+        "truncated_at_page_start": false,
+        "repeated_header": null,
+        "has_closing_rule": true,
+        "status": "PASS",
+        "method": "word_table_row_coverage_page_state",
+        "evidence_refs": [
+          "pdf.drawing.p17.0008",
+          "pdf.drawing.p17.0009",
+          "pdf.drawing.p17.0010",
+          "pdf.drawing.p17.0011",
+          "pdf.drawing.p17.0012",
+          "pdf.drawing.p17.0013",
+          "pdf.drawing.p17.0014",
+          "pdf.drawing.p17.0015",
+          "pdf.drawing.p17.0016",
+          "pdf.drawing.p17.0017",
+          "pdf.drawing.p17.0018",
+          "pdf.drawing.p17.0019"
+        ]
+      },
+      "word_table_ref": "word.table.0003",
+      "word_row_range": [
+        0,
+        11
+      ],
+      "word_table_shape": [
+        12,
+        2
+      ],
+      "table_content": [
+        "<table><tr><td>UP-IPS-NSG2000-1Y</td><td>1年入侵防护模块与特征库升级服务</td></tr><tr><td>UP-AV-NSG2000-1Y</td><td>1年病毒防护模块与特征库升级服务</td></tr><tr><td>UP-APP-NSG2000-1Y</td><td>1年APP应用过滤特征库模块与升级服务</td></tr><tr><td>UP-URL-NSG2000-1Y</td><td>1年URL过滤分类库模块与特征库升级服务</td></tr><tr><td>UP-IOC-NSG2000-1Y</td><td>1年威胁情报检测模块升级服务</td></tr><tr><td>UP-BDL-NSG2000-1Y</td><td>1年全功能模块升级服务(APP/URL/AV/IPS/IOC)</td></tr><tr><td>UP-IPS-NSG2000-3Y</td><td>3年入侵防护模块与特征库升级服务</td></tr><tr><td>UP-AV-NSG2000-3Y</td><td>3年病毒防护模块与特征库升级服务</td></tr><tr><td>UP-APP-NSG2000-3Y</td><td>3年APP应用过滤特征库模块与升级服务</td></tr><tr><td>UP-URL-NSG2000-3Y</td><td>3年URL过滤分类库模块与特征库升级服务</td></tr><tr><td>UP-IOC-NSG2000-3Y</td><td>3年威胁情报检测模块升级服务</td></tr><tr><td>UP-BDL-NSG2000-3Y</td><td>3年全功能模块升级服务(APP/URL/AV/IPS/IOC)</td></tr></table>",
+        "<table><tr><td>UP-IPS-NSG2000-1Y</td><td>1年入侵防护模块与特征库升级服务</td></tr><tr><td>UP-AV-NSG2000-1Y</td><td>1年病毒防护模块与特征库升级服务</td></tr><tr><td>UP-APP-NSG2000-1Y</td><td>1年APP应用过滤特征库模块与升级服务</td></tr><tr><td>UP-URL-NSG2000-1Y</td><td>1年URL过滤分类库模块与特征库升级服务</td></tr><tr><td>UP-IOC-NSG2000-1Y</td><td>1年威胁情报检测模块升级服务</td></tr><tr><td>UP-BDL-NSG2000-1Y</td><td>1年全功能模块升级服务（APP/URL/AV/IPS/IOC）</td></tr><tr><td>UP-IPS-NSG2000-3Y</td><td>3年入侵防护模块与特征库升级服务</td></tr><tr><td>UP-AV-NSG2000-3Y</td><td>3年病毒防护模块与特征库升级服务</td></tr><tr><td>UP-APP-NSG2000-3Y</td><td>3年APP应用过滤特征库模块与升级服务</td></tr><tr><td>UP-URL-NSG2000-3Y</td><td>3年URL过滤分类库模块与特征库升级服务</td></tr><tr><td>UP-IOC-NSG2000-3Y</td><td>3年威胁情报检测模块升级服务</td></tr><tr><td>UP-BDL-NSG2000-3Y</td><td>3年全功能模块升级服务（APP/URL/AV/IPS/IOC）</td></tr></table>"
+      ],
+      "column_boundaries": [
+        195.1,
+        483.2,
+        1081.5
+      ]
+    },
+    {
+      "block_id": "candidate.block.p17.0004",
+      "type": "footer",
+      "type_candidates": [
+        "footer"
+      ],
+      "level": null,
+      "text": "© 奇安信集团 股票简称：奇安信 股票代码：688561",
+      "text_tail": "© 奇安信集团 股票简称：奇安信 股票代码：688561",
+      "reading_order": 5,
+      "bbox_image_px": [
+        388.996,
+        1618.206,
+        852.401,
+        1645.356
+      ],
+      "source_refs": [
+        "pdf.line.p17.0034"
+      ]
+    }
+  ]
+}

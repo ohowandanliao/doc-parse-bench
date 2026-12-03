@@ -1,0 +1,606 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "长鑫存储招股书_抽样30页",
+  "page": 5,
+  "annotator": "anonymous",
+  "revision": 8,
+  "updated_at": "2026-10-27T02:18:54+00:00",
+  "base_signature_at_write": "0505e9fa1d559956",
+  "signature": "cf922e2ad108431c",
+  "chain_blocks": 9,
+  "annotated_blocks": 11,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p5.0003",
+      "at": "2026-10-23T09:19:04+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p5.0003",
+      "at": "2026-10-23T09:19:04+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p5.0006",
+      "at": "2026-10-23T09:20:14+00:00",
+      "fields": [
+        "type",
+        "text→image"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "delete",
+      "block_id": "candidate.block.p5.0006",
+      "at": "2026-10-23T09:20:18+00:00",
+      "fields": [
+        "deleted"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "add",
+      "block_id": "manual.block.p5.0001",
+      "at": "2026-10-23T09:20:25+00:00",
+      "fields": [
+        "type",
+        "bbox_image_px",
+        "reading_order=6"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "add",
+      "block_id": "manual.block.p5.0002",
+      "at": "2026-10-23T09:20:41+00:00",
+      "fields": [
+        "type",
+        "bbox_image_px",
+        "reading_order=6"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "retype",
+      "block_id": "manual.block.p5.0002",
+      "at": "2026-10-23T09:20:41+00:00",
+      "fields": [
+        "type",
+        "text→image"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p5.0008",
+      "at": "2026-10-27T02:18:36+00:00",
+      "fields": [
+        "type",
+        "text→seal"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p5.0008",
+      "at": "2026-10-27T02:18:45+00:00",
+      "fields": [
+        "bbox_image_px"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "add",
+      "block_id": "manual.block.p5.0003",
+      "at": "2026-10-27T02:18:54+00:00",
+      "fields": [
+        "type",
+        "bbox_image_px",
+        "reading_order=10"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p5.0001",
+      "type": "header",
+      "text": "长鑫科技集团股份有限公司",
+      "bbox_image_px": [
+        197,
+        119,
+        549,
+        154
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        197.0,
+        119.0,
+        549.0,
+        154.0
+      ],
+      "bbox_normalized": [
+        0.1191052,
+        0.05087644,
+        0.33192261,
+        0.0658401
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0002",
+      "type": "header",
+      "text": "招股说明书",
+      "bbox_image_px": [
+        1297,
+        119,
+        1451,
+        154
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1297.0,
+        119.0,
+        1451.0,
+        154.0
+      ],
+      "bbox_normalized": [
+        0.78415961,
+        0.05087644,
+        0.87726723,
+        0.0658401
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0003",
+      "type": "title",
+      "text": "四、发行人持续经营能力及未来发展规划",
+      "bbox_image_px": [
+        284,
+        306,
+        964,
+        353
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "level": 3,
+      "bbox_pdf_pt": [
+        284.0,
+        306.0,
+        964.0,
+        353.0
+      ],
+      "bbox_normalized": [
+        0.17170496,
+        0.13082514,
+        0.5828295,
+        0.1509192
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0004",
+      "type": "text",
+      "text": "公司自设立以来一直致力于 DRAM 产品的研发、设计、生产及销售，现已发展成为我国规模最大、技术最先进、布局最全的 DRAM 研发设计制造一体化企业。公司已具备一定的规模效应并持续进行技术迭代和产能建设，同时通过不断创新的自主研发保持技术持续领先。公司业务发展前景良好，财务健康，具有较强的持续经营能力。",
+      "bbox_image_px": [
+        283,
+        393,
+        1403,
+        685
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        283.0,
+        393.0,
+        1403.0,
+        685.0
+      ],
+      "bbox_normalized": [
+        0.17110036,
+        0.16802052,
+        0.84824667,
+        0.2928602
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0005",
+      "type": "text",
+      "text": "公司将秉持 “以存储科技赋能信息社会，改善人类生活” 的使命，坚持高水平技术研发，持续积累并开拓工艺和产品技术，夯实核心技术根基，加速产能布局建设，拓展多元化产品组合，不断强化人才梯队与运营管理体系，并最终实现 “成为技术领先与商业成功的半导体存储公司” 的发展愿景。",
+      "bbox_image_px": [
+        284,
+        725,
+        1399,
+        957
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        284.0,
+        725.0,
+        1399.0,
+        957.0
+      ],
+      "bbox_normalized": [
+        0.17170496,
+        0.30996152,
+        0.8458283,
+        0.40914921
+      ]
+    },
+    {
+      "block_id": "manual.block.p5.0002",
+      "bbox_image_px": [
+        1092.01,
+        1135.57,
+        1403.12,
+        1273.85
+      ],
+      "source_refs": [],
+      "support_refs": [],
+      "reading_order": 5,
+      "type": "image",
+      "bbox_pdf_pt": [
+        1092.01,
+        1135.57,
+        1403.12,
+        1273.85
+      ],
+      "bbox_normalized": [
+        0.6602237,
+        0.4854938,
+        0.84831923,
+        0.54461308
+      ]
+    },
+    {
+      "block_id": "manual.block.p5.0001",
+      "bbox_image_px": [
+        889.54,
+        1201.42,
+        1068.96,
+        1259.03
+      ],
+      "source_refs": [],
+      "support_refs": [],
+      "reading_order": 6,
+      "type": "text",
+      "text": "董事长签字：",
+      "bbox_pdf_pt": [
+        889.54,
+        1201.42,
+        1068.96,
+        1259.03
+      ],
+      "bbox_normalized": [
+        0.53781137,
+        0.51364686,
+        0.64628779,
+        0.53827704
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0007",
+      "type": "text",
+      "text": "朱一明",
+      "bbox_image_px": [
+        1194,
+        1286,
+        1295,
+        1326
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        1194.0,
+        1286.0,
+        1295.0,
+        1326.0
+      ],
+      "bbox_normalized": [
+        0.72188634,
+        0.54980761,
+        0.78295042,
+        0.56690894
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0008",
+      "type": "seal",
+      "bbox_image_px": [
+        1066.222347833788,
+        1494.4445254569923,
+        1424.3333893145793,
+        1824.4445254569923
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        1066.2223,
+        1494.4445,
+        1424.3334,
+        1824.4445
+      ],
+      "bbox_normalized": [
+        0.64463262,
+        0.63892455,
+        0.86114473,
+        0.78001049
+      ]
+    },
+    {
+      "block_id": "manual.block.p5.0003",
+      "bbox_image_px": [
+        1001.46,
+        1661.12,
+        1392.58,
+        1718.89
+      ],
+      "source_refs": [],
+      "support_refs": [],
+      "reading_order": 9,
+      "type": "text",
+      "text": "长鑫科技集团股份有限公司\n3301152033763\n\n长鑫科技集团股份有限公司\n\n2025年12月29日",
+      "bbox_pdf_pt": [
+        1001.46,
+        1661.12,
+        1392.58,
+        1718.89
+      ],
+      "bbox_normalized": [
+        0.60547763,
+        0.71018384,
+        0.8419468,
+        0.73488243
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0009",
+      "type": "page_number",
+      "text": "1-1-4",
+      "bbox_image_px": [
+        797,
+        2173,
+        857,
+        2199
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        797.0,
+        2173.0,
+        857.0,
+        2199.0
+      ],
+      "bbox_normalized": [
+        0.48186215,
+        0.9290295,
+        0.51813785,
+        0.94014536
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p5.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "manual.block.p5.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "manual.block.p5.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "manual.block.p5.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

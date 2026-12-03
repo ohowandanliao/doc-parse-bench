@@ -1,0 +1,362 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "claude系统卡_抽样部分2",
+  "page": 4,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-22T15:17:16+00:00",
+  "base_signature_at_write": "96ca8bbae3956352",
+  "signature": "96ca8bbae3956352",
+  "chain_blocks": 7,
+  "annotated_blocks": 7,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p4.0001",
+      "at": "2026-10-22T15:17:06+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p4.0001",
+      "at": "2026-10-22T15:17:16+00:00",
+      "fields": [
+        "type",
+        "text→image"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "retype",
+      "block_id": "candidate.block.p4.0001",
+      "at": "2026-10-22T15:17:16+00:00",
+      "fields": [
+        "type",
+        "image→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p4.0001",
+      "type": "text",
+      "bbox_image_px": [
+        189,
+        200,
+        1493,
+        348
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p3.0003",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "text": "frontier. Error bars are 95% percentile CI over 100 IRT refits, each on a random 80% subsample of benchmarks. A handful of benchmarks from our dataset are displayed for illustrative purposes; benchmark bars span the implied AECI at 25/50/75% scores (\"50% on this benchmark implies an AECI of Y\"). Dotted lines show the two-phase linear fit at 3 different breakpoints, with the resulting slope-change ratios reported in the legend.",
+      "bbox_pdf_pt": [
+        189.0,
+        200.0,
+        1493.0,
+        348.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.09090909,
+        0.87823529,
+        0.15818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0002",
+      "type": "text",
+      "text": "On the current pipeline, the slope ratio lands between $1.86 \\times$ and $4.3 \\times$ depending on the choice of breakpoint. Claude Mythos Preview appears to be above the pre-Claude Mythos Preview trend, although its error bars are quite large. Importantly, though we're observing a slope change with Claude Mythos Preview, we do not know if this trend will continue with future models.",
+      "bbox_image_px": [
+        189,
+        376,
+        1504,
+        596
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        189.0,
+        376.0,
+        1504.0,
+        596.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.17090909,
+        0.88470588,
+        0.27090909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0003",
+      "type": "text",
+      "text": "The slope measurement tells us that Anthropic's capability trajectory bent upward in the period leading to Claude Mythos Preview. It does not, on its own, tell us why. Here below we discuss three independent reasons we conclude the bend does not reflect Al-attributable $2 \\times$ acceleration.",
+      "bbox_image_px": [
+        189,
+        629,
+        1464,
+        803
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        189.0,
+        629.0,
+        1464.0,
+        803.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.28590909,
+        0.86117647,
+        0.365
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0004",
+      "type": "text",
+      "text": "The gains we can identify are confidently attributable to human research, not AI assistance. We interviewed the people involved to confirm that the advances were made without significant aid from the AI models available at the time, which were of an earlier and less capable generation.This is the most direct piece of evidence we have, and it is also the piece we are least able to substantiate publicly,because the details of the advance are research-sensitive.External reviewers have been given additional detail; see Section 2.3.7 below.",
+      "bbox_image_px": [
+        189,
+        854,
+        1499,
+        1159
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        189.0,
+        854.0,
+        1499.0,
+        1159.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.38818182,
+        0.88176471,
+        0.52681818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0005",
+      "type": "text",
+      "text": "Productivity uplift does not translate one-for-one to capabilities progress. We surveyed technical staff on the productivity uplift they experience from Claude Mythos Preview relative to zero AI assistance. The distribution is wide and the geometric mean is on the order of $4 \\times$ . We take this seriously and it is consistent with our own internal experience of the model. But productivity uplift on individual tasks does not translate one-for-one into acceleration of research progress. Compute is also a key ingredient, as promising ideas need to be de-risked at scale. Our best estimates of the elasticity of progress to researcher output, combined with the observed uplift, yield an overall progress multiplier below $2 \\times$ . We estimate that reaching $2 \\times$ on overall progress via this channel would require uplift roughly an order of magnitude larger than what we observe.",
+      "bbox_image_px": [
+        189,
+        1212,
+        1494,
+        1657
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        189.0,
+        1212.0,
+        1494.0,
+        1657.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.55090909,
+        0.87882353,
+        0.75318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0006",
+      "type": "text",
+      "text": "Early claims of large AI-attributable wins have not held up. In the initial weeks of internal use, several specific claims were made that Claude Mythos Preview had independently delivered a major research contribution. When we followed up on each claim, it appeared that the contribution was real, but smaller or differently shaped than initially understood (though our focus on positive claims provides some selection bias). In some cases what looked like autonomous discovery was, on inspection, reliable execution of a",
+      "bbox_image_px": [
+        189,
+        1707,
+        1488,
+        1976
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        189.0,
+        1707.0,
+        1488.0,
+        1976.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.77590909,
+        0.87529412,
+        0.89818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0007",
+      "type": "page_number",
+      "text": "44",
+      "bbox_image_px": [
+        1397,
+        2066,
+        1430,
+        2092
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        1397.0,
+        2066.0,
+        1430.0,
+        2092.0
+      ],
+      "bbox_normalized": [
+        0.82176471,
+        0.93909091,
+        0.84117647,
+        0.95090909
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p4.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

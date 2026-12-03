@@ -1,0 +1,4175 @@
+{
+  "status": "PASS",
+  "sample_id": "rd_6ebab0fd6715",
+  "page": 2,
+  "task_count": 2,
+  "trace_count": 2,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_6ebab0fd6715",
+    "page": 2,
+    "revision": 2,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p2.0000",
+        "type": "header",
+        "bbox_image_px": [
+          106.371,
+          103.791,
+          389.897,
+          120.458
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.line.p2.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0001",
+          "paddle.block.p2.0000"
+        ],
+        "type_candidates": [
+          "header"
+        ],
+        "issues": [],
+        "text": "华鑫科技股份有限公司　经营分析附表",
+        "bbox_pdf_pt": [
+          51.0234,
+          49.8179,
+          187.0235,
+          57.8178
+        ],
+        "bbox_normalized": [
+          0.08571394,
+          0.05917389,
+          0.31417969,
+          0.06867617
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "header",
+          "repeat_count": 2,
+          "document_page_count": 2,
+          "at_expected_edge": true
+        }
+      },
+      {
+        "block_id": "candidate.block.p2.0001",
+        "type": "table_caption",
+        "bbox_image_px": [
+          426.618,
+          145.942,
+          814.382,
+          170.943
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p2.0001"
+        ],
+        "support_refs": [
+          "paddle.block.p2.0001"
+        ],
+        "type_candidates": [
+          "image_caption",
+          "table_caption",
+          "text",
+          "title"
+        ],
+        "issues": [],
+        "text": "表 2 分年度半年度经营指标汇总表",
+        "bbox_pdf_pt": [
+          204.6376,
+          70.0496,
+          390.638,
+          82.0497
+        ],
+        "bbox_normalized": [
+          0.34376954,
+          0.08320525,
+          0.65623046,
+          0.09745895
+        ],
+        "parent_id": "candidate.block.p2.0003"
+      },
+      {
+        "block_id": "candidate.block.p2.0002",
+        "type": "text",
+        "bbox_image_px": [
+          1005.374,
+          189.916,
+          1122.12,
+          206.583
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p2.0002"
+        ],
+        "support_refs": [
+          "paddle.block.p2.0002"
+        ],
+        "type_candidates": [
+          "footnote"
+        ],
+        "issues": [],
+        "text": "（单位：万元）",
+        "bbox_pdf_pt": [
+          482.2519,
+          91.1564,
+          538.2519,
+          99.1563
+        ],
+        "bbox_normalized": [
+          0.81013215,
+          0.10827594,
+          0.90420629,
+          0.11777822
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0003",
+        "type": "table",
+        "bbox_image_px": [
+          106.371,
+          228.207,
+          1134.629,
+          882.398
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.line.p2.0003",
+          "pdf.line.p2.0004",
+          "pdf.line.p2.0005",
+          "pdf.line.p2.0006",
+          "pdf.line.p2.0007",
+          "pdf.line.p2.0008",
+          "pdf.line.p2.0009",
+          "pdf.line.p2.0010",
+          "pdf.line.p2.0011",
+          "pdf.line.p2.0012",
+          "pdf.line.p2.0013",
+          "pdf.line.p2.0014",
+          "pdf.line.p2.0015",
+          "pdf.line.p2.0016",
+          "pdf.line.p2.0017",
+          "pdf.line.p2.0018",
+          "pdf.line.p2.0019",
+          "pdf.line.p2.0020",
+          "pdf.line.p2.0021",
+          "pdf.line.p2.0022",
+          "pdf.line.p2.0023",
+          "pdf.line.p2.0024",
+          "pdf.line.p2.0025",
+          "pdf.line.p2.0026",
+          "pdf.line.p2.0027",
+          "pdf.line.p2.0028",
+          "pdf.line.p2.0029",
+          "pdf.line.p2.0030",
+          "pdf.line.p2.0031",
+          "pdf.line.p2.0032",
+          "pdf.line.p2.0033",
+          "pdf.line.p2.0034",
+          "pdf.line.p2.0035",
+          "pdf.line.p2.0036",
+          "pdf.line.p2.0037",
+          "pdf.line.p2.0038",
+          "pdf.line.p2.0039",
+          "pdf.line.p2.0040",
+          "pdf.line.p2.0041",
+          "pdf.line.p2.0042",
+          "pdf.line.p2.0043",
+          "pdf.line.p2.0044",
+          "pdf.line.p2.0045",
+          "pdf.line.p2.0046",
+          "pdf.line.p2.0047",
+          "pdf.line.p2.0048",
+          "pdf.line.p2.0049",
+          "pdf.line.p2.0050",
+          "pdf.line.p2.0051",
+          "pdf.line.p2.0052",
+          "pdf.line.p2.0053",
+          "pdf.line.p2.0054",
+          "pdf.line.p2.0055",
+          "pdf.line.p2.0056",
+          "pdf.line.p2.0057",
+          "pdf.line.p2.0058",
+          "pdf.line.p2.0059",
+          "pdf.line.p2.0060",
+          "pdf.line.p2.0061",
+          "pdf.line.p2.0062",
+          "pdf.line.p2.0063",
+          "pdf.line.p2.0064",
+          "pdf.line.p2.0065",
+          "pdf.line.p2.0066",
+          "pdf.line.p2.0067",
+          "pdf.line.p2.0068",
+          "pdf.line.p2.0069",
+          "pdf.line.p2.0070",
+          "pdf.line.p2.0071",
+          "pdf.line.p2.0072",
+          "pdf.line.p2.0073",
+          "pdf.line.p2.0074",
+          "pdf.line.p2.0075",
+          "pdf.line.p2.0076",
+          "pdf.line.p2.0077",
+          "pdf.line.p2.0078",
+          "pdf.line.p2.0079",
+          "pdf.line.p2.0080",
+          "pdf.line.p2.0081",
+          "pdf.line.p2.0082",
+          "pdf.line.p2.0083",
+          "pdf.line.p2.0084",
+          "pdf.line.p2.0085",
+          "pdf.line.p2.0086",
+          "pdf.line.p2.0087",
+          "pdf.line.p2.0088",
+          "pdf.line.p2.0089",
+          "pdf.line.p2.0090",
+          "pdf.line.p2.0091",
+          "pdf.line.p2.0092",
+          "pdf.line.p2.0093",
+          "pdf.line.p2.0094",
+          "pdf.line.p2.0095",
+          "pdf.line.p2.0096",
+          "pdf.line.p2.0097",
+          "pdf.line.p2.0098",
+          "pdf.line.p2.0099",
+          "pdf.line.p2.0100",
+          "pdf.line.p2.0101",
+          "pdf.line.p2.0102",
+          "pdf.line.p2.0103",
+          "pdf.line.p2.0104",
+          "pdf.line.p2.0105",
+          "pdf.line.p2.0106",
+          "pdf.line.p2.0107",
+          "pdf.line.p2.0108",
+          "pdf.line.p2.0109",
+          "pdf.line.p2.0110",
+          "pdf.line.p2.0111",
+          "pdf.line.p2.0112",
+          "pdf.line.p2.0113",
+          "pdf.line.p2.0114",
+          "pdf.line.p2.0115",
+          "pdf.line.p2.0116",
+          "pdf.line.p2.0117",
+          "pdf.line.p2.0118",
+          "pdf.line.p2.0119",
+          "pdf.line.p2.0120",
+          "pdf.line.p2.0121",
+          "pdf.line.p2.0122",
+          "pdf.line.p2.0123",
+          "pdf.line.p2.0124",
+          "pdf.line.p2.0125",
+          "pdf.line.p2.0126",
+          "pdf.line.p2.0127",
+          "pdf.line.p2.0128",
+          "pdf.line.p2.0129",
+          "pdf.line.p2.0130",
+          "pdf.line.p2.0131",
+          "pdf.line.p2.0132",
+          "pdf.line.p2.0133",
+          "pdf.line.p2.0134",
+          "pdf.line.p2.0135",
+          "pdf.line.p2.0136",
+          "pdf.line.p2.0137",
+          "pdf.line.p2.0138",
+          "pdf.line.p2.0139",
+          "pdf.line.p2.0140",
+          "pdf.line.p2.0141",
+          "pdf.line.p2.0142",
+          "pdf.line.p2.0143",
+          "pdf.line.p2.0144",
+          "pdf.line.p2.0145",
+          "pdf.line.p2.0146",
+          "pdf.line.p2.0147",
+          "pdf.line.p2.0148",
+          "pdf.line.p2.0149",
+          "pdf.line.p2.0150",
+          "pdf.line.p2.0151",
+          "pdf.line.p2.0152",
+          "pdf.line.p2.0153",
+          "pdf.line.p2.0154",
+          "pdf.line.p2.0155",
+          "pdf.line.p2.0156",
+          "pdf.line.p2.0157",
+          "pdf.line.p2.0158",
+          "pdf.line.p2.0159",
+          "pdf.line.p2.0160",
+          "pdf.line.p2.0161",
+          "pdf.line.p2.0162",
+          "pdf.line.p2.0163",
+          "pdf.line.p2.0164",
+          "pdf.line.p2.0165",
+          "pdf.line.p2.0166",
+          "pdf.line.p2.0167",
+          "pdf.line.p2.0168",
+          "pdf.line.p2.0169",
+          "pdf.line.p2.0170",
+          "pdf.line.p2.0171",
+          "pdf.line.p2.0172",
+          "pdf.line.p2.0173",
+          "pdf.line.p2.0174",
+          "pdf.line.p2.0175",
+          "pdf.line.p2.0176",
+          "pdf.line.p2.0177",
+          "pdf.line.p2.0178",
+          "pdf.line.p2.0179",
+          "pdf.line.p2.0180",
+          "pdf.line.p2.0181",
+          "pdf.line.p2.0182",
+          "pdf.line.p2.0183",
+          "pdf.line.p2.0184",
+          "pdf.line.p2.0185",
+          "pdf.line.p2.0186",
+          "pdf.line.p2.0187",
+          "pdf.line.p2.0188",
+          "pdf.line.p2.0189",
+          "pdf.line.p2.0190",
+          "pdf.line.p2.0191",
+          "pdf.line.p2.0192",
+          "pdf.line.p2.0193",
+          "pdf.line.p2.0194",
+          "pdf.line.p2.0195",
+          "pdf.line.p2.0196"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0000",
+          "paddle.block.p2.0003"
+        ],
+        "type_candidates": [
+          "table"
+        ],
+        "issues": [],
+        "html": "<table><tr><td rowspan=\"3\">项目</td><td colspan=\"5\">2024年度</td><td colspan=\"5\">2025年度</td></tr><tr><td colspan=\"2\">上半年</td><td colspan=\"3\">下半年</td><td colspan=\"2\">上半年</td><td colspan=\"3\">下半年</td></tr><tr><td>营收</td><td>成本</td><td>营收</td><td>成本</td><td>毛利</td><td>营收</td><td>成本</td><td>营收</td><td>成本</td><td>毛利</td></tr><tr><td>主营业务收入</td><td>1024</td><td>680</td><td>1100</td><td>720</td><td>380</td><td>1150</td><td>760</td><td>1180</td><td>780</td><td>400</td></tr><tr><td>其中:产品销售</td><td>812</td><td>538</td><td>872</td><td>571</td><td>301</td><td>908</td><td>602</td><td>932</td><td>618</td><td>314</td></tr><tr><td>工程与技术服务</td><td>156</td><td>102</td><td>168</td><td>110</td><td>58</td><td>178</td><td>118</td><td>182</td><td>120</td><td>62</td></tr><tr><td>运维与订阅</td><td>56</td><td>40</td><td>60</td><td>39</td><td>21</td><td>64</td><td>40</td><td>66</td><td>42</td><td>24</td></tr><tr><td>其他业务</td><td>88</td><td>62</td><td>92</td><td>65</td><td>27</td><td>95</td><td>66</td><td>98</td><td>68</td><td>30</td></tr><tr><td>营业成本</td><td>742</td><td>512</td><td>785</td><td>548</td><td>237</td><td>826</td><td>568</td><td>848</td><td>588</td><td>260</td></tr><tr><td>毛利</td><td>282</td><td>168</td><td>315</td><td>172</td><td>143</td><td>324</td><td>192</td><td>332</td><td>192</td><td>140</td></tr><tr><td>销售费用</td><td>98</td><td>66</td><td>102</td><td>71</td><td>31</td><td>104</td><td>69</td><td>108</td><td>72</td><td>36</td></tr><tr><td>管理费用</td><td>76</td><td>51</td><td>81</td><td>56</td><td>25</td><td>85</td><td>57</td><td>88</td><td>59</td><td>29</td></tr><tr><td>研发费用</td><td>112</td><td>78</td><td>118</td><td>82</td><td>36</td><td>124</td><td>86</td><td>128</td><td>90</td><td>38</td></tr><tr><td>财务费用</td><td>18</td><td>12</td><td>16</td><td>11</td><td>5</td><td>15</td><td>10</td><td>14</td><td>10</td><td>4</td></tr><tr><td>投资收益</td><td>12</td><td>8</td><td>15</td><td>10</td><td>5</td><td>14</td><td>9</td><td>16</td><td>11</td><td>5</td></tr><tr><td>公允价值变动损益</td><td>3</td><td>2</td><td>-2</td><td>-1</td><td>-1</td><td>4</td><td>3</td><td>1</td><td>0</td><td>1</td></tr><tr><td>合并抵消</td><td>-12</td><td>-8</td><td>-15</td><td>-10</td><td>-5</td><td>-14</td><td>-9</td><td>-16</td><td>-10</td><td>-6</td></tr><tr><td>税前利润</td><td>45</td><td>32</td><td>52</td><td>38</td><td>14</td><td>48</td><td>35</td><td>55</td><td>40</td><td>15</td></tr><tr><td>报表合计</td><td>1100</td><td>734</td><td>1177</td><td>775</td><td>402</td><td>1231</td><td>817</td><td>1262</td><td>838</td><td>424</td></tr></table>",
+        "text": "2024 年度\n2025 年度\n项目\n上半年\n下半年\n上半年\n下半年\n营收\n成本\n营收\n成本\n毛利\n营收\n成本\n营收\n成本\n毛利\n主营业务收入\n1024\n680\n1100\n720\n380\n1150\n760\n1180\n780\n400\n其中：产品销售\n812\n538\n872\n571\n301\n908\n602\n932\n618\n314\n工程与技术服务\n156\n102\n168\n110\n58\n178\n118\n182\n120\n62\n运维与订阅\n56\n40\n60\n39\n21\n64\n40\n66\n42\n24\n其他业务\n88\n62\n92\n65\n27\n95\n66\n98\n68\n30\n营业成本\n742\n512\n785\n548\n237\n826\n568\n848\n588\n260\n毛利\n282\n168\n315\n172\n143\n324\n192\n332\n192\n140\n销售费用\n98\n66\n102\n71\n31\n104\n69\n108\n72\n36\n管理费用\n76\n51\n81\n56\n25\n85\n57\n88\n59\n29\n研发费用\n112\n78\n118\n82\n36\n124\n86\n128\n90\n38\n财务费用\n18\n12\n16\n11\n5\n15\n10\n14\n10\n4\n投资收益\n12\n8\n15\n10\n5\n14\n9\n16\n11\n5\n公允价值变动损\n益\n3\n2\n-2\n-1\n-1\n4\n3\n1\n0\n1\n合并抵消\n-12\n-8\n-15\n-10\n-5\n-14\n-9\n-16\n-10\n-6\n税前利润\n45\n32\n52\n38\n14\n48\n35\n55\n40\n15\n报表合计\n1100\n734\n1177\n775\n402\n1231\n817\n1262\n838\n424",
+        "bbox_pdf_pt": [
+          51.0234,
+          109.5354,
+          544.2522,
+          423.5358
+        ],
+        "bbox_normalized": [
+          0.08571394,
+          0.13010661,
+          0.91428606,
+          0.50307754
+        ],
+        "table_cell_geometry": [
+          {
+            "row": 0,
+            "col": 0,
+            "rowspan": 3,
+            "colspan": 1,
+            "bbox_image_px": [
+              106.3715,
+              228.207,
+              260.019,
+              328.2105
+            ],
+            "text": ""
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 5,
+            "bbox_image_px": [
+              260.019,
+              228.207,
+              697.3240000000001,
+              261.54150000000004
+            ],
+            "text": ""
+          },
+          {
+            "row": 0,
+            "col": 6,
+            "rowspan": 1,
+            "colspan": 5,
+            "bbox_image_px": [
+              697.3240000000001,
+              228.207,
+              1134.6285,
+              261.54150000000004
+            ],
+            "text": ""
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 2,
+            "bbox_image_px": [
+              260.019,
+              261.54150000000004,
+              434.94100000000003,
+              294.876
+            ],
+            "text": ""
+          },
+          {
+            "row": 1,
+            "col": 3,
+            "rowspan": 1,
+            "colspan": 3,
+            "bbox_image_px": [
+              434.94100000000003,
+              261.54150000000004,
+              697.3240000000001,
+              294.876
+            ],
+            "text": ""
+          },
+          {
+            "row": 1,
+            "col": 6,
+            "rowspan": 1,
+            "colspan": 2,
+            "bbox_image_px": [
+              697.3240000000001,
+              261.54150000000004,
+              872.2455,
+              294.876
+            ],
+            "text": ""
+          },
+          {
+            "row": 1,
+            "col": 8,
+            "rowspan": 1,
+            "colspan": 3,
+            "bbox_image_px": [
+              872.2455,
+              261.54150000000004,
+              1134.6285,
+              294.876
+            ],
+            "text": ""
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              260.019,
+              294.876,
+              347.48,
+              328.2105
+            ],
+            "text": ""
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              347.48,
+              294.876,
+              434.94100000000003,
+              328.2105
+            ],
+            "text": ""
+          },
+          {
+            "row": 2,
+            "col": 3,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              434.94100000000003,
+              294.876,
+              522.402,
+              328.2105
+            ],
+            "text": ""
+          },
+          {
+            "row": 2,
+            "col": 4,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              522.402,
+              294.876,
+              609.8625,
+              328.2105
+            ],
+            "text": ""
+          },
+          {
+            "row": 2,
+            "col": 5,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              609.8625,
+              294.876,
+              697.3240000000001,
+              328.2105
+            ],
+            "text": ""
+          },
+          {
+            "row": 2,
+            "col": 6,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              697.3240000000001,
+              294.876,
+              784.7845,
+              328.2105
+            ],
+            "text": ""
+          },
+          {
+            "row": 2,
+            "col": 7,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              784.7845,
+              294.876,
+              872.2455,
+              328.2105
+            ],
+            "text": ""
+          },
+          {
+            "row": 2,
+            "col": 8,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              872.2455,
+              294.876,
+              959.7065,
+              328.2105
+            ],
+            "text": ""
+          },
+          {
+            "row": 2,
+            "col": 9,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              959.7065,
+              294.876,
+              1047.1675,
+              328.2105
+            ],
+            "text": ""
+          },
+          {
+            "row": 2,
+            "col": 10,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              1047.1675,
+              294.876,
+              1134.6285,
+              328.2105
+            ],
+            "text": ""
+          },
+          {
+            "row": 3,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              106.3715,
+              328.2105,
+              260.019,
+              361.54499999999996
+            ],
+            "text": ""
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              260.019,
+              328.2105,
+              347.48,
+              361.54499999999996
+            ],
+            "text": ""
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              347.48,
+              328.2105,
+              434.94100000000003,
+              361.54499999999996
+            ],
+            "text": ""
+          },
+          {
+            "row": 3,
+            "col": 3,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              434.94100000000003,
+              328.2105,
+              522.402,
+              361.54499999999996
+            ],
+            "text": ""
+          },
+          {
+            "row": 3,
+            "col": 4,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              522.402,
+              328.2105,
+              609.8625,
+              361.54499999999996
+            ],
+            "text": ""
+          },
+          {
+            "row": 3,
+            "col": 5,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              609.8625,
+              328.2105,
+              697.3240000000001,
+              361.54499999999996
+            ],
+            "text": ""
+          },
+          {
+            "row": 3,
+            "col": 6,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              697.3240000000001,
+              328.2105,
+              784.7845,
+              361.54499999999996
+            ],
+            "text": ""
+          },
+          {
+            "row": 3,
+            "col": 7,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              784.7845,
+              328.2105,
+              872.2455,
+              361.54499999999996
+            ],
+            "text": ""
+          },
+          {
+            "row": 3,
+            "col": 8,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              872.2455,
+              328.2105,
+              959.7065,
+              361.54499999999996
+            ],
+            "text": ""
+          },
+          {
+            "row": 3,
+            "col": 9,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              959.7065,
+              328.2105,
+              1047.1675,
+              361.54499999999996
+            ],
+            "text": ""
+          },
+          {
+            "row": 3,
+            "col": 10,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              1047.1675,
+              328.2105,
+              1134.6285,
+              361.54499999999996
+            ],
+            "text": ""
+          },
+          {
+            "row": 4,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              106.3715,
+              361.54499999999996,
+              260.019,
+              394.8795
+            ],
+            "text": ""
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              260.019,
+              361.54499999999996,
+              347.48,
+              394.8795
+            ],
+            "text": ""
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              347.48,
+              361.54499999999996,
+              434.94100000000003,
+              394.8795
+            ],
+            "text": ""
+          },
+          {
+            "row": 4,
+            "col": 3,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              434.94100000000003,
+              361.54499999999996,
+              522.402,
+              394.8795
+            ],
+            "text": ""
+          },
+          {
+            "row": 4,
+            "col": 4,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              522.402,
+              361.54499999999996,
+              609.8625,
+              394.8795
+            ],
+            "text": ""
+          },
+          {
+            "row": 4,
+            "col": 5,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              609.8625,
+              361.54499999999996,
+              697.3240000000001,
+              394.8795
+            ],
+            "text": ""
+          },
+          {
+            "row": 4,
+            "col": 6,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              697.3240000000001,
+              361.54499999999996,
+              784.7845,
+              394.8795
+            ],
+            "text": ""
+          },
+          {
+            "row": 4,
+            "col": 7,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              784.7845,
+              361.54499999999996,
+              872.2455,
+              394.8795
+            ],
+            "text": ""
+          },
+          {
+            "row": 4,
+            "col": 8,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              872.2455,
+              361.54499999999996,
+              959.7065,
+              394.8795
+            ],
+            "text": ""
+          },
+          {
+            "row": 4,
+            "col": 9,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              959.7065,
+              361.54499999999996,
+              1047.1675,
+              394.8795
+            ],
+            "text": ""
+          },
+          {
+            "row": 4,
+            "col": 10,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              1047.1675,
+              361.54499999999996,
+              1134.6285,
+              394.8795
+            ],
+            "text": ""
+          },
+          {
+            "row": 5,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              106.3715,
+              394.8795,
+              260.019,
+              428.2145
+            ],
+            "text": ""
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              260.019,
+              394.8795,
+              347.48,
+              428.2145
+            ],
+            "text": ""
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              347.48,
+              394.8795,
+              434.94100000000003,
+              428.2145
+            ],
+            "text": ""
+          },
+          {
+            "row": 5,
+            "col": 3,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              434.94100000000003,
+              394.8795,
+              522.402,
+              428.2145
+            ],
+            "text": ""
+          },
+          {
+            "row": 5,
+            "col": 4,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              522.402,
+              394.8795,
+              609.8625,
+              428.2145
+            ],
+            "text": ""
+          },
+          {
+            "row": 5,
+            "col": 5,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              609.8625,
+              394.8795,
+              697.3240000000001,
+              428.2145
+            ],
+            "text": ""
+          },
+          {
+            "row": 5,
+            "col": 6,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              697.3240000000001,
+              394.8795,
+              784.7845,
+              428.2145
+            ],
+            "text": ""
+          },
+          {
+            "row": 5,
+            "col": 7,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              784.7845,
+              394.8795,
+              872.2455,
+              428.2145
+            ],
+            "text": ""
+          },
+          {
+            "row": 5,
+            "col": 8,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              872.2455,
+              394.8795,
+              959.7065,
+              428.2145
+            ],
+            "text": ""
+          },
+          {
+            "row": 5,
+            "col": 9,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              959.7065,
+              394.8795,
+              1047.1675,
+              428.2145
+            ],
+            "text": ""
+          },
+          {
+            "row": 5,
+            "col": 10,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              1047.1675,
+              394.8795,
+              1134.6285,
+              428.2145
+            ],
+            "text": ""
+          },
+          {
+            "row": 6,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              106.3715,
+              428.2145,
+              260.019,
+              461.5485
+            ],
+            "text": ""
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              260.019,
+              428.2145,
+              347.48,
+              461.5485
+            ],
+            "text": ""
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              347.48,
+              428.2145,
+              434.94100000000003,
+              461.5485
+            ],
+            "text": ""
+          },
+          {
+            "row": 6,
+            "col": 3,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              434.94100000000003,
+              428.2145,
+              522.402,
+              461.5485
+            ],
+            "text": ""
+          },
+          {
+            "row": 6,
+            "col": 4,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              522.402,
+              428.2145,
+              609.8625,
+              461.5485
+            ],
+            "text": ""
+          },
+          {
+            "row": 6,
+            "col": 5,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              609.8625,
+              428.2145,
+              697.3240000000001,
+              461.5485
+            ],
+            "text": ""
+          },
+          {
+            "row": 6,
+            "col": 6,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              697.3240000000001,
+              428.2145,
+              784.7845,
+              461.5485
+            ],
+            "text": ""
+          },
+          {
+            "row": 6,
+            "col": 7,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              784.7845,
+              428.2145,
+              872.2455,
+              461.5485
+            ],
+            "text": ""
+          },
+          {
+            "row": 6,
+            "col": 8,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              872.2455,
+              428.2145,
+              959.7065,
+              461.5485
+            ],
+            "text": ""
+          },
+          {
+            "row": 6,
+            "col": 9,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              959.7065,
+              428.2145,
+              1047.1675,
+              461.5485
+            ],
+            "text": ""
+          },
+          {
+            "row": 6,
+            "col": 10,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              1047.1675,
+              428.2145,
+              1134.6285,
+              461.5485
+            ],
+            "text": ""
+          },
+          {
+            "row": 7,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              106.3715,
+              461.5485,
+              260.019,
+              494.8835
+            ],
+            "text": ""
+          },
+          {
+            "row": 7,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              260.019,
+              461.5485,
+              347.48,
+              494.8835
+            ],
+            "text": ""
+          },
+          {
+            "row": 7,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              347.48,
+              461.5485,
+              434.94100000000003,
+              494.8835
+            ],
+            "text": ""
+          },
+          {
+            "row": 7,
+            "col": 3,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              434.94100000000003,
+              461.5485,
+              522.402,
+              494.8835
+            ],
+            "text": ""
+          },
+          {
+            "row": 7,
+            "col": 4,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              522.402,
+              461.5485,
+              609.8625,
+              494.8835
+            ],
+            "text": ""
+          },
+          {
+            "row": 7,
+            "col": 5,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              609.8625,
+              461.5485,
+              697.3240000000001,
+              494.8835
+            ],
+            "text": ""
+          },
+          {
+            "row": 7,
+            "col": 6,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              697.3240000000001,
+              461.5485,
+              784.7845,
+              494.8835
+            ],
+            "text": ""
+          },
+          {
+            "row": 7,
+            "col": 7,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              784.7845,
+              461.5485,
+              872.2455,
+              494.8835
+            ],
+            "text": ""
+          },
+          {
+            "row": 7,
+            "col": 8,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              872.2455,
+              461.5485,
+              959.7065,
+              494.8835
+            ],
+            "text": ""
+          },
+          {
+            "row": 7,
+            "col": 9,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              959.7065,
+              461.5485,
+              1047.1675,
+              494.8835
+            ],
+            "text": ""
+          },
+          {
+            "row": 7,
+            "col": 10,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              1047.1675,
+              461.5485,
+              1134.6285,
+              494.8835
+            ],
+            "text": ""
+          },
+          {
+            "row": 8,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              106.3715,
+              494.8835,
+              260.019,
+              528.2180000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 8,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              260.019,
+              494.8835,
+              347.48,
+              528.2180000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 8,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              347.48,
+              494.8835,
+              434.94100000000003,
+              528.2180000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 8,
+            "col": 3,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              434.94100000000003,
+              494.8835,
+              522.402,
+              528.2180000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 8,
+            "col": 4,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              522.402,
+              494.8835,
+              609.8625,
+              528.2180000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 8,
+            "col": 5,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              609.8625,
+              494.8835,
+              697.3240000000001,
+              528.2180000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 8,
+            "col": 6,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              697.3240000000001,
+              494.8835,
+              784.7845,
+              528.2180000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 8,
+            "col": 7,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              784.7845,
+              494.8835,
+              872.2455,
+              528.2180000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 8,
+            "col": 8,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              872.2455,
+              494.8835,
+              959.7065,
+              528.2180000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 8,
+            "col": 9,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              959.7065,
+              494.8835,
+              1047.1675,
+              528.2180000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 8,
+            "col": 10,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              1047.1675,
+              494.8835,
+              1134.6285,
+              528.2180000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 9,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              106.3715,
+              528.2180000000001,
+              260.019,
+              561.5525
+            ],
+            "text": ""
+          },
+          {
+            "row": 9,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              260.019,
+              528.2180000000001,
+              347.48,
+              561.5525
+            ],
+            "text": ""
+          },
+          {
+            "row": 9,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              347.48,
+              528.2180000000001,
+              434.94100000000003,
+              561.5525
+            ],
+            "text": ""
+          },
+          {
+            "row": 9,
+            "col": 3,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              434.94100000000003,
+              528.2180000000001,
+              522.402,
+              561.5525
+            ],
+            "text": ""
+          },
+          {
+            "row": 9,
+            "col": 4,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              522.402,
+              528.2180000000001,
+              609.8625,
+              561.5525
+            ],
+            "text": ""
+          },
+          {
+            "row": 9,
+            "col": 5,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              609.8625,
+              528.2180000000001,
+              697.3240000000001,
+              561.5525
+            ],
+            "text": ""
+          },
+          {
+            "row": 9,
+            "col": 6,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              697.3240000000001,
+              528.2180000000001,
+              784.7845,
+              561.5525
+            ],
+            "text": ""
+          },
+          {
+            "row": 9,
+            "col": 7,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              784.7845,
+              528.2180000000001,
+              872.2455,
+              561.5525
+            ],
+            "text": ""
+          },
+          {
+            "row": 9,
+            "col": 8,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              872.2455,
+              528.2180000000001,
+              959.7065,
+              561.5525
+            ],
+            "text": ""
+          },
+          {
+            "row": 9,
+            "col": 9,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              959.7065,
+              528.2180000000001,
+              1047.1675,
+              561.5525
+            ],
+            "text": ""
+          },
+          {
+            "row": 9,
+            "col": 10,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              1047.1675,
+              528.2180000000001,
+              1134.6285,
+              561.5525
+            ],
+            "text": ""
+          },
+          {
+            "row": 10,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              106.3715,
+              561.5525,
+              260.019,
+              594.887
+            ],
+            "text": ""
+          },
+          {
+            "row": 10,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              260.019,
+              561.5525,
+              347.48,
+              594.887
+            ],
+            "text": ""
+          },
+          {
+            "row": 10,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              347.48,
+              561.5525,
+              434.94100000000003,
+              594.887
+            ],
+            "text": ""
+          },
+          {
+            "row": 10,
+            "col": 3,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              434.94100000000003,
+              561.5525,
+              522.402,
+              594.887
+            ],
+            "text": ""
+          },
+          {
+            "row": 10,
+            "col": 4,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              522.402,
+              561.5525,
+              609.8625,
+              594.887
+            ],
+            "text": ""
+          },
+          {
+            "row": 10,
+            "col": 5,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              609.8625,
+              561.5525,
+              697.3240000000001,
+              594.887
+            ],
+            "text": ""
+          },
+          {
+            "row": 10,
+            "col": 6,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              697.3240000000001,
+              561.5525,
+              784.7845,
+              594.887
+            ],
+            "text": ""
+          },
+          {
+            "row": 10,
+            "col": 7,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              784.7845,
+              561.5525,
+              872.2455,
+              594.887
+            ],
+            "text": ""
+          },
+          {
+            "row": 10,
+            "col": 8,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              872.2455,
+              561.5525,
+              959.7065,
+              594.887
+            ],
+            "text": ""
+          },
+          {
+            "row": 10,
+            "col": 9,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              959.7065,
+              561.5525,
+              1047.1675,
+              594.887
+            ],
+            "text": ""
+          },
+          {
+            "row": 10,
+            "col": 10,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              1047.1675,
+              561.5525,
+              1134.6285,
+              594.887
+            ],
+            "text": ""
+          },
+          {
+            "row": 11,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              106.3715,
+              594.887,
+              260.019,
+              628.2215
+            ],
+            "text": ""
+          },
+          {
+            "row": 11,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              260.019,
+              594.887,
+              347.48,
+              628.2215
+            ],
+            "text": ""
+          },
+          {
+            "row": 11,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              347.48,
+              594.887,
+              434.94100000000003,
+              628.2215
+            ],
+            "text": ""
+          },
+          {
+            "row": 11,
+            "col": 3,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              434.94100000000003,
+              594.887,
+              522.402,
+              628.2215
+            ],
+            "text": ""
+          },
+          {
+            "row": 11,
+            "col": 4,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              522.402,
+              594.887,
+              609.8625,
+              628.2215
+            ],
+            "text": ""
+          },
+          {
+            "row": 11,
+            "col": 5,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              609.8625,
+              594.887,
+              697.3240000000001,
+              628.2215
+            ],
+            "text": ""
+          },
+          {
+            "row": 11,
+            "col": 6,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              697.3240000000001,
+              594.887,
+              784.7845,
+              628.2215
+            ],
+            "text": ""
+          },
+          {
+            "row": 11,
+            "col": 7,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              784.7845,
+              594.887,
+              872.2455,
+              628.2215
+            ],
+            "text": ""
+          },
+          {
+            "row": 11,
+            "col": 8,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              872.2455,
+              594.887,
+              959.7065,
+              628.2215
+            ],
+            "text": ""
+          },
+          {
+            "row": 11,
+            "col": 9,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              959.7065,
+              594.887,
+              1047.1675,
+              628.2215
+            ],
+            "text": ""
+          },
+          {
+            "row": 11,
+            "col": 10,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              1047.1675,
+              594.887,
+              1134.6285,
+              628.2215
+            ],
+            "text": ""
+          },
+          {
+            "row": 12,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              106.3715,
+              628.2215,
+              260.019,
+              661.556
+            ],
+            "text": ""
+          },
+          {
+            "row": 12,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              260.019,
+              628.2215,
+              347.48,
+              661.556
+            ],
+            "text": ""
+          },
+          {
+            "row": 12,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              347.48,
+              628.2215,
+              434.94100000000003,
+              661.556
+            ],
+            "text": ""
+          },
+          {
+            "row": 12,
+            "col": 3,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              434.94100000000003,
+              628.2215,
+              522.402,
+              661.556
+            ],
+            "text": ""
+          },
+          {
+            "row": 12,
+            "col": 4,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              522.402,
+              628.2215,
+              609.8625,
+              661.556
+            ],
+            "text": ""
+          },
+          {
+            "row": 12,
+            "col": 5,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              609.8625,
+              628.2215,
+              697.3240000000001,
+              661.556
+            ],
+            "text": ""
+          },
+          {
+            "row": 12,
+            "col": 6,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              697.3240000000001,
+              628.2215,
+              784.7845,
+              661.556
+            ],
+            "text": ""
+          },
+          {
+            "row": 12,
+            "col": 7,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              784.7845,
+              628.2215,
+              872.2455,
+              661.556
+            ],
+            "text": ""
+          },
+          {
+            "row": 12,
+            "col": 8,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              872.2455,
+              628.2215,
+              959.7065,
+              661.556
+            ],
+            "text": ""
+          },
+          {
+            "row": 12,
+            "col": 9,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              959.7065,
+              628.2215,
+              1047.1675,
+              661.556
+            ],
+            "text": ""
+          },
+          {
+            "row": 12,
+            "col": 10,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              1047.1675,
+              628.2215,
+              1134.6285,
+              661.556
+            ],
+            "text": ""
+          },
+          {
+            "row": 13,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              106.3715,
+              661.556,
+              260.019,
+              694.8905
+            ],
+            "text": ""
+          },
+          {
+            "row": 13,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              260.019,
+              661.556,
+              347.48,
+              694.8905
+            ],
+            "text": ""
+          },
+          {
+            "row": 13,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              347.48,
+              661.556,
+              434.94100000000003,
+              694.8905
+            ],
+            "text": ""
+          },
+          {
+            "row": 13,
+            "col": 3,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              434.94100000000003,
+              661.556,
+              522.402,
+              694.8905
+            ],
+            "text": ""
+          },
+          {
+            "row": 13,
+            "col": 4,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              522.402,
+              661.556,
+              609.8625,
+              694.8905
+            ],
+            "text": ""
+          },
+          {
+            "row": 13,
+            "col": 5,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              609.8625,
+              661.556,
+              697.3240000000001,
+              694.8905
+            ],
+            "text": ""
+          },
+          {
+            "row": 13,
+            "col": 6,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              697.3240000000001,
+              661.556,
+              784.7845,
+              694.8905
+            ],
+            "text": ""
+          },
+          {
+            "row": 13,
+            "col": 7,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              784.7845,
+              661.556,
+              872.2455,
+              694.8905
+            ],
+            "text": ""
+          },
+          {
+            "row": 13,
+            "col": 8,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              872.2455,
+              661.556,
+              959.7065,
+              694.8905
+            ],
+            "text": ""
+          },
+          {
+            "row": 13,
+            "col": 9,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              959.7065,
+              661.556,
+              1047.1675,
+              694.8905
+            ],
+            "text": ""
+          },
+          {
+            "row": 13,
+            "col": 10,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              1047.1675,
+              661.556,
+              1134.6285,
+              694.8905
+            ],
+            "text": ""
+          },
+          {
+            "row": 14,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              106.3715,
+              694.8905,
+              260.019,
+              728.225
+            ],
+            "text": ""
+          },
+          {
+            "row": 14,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              260.019,
+              694.8905,
+              347.48,
+              728.225
+            ],
+            "text": ""
+          },
+          {
+            "row": 14,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              347.48,
+              694.8905,
+              434.94100000000003,
+              728.225
+            ],
+            "text": ""
+          },
+          {
+            "row": 14,
+            "col": 3,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              434.94100000000003,
+              694.8905,
+              522.402,
+              728.225
+            ],
+            "text": ""
+          },
+          {
+            "row": 14,
+            "col": 4,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              522.402,
+              694.8905,
+              609.8625,
+              728.225
+            ],
+            "text": ""
+          },
+          {
+            "row": 14,
+            "col": 5,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              609.8625,
+              694.8905,
+              697.3240000000001,
+              728.225
+            ],
+            "text": ""
+          },
+          {
+            "row": 14,
+            "col": 6,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              697.3240000000001,
+              694.8905,
+              784.7845,
+              728.225
+            ],
+            "text": ""
+          },
+          {
+            "row": 14,
+            "col": 7,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              784.7845,
+              694.8905,
+              872.2455,
+              728.225
+            ],
+            "text": ""
+          },
+          {
+            "row": 14,
+            "col": 8,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              872.2455,
+              694.8905,
+              959.7065,
+              728.225
+            ],
+            "text": ""
+          },
+          {
+            "row": 14,
+            "col": 9,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              959.7065,
+              694.8905,
+              1047.1675,
+              728.225
+            ],
+            "text": ""
+          },
+          {
+            "row": 14,
+            "col": 10,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              1047.1675,
+              694.8905,
+              1134.6285,
+              728.225
+            ],
+            "text": ""
+          },
+          {
+            "row": 15,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              106.3715,
+              728.225,
+              260.019,
+              782.3934999999999
+            ],
+            "text": ""
+          },
+          {
+            "row": 15,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              260.019,
+              728.225,
+              347.48,
+              782.3934999999999
+            ],
+            "text": ""
+          },
+          {
+            "row": 15,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              347.48,
+              728.225,
+              434.94100000000003,
+              782.3934999999999
+            ],
+            "text": ""
+          },
+          {
+            "row": 15,
+            "col": 3,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              434.94100000000003,
+              728.225,
+              522.402,
+              782.3934999999999
+            ],
+            "text": ""
+          },
+          {
+            "row": 15,
+            "col": 4,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              522.402,
+              728.225,
+              609.8625,
+              782.3934999999999
+            ],
+            "text": ""
+          },
+          {
+            "row": 15,
+            "col": 5,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              609.8625,
+              728.225,
+              697.3240000000001,
+              782.3934999999999
+            ],
+            "text": ""
+          },
+          {
+            "row": 15,
+            "col": 6,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              697.3240000000001,
+              728.225,
+              784.7845,
+              782.3934999999999
+            ],
+            "text": ""
+          },
+          {
+            "row": 15,
+            "col": 7,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              784.7845,
+              728.225,
+              872.2455,
+              782.3934999999999
+            ],
+            "text": ""
+          },
+          {
+            "row": 15,
+            "col": 8,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              872.2455,
+              728.225,
+              959.7065,
+              782.3934999999999
+            ],
+            "text": ""
+          },
+          {
+            "row": 15,
+            "col": 9,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              959.7065,
+              728.225,
+              1047.1675,
+              782.3934999999999
+            ],
+            "text": ""
+          },
+          {
+            "row": 15,
+            "col": 10,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              1047.1675,
+              728.225,
+              1134.6285,
+              782.3934999999999
+            ],
+            "text": ""
+          },
+          {
+            "row": 16,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              106.3715,
+              782.3934999999999,
+              260.019,
+              815.7280000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 16,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              260.019,
+              782.3934999999999,
+              347.48,
+              815.7280000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 16,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              347.48,
+              782.3934999999999,
+              434.94100000000003,
+              815.7280000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 16,
+            "col": 3,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              434.94100000000003,
+              782.3934999999999,
+              522.402,
+              815.7280000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 16,
+            "col": 4,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              522.402,
+              782.3934999999999,
+              609.8625,
+              815.7280000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 16,
+            "col": 5,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              609.8625,
+              782.3934999999999,
+              697.3240000000001,
+              815.7280000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 16,
+            "col": 6,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              697.3240000000001,
+              782.3934999999999,
+              784.7845,
+              815.7280000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 16,
+            "col": 7,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              784.7845,
+              782.3934999999999,
+              872.2455,
+              815.7280000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 16,
+            "col": 8,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              872.2455,
+              782.3934999999999,
+              959.7065,
+              815.7280000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 16,
+            "col": 9,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              959.7065,
+              782.3934999999999,
+              1047.1675,
+              815.7280000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 16,
+            "col": 10,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              1047.1675,
+              782.3934999999999,
+              1134.6285,
+              815.7280000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 17,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              106.3715,
+              815.7280000000001,
+              260.019,
+              849.0625
+            ],
+            "text": ""
+          },
+          {
+            "row": 17,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              260.019,
+              815.7280000000001,
+              347.48,
+              849.0625
+            ],
+            "text": ""
+          },
+          {
+            "row": 17,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              347.48,
+              815.7280000000001,
+              434.94100000000003,
+              849.0625
+            ],
+            "text": ""
+          },
+          {
+            "row": 17,
+            "col": 3,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              434.94100000000003,
+              815.7280000000001,
+              522.402,
+              849.0625
+            ],
+            "text": ""
+          },
+          {
+            "row": 17,
+            "col": 4,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              522.402,
+              815.7280000000001,
+              609.8625,
+              849.0625
+            ],
+            "text": ""
+          },
+          {
+            "row": 17,
+            "col": 5,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              609.8625,
+              815.7280000000001,
+              697.3240000000001,
+              849.0625
+            ],
+            "text": ""
+          },
+          {
+            "row": 17,
+            "col": 6,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              697.3240000000001,
+              815.7280000000001,
+              784.7845,
+              849.0625
+            ],
+            "text": ""
+          },
+          {
+            "row": 17,
+            "col": 7,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              784.7845,
+              815.7280000000001,
+              872.2455,
+              849.0625
+            ],
+            "text": ""
+          },
+          {
+            "row": 17,
+            "col": 8,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              872.2455,
+              815.7280000000001,
+              959.7065,
+              849.0625
+            ],
+            "text": ""
+          },
+          {
+            "row": 17,
+            "col": 9,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              959.7065,
+              815.7280000000001,
+              1047.1675,
+              849.0625
+            ],
+            "text": ""
+          },
+          {
+            "row": 17,
+            "col": 10,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              1047.1675,
+              815.7280000000001,
+              1134.6285,
+              849.0625
+            ],
+            "text": ""
+          },
+          {
+            "row": 18,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              106.3715,
+              849.0625,
+              260.019,
+              882.3975
+            ],
+            "text": ""
+          },
+          {
+            "row": 18,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              260.019,
+              849.0625,
+              347.48,
+              882.3975
+            ],
+            "text": ""
+          },
+          {
+            "row": 18,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              347.48,
+              849.0625,
+              434.94100000000003,
+              882.3975
+            ],
+            "text": ""
+          },
+          {
+            "row": 18,
+            "col": 3,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              434.94100000000003,
+              849.0625,
+              522.402,
+              882.3975
+            ],
+            "text": ""
+          },
+          {
+            "row": 18,
+            "col": 4,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              522.402,
+              849.0625,
+              609.8625,
+              882.3975
+            ],
+            "text": ""
+          },
+          {
+            "row": 18,
+            "col": 5,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              609.8625,
+              849.0625,
+              697.3240000000001,
+              882.3975
+            ],
+            "text": ""
+          },
+          {
+            "row": 18,
+            "col": 6,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              697.3240000000001,
+              849.0625,
+              784.7845,
+              882.3975
+            ],
+            "text": ""
+          },
+          {
+            "row": 18,
+            "col": 7,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              784.7845,
+              849.0625,
+              872.2455,
+              882.3975
+            ],
+            "text": ""
+          },
+          {
+            "row": 18,
+            "col": 8,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              872.2455,
+              849.0625,
+              959.7065,
+              882.3975
+            ],
+            "text": ""
+          },
+          {
+            "row": 18,
+            "col": 9,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              959.7065,
+              849.0625,
+              1047.1675,
+              882.3975
+            ],
+            "text": ""
+          },
+          {
+            "row": 18,
+            "col": 10,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              1047.1675,
+              849.0625,
+              1134.6285,
+              882.3975
+            ],
+            "text": ""
+          }
+        ],
+        "table_grid_evidence": {
+          "rows": 19,
+          "cols": 11,
+          "physical_cells": 193,
+          "method": "pdf_ruled_line_segments"
+        },
+        "cross_page_table": {
+          "document_table_identity": null,
+          "continues_block_id": null,
+          "continued_by_block_id": null,
+          "truncated_at_page_end": false,
+          "truncated_at_page_start": null,
+          "repeated_header": null,
+          "has_closing_rule": true,
+          "status": "PASS",
+          "method": "pdf_ruled_grid_page_end_state",
+          "evidence_refs": [
+            "pdf.drawing.p2.0000",
+            "pdf.drawing.p2.0001",
+            "pdf.drawing.p2.0002",
+            "pdf.drawing.p2.0003",
+            "pdf.drawing.p2.0004",
+            "pdf.drawing.p2.0005",
+            "pdf.drawing.p2.0006",
+            "pdf.drawing.p2.0007",
+            "pdf.drawing.p2.0008",
+            "pdf.drawing.p2.0009",
+            "pdf.drawing.p2.0010",
+            "pdf.drawing.p2.0011"
+          ]
+        }
+      },
+      {
+        "block_id": "candidate.block.p2.0004",
+        "type": "page_number",
+        "bbox_image_px": [
+          1001.205,
+          1668.808,
+          1134.629,
+          1685.475
+        ],
+        "reading_order": 4,
+        "source_refs": [
+          "pdf.line.p2.0197"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0002",
+          "paddle.block.p2.0004"
+        ],
+        "type_candidates": [
+          "page_number"
+        ],
+        "issues": [],
+        "text": "第 2 页　共 2 页",
+        "bbox_pdf_pt": [
+          480.2521,
+          800.9991,
+          544.2522,
+          808.999
+        ],
+        "bbox_normalized": [
+          0.80677276,
+          0.95142987,
+          0.91428606,
+          0.96093216
+        ]
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p2.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": [
+              "mineru.block.p2.0001",
+              "paddle.block.p2.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0001",
+            "evidence_refs": [
+              "pdf.line.p2.0000"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0000"
+            ]
+          }
+        },
+        "candidate.block.p2.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p2.0001",
+              "paddle.block.p2.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "paddle.block.p2.0001",
+            "evidence_refs": [
+              "pdf.line.p2.0001"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0001"
+            ]
+          },
+          "parent_id": {
+            "status": "PASS",
+            "method": "caption_neighbour_binding",
+            "evidence_refs": [
+              "pdf.line.p2.0001",
+              "paddle.block.p2.0001"
+            ]
+          }
+        },
+        "candidate.block.p2.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p2.0002",
+              "paddle.block.p2.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "paddle.block.p2.0002",
+            "evidence_refs": [
+              "pdf.line.p2.0002"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0002"
+            ]
+          }
+        },
+        "candidate.block.p2.0003": {
+          "type": {
+            "status": "PASS",
+            "method": "model_table_pdf_ruled_cell_matrix",
+            "evidence_refs": [
+              "mineru.block.p2.0000",
+              "paddle.block.p2.0003",
+              "pdf.line.p2.0003",
+              "pdf.line.p2.0004",
+              "pdf.line.p2.0005",
+              "pdf.line.p2.0006",
+              "pdf.line.p2.0007",
+              "pdf.line.p2.0008",
+              "pdf.line.p2.0009",
+              "pdf.line.p2.0010",
+              "pdf.line.p2.0011",
+              "pdf.line.p2.0012",
+              "pdf.line.p2.0013",
+              "pdf.line.p2.0014",
+              "pdf.line.p2.0015",
+              "pdf.line.p2.0016",
+              "pdf.line.p2.0017",
+              "pdf.line.p2.0018",
+              "pdf.line.p2.0019",
+              "pdf.line.p2.0020",
+              "pdf.line.p2.0021",
+              "pdf.line.p2.0022",
+              "pdf.line.p2.0023",
+              "pdf.line.p2.0024",
+              "pdf.line.p2.0025",
+              "pdf.line.p2.0026",
+              "pdf.line.p2.0027",
+              "pdf.line.p2.0028",
+              "pdf.line.p2.0029",
+              "pdf.line.p2.0030",
+              "pdf.line.p2.0031",
+              "pdf.line.p2.0032",
+              "pdf.line.p2.0033",
+              "pdf.line.p2.0034",
+              "pdf.line.p2.0035",
+              "pdf.line.p2.0036",
+              "pdf.line.p2.0037",
+              "pdf.line.p2.0038",
+              "pdf.line.p2.0039",
+              "pdf.line.p2.0040",
+              "pdf.line.p2.0041",
+              "pdf.line.p2.0042",
+              "pdf.line.p2.0043",
+              "pdf.line.p2.0044",
+              "pdf.line.p2.0045",
+              "pdf.line.p2.0046",
+              "pdf.line.p2.0047",
+              "pdf.line.p2.0048",
+              "pdf.line.p2.0049",
+              "pdf.line.p2.0050",
+              "pdf.line.p2.0051",
+              "pdf.line.p2.0052",
+              "pdf.line.p2.0053",
+              "pdf.line.p2.0054",
+              "pdf.line.p2.0055",
+              "pdf.line.p2.0056",
+              "pdf.line.p2.0057",
+              "pdf.line.p2.0058",
+              "pdf.line.p2.0059",
+              "pdf.line.p2.0060",
+              "pdf.line.p2.0061",
+              "pdf.line.p2.0062",
+              "pdf.line.p2.0063",
+              "pdf.line.p2.0064",
+              "pdf.line.p2.0065",
+              "pdf.line.p2.0066",
+              "pdf.line.p2.0067",
+              "pdf.line.p2.0068",
+              "pdf.line.p2.0069",
+              "pdf.line.p2.0070",
+              "pdf.line.p2.0071",
+              "pdf.line.p2.0072",
+              "pdf.line.p2.0073",
+              "pdf.line.p2.0074",
+              "pdf.line.p2.0075",
+              "pdf.line.p2.0076",
+              "pdf.line.p2.0077",
+              "pdf.line.p2.0078",
+              "pdf.line.p2.0079",
+              "pdf.line.p2.0080",
+              "pdf.line.p2.0081",
+              "pdf.line.p2.0082",
+              "pdf.line.p2.0083",
+              "pdf.line.p2.0084",
+              "pdf.line.p2.0085",
+              "pdf.line.p2.0086",
+              "pdf.line.p2.0087",
+              "pdf.line.p2.0088",
+              "pdf.line.p2.0089",
+              "pdf.line.p2.0090",
+              "pdf.line.p2.0091",
+              "pdf.line.p2.0092",
+              "pdf.line.p2.0093",
+              "pdf.line.p2.0094",
+              "pdf.line.p2.0095",
+              "pdf.line.p2.0096",
+              "pdf.line.p2.0097",
+              "pdf.line.p2.0098",
+              "pdf.line.p2.0099",
+              "pdf.line.p2.0100",
+              "pdf.line.p2.0101",
+              "pdf.line.p2.0102",
+              "pdf.line.p2.0103",
+              "pdf.line.p2.0104",
+              "pdf.line.p2.0105",
+              "pdf.line.p2.0106",
+              "pdf.line.p2.0107",
+              "pdf.line.p2.0108",
+              "pdf.line.p2.0109",
+              "pdf.line.p2.0110",
+              "pdf.line.p2.0111",
+              "pdf.line.p2.0112",
+              "pdf.line.p2.0113",
+              "pdf.line.p2.0114",
+              "pdf.line.p2.0115",
+              "pdf.line.p2.0116",
+              "pdf.line.p2.0117",
+              "pdf.line.p2.0118",
+              "pdf.line.p2.0119",
+              "pdf.line.p2.0120",
+              "pdf.line.p2.0121",
+              "pdf.line.p2.0122",
+              "pdf.line.p2.0123",
+              "pdf.line.p2.0124",
+              "pdf.line.p2.0125",
+              "pdf.line.p2.0126",
+              "pdf.line.p2.0127",
+              "pdf.line.p2.0128",
+              "pdf.line.p2.0129",
+              "pdf.line.p2.0130",
+              "pdf.line.p2.0131",
+              "pdf.line.p2.0132",
+              "pdf.line.p2.0133",
+              "pdf.line.p2.0134",
+              "pdf.line.p2.0135",
+              "pdf.line.p2.0136",
+              "pdf.line.p2.0137",
+              "pdf.line.p2.0138",
+              "pdf.line.p2.0139",
+              "pdf.line.p2.0140",
+              "pdf.line.p2.0141",
+              "pdf.line.p2.0142",
+              "pdf.line.p2.0143",
+              "pdf.line.p2.0144",
+              "pdf.line.p2.0145",
+              "pdf.line.p2.0146",
+              "pdf.line.p2.0147",
+              "pdf.line.p2.0148",
+              "pdf.line.p2.0149",
+              "pdf.line.p2.0150",
+              "pdf.line.p2.0151",
+              "pdf.line.p2.0152",
+              "pdf.line.p2.0153",
+              "pdf.line.p2.0154",
+              "pdf.line.p2.0155",
+              "pdf.line.p2.0156",
+              "pdf.line.p2.0157",
+              "pdf.line.p2.0158",
+              "pdf.line.p2.0159",
+              "pdf.line.p2.0160",
+              "pdf.line.p2.0161",
+              "pdf.line.p2.0162",
+              "pdf.line.p2.0163",
+              "pdf.line.p2.0164",
+              "pdf.line.p2.0165",
+              "pdf.line.p2.0166",
+              "pdf.line.p2.0167",
+              "pdf.line.p2.0168",
+              "pdf.line.p2.0169",
+              "pdf.line.p2.0170",
+              "pdf.line.p2.0171",
+              "pdf.line.p2.0172",
+              "pdf.line.p2.0173",
+              "pdf.line.p2.0174",
+              "pdf.line.p2.0175",
+              "pdf.line.p2.0176",
+              "pdf.line.p2.0177",
+              "pdf.line.p2.0178",
+              "pdf.line.p2.0179",
+              "pdf.line.p2.0180",
+              "pdf.line.p2.0181",
+              "pdf.line.p2.0182",
+              "pdf.line.p2.0183",
+              "pdf.line.p2.0184",
+              "pdf.line.p2.0185",
+              "pdf.line.p2.0186",
+              "pdf.line.p2.0187",
+              "pdf.line.p2.0188",
+              "pdf.line.p2.0189",
+              "pdf.line.p2.0190",
+              "pdf.line.p2.0191",
+              "pdf.line.p2.0192",
+              "pdf.line.p2.0193",
+              "pdf.line.p2.0194",
+              "pdf.line.p2.0195",
+              "pdf.line.p2.0196",
+              "pdf.drawing.p2.0006",
+              "pdf.drawing.p2.0007",
+              "pdf.drawing.p2.0010",
+              "pdf.drawing.p2.0011",
+              "pdf.drawing.p2.0012",
+              "pdf.drawing.p2.0013",
+              "pdf.drawing.p2.0014",
+              "pdf.drawing.p2.0015",
+              "pdf.drawing.p2.0016",
+              "pdf.drawing.p2.0017",
+              "pdf.drawing.p2.0018",
+              "pdf.drawing.p2.0019",
+              "pdf.drawing.p2.0020",
+              "pdf.drawing.p2.0021",
+              "pdf.drawing.p2.0022",
+              "pdf.drawing.p2.0023",
+              "pdf.drawing.p2.0024",
+              "pdf.drawing.p2.0025",
+              "pdf.drawing.p2.0026",
+              "pdf.drawing.p2.0027",
+              "pdf.drawing.p2.0008",
+              "pdf.drawing.p2.0009",
+              "pdf.drawing.p2.0028",
+              "pdf.drawing.p2.0029",
+              "pdf.drawing.p2.0030",
+              "pdf.drawing.p2.0031",
+              "pdf.drawing.p2.0032",
+              "pdf.drawing.p2.0033",
+              "pdf.drawing.p2.0034",
+              "pdf.drawing.p2.0035",
+              "pdf.drawing.p2.0036",
+              "pdf.drawing.p2.0037"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_ruled_line_segments_union",
+            "evidence_refs": [
+              "pdf.drawing.p2.0006",
+              "pdf.drawing.p2.0007",
+              "pdf.drawing.p2.0010",
+              "pdf.drawing.p2.0011",
+              "pdf.drawing.p2.0012",
+              "pdf.drawing.p2.0013",
+              "pdf.drawing.p2.0014",
+              "pdf.drawing.p2.0015",
+              "pdf.drawing.p2.0016",
+              "pdf.drawing.p2.0017",
+              "pdf.drawing.p2.0018",
+              "pdf.drawing.p2.0019",
+              "pdf.drawing.p2.0020",
+              "pdf.drawing.p2.0021",
+              "pdf.drawing.p2.0022",
+              "pdf.drawing.p2.0023",
+              "pdf.drawing.p2.0024",
+              "pdf.drawing.p2.0025",
+              "pdf.drawing.p2.0026",
+              "pdf.drawing.p2.0027",
+              "pdf.drawing.p2.0008",
+              "pdf.drawing.p2.0009",
+              "pdf.drawing.p2.0028",
+              "pdf.drawing.p2.0029",
+              "pdf.drawing.p2.0030",
+              "pdf.drawing.p2.0031",
+              "pdf.drawing.p2.0032",
+              "pdf.drawing.p2.0033",
+              "pdf.drawing.p2.0034",
+              "pdf.drawing.p2.0035",
+              "pdf.drawing.p2.0036",
+              "pdf.drawing.p2.0037"
+            ]
+          },
+          "html": {
+            "status": "PASS",
+            "method": "model_html_pdf_ruled_cell_matrix_exact",
+            "evidence_refs": [
+              "mineru.block.p2.0000",
+              "paddle.block.p2.0003",
+              "pdf.line.p2.0003",
+              "pdf.line.p2.0004",
+              "pdf.line.p2.0005",
+              "pdf.line.p2.0006",
+              "pdf.line.p2.0007",
+              "pdf.line.p2.0008",
+              "pdf.line.p2.0009",
+              "pdf.line.p2.0010",
+              "pdf.line.p2.0011",
+              "pdf.line.p2.0012",
+              "pdf.line.p2.0013",
+              "pdf.line.p2.0014",
+              "pdf.line.p2.0015",
+              "pdf.line.p2.0016",
+              "pdf.line.p2.0017",
+              "pdf.line.p2.0018",
+              "pdf.line.p2.0019",
+              "pdf.line.p2.0020",
+              "pdf.line.p2.0021",
+              "pdf.line.p2.0022",
+              "pdf.line.p2.0023",
+              "pdf.line.p2.0024",
+              "pdf.line.p2.0025",
+              "pdf.line.p2.0026",
+              "pdf.line.p2.0027",
+              "pdf.line.p2.0028",
+              "pdf.line.p2.0029",
+              "pdf.line.p2.0030",
+              "pdf.line.p2.0031",
+              "pdf.line.p2.0032",
+              "pdf.line.p2.0033",
+              "pdf.line.p2.0034",
+              "pdf.line.p2.0035",
+              "pdf.line.p2.0036",
+              "pdf.line.p2.0037",
+              "pdf.line.p2.0038",
+              "pdf.line.p2.0039",
+              "pdf.line.p2.0040",
+              "pdf.line.p2.0041",
+              "pdf.line.p2.0042",
+              "pdf.line.p2.0043",
+              "pdf.line.p2.0044",
+              "pdf.line.p2.0045",
+              "pdf.line.p2.0046",
+              "pdf.line.p2.0047",
+              "pdf.line.p2.0048",
+              "pdf.line.p2.0049",
+              "pdf.line.p2.0050",
+              "pdf.line.p2.0051",
+              "pdf.line.p2.0052",
+              "pdf.line.p2.0053",
+              "pdf.line.p2.0054",
+              "pdf.line.p2.0055",
+              "pdf.line.p2.0056",
+              "pdf.line.p2.0057",
+              "pdf.line.p2.0058",
+              "pdf.line.p2.0059",
+              "pdf.line.p2.0060",
+              "pdf.line.p2.0061",
+              "pdf.line.p2.0062",
+              "pdf.line.p2.0063",
+              "pdf.line.p2.0064",
+              "pdf.line.p2.0065",
+              "pdf.line.p2.0066",
+              "pdf.line.p2.0067",
+              "pdf.line.p2.0068",
+              "pdf.line.p2.0069",
+              "pdf.line.p2.0070",
+              "pdf.line.p2.0071",
+              "pdf.line.p2.0072",
+              "pdf.line.p2.0073",
+              "pdf.line.p2.0074",
+              "pdf.line.p2.0075",
+              "pdf.line.p2.0076",
+              "pdf.line.p2.0077",
+              "pdf.line.p2.0078",
+              "pdf.line.p2.0079",
+              "pdf.line.p2.0080",
+              "pdf.line.p2.0081",
+              "pdf.line.p2.0082",
+              "pdf.line.p2.0083",
+              "pdf.line.p2.0084",
+              "pdf.line.p2.0085",
+              "pdf.line.p2.0086",
+              "pdf.line.p2.0087",
+              "pdf.line.p2.0088",
+              "pdf.line.p2.0089",
+              "pdf.line.p2.0090",
+              "pdf.line.p2.0091",
+              "pdf.line.p2.0092",
+              "pdf.line.p2.0093",
+              "pdf.line.p2.0094",
+              "pdf.line.p2.0095",
+              "pdf.line.p2.0096",
+              "pdf.line.p2.0097",
+              "pdf.line.p2.0098",
+              "pdf.line.p2.0099",
+              "pdf.line.p2.0100",
+              "pdf.line.p2.0101",
+              "pdf.line.p2.0102",
+              "pdf.line.p2.0103",
+              "pdf.line.p2.0104",
+              "pdf.line.p2.0105",
+              "pdf.line.p2.0106",
+              "pdf.line.p2.0107",
+              "pdf.line.p2.0108",
+              "pdf.line.p2.0109",
+              "pdf.line.p2.0110",
+              "pdf.line.p2.0111",
+              "pdf.line.p2.0112",
+              "pdf.line.p2.0113",
+              "pdf.line.p2.0114",
+              "pdf.line.p2.0115",
+              "pdf.line.p2.0116",
+              "pdf.line.p2.0117",
+              "pdf.line.p2.0118",
+              "pdf.line.p2.0119",
+              "pdf.line.p2.0120",
+              "pdf.line.p2.0121",
+              "pdf.line.p2.0122",
+              "pdf.line.p2.0123",
+              "pdf.line.p2.0124",
+              "pdf.line.p2.0125",
+              "pdf.line.p2.0126",
+              "pdf.line.p2.0127",
+              "pdf.line.p2.0128",
+              "pdf.line.p2.0129",
+              "pdf.line.p2.0130",
+              "pdf.line.p2.0131",
+              "pdf.line.p2.0132",
+              "pdf.line.p2.0133",
+              "pdf.line.p2.0134",
+              "pdf.line.p2.0135",
+              "pdf.line.p2.0136",
+              "pdf.line.p2.0137",
+              "pdf.line.p2.0138",
+              "pdf.line.p2.0139",
+              "pdf.line.p2.0140",
+              "pdf.line.p2.0141",
+              "pdf.line.p2.0142",
+              "pdf.line.p2.0143",
+              "pdf.line.p2.0144",
+              "pdf.line.p2.0145",
+              "pdf.line.p2.0146",
+              "pdf.line.p2.0147",
+              "pdf.line.p2.0148",
+              "pdf.line.p2.0149",
+              "pdf.line.p2.0150",
+              "pdf.line.p2.0151",
+              "pdf.line.p2.0152",
+              "pdf.line.p2.0153",
+              "pdf.line.p2.0154",
+              "pdf.line.p2.0155",
+              "pdf.line.p2.0156",
+              "pdf.line.p2.0157",
+              "pdf.line.p2.0158",
+              "pdf.line.p2.0159",
+              "pdf.line.p2.0160",
+              "pdf.line.p2.0161",
+              "pdf.line.p2.0162",
+              "pdf.line.p2.0163",
+              "pdf.line.p2.0164",
+              "pdf.line.p2.0165",
+              "pdf.line.p2.0166",
+              "pdf.line.p2.0167",
+              "pdf.line.p2.0168",
+              "pdf.line.p2.0169",
+              "pdf.line.p2.0170",
+              "pdf.line.p2.0171",
+              "pdf.line.p2.0172",
+              "pdf.line.p2.0173",
+              "pdf.line.p2.0174",
+              "pdf.line.p2.0175",
+              "pdf.line.p2.0176",
+              "pdf.line.p2.0177",
+              "pdf.line.p2.0178",
+              "pdf.line.p2.0179",
+              "pdf.line.p2.0180",
+              "pdf.line.p2.0181",
+              "pdf.line.p2.0182",
+              "pdf.line.p2.0183",
+              "pdf.line.p2.0184",
+              "pdf.line.p2.0185",
+              "pdf.line.p2.0186",
+              "pdf.line.p2.0187",
+              "pdf.line.p2.0188",
+              "pdf.line.p2.0189",
+              "pdf.line.p2.0190",
+              "pdf.line.p2.0191",
+              "pdf.line.p2.0192",
+              "pdf.line.p2.0193",
+              "pdf.line.p2.0194",
+              "pdf.line.p2.0195",
+              "pdf.line.p2.0196",
+              "pdf.drawing.p2.0006",
+              "pdf.drawing.p2.0007",
+              "pdf.drawing.p2.0010",
+              "pdf.drawing.p2.0011",
+              "pdf.drawing.p2.0012",
+              "pdf.drawing.p2.0013",
+              "pdf.drawing.p2.0014",
+              "pdf.drawing.p2.0015",
+              "pdf.drawing.p2.0016",
+              "pdf.drawing.p2.0017",
+              "pdf.drawing.p2.0018",
+              "pdf.drawing.p2.0019",
+              "pdf.drawing.p2.0020",
+              "pdf.drawing.p2.0021",
+              "pdf.drawing.p2.0022",
+              "pdf.drawing.p2.0023",
+              "pdf.drawing.p2.0024",
+              "pdf.drawing.p2.0025",
+              "pdf.drawing.p2.0026",
+              "pdf.drawing.p2.0027",
+              "pdf.drawing.p2.0008",
+              "pdf.drawing.p2.0009",
+              "pdf.drawing.p2.0028",
+              "pdf.drawing.p2.0029",
+              "pdf.drawing.p2.0030",
+              "pdf.drawing.p2.0031",
+              "pdf.drawing.p2.0032",
+              "pdf.drawing.p2.0033",
+              "pdf.drawing.p2.0034",
+              "pdf.drawing.p2.0035",
+              "pdf.drawing.p2.0036",
+              "pdf.drawing.p2.0037"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0003",
+              "pdf.line.p2.0004",
+              "pdf.line.p2.0005",
+              "pdf.line.p2.0006",
+              "pdf.line.p2.0007",
+              "pdf.line.p2.0008",
+              "pdf.line.p2.0009",
+              "pdf.line.p2.0010",
+              "pdf.line.p2.0011",
+              "pdf.line.p2.0012",
+              "pdf.line.p2.0013",
+              "pdf.line.p2.0014",
+              "pdf.line.p2.0015",
+              "pdf.line.p2.0016",
+              "pdf.line.p2.0017",
+              "pdf.line.p2.0018",
+              "pdf.line.p2.0019",
+              "pdf.line.p2.0020",
+              "pdf.line.p2.0021",
+              "pdf.line.p2.0022",
+              "pdf.line.p2.0023",
+              "pdf.line.p2.0024",
+              "pdf.line.p2.0025",
+              "pdf.line.p2.0026",
+              "pdf.line.p2.0027",
+              "pdf.line.p2.0028",
+              "pdf.line.p2.0029",
+              "pdf.line.p2.0030",
+              "pdf.line.p2.0031",
+              "pdf.line.p2.0032",
+              "pdf.line.p2.0033",
+              "pdf.line.p2.0034",
+              "pdf.line.p2.0035",
+              "pdf.line.p2.0036",
+              "pdf.line.p2.0037",
+              "pdf.line.p2.0038",
+              "pdf.line.p2.0039",
+              "pdf.line.p2.0040",
+              "pdf.line.p2.0041",
+              "pdf.line.p2.0042",
+              "pdf.line.p2.0043",
+              "pdf.line.p2.0044",
+              "pdf.line.p2.0045",
+              "pdf.line.p2.0046",
+              "pdf.line.p2.0047",
+              "pdf.line.p2.0048",
+              "pdf.line.p2.0049",
+              "pdf.line.p2.0050",
+              "pdf.line.p2.0051",
+              "pdf.line.p2.0052",
+              "pdf.line.p2.0053",
+              "pdf.line.p2.0054",
+              "pdf.line.p2.0055",
+              "pdf.line.p2.0056",
+              "pdf.line.p2.0057",
+              "pdf.line.p2.0058",
+              "pdf.line.p2.0059",
+              "pdf.line.p2.0060",
+              "pdf.line.p2.0061",
+              "pdf.line.p2.0062",
+              "pdf.line.p2.0063",
+              "pdf.line.p2.0064",
+              "pdf.line.p2.0065",
+              "pdf.line.p2.0066",
+              "pdf.line.p2.0067",
+              "pdf.line.p2.0068",
+              "pdf.line.p2.0069",
+              "pdf.line.p2.0070",
+              "pdf.line.p2.0071",
+              "pdf.line.p2.0072",
+              "pdf.line.p2.0073",
+              "pdf.line.p2.0074",
+              "pdf.line.p2.0075",
+              "pdf.line.p2.0076",
+              "pdf.line.p2.0077",
+              "pdf.line.p2.0078",
+              "pdf.line.p2.0079",
+              "pdf.line.p2.0080",
+              "pdf.line.p2.0081",
+              "pdf.line.p2.0082",
+              "pdf.line.p2.0083",
+              "pdf.line.p2.0084",
+              "pdf.line.p2.0085",
+              "pdf.line.p2.0086",
+              "pdf.line.p2.0087",
+              "pdf.line.p2.0088",
+              "pdf.line.p2.0089",
+              "pdf.line.p2.0090",
+              "pdf.line.p2.0091",
+              "pdf.line.p2.0092",
+              "pdf.line.p2.0093",
+              "pdf.line.p2.0094",
+              "pdf.line.p2.0095",
+              "pdf.line.p2.0096",
+              "pdf.line.p2.0097",
+              "pdf.line.p2.0098",
+              "pdf.line.p2.0099",
+              "pdf.line.p2.0100",
+              "pdf.line.p2.0101",
+              "pdf.line.p2.0102",
+              "pdf.line.p2.0103",
+              "pdf.line.p2.0104",
+              "pdf.line.p2.0105",
+              "pdf.line.p2.0106",
+              "pdf.line.p2.0107",
+              "pdf.line.p2.0108",
+              "pdf.line.p2.0109",
+              "pdf.line.p2.0110",
+              "pdf.line.p2.0111",
+              "pdf.line.p2.0112",
+              "pdf.line.p2.0113",
+              "pdf.line.p2.0114",
+              "pdf.line.p2.0115",
+              "pdf.line.p2.0116",
+              "pdf.line.p2.0117",
+              "pdf.line.p2.0118",
+              "pdf.line.p2.0119",
+              "pdf.line.p2.0120",
+              "pdf.line.p2.0121",
+              "pdf.line.p2.0122",
+              "pdf.line.p2.0123",
+              "pdf.line.p2.0124",
+              "pdf.line.p2.0125",
+              "pdf.line.p2.0126",
+              "pdf.line.p2.0127",
+              "pdf.line.p2.0128",
+              "pdf.line.p2.0129",
+              "pdf.line.p2.0130",
+              "pdf.line.p2.0131",
+              "pdf.line.p2.0132",
+              "pdf.line.p2.0133",
+              "pdf.line.p2.0134",
+              "pdf.line.p2.0135",
+              "pdf.line.p2.0136",
+              "pdf.line.p2.0137",
+              "pdf.line.p2.0138",
+              "pdf.line.p2.0139",
+              "pdf.line.p2.0140",
+              "pdf.line.p2.0141",
+              "pdf.line.p2.0142",
+              "pdf.line.p2.0143",
+              "pdf.line.p2.0144",
+              "pdf.line.p2.0145",
+              "pdf.line.p2.0146",
+              "pdf.line.p2.0147",
+              "pdf.line.p2.0148",
+              "pdf.line.p2.0149",
+              "pdf.line.p2.0150",
+              "pdf.line.p2.0151",
+              "pdf.line.p2.0152",
+              "pdf.line.p2.0153",
+              "pdf.line.p2.0154",
+              "pdf.line.p2.0155",
+              "pdf.line.p2.0156",
+              "pdf.line.p2.0157",
+              "pdf.line.p2.0158",
+              "pdf.line.p2.0159",
+              "pdf.line.p2.0160",
+              "pdf.line.p2.0161",
+              "pdf.line.p2.0162",
+              "pdf.line.p2.0163",
+              "pdf.line.p2.0164",
+              "pdf.line.p2.0165",
+              "pdf.line.p2.0166",
+              "pdf.line.p2.0167",
+              "pdf.line.p2.0168",
+              "pdf.line.p2.0169",
+              "pdf.line.p2.0170",
+              "pdf.line.p2.0171",
+              "pdf.line.p2.0172",
+              "pdf.line.p2.0173",
+              "pdf.line.p2.0174",
+              "pdf.line.p2.0175",
+              "pdf.line.p2.0176",
+              "pdf.line.p2.0177",
+              "pdf.line.p2.0178",
+              "pdf.line.p2.0179",
+              "pdf.line.p2.0180",
+              "pdf.line.p2.0181",
+              "pdf.line.p2.0182",
+              "pdf.line.p2.0183",
+              "pdf.line.p2.0184",
+              "pdf.line.p2.0185",
+              "pdf.line.p2.0186",
+              "pdf.line.p2.0187",
+              "pdf.line.p2.0188",
+              "pdf.line.p2.0189",
+              "pdf.line.p2.0190",
+              "pdf.line.p2.0191",
+              "pdf.line.p2.0192",
+              "pdf.line.p2.0193",
+              "pdf.line.p2.0194",
+              "pdf.line.p2.0195",
+              "pdf.line.p2.0196"
+            ]
+          },
+          "cross_page_table": {
+            "status": "PASS",
+            "method": "pdf_ruled_grid_page_end_state",
+            "evidence_refs": [
+              "pdf.drawing.p2.0000",
+              "pdf.drawing.p2.0001",
+              "pdf.drawing.p2.0002",
+              "pdf.drawing.p2.0003",
+              "pdf.drawing.p2.0004",
+              "pdf.drawing.p2.0005",
+              "pdf.drawing.p2.0006",
+              "pdf.drawing.p2.0007",
+              "pdf.drawing.p2.0008",
+              "pdf.drawing.p2.0009",
+              "pdf.drawing.p2.0010",
+              "pdf.drawing.p2.0011"
+            ]
+          }
+        },
+        "candidate.block.p2.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_page_number_consensus",
+            "evidence_refs": [
+              "mineru.block.p2.0002",
+              "paddle.block.p2.0004"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "cross_model_page_number_consensus",
+            "evidence_refs": [
+              "mineru.block.p2.0002",
+              "paddle.block.p2.0004"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "cross_model_page_number_consensus",
+            "evidence_refs": [
+              "mineru.block.p2.0002",
+              "paddle.block.p2.0004"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [
+      {
+        "task_id": "rd_6ebab0fd6715.p2.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p2.0001",
+            "type": "table_caption",
+            "parent_id": "candidate.block.p2.0003",
+            "evidence_refs": [
+              "pdf.line.p2.0001",
+              "paddle.block.p2.0001"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p2.0002",
+            "type": "text",
+            "evidence_refs": [
+              "pdf.line.p2.0002",
+              "paddle.block.p2.0002"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [
+      {
+        "task_id": "rd_6ebab0fd6715.p2.document_relation.1",
+        "relation": "new_section",
+        "previous_block_id": "candidate.block.p1.0005",
+        "current_block_ids": [
+          "candidate.block.p2.0000",
+          "candidate.block.p2.0001",
+          "candidate.block.p2.0002",
+          "candidate.block.p2.0003"
+        ],
+        "boundary_before": "报表收入合计\n461\n494\n513\n446\n449\n452",
+        "boundary_after": "华鑫科技股份有限公司　经营分析附表",
+        "reason": "Previous table closes with 报表收入合计 and current page starts a new captioned table 表2 with different annual/half-year metrics."
+      }
+    ],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "PASS",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 0,
+    "unresolved_fields": [],
+    "required_evidence": 197,
+    "claimed_required_evidence": 197,
+    "errors": []
+  },
+  "input_sha256": "163a5f8709d41d140931dcf1f10be2ce9c347c553f28518989e01f11f7d6f116",
+  "first_pass_title_context": {
+    "confirmed": [],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p2.0000",
+      "type": "header",
+      "type_candidates": [
+        "header"
+      ],
+      "level": null,
+      "text": "华鑫科技股份有限公司　经营分析附表",
+      "text_tail": "华鑫科技股份有限公司　经营分析附表",
+      "reading_order": 0,
+      "bbox_image_px": [
+        106.371,
+        103.791,
+        389.897,
+        120.458
+      ],
+      "source_refs": [
+        "pdf.line.p2.0000"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "table_caption",
+      "type_candidates": [
+        "image_caption",
+        "table_caption",
+        "text",
+        "title"
+      ],
+      "level": null,
+      "text": "表 2 分年度半年度经营指标汇总表",
+      "text_tail": "表 2 分年度半年度经营指标汇总表",
+      "reading_order": 1,
+      "bbox_image_px": [
+        426.618,
+        145.942,
+        814.382,
+        170.943
+      ],
+      "source_refs": [
+        "pdf.line.p2.0001"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "text",
+      "type_candidates": [
+        "footnote"
+      ],
+      "level": null,
+      "text": "（单位：万元）",
+      "text_tail": "（单位：万元）",
+      "reading_order": 2,
+      "bbox_image_px": [
+        1005.374,
+        189.916,
+        1122.12,
+        206.583
+      ],
+      "source_refs": [
+        "pdf.line.p2.0002"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0003",
+      "type": "table",
+      "type_candidates": [
+        "table"
+      ],
+      "level": null,
+      "text": "2024 年度\n2025 年度\n项目\n上半年\n下半年\n上半年\n下半年\n营收\n成本\n营收\n成本\n毛利\n营收\n成本\n营收\n成本\n毛利\n主营业务收入\n1024\n680\n1100\n720\n380\n1150\n760\n1180\n780\n400\n其中：产品销售\n812\n538\n872\n571\n301\n908\n602\n932\n618\n314\n工程与技术服务\n156\n102\n168\n110\n58\n178\n118\n182\n120\n62\n运维与订阅\n56\n40\n60\n39\n21\n64\n40\n66\n",
+      "text_tail": "6\n124\n86\n128\n90\n38\n财务费用\n18\n12\n16\n11\n5\n15\n10\n14\n10\n4\n投资收益\n12\n8\n15\n10\n5\n14\n9\n16\n11\n5\n公允价值变动损\n益\n3\n2\n-2\n-1\n-1\n4\n3\n1\n0\n1\n合并抵消\n-12\n-8\n-15\n-10\n-5\n-14\n-9\n-16\n-10\n-6\n税前利润\n45\n32\n52\n38\n14\n48\n35\n55\n40\n15\n报表合计\n1100\n734\n1177\n775\n402\n1231\n817\n1262\n838\n424",
+      "reading_order": 3,
+      "bbox_image_px": [
+        106.371,
+        228.207,
+        1134.629,
+        882.398
+      ],
+      "source_refs": [
+        "pdf.line.p2.0003",
+        "pdf.line.p2.0004",
+        "pdf.line.p2.0005",
+        "pdf.line.p2.0006",
+        "pdf.line.p2.0007",
+        "pdf.line.p2.0008",
+        "pdf.line.p2.0009",
+        "pdf.line.p2.0010",
+        "pdf.line.p2.0011",
+        "pdf.line.p2.0012",
+        "pdf.line.p2.0013",
+        "pdf.line.p2.0014",
+        "pdf.line.p2.0015",
+        "pdf.line.p2.0016",
+        "pdf.line.p2.0017",
+        "pdf.line.p2.0018",
+        "pdf.line.p2.0019",
+        "pdf.line.p2.0020",
+        "pdf.line.p2.0021",
+        "pdf.line.p2.0022",
+        "pdf.line.p2.0023",
+        "pdf.line.p2.0024",
+        "pdf.line.p2.0025",
+        "pdf.line.p2.0026",
+        "pdf.line.p2.0027",
+        "pdf.line.p2.0028",
+        "pdf.line.p2.0029",
+        "pdf.line.p2.0030",
+        "pdf.line.p2.0031",
+        "pdf.line.p2.0032",
+        "pdf.line.p2.0033",
+        "pdf.line.p2.0034",
+        "pdf.line.p2.0035",
+        "pdf.line.p2.0036",
+        "pdf.line.p2.0037",
+        "pdf.line.p2.0038",
+        "pdf.line.p2.0039",
+        "pdf.line.p2.0040",
+        "pdf.line.p2.0041",
+        "pdf.line.p2.0042",
+        "pdf.line.p2.0043",
+        "pdf.line.p2.0044",
+        "pdf.line.p2.0045",
+        "pdf.line.p2.0046",
+        "pdf.line.p2.0047",
+        "pdf.line.p2.0048",
+        "pdf.line.p2.0049",
+        "pdf.line.p2.0050",
+        "pdf.line.p2.0051",
+        "pdf.line.p2.0052",
+        "pdf.line.p2.0053",
+        "pdf.line.p2.0054",
+        "pdf.line.p2.0055",
+        "pdf.line.p2.0056",
+        "pdf.line.p2.0057",
+        "pdf.line.p2.0058",
+        "pdf.line.p2.0059",
+        "pdf.line.p2.0060",
+        "pdf.line.p2.0061",
+        "pdf.line.p2.0062",
+        "pdf.line.p2.0063",
+        "pdf.line.p2.0064",
+        "pdf.line.p2.0065",
+        "pdf.line.p2.0066",
+        "pdf.line.p2.0067",
+        "pdf.line.p2.0068",
+        "pdf.line.p2.0069",
+        "pdf.line.p2.0070",
+        "pdf.line.p2.0071",
+        "pdf.line.p2.0072",
+        "pdf.line.p2.0073",
+        "pdf.line.p2.0074",
+        "pdf.line.p2.0075",
+        "pdf.line.p2.0076",
+        "pdf.line.p2.0077",
+        "pdf.line.p2.0078",
+        "pdf.line.p2.0079",
+        "pdf.line.p2.0080",
+        "pdf.line.p2.0081",
+        "pdf.line.p2.0082",
+        "pdf.line.p2.0083",
+        "pdf.line.p2.0084",
+        "pdf.line.p2.0085",
+        "pdf.line.p2.0086",
+        "pdf.line.p2.0087",
+        "pdf.line.p2.0088",
+        "pdf.line.p2.0089",
+        "pdf.line.p2.0090",
+        "pdf.line.p2.0091",
+        "pdf.line.p2.0092",
+        "pdf.line.p2.0093",
+        "pdf.line.p2.0094",
+        "pdf.line.p2.0095",
+        "pdf.line.p2.0096",
+        "pdf.line.p2.0097",
+        "pdf.line.p2.0098",
+        "pdf.line.p2.0099",
+        "pdf.line.p2.0100",
+        "pdf.line.p2.0101",
+        "pdf.line.p2.0102",
+        "pdf.line.p2.0103",
+        "pdf.line.p2.0104",
+        "pdf.line.p2.0105",
+        "pdf.line.p2.0106",
+        "pdf.line.p2.0107",
+        "pdf.line.p2.0108",
+        "pdf.line.p2.0109",
+        "pdf.line.p2.0110",
+        "pdf.line.p2.0111",
+        "pdf.line.p2.0112",
+        "pdf.line.p2.0113",
+        "pdf.line.p2.0114",
+        "pdf.line.p2.0115",
+        "pdf.line.p2.0116",
+        "pdf.line.p2.0117",
+        "pdf.line.p2.0118",
+        "pdf.line.p2.0119",
+        "pdf.line.p2.0120",
+        "pdf.line.p2.0121",
+        "pdf.line.p2.0122",
+        "pdf.line.p2.0123",
+        "pdf.line.p2.0124",
+        "pdf.line.p2.0125",
+        "pdf.line.p2.0126",
+        "pdf.line.p2.0127",
+        "pdf.line.p2.0128",
+        "pdf.line.p2.0129",
+        "pdf.line.p2.0130",
+        "pdf.line.p2.0131",
+        "pdf.line.p2.0132",
+        "pdf.line.p2.0133",
+        "pdf.line.p2.0134",
+        "pdf.line.p2.0135",
+        "pdf.line.p2.0136",
+        "pdf.line.p2.0137",
+        "pdf.line.p2.0138",
+        "pdf.line.p2.0139",
+        "pdf.line.p2.0140",
+        "pdf.line.p2.0141",
+        "pdf.line.p2.0142",
+        "pdf.line.p2.0143",
+        "pdf.line.p2.0144",
+        "pdf.line.p2.0145",
+        "pdf.line.p2.0146",
+        "pdf.line.p2.0147",
+        "pdf.line.p2.0148",
+        "pdf.line.p2.0149",
+        "pdf.line.p2.0150",
+        "pdf.line.p2.0151",
+        "pdf.line.p2.0152",
+        "pdf.line.p2.0153",
+        "pdf.line.p2.0154",
+        "pdf.line.p2.0155",
+        "pdf.line.p2.0156",
+        "pdf.line.p2.0157",
+        "pdf.line.p2.0158",
+        "pdf.line.p2.0159",
+        "pdf.line.p2.0160",
+        "pdf.line.p2.0161",
+        "pdf.line.p2.0162",
+        "pdf.line.p2.0163",
+        "pdf.line.p2.0164",
+        "pdf.line.p2.0165",
+        "pdf.line.p2.0166",
+        "pdf.line.p2.0167",
+        "pdf.line.p2.0168",
+        "pdf.line.p2.0169",
+        "pdf.line.p2.0170",
+        "pdf.line.p2.0171",
+        "pdf.line.p2.0172",
+        "pdf.line.p2.0173",
+        "pdf.line.p2.0174",
+        "pdf.line.p2.0175",
+        "pdf.line.p2.0176",
+        "pdf.line.p2.0177",
+        "pdf.line.p2.0178",
+        "pdf.line.p2.0179",
+        "pdf.line.p2.0180",
+        "pdf.line.p2.0181",
+        "pdf.line.p2.0182",
+        "pdf.line.p2.0183",
+        "pdf.line.p2.0184",
+        "pdf.line.p2.0185",
+        "pdf.line.p2.0186",
+        "pdf.line.p2.0187",
+        "pdf.line.p2.0188",
+        "pdf.line.p2.0189",
+        "pdf.line.p2.0190",
+        "pdf.line.p2.0191",
+        "pdf.line.p2.0192",
+        "pdf.line.p2.0193",
+        "pdf.line.p2.0194",
+        "pdf.line.p2.0195",
+        "pdf.line.p2.0196"
+      ],
+      "cross_page_table": {
+        "document_table_identity": null,
+        "continues_block_id": null,
+        "continued_by_block_id": null,
+        "truncated_at_page_end": false,
+        "truncated_at_page_start": null,
+        "repeated_header": null,
+        "has_closing_rule": true,
+        "status": "PASS",
+        "method": "pdf_ruled_grid_page_end_state",
+        "evidence_refs": [
+          "pdf.drawing.p2.0000",
+          "pdf.drawing.p2.0001",
+          "pdf.drawing.p2.0002",
+          "pdf.drawing.p2.0003",
+          "pdf.drawing.p2.0004",
+          "pdf.drawing.p2.0005",
+          "pdf.drawing.p2.0006",
+          "pdf.drawing.p2.0007",
+          "pdf.drawing.p2.0008",
+          "pdf.drawing.p2.0009",
+          "pdf.drawing.p2.0010",
+          "pdf.drawing.p2.0011"
+        ]
+      },
+      "table_content": [
+        "<table><tr><td rowspan=\"3\">项目</td><td colspan=\"5\">2024年度</td><td colspan=\"5\">2025年度</td></tr><tr><td colspan=\"2\">上半年</td><td colspan=\"3\">下半年</td><td colspan=\"2\">上半年</td><td colspan=\"3\">下半年</td></tr><tr><td>营收</td><td>成本</td><td>营收</td><td>成本</td><td>毛利</td><td>营收</td><td>成本</td><td>营收</td><td>成本</td><td>毛利</td></tr><tr><td>主营业务收入</td><td>1024</td><td>680</td><td>1100</td><td>720</td><td>380</td><td>1150</td><td>760</td><td>1180</td><td>780</td><td>400</td></tr><tr><td>其中:产品销售</td><td>812</td><td>538</td><td>872</td><td>571</td><td>301</td><td>908</td><td>602</td><td>932</td><td>618</td><td>314</td></tr><tr><td>工程与技术服务</td><td>156</td><td>102</td><td>168</td><td>110</td><td>58</td><td>178</td><td>118</td><td>182</td><td>120</td><td>62</td></tr><tr><td>运维与订阅</td><td>56</td><td>40</td><td>60</td><td>39</td><td>21</td><td>64</td><td>40</td><td>66</td><td>42</td><td>24</td></tr><tr><td>其他业务</td><td>88</td><td>62</td><td>92</td><td>65</td><td>27</td><td>95</td><td>66</td><td>98</td><td>68</td><td>30</td></tr><tr><td>营业成本</td><td>742</td><td>512</td><td>785</td><td>548</td><td>237</td><td>826</td><td>568</td><td>848</td><td>588</td><td>260</td></tr><tr><td>毛利</td><td>282</td><td>168</td><td>315</td><td>172</td><td>143</td><td>324</td><td>192</td><td>332</td><td>192</td><td>140</td></tr><tr><td>销售费用</td><td>98</td><td>66</td><td>102</td><td>71</td><td>31</td><td>104</td><td>69</td><td>108</td><td>72</td><td>36</td></tr><tr><td>管理费用</td><td>76</td><td>51</td><td>81</td><td>56</td><td>25</td><td>85</td><td>57</td><td>88</td><td>59</td><td>29</td></tr><tr><td>研发费用</td><td>112</td><td>78</td><td>118</td><td>82</td><td>36</td><td>124</td><td>86</td><td>128</td><td>90</td><td>38</td></tr><tr><td>财务费用</td><td>18</td><td>12</td><td>16</td><td>11</td><td>5</td><td>15</td><td>10</td><td>14</td><td>10</td><td>4</td></tr><tr><td>投资收益</td><td>12</td><td>8</td><td>15</td><td>10</td><td>5</td><td>14</td><td>9</td><td>16</td><td>11</td><td>5</td></tr><tr><td>公允价值变动损益</td><td>3</td><td>2</td><td>-2</td><td>-1</td><td>-1</td><td>4</td><td>3</td><td>1</td><td>0</td><td>1</td></tr><tr><td>合并抵消</td><td>-12</td><td>-8</td><td>-15</td><td>-10</td><td>-5</td><td>-14</td><td>-9</td><td>-16</td><td>-10</td><td>-6</td></tr><tr><td>税前利润</td><td>45</td><td>32</td><td>52</td><td>38</td><td>14</td><td>48</td><td>35</td><td>55</td><td>40</td><td>15</td></tr><tr><td>报表合计</td><td>1100</td><td>734</td><td>1177</td><td>775</td><td>402</td><td>1231</td><td>817</td><td>1262</td><td>838</td><td>424</td></tr></table>",
+        "<table><tr><td rowspan=\"3\">项目</td><td colspan=\"5\">2024 年度</td><td colspan=\"5\">2025 年度</td></tr><tr><td colspan=\"2\">上半年</td><td colspan=\"3\">下半年</td><td colspan=\"2\">上半年</td><td colspan=\"3\">下半年</td></tr><tr><td>营收</td><td>成本</td><td>营收</td><td>成本</td><td>毛利</td><td>营收</td><td>成本</td><td>营收</td><td>成本</td><td>毛利</td></tr><tr><td>主营业务收入</td><td>1024</td><td>680</td><td>1100</td><td>720</td><td>380</td><td>1150</td><td>760</td><td>1180</td><td>780</td><td>400</td></tr><tr><td>其中：产品销售</td><td>812</td><td>538</td><td>872</td><td>571</td><td>301</td><td>908</td><td>602</td><td>932</td><td>618</td><td>314</td></tr><tr><td>工程与技术服务</td><td>156</td><td>102</td><td>168</td><td>110</td><td>58</td><td>178</td><td>118</td><td>182</td><td>120</td><td>62</td></tr><tr><td>运维与订阅</td><td>56</td><td>40</td><td>60</td><td>39</td><td>21</td><td>64</td><td>40</td><td>66</td><td>42</td><td>24</td></tr><tr><td>其他业务</td><td>88</td><td>62</td><td>92</td><td>65</td><td>27</td><td>95</td><td>66</td><td>98</td><td>68</td><td>30</td></tr><tr><td>营业成本</td><td>742</td><td>512</td><td>785</td><td>548</td><td>237</td><td>826</td><td>568</td><td>848</td><td>588</td><td>260</td></tr><tr><td>毛利</td><td>282</td><td>168</td><td>315</td><td>172</td><td>143</td><td>324</td><td>192</td><td>332</td><td>192</td><td>140</td></tr><tr><td>销售费用</td><td>98</td><td>66</td><td>102</td><td>71</td><td>31</td><td>104</td><td>69</td><td>108</td><td>72</td><td>36</td></tr><tr><td>管理费用</td><td>76</td><td>51</td><td>81</td><td>56</td><td>25</td><td>85</td><td>57</td><td>88</td><td>59</td><td>29</td></tr><tr><td>研发费用</td><td>112</td><td>78</td><td>118</td><td>82</td><td>36</td><td>124</td><td>86</td><td>128</td><td>90</td><td>38</td></tr><tr><td>财务费用</td><td>18</td><td>12</td><td>16</td><td>11</td><td>5</td><td>15</td><td>10</td><td>14</td><td>10</td><td>4</td></tr><tr><td>投资收益</td><td>12</td><td>8</td><td>15</td><td>10</td><td>5</td><td>14</td><td>9</td><td>16</td><td>11</td><td>5</td></tr><tr><td>公允价值变动损益</td><td>3</td><td>2</td><td>-2</td><td>-1</td><td>-1</td><td>4</td><td>3</td><td>1</td><td>0</td><td>1</td></tr><tr><td>合并抵消</td><td>-12</td><td>-8</td><td>-15</td><td>-10</td><td>-5</td><td>-14</td><td>-9</td><td>-16</td><td>-10</td><td>-6</td></tr><tr><td>税前利润</td><td>45</td><td>32</td><td>52</td><td>38</td><td>14</td><td>48</td><td>35</td><td>55</td><td>40</td><td>15</td></tr><tr><td>报表合计</td><td>1100</td><td>734</td><td>1177</td><td>775</td><td>402</td><td>1231</td><td>817</td><td>1262</td><td>838</td><td>424</td></tr></table>"
+      ],
+      "column_boundaries": [
+        106.4,
+        260.0,
+        347.5,
+        434.9,
+        522.4,
+        609.9,
+        697.3,
+        784.8,
+        872.2,
+        959.7,
+        1047.2,
+        1134.6
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0004",
+      "type": "page_number",
+      "type_candidates": [
+        "page_number"
+      ],
+      "level": null,
+      "text": "第 2 页　共 2 页",
+      "text_tail": "第 2 页　共 2 页",
+      "reading_order": 4,
+      "bbox_image_px": [
+        1001.205,
+        1668.808,
+        1134.629,
+        1685.475
+      ],
+      "source_refs": [
+        "pdf.line.p2.0197"
+      ]
+    }
+  ]
+}

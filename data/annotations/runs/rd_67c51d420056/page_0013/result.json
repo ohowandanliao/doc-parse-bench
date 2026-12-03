@@ -1,0 +1,1225 @@
+{
+  "status": "CHECK",
+  "sample_id": "rd_67c51d420056",
+  "page": 13,
+  "task_count": 1,
+  "trace_count": 1,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_67c51d420056",
+    "page": 13,
+    "revision": 1,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p13.0004",
+        "type": "image",
+        "bbox_image_px": [
+          187.618,
+          12.919,
+          1047.432,
+          161.153
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.image.p13.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p13.0002",
+          "mineru.block.p13.0003",
+          "mineru.block.p13.0004",
+          "mineru.block.p13.0005",
+          "paddle.block.p13.0000",
+          "paddle.block.p13.0001",
+          "paddle.block.p13.0002"
+        ],
+        "type_candidates": [
+          "image"
+        ],
+        "issues": [],
+        "bbox_pdf_pt": [
+          89.9998,
+          6.2009,
+          502.45,
+          77.3507
+        ],
+        "bbox_normalized": [
+          0.15118292,
+          0.00736545,
+          0.84402256,
+          0.09187742
+        ]
+      },
+      {
+        "block_id": "candidate.block.p13.0000",
+        "type": "title",
+        "bbox_image_px": [
+          187.827,
+          608.44,
+          365.022,
+          656.709
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p13.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p13.0000",
+          "paddle.block.p13.0003"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "3. 产品功能",
+        "level": 2,
+        "bbox_pdf_pt": [
+          90.1,
+          292.0407,
+          175.1,
+          315.209
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.34688712,
+          0.29413537,
+          0.3744065
+        ]
+      },
+      {
+        "block_id": "candidate.block.p13.0001",
+        "type": "table_caption",
+        "bbox_image_px": [
+          543.677,
+          704.339,
+          697.732,
+          736.015
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p13.0001"
+        ],
+        "support_refs": [
+          "paddle.block.p13.0004"
+        ],
+        "type_candidates": [
+          "image_caption",
+          "table_caption",
+          "text",
+          "title"
+        ],
+        "issues": [],
+        "text": "表1 产品功能表",
+        "bbox_pdf_pt": [
+          260.8002,
+          338.0706,
+          334.6999,
+          353.2745
+        ],
+        "bbox_normalized": [
+          0.43809589,
+          0.40156157,
+          0.56223368,
+          0.41962087
+        ],
+        "parent_id": "candidate.block.p13.0002"
+      },
+      {
+        "block_id": "candidate.block.p13.0002",
+        "type": "table",
+        "bbox_image_px": [
+          187.0,
+          737.0,
+          1053.0,
+          1552.0
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.line.p13.0002",
+          "pdf.line.p13.0003",
+          "pdf.line.p13.0004",
+          "pdf.line.p13.0005",
+          "pdf.line.p13.0006",
+          "pdf.line.p13.0007",
+          "pdf.line.p13.0008",
+          "pdf.line.p13.0009",
+          "pdf.line.p13.0010",
+          "pdf.line.p13.0011",
+          "pdf.line.p13.0012",
+          "pdf.line.p13.0013",
+          "pdf.line.p13.0014",
+          "pdf.line.p13.0015",
+          "pdf.line.p13.0016",
+          "pdf.line.p13.0017",
+          "pdf.line.p13.0018",
+          "pdf.line.p13.0019",
+          "pdf.line.p13.0020",
+          "pdf.line.p13.0021",
+          "pdf.line.p13.0022",
+          "pdf.line.p13.0023",
+          "pdf.line.p13.0024",
+          "pdf.line.p13.0025",
+          "pdf.line.p13.0026",
+          "pdf.line.p13.0027",
+          "pdf.line.p13.0028",
+          "pdf.line.p13.0029",
+          "pdf.line.p13.0030",
+          "pdf.line.p13.0031",
+          "pdf.line.p13.0032",
+          "pdf.line.p13.0033",
+          "pdf.line.p13.0034",
+          "pdf.line.p13.0035",
+          "pdf.line.p13.0036",
+          "pdf.line.p13.0037",
+          "pdf.line.p13.0038",
+          "pdf.line.p13.0039",
+          "pdf.line.p13.0040",
+          "pdf.line.p13.0041",
+          "pdf.line.p13.0042",
+          "pdf.line.p13.0043",
+          "pdf.line.p13.0044",
+          "pdf.line.p13.0045"
+        ],
+        "support_refs": [
+          "mineru.block.p13.0001",
+          "paddle.block.p13.0005",
+          "word.table.0001"
+        ],
+        "type_candidates": [
+          "table"
+        ],
+        "issues": [],
+        "html": "<table><tr><td rowspan=\"10\">基\n础\n组\n网\n功\n能\n力</td><td>部署模式</td><td colspan=\"2\">支持路由模式、透明模式、交换模式、混合模式以及旁路模式接入</td></tr><tr><td>路由特性</td><td colspan=\"2\">默认路由、静态路由、策略路由、支持RIP、RIPng、OSPF、BGP 等动\n态路由</td></tr><tr><td>IP 协议</td><td colspan=\"2\">支持IPV4、IPV6 双栈</td></tr><tr><td>NAT</td><td colspan=\"2\">支持对源目的地址、端口的转换；包括一对一，一对多，多对一，多对多\n地址转换方式;</td></tr><tr><td>负载均衡</td><td colspan=\"2\">支持基于IP、ISP、应用、用户、服务等的多链路负载均衡，支持DNS 流\n量的负载均衡，支持基于服务器地址的负载均衡；支持IPSec VPN 的多链\n路备份和负载</td></tr><tr><td>网络服务</td><td colspan=\"2\">支持DHCP 服务器、DNS 透明代理、ARP 代理等网络服务</td></tr><tr><td>VPN</td><td colspan=\"2\">IPSec VPN、SSL VPN、L2TP、PPTP、GRE、 IPSecVPN 支持国密算法</td></tr><tr><td>虚拟系统</td><td colspan=\"2\">支持虚拟系统路由、交换、监控、审计、安全、防护等全隔离。</td></tr><tr><td>高可靠性</td><td colspan=\"2\">支持双机热备功能，支持路由和透明模式下的“主-备”、“主-主”模\n式，支持接口联动，链路探测。</td></tr><tr><td>无线功能</td><td colspan=\"2\">支持无线网络传输标准802.11b/g/n。</td></tr><tr><td>精\n细\n化\n访\n问\n控\n制</td><td>访问控制</td><td colspan=\"2\">支持基于IP、安全域、VLAN、时间、用户、地理区域、服务协议及应用\n等多种方式进行访问控制，支持一条安全策略配置应用控制、入侵防\n护、URL 过滤、病毒检测、内容过滤、网络行为管理等高级访问控制功\n能，并支持安全策略的快速检索，冗余策略分析。</td></tr></table>",
+        "text": "部署模式\n支持路由模式、透明模式、交换模式、混合模式以及旁路模式接入\n路由特性\n默认路由、静态路由、策略路由、支持RIP、RIPng、OSPF、BGP 等动\n态路由\nIP 协议\n支持IPV4、IPV6 双栈\nNAT\n支持对源目的地址、端口的转换；包括一对一，一对多，多对一，多对多\n地址转换方式;\n负载均衡\n支持基于IP、ISP、应用、用户、服务等的多链路负载均衡，支持DNS 流\n量的负载均衡，支持基于服务器地址的负载均衡；支持IPSec VPN 的多链\n路备份和负载\n基\n础\n组\n网\n功\n能\n力\n网络服务\n支持DHCP 服务器、DNS 透明代理、ARP 代理等网络服务\nVPN\nIPSec VPN、SSL VPN、L2TP、PPTP、GRE、 IPSecVPN 支持国密算法\n虚拟系统\n支持虚拟系统路由、交换、监控、审计、安全、防护等全隔离。\n高可靠性\n支持双机热备功能，支持路由和透明模式下的“主-备”、“主-主”模\n式，支持接口联动，链路探测。\n无线功能\n支持无线网络传输标准802.11b/g/n。\n访问控制\n支持基于IP、安全域、VLAN、时间、用户、地理区域、服务协议及应用\n等多种方式进行访问控制，支持一条安全策略配置应用控制、入侵防\n护、URL 过滤、病毒检测、内容过滤、网络行为管理等高级访问控制功\n精\n细\n化\n访\n问\n控\n制\n能，并支持安全策略的快速检索，冗余策略分析。",
+        "bbox_pdf_pt": [
+          89.7033,
+          353.7473,
+          505.1209,
+          744.9333
+        ],
+        "bbox_normalized": [
+          0.15068493,
+          0.42018244,
+          0.84850927,
+          0.88483466
+        ],
+        "table_cell_geometry": [
+          {
+            "row": 0,
+            "col": 0,
+            "rowspan": 10,
+            "colspan": 1,
+            "bbox_image_px": [
+              188.6605,
+              746.0699999999999,
+              258.0795,
+              1401.3020000000001
+            ],
+            "text": "基\n础\n组\n网\n功\n能\n力"
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              258.0795,
+              746.0699999999999,
+              422.9755,
+              794.6134999999999
+            ],
+            "text": "部署模式"
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 2,
+            "bbox_image_px": [
+              422.9755,
+              746.0699999999999,
+              1052.3310000000001,
+              794.6134999999999
+            ],
+            "text": "支持路由模式、透明模式、交换模式、混合模式以及旁路模式接入"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              258.0795,
+              794.6134999999999,
+              422.9755,
+              877.1165000000001
+            ],
+            "text": "路由特性"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 2,
+            "bbox_image_px": [
+              422.9755,
+              794.6134999999999,
+              1052.3310000000001,
+              877.1165000000001
+            ],
+            "text": "默认路由、静态路由、策略路由、支持RIP、RIPng、OSPF、BGP 等动\n态路由"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              258.0795,
+              877.1165000000001,
+              422.9755,
+              925.6600000000001
+            ],
+            "text": "IP 协议"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 2,
+            "bbox_image_px": [
+              422.9755,
+              877.1165000000001,
+              1052.3310000000001,
+              925.6600000000001
+            ],
+            "text": "支持IPV4、IPV6 双栈"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              258.0795,
+              925.6600000000001,
+              422.9755,
+              1008.1624999999999
+            ],
+            "text": "NAT"
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 2,
+            "bbox_image_px": [
+              422.9755,
+              925.6600000000001,
+              1052.3310000000001,
+              1008.1624999999999
+            ],
+            "text": "支持对源目的地址、端口的转换；包括一对一，一对多，多对一，多对多\n地址转换方式;"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              258.0795,
+              1008.1624999999999,
+              422.9755,
+              1124.6255
+            ],
+            "text": "负载均衡"
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 2,
+            "bbox_image_px": [
+              422.9755,
+              1008.1624999999999,
+              1052.3310000000001,
+              1124.6255
+            ],
+            "text": "支持基于IP、ISP、应用、用户、服务等的多链路负载均衡，支持DNS 流\n量的负载均衡，支持基于服务器地址的负载均衡；支持IPSec VPN 的多链\n路备份和负载"
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              258.0795,
+              1124.6255,
+              422.9755,
+              1173.1685
+            ],
+            "text": "网络服务"
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 2,
+            "bbox_image_px": [
+              422.9755,
+              1124.6255,
+              1052.3310000000001,
+              1173.1685
+            ],
+            "text": "支持DHCP 服务器、DNS 透明代理、ARP 代理等网络服务"
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              258.0795,
+              1173.1685,
+              422.9755,
+              1221.712
+            ],
+            "text": "VPN"
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 2,
+            "bbox_image_px": [
+              422.9755,
+              1173.1685,
+              1052.3310000000001,
+              1221.712
+            ],
+            "text": "IPSec VPN、SSL VPN、L2TP、PPTP、GRE、 IPSecVPN 支持国密算法"
+          },
+          {
+            "row": 7,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              258.0795,
+              1221.712,
+              422.9755,
+              1270.2555
+            ],
+            "text": "虚拟系统"
+          },
+          {
+            "row": 7,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 2,
+            "bbox_image_px": [
+              422.9755,
+              1221.712,
+              1052.3310000000001,
+              1270.2555
+            ],
+            "text": "支持虚拟系统路由、交换、监控、审计、安全、防护等全隔离。"
+          },
+          {
+            "row": 8,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              258.0795,
+              1270.2555,
+              422.9755,
+              1352.7585
+            ],
+            "text": "高可靠性"
+          },
+          {
+            "row": 8,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 2,
+            "bbox_image_px": [
+              422.9755,
+              1270.2555,
+              1052.3310000000001,
+              1352.7585
+            ],
+            "text": "支持双机热备功能，支持路由和透明模式下的“主-备”、“主-主”模\n式，支持接口联动，链路探测。"
+          },
+          {
+            "row": 9,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              258.0795,
+              1352.7585,
+              422.9755,
+              1401.3020000000001
+            ],
+            "text": "无线功能"
+          },
+          {
+            "row": 9,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 2,
+            "bbox_image_px": [
+              422.9755,
+              1352.7585,
+              1052.3310000000001,
+              1401.3020000000001
+            ],
+            "text": "支持无线网络传输标准802.11b/g/n。"
+          },
+          {
+            "row": 10,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              188.6605,
+              1401.3020000000001,
+              258.0795,
+              1551.7240000000002
+            ],
+            "text": "精\n细\n化\n访\n问\n控\n制"
+          },
+          {
+            "row": 10,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              258.0795,
+              1401.3020000000001,
+              422.9755,
+              1551.7240000000002
+            ],
+            "text": "访问控制"
+          },
+          {
+            "row": 10,
+            "col": 2,
+            "rowspan": 1,
+            "colspan": 2,
+            "bbox_image_px": [
+              422.9755,
+              1401.3020000000001,
+              1052.3310000000001,
+              1551.7240000000002
+            ],
+            "text": "支持基于IP、安全域、VLAN、时间、用户、地理区域、服务协议及应用\n等多种方式进行访问控制，支持一条安全策略配置应用控制、入侵防\n护、URL 过滤、病毒检测、内容过滤、网络行为管理等高级访问控制功\n能，并支持安全策略的快速检索，冗余策略分析。"
+          }
+        ],
+        "table_grid_evidence": {
+          "rows": 11,
+          "cols": 4,
+          "physical_cells": 24,
+          "method": "pdf_ruled_line_segments_rebuild"
+        },
+        "word_table_ref": "word.table.0001",
+        "word_table_match_score": 0.974,
+        "word_table_shape": [
+          32,
+          3
+        ],
+        "word_table_binding_scope": "table_fragment",
+        "word_row_range": [
+          0,
+          10
+        ],
+        "word_row_match_score": 0.974,
+        "cross_page_table": {
+          "document_table_identity": "rd_67c51d420056.table.candidate.block.p13.0002",
+          "continues_block_id": null,
+          "continued_by_block_id": "candidate.block.p14.0000",
+          "truncated_at_page_end": true,
+          "truncated_at_page_start": false,
+          "repeated_header": null,
+          "has_closing_rule": true,
+          "status": "PASS",
+          "method": "word_table_row_coverage_page_state",
+          "evidence_refs": [
+            "pdf.drawing.p13.0000",
+            "pdf.drawing.p13.0001",
+            "pdf.drawing.p13.0002",
+            "pdf.drawing.p13.0003",
+            "pdf.drawing.p13.0004",
+            "pdf.drawing.p13.0005",
+            "pdf.drawing.p13.0006",
+            "pdf.drawing.p13.0007",
+            "pdf.drawing.p13.0008",
+            "pdf.drawing.p13.0009",
+            "pdf.drawing.p13.0010",
+            "pdf.drawing.p13.0011"
+          ],
+          "part_index": 1,
+          "part_count": 3
+        }
+      },
+      {
+        "block_id": "candidate.block.p13.0003",
+        "type": "footer",
+        "bbox_image_px": [
+          388.996,
+          1618.206,
+          852.401,
+          1645.356
+        ],
+        "reading_order": 4,
+        "source_refs": [
+          "pdf.line.p13.0046"
+        ],
+        "support_refs": [
+          "mineru.block.p13.0006",
+          "paddle.block.p13.0006"
+        ],
+        "type_candidates": [
+          "footer"
+        ],
+        "issues": [],
+        "text": "© 奇安信集团 股票简称：奇安信 股票代码：688561",
+        "bbox_pdf_pt": [
+          186.6002,
+          776.711,
+          408.8942,
+          789.7425
+        ],
+        "bbox_normalized": [
+          0.31345367,
+          0.92258039,
+          0.68686624,
+          0.93805929
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "footer",
+          "repeat_count": 19,
+          "document_page_count": 19,
+          "at_expected_edge": true
+        }
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p13.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p13.0000",
+              "mineru.block.p13.0000",
+              "paddle.block.p13.0003"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p13.0000",
+            "evidence_refs": [
+              "pdf.line.p13.0000"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p13.0000"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p13.0000",
+              "mineru.block.p13.0000",
+              "paddle.block.p13.0003"
+            ]
+          }
+        },
+        "candidate.block.p13.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p13.0001",
+              "paddle.block.p13.0004"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "paddle.block.p13.0004",
+            "evidence_refs": [
+              "pdf.line.p13.0001"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p13.0001"
+            ]
+          },
+          "parent_id": {
+            "status": "PASS",
+            "method": "caption_neighbour_binding",
+            "evidence_refs": [
+              "pdf.line.p13.0001",
+              "paddle.block.p13.0004"
+            ]
+          }
+        },
+        "candidate.block.p13.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "model_table_pdf_ruled_cell_matrix_rebuild",
+            "evidence_refs": [
+              "mineru.block.p13.0001",
+              "paddle.block.p13.0005",
+              "pdf.line.p13.0002",
+              "pdf.line.p13.0003",
+              "pdf.line.p13.0004",
+              "pdf.line.p13.0005",
+              "pdf.line.p13.0006",
+              "pdf.line.p13.0007",
+              "pdf.line.p13.0008",
+              "pdf.line.p13.0009",
+              "pdf.line.p13.0010",
+              "pdf.line.p13.0011",
+              "pdf.line.p13.0012",
+              "pdf.line.p13.0013",
+              "pdf.line.p13.0014",
+              "pdf.line.p13.0015",
+              "pdf.line.p13.0016",
+              "pdf.line.p13.0017",
+              "pdf.line.p13.0018",
+              "pdf.line.p13.0019",
+              "pdf.line.p13.0020",
+              "pdf.line.p13.0021",
+              "pdf.line.p13.0022",
+              "pdf.line.p13.0023",
+              "pdf.line.p13.0024",
+              "pdf.line.p13.0025",
+              "pdf.line.p13.0026",
+              "pdf.line.p13.0027",
+              "pdf.line.p13.0028",
+              "pdf.line.p13.0029",
+              "pdf.line.p13.0030",
+              "pdf.line.p13.0031",
+              "pdf.line.p13.0032",
+              "pdf.line.p13.0033",
+              "pdf.line.p13.0034",
+              "pdf.line.p13.0035",
+              "pdf.line.p13.0036",
+              "pdf.line.p13.0037",
+              "pdf.line.p13.0038",
+              "pdf.line.p13.0039",
+              "pdf.line.p13.0040",
+              "pdf.line.p13.0041",
+              "pdf.line.p13.0042",
+              "pdf.line.p13.0043",
+              "pdf.line.p13.0044",
+              "pdf.line.p13.0045",
+              "pdf.drawing.p13.0006",
+              "pdf.drawing.p13.0007",
+              "pdf.drawing.p13.0008",
+              "pdf.drawing.p13.0009",
+              "pdf.drawing.p13.0010",
+              "pdf.drawing.p13.0011",
+              "pdf.drawing.p13.0012",
+              "pdf.drawing.p13.0013",
+              "pdf.drawing.p13.0014",
+              "pdf.drawing.p13.0015",
+              "pdf.drawing.p13.0016",
+              "pdf.drawing.p13.0017",
+              "pdf.drawing.p13.0003",
+              "pdf.drawing.p13.0018",
+              "pdf.drawing.p13.0019",
+              "pdf.drawing.p13.0020",
+              "pdf.drawing.p13.0021"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_ruled_line_segments_union_rebuild",
+            "evidence_refs": [
+              "pdf.drawing.p13.0006",
+              "pdf.drawing.p13.0007",
+              "pdf.drawing.p13.0008",
+              "pdf.drawing.p13.0009",
+              "pdf.drawing.p13.0010",
+              "pdf.drawing.p13.0011",
+              "pdf.drawing.p13.0012",
+              "pdf.drawing.p13.0013",
+              "pdf.drawing.p13.0014",
+              "pdf.drawing.p13.0015",
+              "pdf.drawing.p13.0016",
+              "pdf.drawing.p13.0017",
+              "pdf.drawing.p13.0003",
+              "pdf.drawing.p13.0018",
+              "pdf.drawing.p13.0019",
+              "pdf.drawing.p13.0020",
+              "pdf.drawing.p13.0021"
+            ]
+          },
+          "html": {
+            "status": "PASS",
+            "method": "pdf_ruled_cell_matrix_rebuild_char_conserved",
+            "evidence_refs": [
+              "mineru.block.p13.0001",
+              "paddle.block.p13.0005",
+              "pdf.line.p13.0002",
+              "pdf.line.p13.0003",
+              "pdf.line.p13.0004",
+              "pdf.line.p13.0005",
+              "pdf.line.p13.0006",
+              "pdf.line.p13.0007",
+              "pdf.line.p13.0008",
+              "pdf.line.p13.0009",
+              "pdf.line.p13.0010",
+              "pdf.line.p13.0011",
+              "pdf.line.p13.0012",
+              "pdf.line.p13.0013",
+              "pdf.line.p13.0014",
+              "pdf.line.p13.0015",
+              "pdf.line.p13.0016",
+              "pdf.line.p13.0017",
+              "pdf.line.p13.0018",
+              "pdf.line.p13.0019",
+              "pdf.line.p13.0020",
+              "pdf.line.p13.0021",
+              "pdf.line.p13.0022",
+              "pdf.line.p13.0023",
+              "pdf.line.p13.0024",
+              "pdf.line.p13.0025",
+              "pdf.line.p13.0026",
+              "pdf.line.p13.0027",
+              "pdf.line.p13.0028",
+              "pdf.line.p13.0029",
+              "pdf.line.p13.0030",
+              "pdf.line.p13.0031",
+              "pdf.line.p13.0032",
+              "pdf.line.p13.0033",
+              "pdf.line.p13.0034",
+              "pdf.line.p13.0035",
+              "pdf.line.p13.0036",
+              "pdf.line.p13.0037",
+              "pdf.line.p13.0038",
+              "pdf.line.p13.0039",
+              "pdf.line.p13.0040",
+              "pdf.line.p13.0041",
+              "pdf.line.p13.0042",
+              "pdf.line.p13.0043",
+              "pdf.line.p13.0044",
+              "pdf.line.p13.0045",
+              "pdf.drawing.p13.0006",
+              "pdf.drawing.p13.0007",
+              "pdf.drawing.p13.0008",
+              "pdf.drawing.p13.0009",
+              "pdf.drawing.p13.0010",
+              "pdf.drawing.p13.0011",
+              "pdf.drawing.p13.0012",
+              "pdf.drawing.p13.0013",
+              "pdf.drawing.p13.0014",
+              "pdf.drawing.p13.0015",
+              "pdf.drawing.p13.0016",
+              "pdf.drawing.p13.0017",
+              "pdf.drawing.p13.0003",
+              "pdf.drawing.p13.0018",
+              "pdf.drawing.p13.0019",
+              "pdf.drawing.p13.0020",
+              "pdf.drawing.p13.0021"
+            ],
+            "model_html_chars": 519,
+            "char_delta": {
+              "lost": 0,
+              "gained": 1
+            }
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p13.0002",
+              "pdf.line.p13.0003",
+              "pdf.line.p13.0004",
+              "pdf.line.p13.0005",
+              "pdf.line.p13.0006",
+              "pdf.line.p13.0007",
+              "pdf.line.p13.0008",
+              "pdf.line.p13.0009",
+              "pdf.line.p13.0010",
+              "pdf.line.p13.0011",
+              "pdf.line.p13.0012",
+              "pdf.line.p13.0013",
+              "pdf.line.p13.0014",
+              "pdf.line.p13.0015",
+              "pdf.line.p13.0016",
+              "pdf.line.p13.0017",
+              "pdf.line.p13.0018",
+              "pdf.line.p13.0019",
+              "pdf.line.p13.0020",
+              "pdf.line.p13.0021",
+              "pdf.line.p13.0022",
+              "pdf.line.p13.0023",
+              "pdf.line.p13.0024",
+              "pdf.line.p13.0025",
+              "pdf.line.p13.0026",
+              "pdf.line.p13.0027",
+              "pdf.line.p13.0028",
+              "pdf.line.p13.0029",
+              "pdf.line.p13.0030",
+              "pdf.line.p13.0031",
+              "pdf.line.p13.0032",
+              "pdf.line.p13.0033",
+              "pdf.line.p13.0034",
+              "pdf.line.p13.0035",
+              "pdf.line.p13.0036",
+              "pdf.line.p13.0037",
+              "pdf.line.p13.0038",
+              "pdf.line.p13.0039",
+              "pdf.line.p13.0040",
+              "pdf.line.p13.0041",
+              "pdf.line.p13.0042",
+              "pdf.line.p13.0043",
+              "pdf.line.p13.0044",
+              "pdf.line.p13.0045"
+            ]
+          },
+          "cross_page_table": {
+            "status": "PASS",
+            "method": "word_table_row_coverage_page_state",
+            "evidence_refs": [
+              "pdf.drawing.p13.0000",
+              "pdf.drawing.p13.0001",
+              "pdf.drawing.p13.0002",
+              "pdf.drawing.p13.0003",
+              "pdf.drawing.p13.0004",
+              "pdf.drawing.p13.0005",
+              "pdf.drawing.p13.0006",
+              "pdf.drawing.p13.0007",
+              "pdf.drawing.p13.0008",
+              "pdf.drawing.p13.0009",
+              "pdf.drawing.p13.0010",
+              "pdf.drawing.p13.0011"
+            ]
+          }
+        },
+        "candidate.block.p13.0003": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": [
+              "mineru.block.p13.0006",
+              "paddle.block.p13.0006"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p13.0006",
+            "evidence_refs": [
+              "pdf.line.p13.0046"
+            ]
+          },
+          "text": {
+            "status": "CHECK",
+            "method": "pdf_text_unusable_model_text_kept",
+            "evidence_refs": [
+              "pdf.line.p13.0046"
+            ]
+          }
+        },
+        "candidate.block.p13.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p13.0000",
+              "mineru.block.p13.0002",
+              "mineru.block.p13.0003",
+              "mineru.block.p13.0004",
+              "mineru.block.p13.0005",
+              "paddle.block.p13.0000",
+              "paddle.block.p13.0001",
+              "paddle.block.p13.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p13.0000",
+              "mineru.block.p13.0002",
+              "mineru.block.p13.0003",
+              "mineru.block.p13.0004",
+              "mineru.block.p13.0005",
+              "paddle.block.p13.0000",
+              "paddle.block.p13.0001",
+              "paddle.block.p13.0002"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [
+      {
+        "task_id": "rd_67c51d420056.p13.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p13.0000",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p13.0000",
+              "mineru.block.p13.0000",
+              "paddle.block.p13.0003"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p13.0001",
+            "type": "table_caption",
+            "parent_id": "candidate.block.p13.0002",
+            "evidence_refs": [
+              "pdf.line.p13.0001",
+              "paddle.block.p13.0004"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "CHECK",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 1,
+    "unresolved_fields": [
+      {
+        "block_id": "candidate.block.p13.0003",
+        "field": "text",
+        "status": "CHECK"
+      }
+    ],
+    "required_evidence": 47,
+    "claimed_required_evidence": 47,
+    "errors": []
+  },
+  "input_sha256": "3470a86e9dc4a10417cb781454866daef616d3809bf60367de4e612346628fc4",
+  "first_pass_title_context": {
+    "confirmed": [
+      {
+        "block_id": "candidate.block.p13.0000",
+        "page": 13,
+        "text": "3. 产品功能",
+        "level": 2,
+        "status": "provisional_model_decision"
+      }
+    ],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p13.0004",
+      "type": "image",
+      "type_candidates": [
+        "image"
+      ],
+      "level": null,
+      "text": "",
+      "text_tail": "",
+      "reading_order": 0,
+      "bbox_image_px": [
+        187.618,
+        12.919,
+        1047.432,
+        161.153
+      ],
+      "source_refs": [
+        "pdf.image.p13.0000"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p13.0000",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 2,
+      "text": "3. 产品功能",
+      "text_tail": "3. 产品功能",
+      "reading_order": 1,
+      "bbox_image_px": [
+        187.827,
+        608.44,
+        365.022,
+        656.709
+      ],
+      "source_refs": [
+        "pdf.line.p13.0000"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p13.0001",
+      "type": "table_caption",
+      "type_candidates": [
+        "image_caption",
+        "table_caption",
+        "text",
+        "title"
+      ],
+      "level": null,
+      "text": "表1 产品功能表",
+      "text_tail": "表1 产品功能表",
+      "reading_order": 2,
+      "bbox_image_px": [
+        543.677,
+        704.339,
+        697.732,
+        736.015
+      ],
+      "source_refs": [
+        "pdf.line.p13.0001"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p13.0002",
+      "type": "table",
+      "type_candidates": [
+        "table"
+      ],
+      "level": null,
+      "text": "部署模式\n支持路由模式、透明模式、交换模式、混合模式以及旁路模式接入\n路由特性\n默认路由、静态路由、策略路由、支持RIP、RIPng、OSPF、BGP 等动\n态路由\nIP 协议\n支持IPV4、IPV6 双栈\nNAT\n支持对源目的地址、端口的转换；包括一对一，一对多，多对一，多对多\n地址转换方式;\n负载均衡\n支持基于IP、ISP、应用、用户、服务等的多链路负载均衡，支持DNS 流\n量的负载均衡，支持基于服务器地址的负载均衡；支持IPSec VPN 的多链\n路备份和负载\n基\n础\n",
+      "text_tail": "、监控、审计、安全、防护等全隔离。\n高可靠性\n支持双机热备功能，支持路由和透明模式下的“主-备”、“主-主”模\n式，支持接口联动，链路探测。\n无线功能\n支持无线网络传输标准802.11b/g/n。\n访问控制\n支持基于IP、安全域、VLAN、时间、用户、地理区域、服务协议及应用\n等多种方式进行访问控制，支持一条安全策略配置应用控制、入侵防\n护、URL 过滤、病毒检测、内容过滤、网络行为管理等高级访问控制功\n精\n细\n化\n访\n问\n控\n制\n能，并支持安全策略的快速检索，冗余策略分析。",
+      "reading_order": 3,
+      "bbox_image_px": [
+        187.0,
+        737.0,
+        1053.0,
+        1552.0
+      ],
+      "source_refs": [
+        "pdf.line.p13.0002",
+        "pdf.line.p13.0003",
+        "pdf.line.p13.0004",
+        "pdf.line.p13.0005",
+        "pdf.line.p13.0006",
+        "pdf.line.p13.0007",
+        "pdf.line.p13.0008",
+        "pdf.line.p13.0009",
+        "pdf.line.p13.0010",
+        "pdf.line.p13.0011",
+        "pdf.line.p13.0012",
+        "pdf.line.p13.0013",
+        "pdf.line.p13.0014",
+        "pdf.line.p13.0015",
+        "pdf.line.p13.0016",
+        "pdf.line.p13.0017",
+        "pdf.line.p13.0018",
+        "pdf.line.p13.0019",
+        "pdf.line.p13.0020",
+        "pdf.line.p13.0021",
+        "pdf.line.p13.0022",
+        "pdf.line.p13.0023",
+        "pdf.line.p13.0024",
+        "pdf.line.p13.0025",
+        "pdf.line.p13.0026",
+        "pdf.line.p13.0027",
+        "pdf.line.p13.0028",
+        "pdf.line.p13.0029",
+        "pdf.line.p13.0030",
+        "pdf.line.p13.0031",
+        "pdf.line.p13.0032",
+        "pdf.line.p13.0033",
+        "pdf.line.p13.0034",
+        "pdf.line.p13.0035",
+        "pdf.line.p13.0036",
+        "pdf.line.p13.0037",
+        "pdf.line.p13.0038",
+        "pdf.line.p13.0039",
+        "pdf.line.p13.0040",
+        "pdf.line.p13.0041",
+        "pdf.line.p13.0042",
+        "pdf.line.p13.0043",
+        "pdf.line.p13.0044",
+        "pdf.line.p13.0045"
+      ],
+      "cross_page_table": {
+        "document_table_identity": null,
+        "continues_block_id": null,
+        "continued_by_block_id": null,
+        "truncated_at_page_end": true,
+        "truncated_at_page_start": false,
+        "repeated_header": null,
+        "has_closing_rule": true,
+        "status": "PASS",
+        "method": "word_table_row_coverage_page_state",
+        "evidence_refs": [
+          "pdf.drawing.p13.0000",
+          "pdf.drawing.p13.0001",
+          "pdf.drawing.p13.0002",
+          "pdf.drawing.p13.0003",
+          "pdf.drawing.p13.0004",
+          "pdf.drawing.p13.0005",
+          "pdf.drawing.p13.0006",
+          "pdf.drawing.p13.0007",
+          "pdf.drawing.p13.0008",
+          "pdf.drawing.p13.0009",
+          "pdf.drawing.p13.0010",
+          "pdf.drawing.p13.0011"
+        ]
+      },
+      "word_table_ref": "word.table.0001",
+      "word_row_range": [
+        0,
+        10
+      ],
+      "word_table_shape": [
+        32,
+        3
+      ],
+      "table_content": [
+        "<table><tr><td rowspan=\"10\">基础组网功能力</td><td>部署模式</td><td>支持路由模式、透明模式、交换模式、混合模式以及旁路模式接入</td></tr><tr><td>路由特性</td><td>默认路由、静态路由、策略路由、支持RIP、RIPng、OSPF、BGP等动态路由</td></tr><tr><td>IP协议</td><td>支持IPV4、IPV6双栈</td></tr><tr><td>NAT</td><td>支持对源目的地址、端口的转换;包括一对一,一对多,多对一,多对多地址转换方式;</td></tr><tr><td>负载均衡</td><td>支持基于IP、ISP、应用、用户、服务等的多链路负载均衡,支持DNS流量的负载均衡,支持基于服务器地址的负载均衡;支持IPSec VPN的多链路备份和负载</td></tr><tr><td>网络服务</td><td>支持DHCP服务器、DNS透明代理、ARP代理等网络服务</td></tr><tr><td>VPN</td><td>IPSec VPN、SSL VPN、L2TP、PPTP、GRE、IPSecVPN支持国密算法</td></tr><tr><td>虚拟系统</td><td>支持虚拟系统路由、交换、监控、审计、安全、防护等全隔离。</td></tr><tr><td>高可靠性</td><td>支持双机热备功能,支持路由和透明模式下的“主-备”、“主-主”模式,支持接口联动,链路探测。</td></tr><tr><td>无线功能</td><td>支持无线网络传输标准802.11b/g/n。</td></tr><tr><td>精细化访问控制</td><td>访问控制应用识别</td><td>支持基于IP、安全域、VLAN、时间、用户、地理区域、服务协议及应用等多种方式进行访问控制,支持一条安全策略配置应用控制、入侵防护、URL过滤、病毒检测、内容过滤、网络行为管理等高级访问控制功能,并支持安全策略的快速检索,冗余策略分析。可精确识别5000余种互联网应用,700余种移动应用,支持应用云识别。</td></tr><tr><td rowspan=\"7\"></td><td>行为管控</td><td>支持对HTTP、SMTP、POP3、IMAP、FTP、TELNET协议进行细粒度的控制,过滤不受信任的网络行为。</td></tr><tr><td>用户认证</td><td>支持基于web的无客户端方式的用户认证,具备集成AD活动目录、LDAP、RADIUS的第三方认证</td></tr><tr><td>文件过滤</td><td>不基于后缀名方式实现对文档、压缩、归档三大类共30多种常用文档类型过滤</td></tr><tr><td>邮件过滤</td><td>支持对邮件收发件人进行过滤,基于RBL黑名单及自定义IP地址黑名单两种方式的反垃圾邮件支持</td></tr><tr><td>URL过滤</td><td>预置86大类URL资源库,可手动离线或自动在线进行更新升级,支持URL云查询,支持云端URL查询分析,支持自定义URL过滤。</td></tr><tr><td>内容过滤</td><td>实现HTTP、FTP、POP3、SMTP、IMAP五种应用协议的双向内容传输过滤,支持预定义敏感信息库及自定义敏感信息库两种方式进行敏感信息定义</td></tr><tr><td>带宽管理</td><td>支持根据IP地址、用户、服务、应用、时间等信息划分虚拟QoS通道进行带宽管理,支持多层级调度类嵌套的最大带宽限制和最小带宽保证</td></tr><tr><td rowspan=\"3\">一体化威胁防护</td><td>攻击防护</td><td>支持攻击防护类型包括:Flood(SYN Flood、ICMP Flood、UDP Flood、IP Flood)、恶意扫描(禁止tracert、IP地址扫描攻击、端口扫描)、欺骗防护(IP欺骗、DHCP监控辅助检查)、异常包攻击(Ping of Death 、Teardrop 、IP选项、TCP异常、Smurf、Fraggle、Land、Winnuke、DNS异常、IP分片、ICMP管控(禁止ICMP分片、禁止路由重定向报文、禁止不可达报文、禁止超时报文、ICMP报文大小限制)、应用层Flood(DNS Flood、HTTP Flood)、SYN Cookie。</td></tr><tr><td>病毒防护</td><td>搭载人工智能引擎,能免疫90%以上的加壳和变种病毒,并支持病毒云查杀技术对HTTP、FTP、SMTP、POP3和IMAP流量进行病毒查杀。</td></tr><tr><td>入侵防御</td><td>可识别并阻断2000余种漏洞入侵和间谍软件,支持对拒绝服务、缓冲区溢出、恶意扫描、木马后门、病毒蠕虫、僵尸网络、跨站脚本、SQL注入、WEB攻击、弱口令扫描等入侵行为防御,支持生成动态策略。</td></tr><tr><td rowspan=\"3\">可视化智能管理</td><td>设备管理</td><td>Web界面(Http、Https)、命令行界面(SSH、Console、CLI)</td></tr><tr><td>管理权限</td><td>支持超级管理员、策略管理员和审计管理员三权分立管理,支持自定义管理员权限。</td></tr><tr><td>网络分析</td><td>以应用程序、用户、IP地址、国家/地区为主视角,通过字节数、会话、威胁、内容、URL五个维度排名统计,展示用户网络当前的活动状态及策略使用情况定位网络中的异常行为。</td></tr><tr><td rowspan=\"5\"></td><td>威胁分析</td><td>以威胁活动、访问恶意URL的主机、访问恶意域名的主机等策略为主视角,关注智慧防火墙捕捉到的网络中的高级威胁行为。从而判断内网中是否有主机已经失陷,或智慧防火墙当前的安全策略是否存在安全漏洞。</td></tr><tr><td>阻断分析</td><td>智慧防火墙通过展示应用、用户、威胁、内容、域名、URL的阻断事件,用户可以判断网络中的恶意行为及有问题的用户,也可以判断安全策略中是否存在误拦截正常行为的情况。</td></tr><tr><td>日志输出</td><td>支持流量日志、威胁日志、域名日志、URL过滤日志、邮件过滤日志、行为日志等多维度中文可视化分析和日志外发,并支持基于IP、用户、接口、地区、应用等多达90多种过滤条件模糊搜索自定义时间段内的历史日志。</td></tr><tr><td>统计分析</td><td>支持按应用、IP、用户等类型对相应类型的字节数、会话数进行在指定时间范围内进行排序,支持基于接口、安全域的新建连接数、并发连接数的历史统计。支持基于网络中的流量趋势及增长应用、下降应用、带宽消耗、威胁的排行统计。并支持威胁地图,帮助用户了解网络中威胁基于地理位置的分布的风险。</td></tr><tr><td>监控分析</td><td>支持会话监控、用户监控、资产监控、路由监控、系统资源监控</td></tr><tr><td rowspan=\"2\">协同防御</td><td>终端联动</td><td>智慧防火墙可以与奇安信天擎终端安全管理系统进行联动,增强防火墙对应用特征及木马特征的识别。</td></tr><tr><td>云端联动</td><td>智慧防火墙支持与奇安信安全云进行联动,实现病毒云查杀、URL云识别、应用云识别、云沙箱、云端情报推送功能。</td></tr></table>",
+        "<table><tr><td rowspan=\"10\">基础组网功能</td><td>部署模式</td><td>支持路由模式、透明模式、交换模式、混合模式以及旁路模式接入</td></tr><tr><td>路由特性</td><td>默认路由、静态路由、策略路由、支持 RIP、RIPng、OSPF、BGP 等动态路由</td></tr><tr><td>IP 协议</td><td>支持 IPv4、IPv6 双栈</td></tr><tr><td>NAT</td><td>支持对源目的地址、端口的转换；包括一对一，一对多，多对一，多对多地址转换方式；</td></tr><tr><td>负载均衡</td><td>支持基于 IP、ISP、应用、用户、服务等的多链路负载均衡，支持 DNS 流量的负载均衡，支持基于服务器地址的负载均衡；支持IPSec VPN 的多链路备份和负载</td></tr><tr><td>网络服务</td><td>支持 DHCP 服务器、DNS 透明代理、ARP 代理等网络服务</td></tr><tr><td>VPN</td><td>IPSec VPN、SSL VPN、L2TP、PPTP、GRE、IPSecVPN 支持国密算法</td></tr><tr><td>虚拟系统</td><td>支持虚拟系统路由、交换、监控、审计、安全、防护等全隔离。</td></tr><tr><td>高可靠性</td><td>支持双机热备功能，支持路由和透明模式下的“主-备”、“主-主”模式，支持接口联动，链路探测。</td></tr><tr><td>无线功能</td><td>支持无线网络传输标准 802.11b/g/n。</td></tr><tr><td>精细化访问控制</td><td>访问控制</td><td>支持基于 IP、安全域、VLAN、时间、用户、地理区域、服务协议及应用等多种方式进行访问控制，支持一条安全策略配置应用控制、入侵防护、URL 过滤、病毒检测、内容过滤、网络行为管理等高级访问控制功能，并支持安全策略的快速检索，冗余策略分析。</td></tr></table>"
+      ],
+      "column_boundaries": [
+        188.7,
+        258.1,
+        423.0,
+        1052.3
+      ]
+    },
+    {
+      "block_id": "candidate.block.p13.0003",
+      "type": "footer",
+      "type_candidates": [
+        "footer"
+      ],
+      "level": null,
+      "text": "© 奇安信集团 股票简称：奇安信 股票代码：688561",
+      "text_tail": "© 奇安信集团 股票简称：奇安信 股票代码：688561",
+      "reading_order": 4,
+      "bbox_image_px": [
+        388.996,
+        1618.206,
+        852.401,
+        1645.356
+      ],
+      "source_refs": [
+        "pdf.line.p13.0046"
+      ]
+    }
+  ]
+}

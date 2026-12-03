@@ -1,0 +1,399 @@
+{
+  "status": "CHECK",
+  "sample_id": "rd_04a58b4bf6e3",
+  "page": 13,
+  "task_count": 1,
+  "trace_count": 1,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_04a58b4bf6e3",
+    "page": 13,
+    "revision": 1,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p13.0000",
+        "type": "text",
+        "bbox_image_px": [
+          800.0,
+          225.0,
+          1152.0,
+          289.125
+        ],
+        "reading_order": 0,
+        "source_refs": [],
+        "support_refs": [
+          "mineru.block.p13.0000",
+          "paddle.block.p13.0000"
+        ],
+        "type_candidates": [
+          "text",
+          "title"
+        ],
+        "issues": [],
+        "text": "ITG 国贸期货",
+        "bbox_pdf_pt": [
+          384.0,
+          108.0,
+          552.96,
+          138.78
+        ],
+        "bbox_normalized": [
+          0.4,
+          0.2,
+          0.576,
+          0.257
+        ]
+      },
+      {
+        "block_id": "candidate.block.p13.0002",
+        "type": "text",
+        "bbox_image_px": [
+          582.0,
+          387.0,
+          1382.0,
+          616.0
+        ],
+        "reading_order": 1,
+        "source_refs": [],
+        "support_refs": [
+          "mineru.block.p13.0002",
+          "paddle.block.p13.0001",
+          "mineru.block.p13.0001"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "感谢您的观看\nTHANKS FOR YOUR TIME",
+        "bbox_pdf_pt": [
+          279.36,
+          185.76,
+          663.36,
+          295.68
+        ],
+        "bbox_normalized": [
+          0.291,
+          0.344,
+          0.691,
+          0.54755556
+        ]
+      },
+      {
+        "block_id": "candidate.block.p13.0003",
+        "type": "image",
+        "bbox_image_px": [
+          564.0,
+          866.25,
+          1426.0,
+          1078.875
+        ],
+        "reading_order": 2,
+        "source_refs": [],
+        "support_refs": [
+          "mineru.block.p13.0003"
+        ],
+        "type_candidates": [
+          "image"
+        ],
+        "issues": [],
+        "bbox_pdf_pt": [
+          270.72,
+          415.8,
+          684.48,
+          517.86
+        ],
+        "bbox_normalized": [
+          0.282,
+          0.77,
+          0.713,
+          0.959
+        ]
+      },
+      {
+        "block_id": "candidate.block.p13.0004",
+        "type": "text",
+        "bbox_image_px": [
+          568.0,
+          881.0,
+          1432.0,
+          1088.0
+        ],
+        "reading_order": 3,
+        "source_refs": [],
+        "support_refs": [
+          "paddle.block.p13.0002"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "△△△△△△△△△△△△△△△△△△△△△△△△△△△△",
+        "bbox_pdf_pt": [
+          272.64,
+          422.88,
+          687.36,
+          522.24
+        ],
+        "bbox_normalized": [
+          0.284,
+          0.78311111,
+          0.716,
+          0.96711111
+        ]
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p13.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "mineru.block.p13.0000",
+              "paddle.block.p13.0000"
+            ]
+          },
+          "bbox": {
+            "status": "CHECK",
+            "method": "model_bbox_unverified",
+            "base_bbox_ref": "mineru.block.p13.0000",
+            "evidence_refs": []
+          },
+          "text": {
+            "status": "CHECK",
+            "method": "model_text_unverified",
+            "evidence_refs": []
+          }
+        },
+        "candidate.block.p13.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "mineru.block.p13.0002",
+              "paddle.block.p13.0001",
+              "mineru.block.p13.0001"
+            ]
+          },
+          "bbox": {
+            "status": "CHECK",
+            "method": "model_bbox_unverified",
+            "base_bbox_ref": "paddle.block.p13.0001",
+            "evidence_refs": []
+          },
+          "text": {
+            "status": "CHECK",
+            "method": "model_text_unverified",
+            "evidence_refs": []
+          }
+        },
+        "candidate.block.p13.0003": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "mineru.block.p13.0003"
+            ]
+          },
+          "bbox": {
+            "status": "CHECK",
+            "method": "model_bbox_unverified",
+            "base_bbox_ref": "mineru.block.p13.0003",
+            "evidence_refs": []
+          }
+        },
+        "candidate.block.p13.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "paddle.block.p13.0002"
+            ]
+          },
+          "bbox": {
+            "status": "CHECK",
+            "method": "model_bbox_unverified",
+            "base_bbox_ref": "paddle.block.p13.0002",
+            "evidence_refs": []
+          },
+          "text": {
+            "status": "CHECK",
+            "method": "model_text_unverified",
+            "evidence_refs": []
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [
+      {
+        "task_id": "rd_04a58b4bf6e3.p13.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p13.0000",
+            "type": "text",
+            "evidence_refs": [
+              "mineru.block.p13.0000",
+              "paddle.block.p13.0000"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p13.0002",
+            "type": "text",
+            "evidence_refs": [
+              "mineru.block.p13.0002",
+              "paddle.block.p13.0001",
+              "mineru.block.p13.0001"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p13.0003",
+            "type": "image",
+            "evidence_refs": [
+              "mineru.block.p13.0003"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p13.0004",
+            "type": "text",
+            "evidence_refs": [
+              "paddle.block.p13.0002"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "CHECK",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 7,
+    "unresolved_fields": [
+      {
+        "block_id": "candidate.block.p13.0000",
+        "field": "text",
+        "status": "CHECK"
+      },
+      {
+        "block_id": "candidate.block.p13.0000",
+        "field": "bbox",
+        "status": "CHECK"
+      },
+      {
+        "block_id": "candidate.block.p13.0002",
+        "field": "text",
+        "status": "CHECK"
+      },
+      {
+        "block_id": "candidate.block.p13.0002",
+        "field": "bbox",
+        "status": "CHECK"
+      },
+      {
+        "block_id": "candidate.block.p13.0003",
+        "field": "bbox",
+        "status": "CHECK"
+      },
+      {
+        "block_id": "candidate.block.p13.0004",
+        "field": "text",
+        "status": "CHECK"
+      },
+      {
+        "block_id": "candidate.block.p13.0004",
+        "field": "bbox",
+        "status": "CHECK"
+      }
+    ],
+    "required_evidence": 0,
+    "claimed_required_evidence": 0,
+    "errors": []
+  },
+  "input_sha256": "0544e5c86285f62813bd539ad509ded20862b2198ab6819783227bb777fb1a80",
+  "first_pass_title_context": {
+    "confirmed": [],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p13.0000",
+      "type": "text",
+      "type_candidates": [
+        "text",
+        "title"
+      ],
+      "level": null,
+      "text": "ITG 国贸期货",
+      "text_tail": "ITG 国贸期货",
+      "reading_order": 0,
+      "bbox_image_px": [
+        800.0,
+        225.0,
+        1152.0,
+        289.125
+      ],
+      "source_refs": []
+    },
+    {
+      "block_id": "candidate.block.p13.0002",
+      "type": "text",
+      "type_candidates": [
+        "title"
+      ],
+      "level": null,
+      "text": "感谢您的观看\nTHANKS FOR YOUR TIME",
+      "text_tail": "感谢您的观看\nTHANKS FOR YOUR TIME",
+      "reading_order": 1,
+      "bbox_image_px": [
+        582.0,
+        387.0,
+        1382.0,
+        616.0
+      ],
+      "source_refs": []
+    },
+    {
+      "block_id": "candidate.block.p13.0003",
+      "type": "image",
+      "type_candidates": [
+        "image"
+      ],
+      "level": null,
+      "text": "",
+      "text_tail": "",
+      "reading_order": 2,
+      "bbox_image_px": [
+        564.0,
+        866.25,
+        1426.0,
+        1078.875
+      ],
+      "source_refs": []
+    },
+    {
+      "block_id": "candidate.block.p13.0004",
+      "type": "text",
+      "type_candidates": [
+        "title"
+      ],
+      "level": null,
+      "text": "△△△△△△△△△△△△△△△△△△△△△△△△△△△△",
+      "text_tail": "△△△△△△△△△△△△△△△△△△△△△△△△△△△△",
+      "reading_order": 3,
+      "bbox_image_px": [
+        568.0,
+        881.0,
+        1432.0,
+        1088.0
+      ],
+      "source_refs": []
+    }
+  ]
+}

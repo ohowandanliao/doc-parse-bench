@@ -1,0 +1,744 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "深信服超融合HCI_抽样20页",
+  "page": 4,
+  "annotator": "anonymous",
+  "revision": 5,
+  "updated_at": "2026-10-26T07:15:16+00:00",
+  "base_signature_at_write": "2c9695a46f9e7c67",
+  "signature": "64331953757ff7a3",
+  "chain_blocks": 15,
+  "annotated_blocks": 15,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p4.0003",
+      "at": "2026-10-26T06:13:20+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p4.0003",
+      "at": "2026-10-26T06:13:24+00:00",
+      "fields": [
+        "cross_page_table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p4.0011",
+      "at": "2026-10-26T06:13:40+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p4.0008",
+      "at": "2026-10-26T06:33:52+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p4.0008",
+      "at": "2026-10-26T07:15:16+00:00",
+      "fields": [
+        "type",
+        "text→title"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p4.0008",
+      "at": "2026-10-26T07:15:16+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p4.0001",
+      "type": "header",
+      "text": "深信服_超融合HCI_HCI 6.11.1_安装部署",
+      "bbox_image_px": [
+        36,
+        9,
+        450,
+        42
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        36.0,
+        9.0,
+        450.0,
+        42.0
+      ],
+      "bbox_normalized": [
+        0.02177858,
+        0.0038478,
+        0.2722323,
+        0.01795639
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0002",
+      "type": "header",
+      "text": "密级：公开",
+      "bbox_image_px": [
+        1494,
+        9,
+        1613,
+        40
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1494.0,
+        9.0,
+        1613.0,
+        40.0
+      ],
+      "bbox_normalized": [
+        0.90381125,
+        0.0038478,
+        0.97580157,
+        0.01710133
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0003",
+      "type": "table",
+      "text": "<table><tr><td rowspan=\"3\"></td><td>地址规划</td><td>段，避免 IP 地址冲突 。</td><td></td></tr><tr><td>网线规范</td><td>1. 建议 50m 以内使用多模光纤，超过 50m 使用单模光纤。<br>2. 建议使用五类及以上双绞线 。</td><td>1. 禁止单模光纤接多模模块。<br>2. 禁止多模光纤接单模模块。<br>3. 禁止使用 1~4 类双绞线 。</td></tr><tr><td>双活组网</td><td>1. 建议仲裁节点和主备故障域之间带宽在 100Mbps 以上，延时 &lt;=1ms（允许在 5ms 以内波动）。<br>2. 延伸集群卷主故障域和备故障域之间必须使用万兆裸光纤连接，延时 &lt;=1ms 。</td><td>-</td></tr></table>",
+      "bbox_image_px": [
+        98,
+        96,
+        1577,
+        898
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "html": "<table><tr><td rowspan=\"3\"></td><td>地址规划</td><td>段，避免 IP 地址冲突 。</td><td></td></tr><tr><td>网线规范</td><td>1. 建议 50m 以内使用多模光纤，超过 50m 使用单模光纤。<br>2. 建议使用五类及以上双绞线 。</td><td>1. 禁止单模光纤接多模模块。<br>2. 禁止多模光纤接单模模块。<br>3. 禁止使用 1~4 类双绞线 。</td></tr><tr><td>双活组网</td><td>1. 建议仲裁节点和主备故障域之间带宽在 100Mbps 以上，延时 &lt;=1ms（允许在 5ms 以内波动）。<br>2. 延伸集群卷主故障域和备故障域之间必须使用万兆裸光纤连接，延时 &lt;=1ms 。</td><td>-</td></tr></table>",
+      "cross_page_table": {
+        "continues_block_id": "candidate.block.p3.0008",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        98.0,
+        96.0,
+        1577.0,
+        898.0
+      ],
+      "bbox_normalized": [
+        0.05928615,
+        0.04104318,
+        0.95402299,
+        0.38392475
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0004",
+      "type": "text",
+      "text": "1. 数据通信口的组网交换机，应确认是否支持巨帧（Jumbo Frame）。如果支持，则建议开启数据通信口的高性能模式，即把 VXLAN 口的 MTU 改为 1600 。如果不支持，则禁止开启数据通信口的高性能模式，否则会导致虚拟机数据不通。",
+      "bbox_image_px": [
+        131,
+        924,
+        1570,
+        1022
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        131.0,
+        924.0,
+        1570.0,
+        1022.0
+      ],
+      "bbox_normalized": [
+        0.07924985,
+        0.39504062,
+        0.94978826,
+        0.43693886
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0005",
+      "type": "text",
+      "text": "2. 一键检测的连通性探测只是 ping 检测，只要能 ping 通，即使组播不通，但是检测结果是正常。",
+      "bbox_image_px": [
+        131,
+        1024,
+        1423,
+        1057
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        131.0,
+        1024.0,
+        1423.0,
+        1057.0
+      ],
+      "bbox_normalized": [
+        0.07924985,
+        0.43779393,
+        0.86085904,
+        0.45190252
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0006",
+      "type": "text",
+      "text": "3. 四种通信网口类型（管理通信口、VXLAN 数据通信口、VS 存储通信口、物理出口）不允许复用。但如果网口不够的情况下一定要复用网口就复用物理出口与 VXLAN 口。建议网口使用规划为：2 个管理口，2 个存储口，2 个聚合做 VXLAN 和物理出口复用。",
+      "bbox_image_px": [
+        131,
+        1060,
+        1570,
+        1160
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        131.0,
+        1060.0,
+        1570.0,
+        1160.0
+      ],
+      "bbox_normalized": [
+        0.07924985,
+        0.45318512,
+        0.94978826,
+        0.49593844
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0007",
+      "type": "text",
+      "text": "4. 无论是第三方服务器还是超融合一体机，不要对网卡进行热插拔，否则可能会出现网口乱序的情况。",
+      "bbox_image_px": [
+        131,
+        1160,
+        1448,
+        1195
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        131.0,
+        1160.0,
+        1448.0,
+        1195.0
+      ],
+      "bbox_normalized": [
+        0.07924985,
+        0.49593844,
+        0.87598306,
+        0.51090209
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0008",
+      "type": "title",
+      "text": "超融合标准集群组网介绍",
+      "bbox_image_px": [
+        93,
+        1235,
+        479,
+        1277
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "level": 4,
+      "bbox_pdf_pt": [
+        93.0,
+        1235.0,
+        479.0,
+        1277.0
+      ],
+      "bbox_normalized": [
+        0.05626134,
+        0.52800342,
+        0.28977616,
+        0.54595981
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0009",
+      "type": "text",
+      "text": "超融合标准组网拓扑图如下。",
+      "bbox_image_px": [
+        157,
+        1319,
+        531,
+        1357
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        157.0,
+        1319.0,
+        531.0,
+        1357.0
+      ],
+      "bbox_normalized": [
+        0.09497883,
+        0.5639162,
+        0.32123412,
+        0.58016246
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0010",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        165,
+        1389,
+        1225,
+        2009
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        165.0,
+        1389.0,
+        1225.0,
+        2009.0
+      ],
+      "bbox_normalized": [
+        0.09981851,
+        0.59384352,
+        0.74107683,
+        0.85891407
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0011",
+      "type": "text",
+      "text": "名词解释：",
+      "bbox_image_px": [
+        160,
+        2056,
+        298,
+        2093
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        160.0,
+        2056.0,
+        298.0,
+        2093.0
+      ],
+      "bbox_normalized": [
+        0.09679371,
+        0.87900812,
+        0.18027828,
+        0.89482685
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0012",
+      "type": "text",
+      "text": "1. 管理网络，用于平台管理，服务器 IPMI/BMC/IDRAC 等远程管理网口复用管理网络。",
+      "bbox_image_px": [
+        131,
+        2128,
+        1246,
+        2164
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        131.0,
+        2128.0,
+        1246.0,
+        2164.0
+      ],
+      "bbox_normalized": [
+        0.07924985,
+        0.90979051,
+        0.753781,
+        0.9251817
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0013",
+      "type": "text",
+      "text": "2. VXLAN 网络，用于承载虚拟机的东西向流量，二层通信。",
+      "bbox_image_px": [
+        132,
+        2166,
+        898,
+        2199
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        132.0,
+        2166.0,
+        898.0,
+        2199.0
+      ],
+      "bbox_normalized": [
+        0.07985481,
+        0.92603677,
+        0.54325469,
+        0.94014536
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0014",
+      "type": "footer",
+      "text": "版权所有：深信服科技股份有限公司",
+      "bbox_image_px": [
+        36,
+        2266,
+        398,
+        2297
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "bbox_pdf_pt": [
+        36.0,
+        2266.0,
+        398.0,
+        2297.0
+      ],
+      "bbox_normalized": [
+        0.02177858,
+        0.96879008,
+        0.24077435,
+        0.98204361
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0015",
+      "type": "page_number",
+      "text": "第4页",
+      "bbox_image_px": [
+        1551,
+        2266,
+        1613,
+        2297
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "bbox_pdf_pt": [
+        1551.0,
+        2266.0,
+        1613.0,
+        2297.0
+      ],
+      "bbox_normalized": [
+        0.93829401,
+        0.96879008,
+        0.97580157,
+        0.98204361
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p4.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

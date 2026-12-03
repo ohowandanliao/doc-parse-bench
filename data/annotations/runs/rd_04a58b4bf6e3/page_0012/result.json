@@ -1,0 +1,668 @@
+{
+  "status": "PASS",
+  "sample_id": "rd_04a58b4bf6e3",
+  "page": 12,
+  "task_count": 1,
+  "trace_count": 1,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_04a58b4bf6e3",
+    "page": 12,
+    "revision": 1,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p12.0005",
+        "type": "header",
+        "bbox_image_px": [
+          1648.0,
+          27.5,
+          1933.75,
+          70.75
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.image.p12.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p12.0004",
+          "paddle.block.p12.0001"
+        ],
+        "type_candidates": [
+          "header"
+        ],
+        "issues": [],
+        "bbox_pdf_pt": [
+          791.04,
+          13.2,
+          928.2,
+          33.96
+        ],
+        "bbox_normalized": [
+          0.824,
+          0.02444444,
+          0.966875,
+          0.06288889
+        ],
+        "text": "ITG 国贸期货",
+        "cross_page_role_evidence": {
+          "candidate_role": "header",
+          "repeat_count": 9,
+          "document_page_count": 14,
+          "at_expected_edge": true
+        }
+      },
+      {
+        "block_id": "candidate.block.p12.0000",
+        "type": "title",
+        "bbox_image_px": [
+          51.0,
+          29.1,
+          326.0,
+          94.65
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p12.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p12.0003",
+          "paddle.block.p12.0000"
+        ],
+        "type_candidates": [
+          "header",
+          "title"
+        ],
+        "issues": [],
+        "text": "分析师介绍",
+        "bbox_pdf_pt": [
+          24.48,
+          13.968,
+          156.48,
+          45.432
+        ],
+        "bbox_normalized": [
+          0.0255,
+          0.02586667,
+          0.163,
+          0.08413333
+        ],
+        "level": 2
+      },
+      {
+        "block_id": "candidate.block.p12.0001",
+        "type": "text",
+        "bbox_image_px": [
+          50.85,
+          177.142,
+          1889.35,
+          349.649
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p12.0001",
+          "pdf.line.p12.0002",
+          "pdf.line.p12.0003"
+        ],
+        "support_refs": [
+          "mineru.block.p12.0000",
+          "paddle.block.p12.0002"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "方富强：国贸期货研究院院长助理，有色金属首席分析师，中国科学院大学材料工程硕士。专注于铜、铝、氧化\n铝等有色金属品种研究，熟悉宏观经济及品种产业链发展规律，善于通过基本面分析行情动态。多次荣获上期所\n“优秀有色金属分析师”称号。",
+        "bbox_pdf_pt": [
+          24.408,
+          85.0282,
+          906.888,
+          167.8315
+        ],
+        "bbox_normalized": [
+          0.025425,
+          0.15745956,
+          0.944675,
+          0.31079911
+        ]
+      },
+      {
+        "block_id": "candidate.block.p12.0002",
+        "type": "text",
+        "bbox_image_px": [
+          50.85,
+          447.183,
+          1889.1,
+          619.746
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.line.p12.0004",
+          "pdf.line.p12.0005",
+          "pdf.line.p12.0006"
+        ],
+        "support_refs": [
+          "mineru.block.p12.0001",
+          "paddle.block.p12.0003"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "谢灵：国贸期货研究院有色金属研究中心经理，有色金属首席分析师，澳大利亚新南威尔士大学金融学硕士。专\n注于镍、不锈钢、新能源等领域的研究，善于通过宏观与基本面分析把握行情动态，为客户提供行情研判、套保\n策略等专业服务。多次荣获上海期货交易所“优秀有色金属分析师”称号。",
+        "bbox_pdf_pt": [
+          24.408,
+          214.6478,
+          906.768,
+          297.4781
+        ],
+        "bbox_normalized": [
+          0.025425,
+          0.397496,
+          0.94455,
+          0.55088533
+        ]
+      },
+      {
+        "block_id": "candidate.block.p12.0003",
+        "type": "text",
+        "bbox_image_px": [
+          50.85,
+          717.246,
+          1889.35,
+          822.287
+        ],
+        "reading_order": 4,
+        "source_refs": [
+          "pdf.line.p12.0007",
+          "pdf.line.p12.0008"
+        ],
+        "support_refs": [
+          "mineru.block.p12.0002",
+          "paddle.block.p12.0004"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "林静妍：国贸期货研究院有色金属研究助理，香港大学金融学硕士。专注于铅、锌、锡、铝合金等有色金属品种\n研究，熟悉品种产业链逻辑，善于捕捉基本面供需矛盾，为客户提供专业的市场分析及套期保值方案。",
+        "bbox_pdf_pt": [
+          24.408,
+          344.2781,
+          906.888,
+          394.6978
+        ],
+        "bbox_normalized": [
+          0.025425,
+          0.637552,
+          0.944675,
+          0.73092178
+        ]
+      },
+      {
+        "block_id": "candidate.block.p12.0006",
+        "type": "image",
+        "bbox_image_px": [
+          56.5,
+          1044.25,
+          314.75,
+          1107.0
+        ],
+        "reading_order": 5,
+        "source_refs": [
+          "pdf.image.p12.0001"
+        ],
+        "support_refs": [
+          "mineru.block.p12.0005",
+          "paddle.block.p12.0005"
+        ],
+        "type_candidates": [
+          "image"
+        ],
+        "issues": [],
+        "content_role": "footer",
+        "bbox_pdf_pt": [
+          27.12,
+          501.24,
+          151.08,
+          531.36
+        ],
+        "bbox_normalized": [
+          0.02825,
+          0.92822222,
+          0.157375,
+          0.984
+        ]
+      },
+      {
+        "block_id": "candidate.block.p12.0004",
+        "type": "footer",
+        "bbox_image_px": [
+          353.042,
+          1077.778,
+          1203.774,
+          1099.738
+        ],
+        "reading_order": 6,
+        "source_refs": [
+          "pdf.line.p12.0009"
+        ],
+        "support_refs": [
+          "mineru.block.p12.0006",
+          "paddle.block.p12.0006"
+        ],
+        "type_candidates": [
+          "footer"
+        ],
+        "issues": [],
+        "text": "本报告非期货交易咨询业务项下服务，其中的观点和信息仅供参考，不构成任何投资建议，期市有风险，投资需谨慎",
+        "bbox_pdf_pt": [
+          169.4602,
+          517.3334,
+          577.8115,
+          527.8742
+        ],
+        "bbox_normalized": [
+          0.176521,
+          0.95802489,
+          0.601887,
+          0.97754489
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "footer",
+          "repeat_count": 13,
+          "document_page_count": 14,
+          "at_expected_edge": true
+        }
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p12.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p12.0000",
+              "paddle.block.p12.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p12.0003",
+            "evidence_refs": [
+              "pdf.line.p12.0000"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p12.0000"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p12.0000",
+              "paddle.block.p12.0000"
+            ]
+          }
+        },
+        "candidate.block.p12.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p12.0000",
+              "paddle.block.p12.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p12.0000",
+            "evidence_refs": [
+              "pdf.line.p12.0001",
+              "pdf.line.p12.0002",
+              "pdf.line.p12.0003"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p12.0001",
+              "pdf.line.p12.0002",
+              "pdf.line.p12.0003"
+            ]
+          }
+        },
+        "candidate.block.p12.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p12.0001",
+              "paddle.block.p12.0003"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p12.0001",
+            "evidence_refs": [
+              "pdf.line.p12.0004",
+              "pdf.line.p12.0005",
+              "pdf.line.p12.0006"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p12.0004",
+              "pdf.line.p12.0005",
+              "pdf.line.p12.0006"
+            ]
+          }
+        },
+        "candidate.block.p12.0003": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p12.0002",
+              "paddle.block.p12.0004"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p12.0002",
+            "evidence_refs": [
+              "pdf.line.p12.0007",
+              "pdf.line.p12.0008"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p12.0007",
+              "pdf.line.p12.0008"
+            ]
+          }
+        },
+        "candidate.block.p12.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": [
+              "mineru.block.p12.0006",
+              "paddle.block.p12.0006"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p12.0006",
+            "evidence_refs": [
+              "pdf.line.p12.0009"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p12.0009"
+            ]
+          }
+        },
+        "candidate.block.p12.0005": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": [
+              "mineru.block.p12.0004",
+              "paddle.block.p12.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "textual_content_image_promoted_cross_model",
+            "evidence_refs": [
+              "pdf.image.p12.0000",
+              "mineru.block.p12.0004",
+              "paddle.block.p12.0001"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "textual_content_image_promoted_cross_model",
+            "evidence_refs": [
+              "pdf.image.p12.0000",
+              "mineru.block.p12.0004",
+              "paddle.block.p12.0001"
+            ]
+          }
+        },
+        "candidate.block.p12.0006": {
+          "type": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p12.0001",
+              "mineru.block.p12.0005",
+              "paddle.block.p12.0005"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p12.0001",
+              "mineru.block.p12.0005",
+              "paddle.block.p12.0005"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [
+      {
+        "task_id": "rd_04a58b4bf6e3.p12.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p12.0000",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p12.0000",
+              "paddle.block.p12.0000"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "PASS",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 0,
+    "unresolved_fields": [],
+    "required_evidence": 12,
+    "claimed_required_evidence": 12,
+    "errors": []
+  },
+  "input_sha256": "baf2d8c3e07024d8479914d61bb117af5f9b2ea30b1ad767e2d21af244e3867e",
+  "first_pass_title_context": {
+    "confirmed": [
+      {
+        "block_id": "candidate.block.p12.0000",
+        "page": 12,
+        "text": "分析师介绍",
+        "level": 2,
+        "status": "provisional_model_decision"
+      }
+    ],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p12.0005",
+      "type": "header",
+      "type_candidates": [
+        "header"
+      ],
+      "level": null,
+      "text": "ITG 国贸期货",
+      "text_tail": "ITG 国贸期货",
+      "reading_order": 0,
+      "bbox_image_px": [
+        1648.0,
+        27.5,
+        1933.75,
+        70.75
+      ],
+      "source_refs": [
+        "pdf.image.p12.0000"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0000",
+      "type": "title",
+      "type_candidates": [
+        "header",
+        "title"
+      ],
+      "level": 2,
+      "text": "分析师介绍",
+      "text_tail": "分析师介绍",
+      "reading_order": 1,
+      "bbox_image_px": [
+        51.0,
+        29.1,
+        326.0,
+        94.65
+      ],
+      "source_refs": [
+        "pdf.line.p12.0000"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0001",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "方富强：国贸期货研究院院长助理，有色金属首席分析师，中国科学院大学材料工程硕士。专注于铜、铝、氧化\n铝等有色金属品种研究，熟悉宏观经济及品种产业链发展规律，善于通过基本面分析行情动态。多次荣获上期所\n“优秀有色金属分析师”称号。",
+      "text_tail": "方富强：国贸期货研究院院长助理，有色金属首席分析师，中国科学院大学材料工程硕士。专注于铜、铝、氧化\n铝等有色金属品种研究，熟悉宏观经济及品种产业链发展规律，善于通过基本面分析行情动态。多次荣获上期所\n“优秀有色金属分析师”称号。",
+      "reading_order": 2,
+      "bbox_image_px": [
+        50.85,
+        177.142,
+        1889.35,
+        349.649
+      ],
+      "source_refs": [
+        "pdf.line.p12.0001",
+        "pdf.line.p12.0002",
+        "pdf.line.p12.0003"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0002",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "谢灵：国贸期货研究院有色金属研究中心经理，有色金属首席分析师，澳大利亚新南威尔士大学金融学硕士。专\n注于镍、不锈钢、新能源等领域的研究，善于通过宏观与基本面分析把握行情动态，为客户提供行情研判、套保\n策略等专业服务。多次荣获上海期货交易所“优秀有色金属分析师”称号。",
+      "text_tail": "谢灵：国贸期货研究院有色金属研究中心经理，有色金属首席分析师，澳大利亚新南威尔士大学金融学硕士。专\n注于镍、不锈钢、新能源等领域的研究，善于通过宏观与基本面分析把握行情动态，为客户提供行情研判、套保\n策略等专业服务。多次荣获上海期货交易所“优秀有色金属分析师”称号。",
+      "reading_order": 3,
+      "bbox_image_px": [
+        50.85,
+        447.183,
+        1889.1,
+        619.746
+      ],
+      "source_refs": [
+        "pdf.line.p12.0004",
+        "pdf.line.p12.0005",
+        "pdf.line.p12.0006"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0003",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "林静妍：国贸期货研究院有色金属研究助理，香港大学金融学硕士。专注于铅、锌、锡、铝合金等有色金属品种\n研究，熟悉品种产业链逻辑，善于捕捉基本面供需矛盾，为客户提供专业的市场分析及套期保值方案。",
+      "text_tail": "林静妍：国贸期货研究院有色金属研究助理，香港大学金融学硕士。专注于铅、锌、锡、铝合金等有色金属品种\n研究，熟悉品种产业链逻辑，善于捕捉基本面供需矛盾，为客户提供专业的市场分析及套期保值方案。",
+      "reading_order": 4,
+      "bbox_image_px": [
+        50.85,
+        717.246,
+        1889.35,
+        822.287
+      ],
+      "source_refs": [
+        "pdf.line.p12.0007",
+        "pdf.line.p12.0008"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0006",
+      "type": "image",
+      "type_candidates": [
+        "image"
+      ],
+      "level": null,
+      "text": "",
+      "text_tail": "",
+      "reading_order": 5,
+      "bbox_image_px": [
+        56.5,
+        1044.25,
+        314.75,
+        1107.0
+      ],
+      "source_refs": [
+        "pdf.image.p12.0001"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0004",
+      "type": "footer",
+      "type_candidates": [
+        "footer"
+      ],
+      "level": null,
+      "text": "本报告非期货交易咨询业务项下服务，其中的观点和信息仅供参考，不构成任何投资建议，期市有风险，投资需谨慎",
+      "text_tail": "本报告非期货交易咨询业务项下服务，其中的观点和信息仅供参考，不构成任何投资建议，期市有风险，投资需谨慎",
+      "reading_order": 6,
+      "bbox_image_px": [
+        353.042,
+        1077.778,
+        1203.774,
+        1099.738
+      ],
+      "source_refs": [
+        "pdf.line.p12.0009"
+      ]
+    }
+  ]
+}

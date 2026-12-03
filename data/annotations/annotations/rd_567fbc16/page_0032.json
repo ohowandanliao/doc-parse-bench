@@ -1,0 +1,326 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_567fbc16",
+  "page": 32,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-10-24T07:18:05+00:00",
+  "base_signature_at_write": "a0afbd6b1787b341",
+  "signature": "61353645b38a170b",
+  "chain_blocks": 6,
+  "annotated_blocks": 6,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p32.0006",
+      "at": "2026-10-24T07:17:51+00:00",
+      "fields": [
+        "order 6→2"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p32.0002",
+      "at": "2026-10-24T07:17:56+00:00",
+      "fields": [
+        "type",
+        "table_caption→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p32.0003",
+      "at": "2026-10-24T07:18:05+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p32.0001",
+      "type": "header",
+      "text": "INNER MONGOLIA YILI INDUSTRIAL GROUP CO.,LTD.",
+      "bbox_image_px": [
+        78,
+        29,
+        794,
+        62
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        78.0,
+        29.0,
+        794.0,
+        62.0
+      ],
+      "bbox_normalized": [
+        0.04588235,
+        0.01318182,
+        0.46705882,
+        0.02818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p32.0006",
+      "type": "table_caption",
+      "text": "资产负债表",
+      "bbox_image_px": [
+        663,
+        90,
+        906,
+        145
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "parent_id": "candidate.block.p32.0003",
+      "bbox_pdf_pt": [
+        663.0,
+        90.0,
+        906.0,
+        145.0
+      ],
+      "bbox_normalized": [
+        0.39,
+        0.04090909,
+        0.53294118,
+        0.06590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p32.0002",
+      "type": "text",
+      "text": "单位：（人民币）元",
+      "bbox_image_px": [
+        1192,
+        189,
+        1501,
+        229
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        1192.0,
+        189.0,
+        1501.0,
+        229.0
+      ],
+      "bbox_normalized": [
+        0.70117647,
+        0.08590909,
+        0.88294118,
+        0.10409091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p32.0003",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td rowspan=\"2\">负债及股东权益</td><td colspan=\"2\">期末数</td><td colspan=\"2\">期初数</td></tr><tr><td>合并</td><td>母公司</td><td>合并</td><td>母公司</td></tr><tr><td>递延税项:</td><td></td><td></td><td></td><td></td></tr><tr><td>递延税款贷项</td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td>负债合计</td><td>262,086,836.88</td><td>219,729,508.89</td><td>255,182,652.22</td><td>211,561,555.39</td></tr><tr><td>少数股东权益</td><td>11,055,514.09</td><td></td><td>4,450,028.33</td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td>股东权益:</td><td></td><td></td><td></td><td></td></tr><tr><td>股本</td><td>146,671,070.00</td><td>146,671,070.00</td><td>146,671,070.00</td><td>146,671,070.00</td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td>资本公积</td><td>422,596,333.42</td><td>422,596,333.42</td><td>422,596,333.42</td><td>422,596,333.42</td></tr><tr><td>盈余公积</td><td>96,739,300.88</td><td>96,739,300.88</td><td>65,493,070.30</td><td>65,493,070.30</td></tr><tr><td>其中:公益金</td><td>28,791,895.89</td><td>28,791,895.89</td><td>19,864,401.44</td><td>19,864,401.44</td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td>未分配利润</td><td>57,003,172.92</td><td>57,003,172.92</td><td>40,042,358.59</td><td>40,042,358.59</td></tr><tr><td>外币报表折算差额</td><td></td><td></td><td></td><td></td></tr><tr><td>股东权益合计</td><td>723,009,877.22</td><td>723,009,877.22</td><td>674,802,832.31</td><td>674,802,832.31</td></tr><tr><td>负债和股东权益总计</td><td>996,152,228.19</td><td>942,739,386.11</td><td>934,435,512.86</td><td>886,364,387.70</td></tr></table>",
+      "bbox_image_px": [
+        19,
+        244,
+        1673,
+        1481
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "html": "<!-- rd_567fbc16 p32 -->\n<!-- 表: 资产负债表 单位:人民币元 -->\n<table border=\"1\">\n<tr><td rowspan=\"2\">负债及股东权益</td><td colspan=\"2\">期末数</td><td colspan=\"2\">期初数</td></tr>\n<tr><td>合并</td><td>母公司</td><td>合并</td><td>母公司</td></tr>\n<tr><td>递延税项：</td><td></td><td></td><td></td><td></td></tr>\n<tr><td>递延税款贷项</td><td></td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td>负债合计</td><td>262,086,836.88</td><td>219,729,508.89</td><td>255,182,652.22</td><td>211,561,555.39</td></tr>\n<tr><td>少数股东权益</td><td>11,055,514.09</td><td></td><td>4,450,028.33</td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td>股东权益：</td><td></td><td></td><td></td><td></td></tr>\n<tr><td>股本</td><td>146,671,070.00</td><td>146,671,070.00</td><td>146,671,070.00</td><td>146,671,070.00</td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td>资本公积</td><td>422,596,333.42</td><td>422,596,333.42</td><td>422,596,333.42</td><td>422,596,333.42</td></tr>\n<tr><td>盈余公积</td><td>96,739,300.88</td><td>96,739,300.88</td><td>65,493,070.30</td><td>65,493,070.30</td></tr>\n<tr><td>其中：公益金</td><td>28,791,895.89</td><td>28,791,895.89</td><td>19,864,401.44</td><td>19,864,401.44</td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td><td></td><td></td></tr>\n<tr><td>未分配利润</td><td>57,003,172.92</td><td>57,003,172.92</td><td>40,042,358.59</td><td>40,042,358.59</td></tr>\n<tr><td>外币报表折算差额</td><td></td><td></td><td></td><td></td></tr>\n<tr><td>股东权益合计</td><td>723,009,877.22</td><td>723,009,877.22</td><td>674,802,832.31</td><td>674,802,832.31</td></tr>\n<tr><td>负债和股东权益总计</td><td>996,152,228.19</td><td>942,739,386.11</td><td>934,435,512.86</td><td>886,364,387.70</td></tr>\n</table>\n",
+      "bbox_pdf_pt": [
+        19.0,
+        244.0,
+        1673.0,
+        1481.0
+      ],
+      "bbox_normalized": [
+        0.01117647,
+        0.11090909,
+        0.98411765,
+        0.67318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p32.0004",
+      "type": "text",
+      "text": "备注：",
+      "bbox_image_px": [
+        109,
+        1538,
+        258,
+        1582
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        109.0,
+        1538.0,
+        258.0,
+        1582.0
+      ],
+      "bbox_normalized": [
+        0.06411765,
+        0.69909091,
+        0.15176471,
+        0.71909091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p32.0005",
+      "type": "page_number",
+      "text": "[32]",
+      "bbox_image_px": [
+        818,
+        2147,
+        869,
+        2180
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        818.0,
+        2147.0,
+        869.0,
+        2180.0
+      ],
+      "bbox_normalized": [
+        0.48117647,
+        0.97590909,
+        0.51117647,
+        0.99090909
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p32.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p32.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p32.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p32.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p32.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p32.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "商务英语选读_抽样25页",
+  "page": 3,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-26T06:05:44+00:00",
+  "base_signature_at_write": "ccd331dbc04f97ee",
+  "signature": "3e21709a55e04751",
+  "chain_blocks": 7,
+  "annotated_blocks": 7,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0001",
+      "at": "2026-10-26T06:05:36+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0002",
+      "at": "2026-10-26T06:05:44+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p3.0001",
+      "type": "title",
+      "text": "Selected Readings in Business",
+      "bbox_image_px": [
+        188,
+        146,
+        505,
+        174
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "level": 1,
+      "bbox_pdf_pt": [
+        188.0,
+        146.0,
+        505.0,
+        174.0
+      ],
+      "bbox_normalized": [
+        0.28355958,
+        0.15732759,
+        0.76168929,
+        0.1875
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0002",
+      "type": "title",
+      "text": "商务英语选读",
+      "bbox_image_px": [
+        217,
+        241,
+        475,
+        277
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "level": 1,
+      "bbox_pdf_pt": [
+        217.0,
+        241.0,
+        475.0,
+        277.0
+      ],
+      "bbox_normalized": [
+        0.32730015,
+        0.25969828,
+        0.71644042,
+        0.29849138
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0003",
+      "type": "text",
+      "text": "[美]M. 舒尔曼 编著",
+      "bbox_image_px": [
+        253,
+        361,
+        436,
+        382
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        253.0,
+        361.0,
+        436.0,
+        382.0
+      ],
+      "bbox_normalized": [
+        0.38159879,
+        0.38900862,
+        0.65761689,
+        0.41163793
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0004",
+      "type": "text",
+      "text": "董启明 译注",
+      "bbox_image_px": [
+        292,
+        412,
+        396,
+        431
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        292.0,
+        412.0,
+        396.0,
+        431.0
+      ],
+      "bbox_normalized": [
+        0.44042232,
+        0.44396552,
+        0.59728507,
+        0.46443966
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0005",
+      "type": "text",
+      "text": "The University of Michigan Press",
+      "bbox_image_px": [
+        219,
+        649,
+        469,
+        669
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        219.0,
+        649.0,
+        469.0,
+        669.0
+      ],
+      "bbox_normalized": [
+        0.33031674,
+        0.69935345,
+        0.70739065,
+        0.72090517
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0006",
+      "type": "text",
+      "text": "世界图书出版公司",
+      "bbox_image_px": [
+        237,
+        676,
+        450,
+        703
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        237.0,
+        676.0,
+        450.0,
+        703.0
+      ],
+      "bbox_normalized": [
+        0.35746606,
+        0.72844828,
+        0.67873303,
+        0.7575431
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0007",
+      "type": "text",
+      "text": "北京·广州·上海·西安",
+      "bbox_image_px": [
+        282,
+        707,
+        406,
+        722
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        282.0,
+        707.0,
+        406.0,
+        722.0
+      ],
+      "bbox_normalized": [
+        0.42533937,
+        0.76185345,
+        0.61236802,
+        0.77801724
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p3.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

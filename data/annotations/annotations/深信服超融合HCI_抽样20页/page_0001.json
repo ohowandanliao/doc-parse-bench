@@ -1,0 +1,529 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "深信服超融合HCI_抽样20页",
+  "page": 1,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-10-26T03:55:54+00:00",
+  "base_signature_at_write": "d76a18f3ffef7c69",
+  "signature": "b40e0861536c893e",
+  "chain_blocks": 10,
+  "annotated_blocks": 10,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p1.0002",
+      "at": "2026-10-26T03:55:45+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "retype",
+      "block_id": "candidate.block.p1.0002",
+      "at": "2026-10-26T03:55:45+00:00",
+      "fields": [
+        "type",
+        "text→title"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00003",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0002",
+      "at": "2026-10-26T03:55:45+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0003",
+      "at": "2026-10-26T03:55:48+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0005",
+      "at": "2026-10-26T03:55:54+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p1.0001",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        344,
+        271,
+        479,
+        407
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        344.0,
+        271.0,
+        479.0,
+        407.0
+      ],
+      "bbox_normalized": [
+        0.20810647,
+        0.11586148,
+        0.28977616,
+        0.17400599
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0002",
+      "type": "title",
+      "text": "SANGFOR",
+      "bbox_image_px": [
+        501,
+        292,
+        742,
+        341
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "level": 1,
+      "bbox_pdf_pt": [
+        501.0,
+        292.0,
+        742.0,
+        341.0
+      ],
+      "bbox_normalized": [
+        0.3030853,
+        0.12483968,
+        0.44888082,
+        0.1457888
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0003",
+      "type": "title",
+      "text": "深信服科技",
+      "bbox_image_px": [
+        504,
+        346,
+        674,
+        386
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "level": 1,
+      "bbox_pdf_pt": [
+        504.0,
+        346.0,
+        674.0,
+        386.0
+      ],
+      "bbox_normalized": [
+        0.30490018,
+        0.14792646,
+        0.4077435,
+        0.16502779
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0004",
+      "type": "title",
+      "text": "深信服超融合HCI",
+      "bbox_image_px": [
+        345,
+        896,
+        944,
+        982
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "level": 1,
+      "bbox_pdf_pt": [
+        345.0,
+        896.0,
+        944.0,
+        982.0
+      ],
+      "bbox_normalized": [
+        0.20871143,
+        0.38306969,
+        0.57108288,
+        0.41983754
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0005",
+      "type": "title",
+      "text": "安装部署",
+      "bbox_image_px": [
+        347,
+        1039,
+        584,
+        1104
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "level": 1,
+      "bbox_pdf_pt": [
+        347.0,
+        1039.0,
+        584.0,
+        1104.0
+      ],
+      "bbox_normalized": [
+        0.20992136,
+        0.44420693,
+        0.35329704,
+        0.47199658
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0006",
+      "type": "text",
+      "text": "适用版本：HCI 6.11.1",
+      "bbox_image_px": [
+        344,
+        1151,
+        658,
+        1188
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        344.0,
+        1151.0,
+        658.0,
+        1188.0
+      ],
+      "bbox_normalized": [
+        0.20810647,
+        0.49209064,
+        0.39806413,
+        0.50790936
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0007",
+      "type": "text",
+      "text": "深信服科技股份有限公司",
+      "bbox_image_px": [
+        344,
+        1584,
+        787,
+        1633
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        344.0,
+        1584.0,
+        787.0,
+        1633.0
+      ],
+      "bbox_normalized": [
+        0.20810647,
+        0.67721248,
+        0.47610405,
+        0.69816161
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0008",
+      "type": "footer",
+      "text": "信服技术支持:8290",
+      "bbox_image_px": [
+        0,
+        2190,
+        314,
+        2309
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        0.0,
+        2190.0,
+        314.0,
+        2309.0
+      ],
+      "bbox_normalized": [
+        0.0,
+        0.93629756,
+        0.18995765,
+        0.98717401
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0009",
+      "type": "footer",
+      "text": "深信服技术支持:8290",
+      "bbox_image_px": [
+        516,
+        2189,
+        868,
+        2317
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        516.0,
+        2189.0,
+        868.0,
+        2317.0
+      ],
+      "bbox_normalized": [
+        0.31215971,
+        0.93587003,
+        0.52510587,
+        0.99059427
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0010",
+      "type": "footer",
+      "text": "深信服技术支持：829695:15883**8918",
+      "bbox_image_px": [
+        1071,
+        2102,
+        1653,
+        2318
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        1071.0,
+        2102.0,
+        1653.0,
+        2318.0
+      ],
+      "bbox_normalized": [
+        0.64791289,
+        0.89867465,
+        1.0,
+        0.9910218
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p1.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

@@ -1,0 +1,1696 @@
+{
+  "status": "PASS",
+  "sample_id": "rd_061e02796445",
+  "page": 1,
+  "task_count": 2,
+  "trace_count": 2,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_061e02796445",
+    "page": 1,
+    "revision": 2,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p1.0000",
+        "type": "title",
+        "bbox_image_px": [
+          187.62,
+          193.546,
+          997.386,
+          247.21
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.line.p1.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0000",
+          "paddle.block.p1.0000"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "税务风险检测+风险报告话术库（专门风控预警）",
+        "level": 1,
+        "bbox_pdf_pt": [
+          90.0001,
+          92.8999,
+          478.4399,
+          118.658
+        ],
+        "bbox_normalized": [
+          0.15118453,
+          0.1103455,
+          0.80369541,
+          0.14094071
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0001",
+        "type": "text",
+        "bbox_image_px": [
+          187.62,
+          273.422,
+          1036.182,
+          341.571
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p1.0001",
+          "pdf.line.p1.0002"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0001",
+          "paddle.block.p1.0001"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "定位：专门用来自动扫描全盘财税数据，输出标准化风险报告，统一风险话术，规范\nAgent 输出格式",
+        "bbox_pdf_pt": [
+          90.0001,
+          131.2394,
+          497.0501,
+          163.9502
+        ],
+        "bbox_normalized": [
+          0.15118453,
+          0.15588483,
+          0.83495729,
+          0.19473831
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0002",
+        "type": "title",
+        "bbox_image_px": [
+          187.62,
+          386.895,
+          525.335,
+          431.614
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p1.0003"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0002",
+          "paddle.block.p1.0002"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "一、收入类风险（4 项）",
+        "level": 2,
+        "bbox_pdf_pt": [
+          90.0001,
+          185.7052,
+          251.9999,
+          207.1698
+        ],
+        "bbox_normalized": [
+          0.15118453,
+          0.22057868,
+          0.42331587,
+          0.24607412
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0003",
+        "type": "text",
+        "bbox_image_px": [
+          187.62,
+          457.946,
+          1047.431,
+          526.941
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.line.p1.0004",
+          "pdf.line.p1.0005",
+          "pdf.line.p1.0006"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0003.item000",
+          "paddle.block.p1.0003"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "1.\n临界收入风险：当月开票金额处于9.5 万-10 万区间，靠近免税红线，严禁人为拆\n分发票避税",
+        "bbox_pdf_pt": [
+          90.0001,
+          219.8089,
+          502.4461,
+          252.9257
+        ],
+        "bbox_normalized": [
+          0.15118453,
+          0.26108666,
+          0.84402176,
+          0.30042246
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0004",
+        "type": "text",
+        "bbox_image_px": [
+          187.62,
+          550.28,
+          896.579,
+          579.41
+        ],
+        "reading_order": 4,
+        "source_refs": [
+          "pdf.line.p1.0007",
+          "pdf.line.p1.0008"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0003.item001",
+          "paddle.block.p1.0004"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "2.\n无票收入风险：存在对公回款但是未开票，企业容易隐瞒收入偷税",
+        "bbox_pdf_pt": [
+          90.0001,
+          264.1281,
+          430.0834,
+          278.1102
+        ],
+        "bbox_normalized": [
+          0.15118453,
+          0.31372862,
+          0.72246495,
+          0.33033637
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0005",
+        "type": "text",
+        "bbox_image_px": [
+          187.62,
+          599.95,
+          931.612,
+          631.328
+        ],
+        "reading_order": 5,
+        "source_refs": [
+          "pdf.line.p1.0009",
+          "pdf.line.p1.0010"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0003.item002",
+          "paddle.block.p1.0005"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "3.\n收入波动风险：本月收入相比上月暴涨/暴跌超过50%，经营数据异常",
+        "bbox_pdf_pt": [
+          90.0001,
+          287.9692,
+          446.8885,
+          303.0303
+        ],
+        "bbox_normalized": [
+          0.15118453,
+          0.34204675,
+          0.7506946,
+          0.35993615
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0006",
+        "type": "text",
+        "bbox_image_px": [
+          187.62,
+          651.449,
+          1053.437,
+          682.827
+        ],
+        "reading_order": 6,
+        "source_refs": [
+          "pdf.line.p1.0011",
+          "pdf.line.p1.0012"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0003.item003",
+          "paddle.block.p1.0006"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "4.\n长期零申报风险：连续3 个月及以上无任何开票收入，容易触发税务后台风控预警",
+        "bbox_pdf_pt": [
+          90.0001,
+          312.6881,
+          505.3272,
+          327.7492
+        ],
+        "bbox_normalized": [
+          0.15118453,
+          0.37140764,
+          0.8488614,
+          0.38929704
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0007",
+        "type": "title",
+        "bbox_image_px": [
+          187.62,
+          728.153,
+          587.875,
+          772.873
+        ],
+        "reading_order": 7,
+        "source_refs": [
+          "pdf.line.p1.0013"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0004",
+          "paddle.block.p1.0007"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "二、成本费用类风险（4 项）",
+        "level": 2,
+        "bbox_pdf_pt": [
+          90.0001,
+          349.5051,
+          282.0,
+          370.9702
+        ],
+        "bbox_normalized": [
+          0.15118453,
+          0.41513854,
+          0.47371072,
+          0.44063455
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0008",
+        "type": "text",
+        "bbox_image_px": [
+          187.62,
+          799.204,
+          971.132,
+          830.583
+        ],
+        "reading_order": 8,
+        "source_refs": [
+          "pdf.line.p1.0014",
+          "pdf.line.p1.0015"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0005.item000",
+          "paddle.block.p1.0008"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "1.\n无票成本过高：无发票支出占总支出30%以上，企业所得税税负大幅上升",
+        "bbox_pdf_pt": [
+          90.0001,
+          383.6088,
+          465.846,
+          398.6704
+        ],
+        "bbox_normalized": [
+          0.15118453,
+          0.45564652,
+          0.78253989,
+          0.47353649
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0009",
+        "type": "text",
+        "bbox_image_px": [
+          187.62,
+          852.537,
+          1011.149,
+          881.668
+        ],
+        "reading_order": 9,
+        "source_refs": [
+          "pdf.line.p1.0016",
+          "pdf.line.p1.0017"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0005.item001",
+          "paddle.block.p1.0010"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "2.\n招待费超标：餐饮、礼品类发票过多，超出税法扣除比例，年底需要纳税调增",
+        "bbox_pdf_pt": [
+          90.0001,
+          409.2081,
+          485.0419,
+          423.1906
+        ],
+        "bbox_normalized": [
+          0.15118453,
+          0.48605302,
+          0.81478566,
+          0.50266135
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0010",
+        "type": "text",
+        "bbox_image_px": [
+          187.62,
+          904.039,
+          827.786,
+          933.169
+        ],
+        "reading_order": 10,
+        "source_refs": [
+          "pdf.line.p1.0018",
+          "pdf.line.p1.0019"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0005.item002",
+          "paddle.block.p1.0009"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "3.\n跨期费用：大量上个月、去年的发票本月入账，账务不合规",
+        "bbox_pdf_pt": [
+          90.0001,
+          433.9284,
+          397.0838,
+          447.9105
+        ],
+        "bbox_normalized": [
+          0.15118453,
+          0.51541562,
+          0.66703143,
+          0.53202338
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0011",
+        "type": "text",
+        "bbox_image_px": [
+          187.62,
+          955.538,
+          712.965,
+          984.668
+        ],
+        "reading_order": 11,
+        "source_refs": [
+          "pdf.line.p1.0020",
+          "pdf.line.p1.0021"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0005.item003",
+          "paddle.block.p1.0011"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "4.\n异常大额费用：单笔费用远超企业日常经营水平",
+        "bbox_pdf_pt": [
+          90.0001,
+          458.6474,
+          342.0049,
+          472.6294
+        ],
+        "bbox_normalized": [
+          0.15118453,
+          0.54477651,
+          0.57450846,
+          0.56138426
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0012",
+        "type": "title",
+        "bbox_image_px": [
+          187.62,
+          1030.408,
+          556.605,
+          1075.128
+        ],
+        "reading_order": 12,
+        "source_refs": [
+          "pdf.line.p1.0022"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0006",
+          "paddle.block.p1.0012"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "三、资金流水风险（3 项）",
+        "level": 2,
+        "bbox_pdf_pt": [
+          90.0001,
+          494.5841,
+          267.0,
+          516.0492
+        ],
+        "bbox_normalized": [
+          0.15118453,
+          0.5874618,
+          0.4485133,
+          0.61295781
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0013",
+        "type": "text",
+        "bbox_image_px": [
+          187.62,
+          1103.293,
+          460.81,
+          1132.423
+        ],
+        "reading_order": 13,
+        "source_refs": [
+          "pdf.line.p1.0023",
+          "pdf.line.p1.0024"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0007.item000",
+          "paddle.block.p1.0013"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "1.\n公私账户频繁互转资金",
+        "bbox_pdf_pt": [
+          90.0001,
+          529.5681,
+          221.0477,
+          543.5501
+        ],
+        "bbox_normalized": [
+          0.15118453,
+          0.62901539,
+          0.37132151,
+          0.64562315
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0014",
+        "type": "text",
+        "bbox_image_px": [
+          187.62,
+          1154.545,
+          552.617,
+          1183.675
+        ],
+        "reading_order": 14,
+        "source_refs": [
+          "pdf.line.p1.0025",
+          "pdf.line.p1.0026"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0007.item001",
+          "paddle.block.p1.0014"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "2.\n大额现金交易过多，无凭证支撑",
+        "bbox_pdf_pt": [
+          90.0001,
+          554.1685,
+          265.0869,
+          568.1505
+        ],
+        "bbox_normalized": [
+          0.15118453,
+          0.65823546,
+          0.44529976,
+          0.67484322
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0015",
+        "type": "text",
+        "bbox_image_px": [
+          187.62,
+          1206.296,
+          483.825,
+          1235.426
+        ],
+        "reading_order": 15,
+        "source_refs": [
+          "pdf.line.p1.0027",
+          "pdf.line.p1.0028"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0007.item002",
+          "paddle.block.p1.0015"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "3.\n往来款项长期挂账不清理",
+        "bbox_pdf_pt": [
+          90.0001,
+          579.0083,
+          232.0878,
+          592.9904
+        ],
+        "bbox_normalized": [
+          0.15118453,
+          0.68774002,
+          0.38986704,
+          0.70434778
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0016",
+        "type": "title",
+        "bbox_image_px": [
+          187.62,
+          1283.476,
+          437.779,
+          1321.477
+        ],
+        "reading_order": 16,
+        "source_refs": [
+          "pdf.line.p1.0029"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0008",
+          "paddle.block.p1.0016"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "四、报税逾期风险",
+        "level": 2,
+        "bbox_pdf_pt": [
+          90.0001,
+          616.0539,
+          209.9999,
+          634.2939
+        ],
+        "bbox_normalized": [
+          0.15118453,
+          0.7317423,
+          0.35276309,
+          0.75340764
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0017",
+        "type": "text",
+        "bbox_image_px": [
+          187.62,
+          1352.218,
+          759.996,
+          1383.596
+        ],
+        "reading_order": 17,
+        "source_refs": [
+          "pdf.line.p1.0030",
+          "pdf.line.p1.0031"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0009.item000",
+          "paddle.block.p1.0017"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "1.\n临近报税截止日3 天内，自动高亮提醒用户及时报税",
+        "bbox_pdf_pt": [
+          90.0001,
+          649.0492,
+          364.5654,
+          664.1103
+        ],
+        "bbox_normalized": [
+          0.15118453,
+          0.77093387,
+          0.61240612,
+          0.78882326
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0018",
+        "type": "text",
+        "bbox_image_px": [
+          187.62,
+          1405.551,
+          896.579,
+          1434.681
+        ],
+        "reading_order": 18,
+        "source_refs": [
+          "pdf.line.p1.0032",
+          "pdf.line.p1.0033"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0009.item001",
+          "paddle.block.p1.0018"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "2.\n逾期报税后果：产生每日万分之五滞纳金、降低企业税务信用等级",
+        "bbox_pdf_pt": [
+          90.0001,
+          674.6485,
+          430.0834,
+          688.6305
+        ],
+        "bbox_normalized": [
+          0.15118453,
+          0.80134036,
+          0.72246495,
+          0.81794812
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0019",
+        "type": "title",
+        "bbox_image_px": [
+          187.62,
+          1480.418,
+          893.57,
+          1525.138
+        ],
+        "reading_order": 19,
+        "source_refs": [
+          "pdf.line.p1.0034"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0010",
+          "paddle.block.p1.0019"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "五、Agent 风险报告固定输出模板（强制AI 遵守）",
+        "level": 2,
+        "bbox_pdf_pt": [
+          90.0001,
+          710.5838,
+          428.64,
+          732.0489
+        ],
+        "bbox_normalized": [
+          0.15118453,
+          0.84402395,
+          0.72004029,
+          0.86951995
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0020",
+        "type": "text",
+        "bbox_image_px": [
+          187.62,
+          1551.47,
+          643.678,
+          1582.848
+        ],
+        "reading_order": 20,
+        "source_refs": [
+          "pdf.line.p1.0035"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0011",
+          "paddle.block.p1.0020"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "1.风险等级划分：高风险/中风险/低风险",
+        "bbox_pdf_pt": [
+          90.0001,
+          744.6879,
+          308.7683,
+          759.749
+        ],
+        "bbox_normalized": [
+          0.15118453,
+          0.8845325,
+          0.51867687,
+          0.90242189
+        ]
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p1.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0000",
+            "evidence_refs": [
+              "pdf.line.p1.0000"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0000"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_heading_sequence",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          }
+        },
+        "candidate.block.p1.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0001",
+              "paddle.block.p1.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0001",
+            "evidence_refs": [
+              "pdf.line.p1.0001",
+              "pdf.line.p1.0002"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0001",
+              "pdf.line.p1.0002"
+            ]
+          }
+        },
+        "candidate.block.p1.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0003",
+              "mineru.block.p1.0002",
+              "paddle.block.p1.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0002",
+            "evidence_refs": [
+              "pdf.line.p1.0003"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0003"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0003",
+              "mineru.block.p1.0002",
+              "paddle.block.p1.0002"
+            ]
+          }
+        },
+        "candidate.block.p1.0003": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0003.item000",
+              "paddle.block.p1.0003"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0003.item000",
+            "evidence_refs": [
+              "pdf.line.p1.0004",
+              "pdf.line.p1.0005",
+              "pdf.line.p1.0006"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0004",
+              "pdf.line.p1.0005",
+              "pdf.line.p1.0006"
+            ]
+          }
+        },
+        "candidate.block.p1.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0003.item001",
+              "paddle.block.p1.0004"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0003.item001",
+            "evidence_refs": [
+              "pdf.line.p1.0007",
+              "pdf.line.p1.0008"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0007",
+              "pdf.line.p1.0008"
+            ]
+          }
+        },
+        "candidate.block.p1.0005": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0003.item002",
+              "paddle.block.p1.0005"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0003.item002",
+            "evidence_refs": [
+              "pdf.line.p1.0009",
+              "pdf.line.p1.0010"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0009",
+              "pdf.line.p1.0010"
+            ]
+          }
+        },
+        "candidate.block.p1.0006": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0003.item003",
+              "paddle.block.p1.0006"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0003.item003",
+            "evidence_refs": [
+              "pdf.line.p1.0011",
+              "pdf.line.p1.0012"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0011",
+              "pdf.line.p1.0012"
+            ]
+          }
+        },
+        "candidate.block.p1.0007": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0013",
+              "mineru.block.p1.0004",
+              "paddle.block.p1.0007"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0004",
+            "evidence_refs": [
+              "pdf.line.p1.0013"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0013"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0013",
+              "mineru.block.p1.0004",
+              "paddle.block.p1.0007"
+            ]
+          }
+        },
+        "candidate.block.p1.0008": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0005.item000",
+              "paddle.block.p1.0008"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0005.item000",
+            "evidence_refs": [
+              "pdf.line.p1.0014",
+              "pdf.line.p1.0015"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0014",
+              "pdf.line.p1.0015"
+            ]
+          }
+        },
+        "candidate.block.p1.0009": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0005.item001",
+              "paddle.block.p1.0010"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0005.item001",
+            "evidence_refs": [
+              "pdf.line.p1.0016",
+              "pdf.line.p1.0017"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0016",
+              "pdf.line.p1.0017"
+            ]
+          }
+        },
+        "candidate.block.p1.0010": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0005.item002",
+              "paddle.block.p1.0009"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0005.item002",
+            "evidence_refs": [
+              "pdf.line.p1.0018",
+              "pdf.line.p1.0019"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0018",
+              "pdf.line.p1.0019"
+            ]
+          }
+        },
+        "candidate.block.p1.0011": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0005.item003",
+              "paddle.block.p1.0011"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0005.item003",
+            "evidence_refs": [
+              "pdf.line.p1.0020",
+              "pdf.line.p1.0021"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0020",
+              "pdf.line.p1.0021"
+            ]
+          }
+        },
+        "candidate.block.p1.0012": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0022",
+              "mineru.block.p1.0006",
+              "paddle.block.p1.0012"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0006",
+            "evidence_refs": [
+              "pdf.line.p1.0022"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0022"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0022",
+              "mineru.block.p1.0006",
+              "paddle.block.p1.0012"
+            ]
+          }
+        },
+        "candidate.block.p1.0013": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0007.item000",
+              "paddle.block.p1.0013"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0007.item000",
+            "evidence_refs": [
+              "pdf.line.p1.0023",
+              "pdf.line.p1.0024"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0023",
+              "pdf.line.p1.0024"
+            ]
+          }
+        },
+        "candidate.block.p1.0014": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0007.item001",
+              "paddle.block.p1.0014"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0007.item001",
+            "evidence_refs": [
+              "pdf.line.p1.0025",
+              "pdf.line.p1.0026"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0025",
+              "pdf.line.p1.0026"
+            ]
+          }
+        },
+        "candidate.block.p1.0015": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0007.item002",
+              "paddle.block.p1.0015"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0007.item002",
+            "evidence_refs": [
+              "pdf.line.p1.0027",
+              "pdf.line.p1.0028"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0027",
+              "pdf.line.p1.0028"
+            ]
+          }
+        },
+        "candidate.block.p1.0016": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0029",
+              "mineru.block.p1.0008",
+              "paddle.block.p1.0016"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0008",
+            "evidence_refs": [
+              "pdf.line.p1.0029"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0029"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0029",
+              "mineru.block.p1.0008",
+              "paddle.block.p1.0016"
+            ]
+          }
+        },
+        "candidate.block.p1.0017": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0009.item000",
+              "paddle.block.p1.0017"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0009.item000",
+            "evidence_refs": [
+              "pdf.line.p1.0030",
+              "pdf.line.p1.0031"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0030",
+              "pdf.line.p1.0031"
+            ]
+          }
+        },
+        "candidate.block.p1.0018": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0009.item001",
+              "paddle.block.p1.0018"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0009.item001",
+            "evidence_refs": [
+              "pdf.line.p1.0032",
+              "pdf.line.p1.0033"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0032",
+              "pdf.line.p1.0033"
+            ]
+          }
+        },
+        "candidate.block.p1.0019": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0034",
+              "mineru.block.p1.0010",
+              "paddle.block.p1.0019"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0010",
+            "evidence_refs": [
+              "pdf.line.p1.0034"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0034"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0034",
+              "mineru.block.p1.0010",
+              "paddle.block.p1.0019"
+            ]
+          }
+        },
+        "candidate.block.p1.0020": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0011",
+              "paddle.block.p1.0020"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0011",
+            "evidence_refs": [
+              "pdf.line.p1.0035"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0035"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [
+      {
+        "task_id": "rd_061e02796445.p1.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p1.0000",
+            "type": "title",
+            "level": 1,
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0002",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p1.0003",
+              "mineru.block.p1.0002",
+              "paddle.block.p1.0002"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0007",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p1.0013",
+              "mineru.block.p1.0004",
+              "paddle.block.p1.0007"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0012",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p1.0022",
+              "mineru.block.p1.0006",
+              "paddle.block.p1.0012"
+            ]
+          }
+        ],
+        "unresolved": []
+      },
+      {
+        "task_id": "rd_061e02796445.p1.semantic.2",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p1.0016",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p1.0029",
+              "mineru.block.p1.0008",
+              "paddle.block.p1.0016"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0019",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p1.0034",
+              "mineru.block.p1.0010",
+              "paddle.block.p1.0019"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "PASS",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 0,
+    "unresolved_fields": [],
+    "required_evidence": 36,
+    "claimed_required_evidence": 36,
+    "errors": []
+  },
+  "input_sha256": "41e70ae47a2b5c3f0298626d19e52b973ea85dac0046f7939843ca096abcaced",
+  "first_pass_title_context": {
+    "confirmed": [
+      {
+        "block_id": "candidate.block.p1.0000",
+        "page": 1,
+        "text": "税务风险检测+风险报告话术库（专门风控预警）",
+        "level": 1,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0002",
+        "page": 1,
+        "text": "一、收入类风险（4 项）",
+        "level": 2,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0007",
+        "page": 1,
+        "text": "二、成本费用类风险（4 项）",
+        "level": 2,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0012",
+        "page": 1,
+        "text": "三、资金流水风险（3 项）",
+        "level": 2,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0016",
+        "page": 1,
+        "text": "四、报税逾期风险",
+        "level": 2,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0019",
+        "page": 1,
+        "text": "五、Agent 风险报告固定输出模板（强制AI 遵守）",
+        "level": 2,
+        "status": "provisional_model_decision"
+      }
+    ],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p1.0013",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "1.\n公私账户频繁互转资金",
+      "text_tail": "1.\n公私账户频繁互转资金",
+      "reading_order": 13,
+      "bbox_image_px": [
+        187.62,
+        1103.293,
+        460.81,
+        1132.423
+      ],
+      "source_refs": [
+        "pdf.line.p1.0023",
+        "pdf.line.p1.0024"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0014",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "2.\n大额现金交易过多，无凭证支撑",
+      "text_tail": "2.\n大额现金交易过多，无凭证支撑",
+      "reading_order": 14,
+      "bbox_image_px": [
+        187.62,
+        1154.545,
+        552.617,
+        1183.675
+      ],
+      "source_refs": [
+        "pdf.line.p1.0025",
+        "pdf.line.p1.0026"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0015",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "3.\n往来款项长期挂账不清理",
+      "text_tail": "3.\n往来款项长期挂账不清理",
+      "reading_order": 15,
+      "bbox_image_px": [
+        187.62,
+        1206.296,
+        483.825,
+        1235.426
+      ],
+      "source_refs": [
+        "pdf.line.p1.0027",
+        "pdf.line.p1.0028"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0016",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 2,
+      "text": "四、报税逾期风险",
+      "text_tail": "四、报税逾期风险",
+      "reading_order": 16,
+      "bbox_image_px": [
+        187.62,
+        1283.476,
+        437.779,
+        1321.477
+      ],
+      "source_refs": [
+        "pdf.line.p1.0029"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0017",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "1.\n临近报税截止日3 天内，自动高亮提醒用户及时报税",
+      "text_tail": "1.\n临近报税截止日3 天内，自动高亮提醒用户及时报税",
+      "reading_order": 17,
+      "bbox_image_px": [
+        187.62,
+        1352.218,
+        759.996,
+        1383.596
+      ],
+      "source_refs": [
+        "pdf.line.p1.0030",
+        "pdf.line.p1.0031"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0018",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "2.\n逾期报税后果：产生每日万分之五滞纳金、降低企业税务信用等级",
+      "text_tail": "2.\n逾期报税后果：产生每日万分之五滞纳金、降低企业税务信用等级",
+      "reading_order": 18,
+      "bbox_image_px": [
+        187.62,
+        1405.551,
+        896.579,
+        1434.681
+      ],
+      "source_refs": [
+        "pdf.line.p1.0032",
+        "pdf.line.p1.0033"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0019",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 2,
+      "text": "五、Agent 风险报告固定输出模板（强制AI 遵守）",
+      "text_tail": "五、Agent 风险报告固定输出模板（强制AI 遵守）",
+      "reading_order": 19,
+      "bbox_image_px": [
+        187.62,
+        1480.418,
+        893.57,
+        1525.138
+      ],
+      "source_refs": [
+        "pdf.line.p1.0034"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0020",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "1.风险等级划分：高风险/中风险/低风险",
+      "text_tail": "1.风险等级划分：高风险/中风险/低风险",
+      "reading_order": 20,
+      "bbox_image_px": [
+        187.62,
+        1551.47,
+        643.678,
+        1582.848
+      ],
+      "source_refs": [
+        "pdf.line.p1.0035"
+      ]
+    }
+  ]
+}

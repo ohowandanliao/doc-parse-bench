@@ -1,0 +1,897 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "水利混凝土配合比_抽样部分3",
+  "page": 1,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-26T12:24:49+00:00",
+  "base_signature_at_write": "f6824d2a992ef6cf",
+  "signature": "c3986cf35afb0728",
+  "chain_blocks": 20,
+  "annotated_blocks": 20,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0008",
+      "at": "2026-10-26T12:24:49+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p1.0001",
+      "type": "table_caption",
+      "text": "表 2-25 石子级配初选表",
+      "bbox_image_px": [
+        653,
+        159,
+        1039,
+        199
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "parent_id": "candidate.block.p1.0002",
+      "bbox_pdf_pt": [
+        653.0,
+        159.0,
+        1039.0,
+        199.0
+      ],
+      "bbox_normalized": [
+        0.39480048,
+        0.06797777,
+        0.62817412,
+        0.08507909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0002",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>级配</td><td>石子最大粒径 (mm)</td><td>卵石(小:中:大)</td><td>碎石(小:中:大)</td></tr><tr><td>二</td><td>40</td><td>40:60:-</td><td>40:60:-</td></tr><tr><td>三</td><td>80</td><td>30:40:30</td><td>30:40:30</td></tr><tr><td colspan=\"4\">注:表中比例为质量比。</td></tr></table>",
+      "bbox_image_px": [
+        179,
+        218,
+        1517,
+        388
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "html": "<table border=\"1\"><tr><td>级配</td><td>石子最大粒径 (mm)</td><td>卵石(小:中:大)</td><td>碎石(小:中:大)</td></tr><tr><td>二</td><td>40</td><td>40:60:-</td><td>40:60:-</td></tr><tr><td>三</td><td>80</td><td>30:40:30</td><td>30:40:30</td></tr><tr><td colspan=\"4\">注:表中比例为质量比。</td></tr></table>",
+      "bbox_pdf_pt": [
+        179.0,
+        218.0,
+        1517.0,
+        388.0
+      ],
+      "bbox_normalized": [
+        0.10822249,
+        0.09320222,
+        0.9171705,
+        0.16588286
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0003",
+      "type": "text",
+      "text": "（7）碾压混凝土配合比的计算方法和步骤除应遵守的规定外，尚应符合以下规定：",
+      "bbox_image_px": [
+        271,
+        391,
+        1462,
+        428
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        271.0,
+        391.0,
+        1462.0,
+        428.0
+      ],
+      "bbox_normalized": [
+        0.16384522,
+        0.16716546,
+        0.88391778,
+        0.18298418
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0004",
+      "type": "text",
+      "text": "① 碾压混凝土拌和物的设计工作度(VC 值)，可选用 5s～12s。",
+      "bbox_image_px": [
+        253,
+        451,
+        1151,
+        494
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        253.0,
+        451.0,
+        1151.0,
+        494.0
+      ],
+      "bbox_normalized": [
+        0.15296252,
+        0.19281744,
+        0.69588875,
+        0.21120137
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0005",
+      "type": "text",
+      "text": "②大体积永久建筑物碾压混凝土的胶凝材料用量不宜低于  $130kg/m^{3}$。",
+      "bbox_image_px": [
+        253,
+        517,
+        1250,
+        559
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        253.0,
+        517.0,
+        1250.0,
+        559.0
+      ],
+      "bbox_normalized": [
+        0.15296252,
+        0.22103463,
+        0.75574365,
+        0.23899102
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0006",
+      "type": "text",
+      "text": "③碾压混凝土易产生离析，其粗骨料宜采用连续级配。",
+      "bbox_image_px": [
+        253,
+        582,
+        1047,
+        622
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        253.0,
+        582.0,
+        1047.0,
+        622.0
+      ],
+      "bbox_normalized": [
+        0.15296252,
+        0.24882428,
+        0.63301088,
+        0.26592561
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0007",
+      "type": "text",
+      "text": "④ 由用水量、水泥用量、掺合料用量以及引入的气体所组成的浆体必须填满砂的所有空隙，并包裹所有的砂。灰浆/砂浆体积比宜在 0.38~0.46 之间。",
+      "bbox_image_px": [
+        187,
+        648,
+        1472,
+        751
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        187.0,
+        648.0,
+        1472.0,
+        751.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.27704147,
+        0.88996372,
+        0.32107738
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0008",
+      "type": "title",
+      "text": "2.2.10 海水环境混凝土配合比设计",
+      "bbox_image_px": [
+        255,
+        777,
+        786,
+        816
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "level": 1,
+      "bbox_pdf_pt": [
+        255.0,
+        777.0,
+        786.0,
+        816.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.33219324,
+        0.47521161,
+        0.34886704
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0009",
+      "type": "text",
+      "text": "（1）海水环境混凝土所用原材料应符合下列规定：",
+      "bbox_image_px": [
+        271,
+        842,
+        997,
+        882
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        271.0,
+        842.0,
+        997.0,
+        882.0
+      ],
+      "bbox_normalized": [
+        0.16384522,
+        0.3599829,
+        0.60278114,
+        0.37708422
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0010",
+      "type": "text",
+      "text": "1）配制混凝土所用的水泥宜采用硅酸盐水泥、普通硅酸盐水泥和矿渣硅酸盐水泥。受冻地区的混凝土宜采用硅酸盐水泥和普通硅酸盐水泥；不受冻地区的浪溅区混凝土宜采用矿渣硅酸盐水泥。",
+      "bbox_image_px": [
+        187,
+        905,
+        1472,
+        1076
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        187.0,
+        905.0,
+        1472.0,
+        1076.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.38691749,
+        0.88996372,
+        0.46002565
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0011",
+      "type": "text",
+      "text": "普通硅酸盐水泥和硅酸盐水泥熟料中的铝酸三钙含量宜在 6%~12%范围内。",
+      "bbox_image_px": [
+        189,
+        1102,
+        1279,
+        1141
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        189.0,
+        1102.0,
+        1279.0,
+        1141.0
+      ],
+      "bbox_normalized": [
+        0.11426844,
+        0.47114151,
+        0.7732769,
+        0.48781531
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0012",
+      "type": "text",
+      "text": "2）粉煤灰质量应满足Ⅱ级以上粉灰的要求，粉保灰取代水泥质量的最大限量应符合下列规定：",
+      "bbox_image_px": [
+        187,
+        1165,
+        1485,
+        1270
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        187.0,
+        1165.0,
+        1485.0,
+        1270.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.4980761,
+        0.89782346,
+        0.54296708
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0013",
+      "type": "text",
+      "text": "①用硅酸盐水泥拌制的混凝土不宜大于25%。",
+      "bbox_image_px": [
+        253,
+        1296,
+        918,
+        1336
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        253.0,
+        1296.0,
+        918.0,
+        1336.0
+      ],
+      "bbox_normalized": [
+        0.15296252,
+        0.55408294,
+        0.55501814,
+        0.57118427
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0014",
+      "type": "text",
+      "text": "②用普通硅酸盐水泥拌制的混凝土不宜大于20%。",
+      "bbox_image_px": [
+        253,
+        1361,
+        981,
+        1399
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "bbox_pdf_pt": [
+        253.0,
+        1361.0,
+        981.0,
+        1399.0
+      ],
+      "bbox_normalized": [
+        0.15296252,
+        0.5818726,
+        0.59310762,
+        0.59811885
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0015",
+      "type": "text",
+      "text": "③用矿渣硅酸盐水泥拌制的混凝土不宜大于10%。",
+      "bbox_image_px": [
+        253,
+        1427,
+        981,
+        1464
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "bbox_pdf_pt": [
+        253.0,
+        1427.0,
+        981.0,
+        1464.0
+      ],
+      "bbox_normalized": [
+        0.15296252,
+        0.61008978,
+        0.59310762,
+        0.62590851
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0016",
+      "type": "text",
+      "text": "④经试验论证,最大掺量可不受以上限制。",
+      "bbox_image_px": [
+        253,
+        1490,
+        855,
+        1530
+      ],
+      "source_refs": [],
+      "reading_order": 15,
+      "bbox_pdf_pt": [
+        253.0,
+        1490.0,
+        855.0,
+        1530.0
+      ],
+      "bbox_normalized": [
+        0.15296252,
+        0.63702437,
+        0.51692866,
+        0.65412569
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0017",
+      "type": "text",
+      "text": "3）粒化高炉矿渣的粉磨细度不宜小于 $400\\mathrm{m^{2}/kg}$ ，其掺量宜通过试验确定。用硅酸盐水泥拌制的混凝土，其掺量不宜小于胶凝材料质量的 50% ；用普通硅酸盐水泥拌制的混凝土，其掺量不宜小于胶凝材料质量的 40%。",
+      "bbox_image_px": [
+        187,
+        1553,
+        1494,
+        1724
+      ],
+      "source_refs": [],
+      "reading_order": 16,
+      "bbox_pdf_pt": [
+        187.0,
+        1553.0,
+        1494.0,
+        1724.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.66395896,
+        0.90326481,
+        0.73706712
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0018",
+      "type": "text",
+      "text": "4）必要时，掺磨细粒化高炉矿渣或粉煤灰的混凝土，可同时掺 3%~5%的硅灰，其掺量应通过试验确定。",
+      "bbox_image_px": [
+        187,
+        1750,
+        1490,
+        1855
+      ],
+      "source_refs": [],
+      "reading_order": 17,
+      "bbox_pdf_pt": [
+        187.0,
+        1750.0,
+        1490.0,
+        1855.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.74818298,
+        0.90084643,
+        0.79307396
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0019",
+      "type": "text",
+      "text": "5）细骨料不宜采用海砂。当受条件限制不得不采用海砂时，海砂带入浪溅区或水位变动区混凝土的氯离子量，对钢筋混凝土不宜大于水泥质量的 0.07% ；对预应力混凝土不宜大于 0.03% 。当超过上述限值时，应通过淋洗降低到小于此限值；当淋洗确有困难时，可在拌制的混凝土中掺入适量亚硝酸钙或其他经过论证的阻锈剂。",
+      "bbox_image_px": [
+        187,
+        1878,
+        1495,
+        2114
+      ],
+      "source_refs": [],
+      "reading_order": 18,
+      "bbox_pdf_pt": [
+        187.0,
+        1878.0,
+        1495.0,
+        2114.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.80290723,
+        0.90386941,
+        0.90380504
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0020",
+      "type": "page_number",
+      "text": "- 39 -",
+      "bbox_image_px": [
+        804,
+        2171,
+        887,
+        2196
+      ],
+      "source_refs": [],
+      "reading_order": 19,
+      "bbox_pdf_pt": [
+        804.0,
+        2171.0,
+        887.0,
+        2196.0
+      ],
+      "bbox_normalized": [
+        0.48609432,
+        0.92817443,
+        0.5362757,
+        0.93886276
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p1.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0016": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0017": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0018": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0019": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0020": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

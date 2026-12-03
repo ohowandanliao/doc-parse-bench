@@ -1,0 +1,345 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "claude系统卡_抽样部分1",
+  "page": 10,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-22T15:18:07+00:00",
+  "base_signature_at_write": "87cd363cc40cd586",
+  "signature": "87cd363cc40cd586",
+  "chain_blocks": 7,
+  "annotated_blocks": 7,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p10.0005",
+      "at": "2026-10-22T15:18:07+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p10.0001",
+      "type": "title",
+      "text": "1 Introduction",
+      "bbox_image_px": [
+        199,
+        211,
+        507,
+        257
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "level": 2,
+      "bbox_pdf_pt": [
+        199.0,
+        211.0,
+        507.0,
+        257.0
+      ],
+      "bbox_normalized": [
+        0.11705882,
+        0.09590909,
+        0.29823529,
+        0.11681818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0002",
+      "type": "text",
+      "text": "Claude Mythos Preview is a new large language model from Anthropic. It is a frontier AI model, and has capabilities in many areas – including software engineering, reasoning, computer use, knowledge work, and assistance with research–that are substantially beyond those of any model we have previously trained.",
+      "bbox_image_px": [
+        199,
+        293,
+        1443,
+        469
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        199.0,
+        293.0,
+        1443.0,
+        469.0
+      ],
+      "bbox_normalized": [
+        0.11705882,
+        0.13318182,
+        0.84882353,
+        0.21318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0003",
+      "type": "text",
+      "text": "In particular, it has demonstrated powerful cybersecurity skills, which can be used for both defensive purposes (finding and fixing vulnerabilities in software code) and offensive purposes (designing sophisticated ways to exploit those vulnerabilities). It is largely due to these capabilities that we have made the decision not to release Claude Mythos Preview for general availability. Instead, we have offered access to the model to a number of partner organizations that maintain important software infrastructure, under terms that restrict its uses to cybersecurity. More on the efforts by Anthropic and its partners to help secure the world's software infrastructure can be found in the launch blog post for Project Glasswing.",
+      "bbox_image_px": [
+        197,
+        517,
+        1499,
+        876
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        197.0,
+        517.0,
+        1499.0,
+        876.0
+      ],
+      "bbox_normalized": [
+        0.11588235,
+        0.235,
+        0.88176471,
+        0.39818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0004",
+      "type": "text",
+      "text": "Nevertheless, we have still run detailed assessments of the capabilities and safety profile of Claude Mythos Preview, which we report in this System Card. Despite the lack of general access, we consider it important to document and learn about the model and its capabilities while we develop the next generation of general-access models (and the necessary safeguards to accompany their release).",
+      "bbox_image_px": [
+        199,
+        922,
+        1496,
+        1144
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        199.0,
+        922.0,
+        1496.0,
+        1144.0
+      ],
+      "bbox_normalized": [
+        0.11705882,
+        0.41909091,
+        0.88,
+        0.52
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0005",
+      "type": "text",
+      "text": "Claude Mythos Preview is the first model for which we have written a system card since we updated our Responsible Scaling Policy (RSP) to its third version. This means that our release decision process–for which we always include a section in the system card—is structured differently from that of previous models. We begin this System Card by discussing that process, the new considerations, and some of the problems we found in our own safety processes after using the model internally. This is followed by a set of evaluations that relate to the threat models we discuss in the RSP. Because of the model's aforementioned powerful cyber capabilities, we then dedicate a separate section to evaluations of these capabilities.",
+      "bbox_image_px": [
+        197,
+        1192,
+        1499,
+        1593
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "cross_page_text": {
+        "status": "PASS",
+        "method": "manual_annotation_link",
+        "continues_block_id": null,
+        "continued_by_block_id": null
+      },
+      "bbox_pdf_pt": [
+        197.0,
+        1192.0,
+        1499.0,
+        1593.0
+      ],
+      "bbox_normalized": [
+        0.11588235,
+        0.54181818,
+        0.88176471,
+        0.72409091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0006",
+      "type": "text",
+      "text": "Next, we include a detailed alignment assessment. The broad conclusion from the many forms of alignment evaluations described in this section is that Claude Mythos Preview is the best-aligned of any model that we have trained to date by essentially all available measures. However, given its very high level of capability and fluency with cybersecurity, when it does on rare occasions perform misaligned actions, these can be very concerning. We have made major progress on alignment, but without further progress, the methods we are using could easily be inadequate to prevent catastrophic misaligned action in significantly more advanced systems. We describe a few problematic actions taken by early",
+      "bbox_image_px": [
+        197,
+        1641,
+        1496,
+        1998
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        197.0,
+        1641.0,
+        1496.0,
+        1998.0
+      ],
+      "bbox_normalized": [
+        0.11588235,
+        0.74590909,
+        0.88,
+        0.90818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0007",
+      "type": "page_number",
+      "text": "10",
+      "bbox_image_px": [
+        1397,
+        2066,
+        1426,
+        2090
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        1397.0,
+        2066.0,
+        1426.0,
+        2090.0
+      ],
+      "bbox_normalized": [
+        0.82176471,
+        0.93909091,
+        0.83882353,
+        0.95
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p10.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

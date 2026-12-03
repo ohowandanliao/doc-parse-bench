@@ -1,0 +1,2370 @@
+{
+  "status": "PASS",
+  "sample_id": "rd_6f6d0f4458cc",
+  "page": 1,
+  "task_count": 3,
+  "trace_count": 3,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_6f6d0f4458cc",
+    "page": 1,
+    "revision": 3,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p1.0000",
+        "type": "title",
+        "bbox_image_px": [
+          187.827,
+          224.51,
+          883.266,
+          296.912
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.line.p1.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0000",
+          "paddle.block.p1.0000"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "1 资产负债表核心财务指标汇总",
+        "level": 1,
+        "bbox_pdf_pt": [
+          90.1,
+          107.7609,
+          423.7,
+          142.5126
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.12799886,
+          0.71173731,
+          0.16927708
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0001",
+        "type": "title",
+        "bbox_image_px": [
+          187.827,
+          318.284,
+          306.548,
+          349.96
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p1.0001"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0001",
+          "paddle.block.p1.0001"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "1. 营运资金",
+        "level": 2,
+        "bbox_pdf_pt": [
+          90.1,
+          152.7708,
+          147.0502,
+          167.9748
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.1814618,
+          0.24701692,
+          0.19952109
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0002",
+        "type": "text",
+        "bbox_image_px": [
+          262.874,
+          350.785,
+          678.762,
+          382.461
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p1.0003"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0002.item000",
+          "paddle.block.p1.0002"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "计算公式：流动资产合计减去流动负债合计",
+        "bbox_pdf_pt": [
+          126.0999,
+          168.3708,
+          325.6001,
+          183.5747
+        ],
+        "bbox_normalized": [
+          0.21182434,
+          0.19999145,
+          0.54694762,
+          0.21805074
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0003",
+        "type": "text",
+        "bbox_image_px": [
+          262.874,
+          383.286,
+          1051.184,
+          447.464
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.line.p1.0005",
+          "pdf.line.p1.0006"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0002.item001",
+          "paddle.block.p1.0003"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "指标用途：用于衡量企业短期流动性缓冲能力，反映企业营运资本的充足程度，是\n判断企业短期偿债安全性的基础指标。",
+        "bbox_pdf_pt": [
+          126.0999,
+          183.9707,
+          504.2498,
+          214.775
+        ],
+        "bbox_normalized": [
+          0.21182434,
+          0.21852109,
+          0.84704593,
+          0.2551106
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0004",
+        "type": "title",
+        "bbox_image_px": [
+          187.827,
+          448.289,
+          306.548,
+          479.965
+        ],
+        "reading_order": 4,
+        "source_refs": [
+          "pdf.line.p1.0007"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0003",
+          "paddle.block.p1.0004"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "2. 流动比率",
+        "level": 2,
+        "bbox_pdf_pt": [
+          90.1,
+          215.171,
+          147.0502,
+          230.3749
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.25558096,
+          0.24701692,
+          0.27364025
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0005",
+        "type": "text",
+        "bbox_image_px": [
+          262.874,
+          480.79,
+          678.762,
+          512.466
+        ],
+        "reading_order": 5,
+        "source_refs": [
+          "pdf.line.p1.0009"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0004.item000",
+          "paddle.block.p1.0005"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "计算公式：流动资产合计除以流动负债合计",
+        "bbox_pdf_pt": [
+          126.0999,
+          230.7709,
+          325.6001,
+          245.9748
+        ],
+        "bbox_normalized": [
+          0.21182434,
+          0.2741106,
+          0.54694762,
+          0.2921699
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0006",
+        "type": "text",
+        "bbox_image_px": [
+          262.874,
+          513.291,
+          1051.184,
+          577.468
+        ],
+        "reading_order": 6,
+        "source_refs": [
+          "pdf.line.p1.0011",
+          "pdf.line.p1.0012"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0004.item001",
+          "paddle.block.p1.0006"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "指标用途：衡量企业短期偿债能力的核心指标，反映流动资产对流动负债的覆盖倍\n数，行业通用标准一般认为 2 左右较为安全。",
+        "bbox_pdf_pt": [
+          126.0999,
+          246.3708,
+          504.2498,
+          277.1747
+        ],
+        "bbox_normalized": [
+          0.21182434,
+          0.29264025,
+          0.84704593,
+          0.32922919
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0007",
+        "type": "title",
+        "bbox_image_px": [
+          187.827,
+          578.293,
+          306.548,
+          609.969
+        ],
+        "reading_order": 7,
+        "source_refs": [
+          "pdf.line.p1.0013"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0005",
+          "paddle.block.p1.0007"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "3. 速动比率",
+        "level": 2,
+        "bbox_pdf_pt": [
+          90.1,
+          277.5707,
+          147.0502,
+          292.7746
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.32969954,
+          0.24701692,
+          0.34775884
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0008",
+        "type": "text",
+        "bbox_image_px": [
+          262.874,
+          610.794,
+          831.984,
+          642.47
+        ],
+        "reading_order": 8,
+        "source_refs": [
+          "pdf.line.p1.0015"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0006.item000",
+          "paddle.block.p1.0008"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "计算公式：（流动资产合计减去存货）后除以流动负债合计",
+        "bbox_pdf_pt": [
+          126.0999,
+          293.1706,
+          399.1002,
+          308.3745
+        ],
+        "bbox_normalized": [
+          0.21182434,
+          0.34822919,
+          0.67041418,
+          0.36628848
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0009",
+        "type": "text",
+        "bbox_image_px": [
+          262.874,
+          643.295,
+          1051.184,
+          707.473
+        ],
+        "reading_order": 9,
+        "source_refs": [
+          "pdf.line.p1.0017",
+          "pdf.line.p1.0018"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0006.item001",
+          "paddle.block.p1.0009"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "指标用途：剔除变现能力较弱的存货后衡量即时偿债能力，更严格地反映企业短期\n紧急偿债能力，一般认为 1 左右较为合理。",
+        "bbox_pdf_pt": [
+          126.0999,
+          308.7705,
+          504.2498,
+          339.5748
+        ],
+        "bbox_normalized": [
+          0.21182434,
+          0.36675884,
+          0.84704593,
+          0.40334835
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0010",
+        "type": "title",
+        "bbox_image_px": [
+          187.827,
+          708.298,
+          306.548,
+          739.974
+        ],
+        "reading_order": 10,
+        "source_refs": [
+          "pdf.line.p1.0019"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0007",
+          "paddle.block.p1.0010"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "4. 现金比率",
+        "level": 2,
+        "bbox_pdf_pt": [
+          90.1,
+          339.9708,
+          147.0502,
+          355.1748
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.4038187,
+          0.24701692,
+          0.42187799
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0011",
+        "type": "text",
+        "bbox_image_px": [
+          262.874,
+          740.799,
+          634.984,
+          772.475
+        ],
+        "reading_order": 11,
+        "source_refs": [
+          "pdf.line.p1.0021"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0008.item000",
+          "paddle.block.p1.0011"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "计算公式：货币资金除以流动负债合计",
+        "bbox_pdf_pt": [
+          126.0999,
+          355.5708,
+          304.5999,
+          370.7747
+        ],
+        "bbox_normalized": [
+          0.21182434,
+          0.42234835,
+          0.51167123,
+          0.44040764
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0012",
+        "type": "text",
+        "bbox_image_px": [
+          262.874,
+          773.3,
+          1051.184,
+          837.477
+        ],
+        "reading_order": 12,
+        "source_refs": [
+          "pdf.line.p1.0023",
+          "pdf.line.p1.0024"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0008.item001",
+          "paddle.block.p1.0012"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "指标用途：最保守的短期偿债能力指标，仅考虑现金类资产，反映企业立即偿付债\n务的能力，用于衡量极端情况下的流动性安全边际。",
+        "bbox_pdf_pt": [
+          126.0999,
+          371.1707,
+          504.2498,
+          401.9745
+        ],
+        "bbox_normalized": [
+          0.21182434,
+          0.44087799,
+          0.84704593,
+          0.47746693
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0013",
+        "type": "title",
+        "bbox_image_px": [
+          187.827,
+          838.303,
+          328.437,
+          869.979
+        ],
+        "reading_order": 13,
+        "source_refs": [
+          "pdf.line.p1.0025"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0009",
+          "paddle.block.p1.0013"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "5. 资产负债率",
+        "level": 2,
+        "bbox_pdf_pt": [
+          90.1,
+          402.371,
+          157.5502,
+          417.5749
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.47793786,
+          0.26465512,
+          0.49599715
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0014",
+        "type": "text",
+        "bbox_image_px": [
+          262.874,
+          870.804,
+          724.33,
+          902.48
+        ],
+        "reading_order": 14,
+        "source_refs": [
+          "pdf.line.p1.0027"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0010.item000",
+          "paddle.block.p1.0014"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "计算公式：负债合计除以资产总计再乘以 100%",
+        "bbox_pdf_pt": [
+          126.0999,
+          417.9709,
+          347.4589,
+          433.1748
+        ],
+        "bbox_normalized": [
+          0.21182434,
+          0.4964675,
+          0.5836664,
+          0.5145268
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0015",
+        "type": "text",
+        "bbox_image_px": [
+          262.874,
+          903.305,
+          1051.184,
+          967.482
+        ],
+        "reading_order": 15,
+        "source_refs": [
+          "pdf.line.p1.0029",
+          "pdf.line.p1.0030"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0010.item001",
+          "paddle.block.p1.0015"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "指标用途：衡量企业总体负债水平和长期偿债能力，反映总资产中有多大比例是通\n过负债筹集的，是评估企业整体财务风险的核心指标。",
+        "bbox_pdf_pt": [
+          126.0999,
+          433.5708,
+          504.2498,
+          464.3747
+        ],
+        "bbox_normalized": [
+          0.21182434,
+          0.51499715,
+          0.84704593,
+          0.55158609
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0016",
+        "type": "title",
+        "bbox_image_px": [
+          187.827,
+          968.307,
+          306.548,
+          999.983
+        ],
+        "reading_order": 16,
+        "source_refs": [
+          "pdf.line.p1.0031"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0011",
+          "paddle.block.p1.0016"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "6. 产权比率",
+        "level": 2,
+        "bbox_pdf_pt": [
+          90.1,
+          464.7707,
+          147.0502,
+          479.9746
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.55205644,
+          0.24701692,
+          0.57011574
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0017",
+        "type": "text",
+        "bbox_image_px": [
+          262.874,
+          1000.808,
+          789.997,
+          1032.485
+        ],
+        "reading_order": 17,
+        "source_refs": [
+          "pdf.line.p1.0033"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0012.item000",
+          "paddle.block.p1.0017"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "计算公式：负债合计除以所有者权益合计再乘以 100%",
+        "bbox_pdf_pt": [
+          126.0999,
+          480.3706,
+          378.9592,
+          495.575
+        ],
+        "bbox_normalized": [
+          0.21182434,
+          0.57058609,
+          0.63658098,
+          0.58864595
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0018",
+        "type": "text",
+        "bbox_image_px": [
+          262.874,
+          1033.31,
+          1051.184,
+          1097.487
+        ],
+        "reading_order": 18,
+        "source_refs": [
+          "pdf.line.p1.0035",
+          "pdf.line.p1.0036"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0012.item001",
+          "paddle.block.p1.0018"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "指标用途：反映企业财务结构稳健性以及债权人资本受股东权益保障的程度，用于\n衡量负债与所有者权益的相对比例关系。",
+        "bbox_pdf_pt": [
+          126.0999,
+          495.971,
+          504.2498,
+          526.7748
+        ],
+        "bbox_normalized": [
+          0.21182434,
+          0.58911631,
+          0.84704593,
+          0.62570525
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0019",
+        "type": "title",
+        "bbox_image_px": [
+          187.827,
+          1098.312,
+          306.548,
+          1129.988
+        ],
+        "reading_order": 19,
+        "source_refs": [
+          "pdf.line.p1.0037"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0013",
+          "paddle.block.p1.0019"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "7. 权益乘数",
+        "level": 2,
+        "bbox_pdf_pt": [
+          90.1,
+          527.1708,
+          147.0502,
+          542.3748
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.6261756,
+          0.24701692,
+          0.64423489
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0020",
+        "type": "text",
+        "bbox_image_px": [
+          262.874,
+          1130.813,
+          656.873,
+          1162.489
+        ],
+        "reading_order": 20,
+        "source_refs": [
+          "pdf.line.p1.0039"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0014.item000",
+          "paddle.block.p1.0020"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "计算公式：资产总计除以所有者权益合计",
+        "bbox_pdf_pt": [
+          126.0999,
+          542.7708,
+          315.1,
+          557.9747
+        ],
+        "bbox_normalized": [
+          0.21182434,
+          0.64470525,
+          0.52930943,
+          0.66276454
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0021",
+        "type": "text",
+        "bbox_image_px": [
+          262.874,
+          1163.314,
+          1051.184,
+          1227.491
+        ],
+        "reading_order": 21,
+        "source_refs": [
+          "pdf.line.p1.0041",
+          "pdf.line.p1.0042"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0014.item001",
+          "paddle.block.p1.0021"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "指标用途：衡量企业财务杠杆程度，反映所有者权益撬动总资产的倍数，是杜邦分\n析体系的核心指标之一。",
+        "bbox_pdf_pt": [
+          126.0999,
+          558.3707,
+          504.2498,
+          589.1745
+        ],
+        "bbox_normalized": [
+          0.21182434,
+          0.66323489,
+          0.84704593,
+          0.69982383
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0022",
+        "type": "title",
+        "bbox_image_px": [
+          187.827,
+          1228.316,
+          372.214,
+          1259.993
+        ],
+        "reading_order": 22,
+        "source_refs": [
+          "pdf.line.p1.0043"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0015",
+          "paddle.block.p1.0022"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "8. 长期资本负债率",
+        "level": 2,
+        "bbox_pdf_pt": [
+          90.1,
+          589.5705,
+          178.5499,
+          604.7749
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.70029418,
+          0.2999307,
+          0.71835405
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0023",
+        "type": "text",
+        "bbox_image_px": [
+          262.874,
+          1260.818,
+          1058.485,
+          1321.752
+        ],
+        "reading_order": 23,
+        "source_refs": [
+          "pdf.line.p1.0045",
+          "pdf.line.p1.0046"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0016.item000",
+          "paddle.block.p1.0023"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "计算公式：非流动负债合计除以（非流动负债合计加上所有者权益合计）再乘以 \n100%",
+        "bbox_pdf_pt": [
+          126.0999,
+          605.1709,
+          507.7521,
+          634.4182
+        ],
+        "bbox_normalized": [
+          0.21182434,
+          0.7188244,
+          0.85292909,
+          0.75356442
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0024",
+        "type": "text",
+        "bbox_image_px": [
+          262.874,
+          1325.82,
+          1051.184,
+          1389.997
+        ],
+        "reading_order": 24,
+        "source_refs": [
+          "pdf.line.p1.0048",
+          "pdf.line.p1.0049"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0016.item001",
+          "paddle.block.p1.0024"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "指标用途：反映企业长期资本结构，衡量长期负债占长期资本的比重，用于评估企\n业长期财务风险。",
+        "bbox_pdf_pt": [
+          126.0999,
+          636.3708,
+          504.2498,
+          667.1746
+        ],
+        "bbox_normalized": [
+          0.21182434,
+          0.75588369,
+          0.84704593,
+          0.79247263
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0025",
+        "type": "title",
+        "bbox_image_px": [
+          187.827,
+          1390.822,
+          350.325,
+          1422.498
+        ],
+        "reading_order": 25,
+        "source_refs": [
+          "pdf.line.p1.0050"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0017",
+          "paddle.block.p1.0025"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "9. 流动资产占比",
+        "level": 2,
+        "bbox_pdf_pt": [
+          90.1,
+          667.5706,
+          168.0498,
+          682.7745
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.79294299,
+          0.28229251,
+          0.81100228
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0026",
+        "type": "text",
+        "bbox_image_px": [
+          262.874,
+          1423.324,
+          768.108,
+          1455.0
+        ],
+        "reading_order": 26,
+        "source_refs": [
+          "pdf.line.p1.0052"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0018.item000",
+          "paddle.block.p1.0026"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "计算公式：流动资产合计除以资产总计再乘以 100%",
+        "bbox_pdf_pt": [
+          126.0999,
+          683.171,
+          368.4591,
+          698.3749
+        ],
+        "bbox_normalized": [
+          0.21182434,
+          0.8114732,
+          0.61894279,
+          0.8295325
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0027",
+        "type": "text",
+        "bbox_image_px": [
+          262.874,
+          1455.825,
+          1051.184,
+          1520.002
+        ],
+        "reading_order": 27,
+        "source_refs": [
+          "pdf.line.p1.0054",
+          "pdf.line.p1.0055"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0018.item001",
+          "paddle.block.p1.0027"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "指标用途：反映企业资产的流动性结构，用于判断企业整体资产的变现能力和经营\n灵活性。",
+        "bbox_pdf_pt": [
+          126.0999,
+          698.7709,
+          504.2498,
+          729.5748
+        ],
+        "bbox_normalized": [
+          0.21182434,
+          0.83000285,
+          0.84704593,
+          0.86659179
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0028",
+        "type": "title",
+        "bbox_image_px": [
+          187.827,
+          1520.827,
+          387.432,
+          1552.503
+        ],
+        "reading_order": 28,
+        "source_refs": [
+          "pdf.line.p1.0056"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0019",
+          "paddle.block.p1.0028"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "10. 非流动资产占比",
+        "level": 2,
+        "bbox_pdf_pt": [
+          90.1,
+          729.9707,
+          185.85,
+          745.1747
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.86706214,
+          0.31219339,
+          0.88512144
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0029",
+        "type": "text",
+        "bbox_image_px": [
+          225.351,
+          1553.328,
+          789.997,
+          1585.204
+        ],
+        "reading_order": 29,
+        "source_refs": [
+          "pdf.line.p1.0057",
+          "pdf.line.p1.0058"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0020",
+          "paddle.block.p1.0029"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "计算公式：非流动资产合计除以资产总计再乘以 100%",
+        "bbox_pdf_pt": [
+          108.1002,
+          745.5707,
+          378.9592,
+          760.8706
+        ],
+        "bbox_normalized": [
+          0.18158824,
+          0.88559179,
+          0.63658098,
+          0.90376511
+        ]
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p1.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0000",
+            "evidence_refs": [
+              "pdf.line.p1.0000"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0000"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_heading_sequence",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          }
+        },
+        "candidate.block.p1.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0001",
+              "mineru.block.p1.0001",
+              "paddle.block.p1.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0001",
+            "evidence_refs": [
+              "pdf.line.p1.0001"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0001"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0001",
+              "mineru.block.p1.0001",
+              "paddle.block.p1.0001"
+            ]
+          }
+        },
+        "candidate.block.p1.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0002.item000",
+              "paddle.block.p1.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0002.item000",
+            "evidence_refs": [
+              "pdf.line.p1.0003"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0003"
+            ]
+          }
+        },
+        "candidate.block.p1.0003": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0002.item001",
+              "paddle.block.p1.0003"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0002.item001",
+            "evidence_refs": [
+              "pdf.line.p1.0005",
+              "pdf.line.p1.0006"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0005",
+              "pdf.line.p1.0006"
+            ]
+          }
+        },
+        "candidate.block.p1.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0007",
+              "mineru.block.p1.0003",
+              "paddle.block.p1.0004"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0003",
+            "evidence_refs": [
+              "pdf.line.p1.0007"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0007"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0007",
+              "mineru.block.p1.0003",
+              "paddle.block.p1.0004"
+            ]
+          }
+        },
+        "candidate.block.p1.0005": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0004.item000",
+              "paddle.block.p1.0005"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0004.item000",
+            "evidence_refs": [
+              "pdf.line.p1.0009"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0009"
+            ]
+          }
+        },
+        "candidate.block.p1.0006": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0004.item001",
+              "paddle.block.p1.0006"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0004.item001",
+            "evidence_refs": [
+              "pdf.line.p1.0011",
+              "pdf.line.p1.0012"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0011",
+              "pdf.line.p1.0012"
+            ]
+          }
+        },
+        "candidate.block.p1.0007": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0013",
+              "mineru.block.p1.0005",
+              "paddle.block.p1.0007"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0005",
+            "evidence_refs": [
+              "pdf.line.p1.0013"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0013"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0013",
+              "mineru.block.p1.0005",
+              "paddle.block.p1.0007"
+            ]
+          }
+        },
+        "candidate.block.p1.0008": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0006.item000",
+              "paddle.block.p1.0008"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0006.item000",
+            "evidence_refs": [
+              "pdf.line.p1.0015"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0015"
+            ]
+          }
+        },
+        "candidate.block.p1.0009": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0006.item001",
+              "paddle.block.p1.0009"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0006.item001",
+            "evidence_refs": [
+              "pdf.line.p1.0017",
+              "pdf.line.p1.0018"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0017",
+              "pdf.line.p1.0018"
+            ]
+          }
+        },
+        "candidate.block.p1.0010": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0019",
+              "mineru.block.p1.0007",
+              "paddle.block.p1.0010"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0007",
+            "evidence_refs": [
+              "pdf.line.p1.0019"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0019"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0019",
+              "mineru.block.p1.0007",
+              "paddle.block.p1.0010"
+            ]
+          }
+        },
+        "candidate.block.p1.0011": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0008.item000",
+              "paddle.block.p1.0011"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0008.item000",
+            "evidence_refs": [
+              "pdf.line.p1.0021"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0021"
+            ]
+          }
+        },
+        "candidate.block.p1.0012": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0008.item001",
+              "paddle.block.p1.0012"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0008.item001",
+            "evidence_refs": [
+              "pdf.line.p1.0023",
+              "pdf.line.p1.0024"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0023",
+              "pdf.line.p1.0024"
+            ]
+          }
+        },
+        "candidate.block.p1.0013": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0025",
+              "mineru.block.p1.0009",
+              "paddle.block.p1.0013"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0009",
+            "evidence_refs": [
+              "pdf.line.p1.0025"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0025"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0025",
+              "mineru.block.p1.0009",
+              "paddle.block.p1.0013"
+            ]
+          }
+        },
+        "candidate.block.p1.0014": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0010.item000",
+              "paddle.block.p1.0014"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0010.item000",
+            "evidence_refs": [
+              "pdf.line.p1.0027"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0027"
+            ]
+          }
+        },
+        "candidate.block.p1.0015": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0010.item001",
+              "paddle.block.p1.0015"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0010.item001",
+            "evidence_refs": [
+              "pdf.line.p1.0029",
+              "pdf.line.p1.0030"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0029",
+              "pdf.line.p1.0030"
+            ]
+          }
+        },
+        "candidate.block.p1.0016": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0031",
+              "mineru.block.p1.0011",
+              "paddle.block.p1.0016"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0011",
+            "evidence_refs": [
+              "pdf.line.p1.0031"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0031"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0031",
+              "mineru.block.p1.0011",
+              "paddle.block.p1.0016"
+            ]
+          }
+        },
+        "candidate.block.p1.0017": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0012.item000",
+              "paddle.block.p1.0017"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0012.item000",
+            "evidence_refs": [
+              "pdf.line.p1.0033"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0033"
+            ]
+          }
+        },
+        "candidate.block.p1.0018": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0012.item001",
+              "paddle.block.p1.0018"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0012.item001",
+            "evidence_refs": [
+              "pdf.line.p1.0035",
+              "pdf.line.p1.0036"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0035",
+              "pdf.line.p1.0036"
+            ]
+          }
+        },
+        "candidate.block.p1.0019": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0037",
+              "mineru.block.p1.0013",
+              "paddle.block.p1.0019"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0013",
+            "evidence_refs": [
+              "pdf.line.p1.0037"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0037"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0037",
+              "mineru.block.p1.0013",
+              "paddle.block.p1.0019"
+            ]
+          }
+        },
+        "candidate.block.p1.0020": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0014.item000",
+              "paddle.block.p1.0020"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0014.item000",
+            "evidence_refs": [
+              "pdf.line.p1.0039"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0039"
+            ]
+          }
+        },
+        "candidate.block.p1.0021": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0014.item001",
+              "paddle.block.p1.0021"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0014.item001",
+            "evidence_refs": [
+              "pdf.line.p1.0041",
+              "pdf.line.p1.0042"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0041",
+              "pdf.line.p1.0042"
+            ]
+          }
+        },
+        "candidate.block.p1.0022": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0043",
+              "mineru.block.p1.0015",
+              "paddle.block.p1.0022"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0015",
+            "evidence_refs": [
+              "pdf.line.p1.0043"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0043"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0043",
+              "mineru.block.p1.0015",
+              "paddle.block.p1.0022"
+            ]
+          }
+        },
+        "candidate.block.p1.0023": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0016.item000",
+              "paddle.block.p1.0023"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0016.item000",
+            "evidence_refs": [
+              "pdf.line.p1.0045",
+              "pdf.line.p1.0046"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0045",
+              "pdf.line.p1.0046"
+            ]
+          }
+        },
+        "candidate.block.p1.0024": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0016.item001",
+              "paddle.block.p1.0024"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0016.item001",
+            "evidence_refs": [
+              "pdf.line.p1.0048",
+              "pdf.line.p1.0049"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0048",
+              "pdf.line.p1.0049"
+            ]
+          }
+        },
+        "candidate.block.p1.0025": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0050",
+              "mineru.block.p1.0017",
+              "paddle.block.p1.0025"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0017",
+            "evidence_refs": [
+              "pdf.line.p1.0050"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0050"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0050",
+              "mineru.block.p1.0017",
+              "paddle.block.p1.0025"
+            ]
+          }
+        },
+        "candidate.block.p1.0026": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0018.item000",
+              "paddle.block.p1.0026"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0018.item000",
+            "evidence_refs": [
+              "pdf.line.p1.0052"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0052"
+            ]
+          }
+        },
+        "candidate.block.p1.0027": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0018.item001",
+              "paddle.block.p1.0027"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0018.item001",
+            "evidence_refs": [
+              "pdf.line.p1.0054",
+              "pdf.line.p1.0055"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0054",
+              "pdf.line.p1.0055"
+            ]
+          }
+        },
+        "candidate.block.p1.0028": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0056",
+              "mineru.block.p1.0019",
+              "paddle.block.p1.0028"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0019",
+            "evidence_refs": [
+              "pdf.line.p1.0056"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0056"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0056",
+              "mineru.block.p1.0019",
+              "paddle.block.p1.0028"
+            ]
+          }
+        },
+        "candidate.block.p1.0029": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0020",
+              "paddle.block.p1.0029"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0020",
+            "evidence_refs": [
+              "pdf.line.p1.0057",
+              "pdf.line.p1.0058"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0057",
+              "pdf.line.p1.0058"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [
+      {
+        "task_id": "rd_6f6d0f4458cc.p1.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p1.0000",
+            "type": "title",
+            "level": 1,
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0001",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p1.0001",
+              "mineru.block.p1.0001",
+              "paddle.block.p1.0001"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0004",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p1.0007",
+              "mineru.block.p1.0003",
+              "paddle.block.p1.0004"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0007",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p1.0013",
+              "mineru.block.p1.0005",
+              "paddle.block.p1.0007"
+            ]
+          }
+        ],
+        "unresolved": []
+      },
+      {
+        "task_id": "rd_6f6d0f4458cc.p1.semantic.2",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p1.0010",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p1.0019",
+              "mineru.block.p1.0007",
+              "paddle.block.p1.0010"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0013",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p1.0025",
+              "mineru.block.p1.0009",
+              "paddle.block.p1.0013"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0016",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p1.0031",
+              "mineru.block.p1.0011",
+              "paddle.block.p1.0016"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0019",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p1.0037",
+              "mineru.block.p1.0013",
+              "paddle.block.p1.0019"
+            ]
+          }
+        ],
+        "unresolved": []
+      },
+      {
+        "task_id": "rd_6f6d0f4458cc.p1.semantic.3",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p1.0022",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p1.0043",
+              "mineru.block.p1.0015",
+              "paddle.block.p1.0022"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0025",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p1.0050",
+              "mineru.block.p1.0017",
+              "paddle.block.p1.0025"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0028",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p1.0056",
+              "mineru.block.p1.0019",
+              "paddle.block.p1.0028"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "PASS",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 0,
+    "unresolved_fields": [],
+    "required_evidence": 40,
+    "claimed_required_evidence": 40,
+    "errors": []
+  },
+  "input_sha256": "046da92793654b7705a920ed9da1b41bfbff21ec7e5a2002891b884c32374640",
+  "first_pass_title_context": {
+    "confirmed": [
+      {
+        "block_id": "candidate.block.p1.0000",
+        "page": 1,
+        "text": "1 资产负债表核心财务指标汇总",
+        "level": 1,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0001",
+        "page": 1,
+        "text": "1. 营运资金",
+        "level": 2,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0004",
+        "page": 1,
+        "text": "2. 流动比率",
+        "level": 2,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0007",
+        "page": 1,
+        "text": "3. 速动比率",
+        "level": 2,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0010",
+        "page": 1,
+        "text": "4. 现金比率",
+        "level": 2,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0013",
+        "page": 1,
+        "text": "5. 资产负债率",
+        "level": 2,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0016",
+        "page": 1,
+        "text": "6. 产权比率",
+        "level": 2,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0019",
+        "page": 1,
+        "text": "7. 权益乘数",
+        "level": 2,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0022",
+        "page": 1,
+        "text": "8. 长期资本负债率",
+        "level": 2,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0025",
+        "page": 1,
+        "text": "9. 流动资产占比",
+        "level": 2,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0028",
+        "page": 1,
+        "text": "10. 非流动资产占比",
+        "level": 2,
+        "status": "provisional_model_decision"
+      }
+    ],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p1.0022",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 2,
+      "text": "8. 长期资本负债率",
+      "text_tail": "8. 长期资本负债率",
+      "reading_order": 22,
+      "bbox_image_px": [
+        187.827,
+        1228.316,
+        372.214,
+        1259.993
+      ],
+      "source_refs": [
+        "pdf.line.p1.0043"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0023",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "计算公式：非流动负债合计除以（非流动负债合计加上所有者权益合计）再乘以 \n100%",
+      "text_tail": "计算公式：非流动负债合计除以（非流动负债合计加上所有者权益合计）再乘以 \n100%",
+      "reading_order": 23,
+      "bbox_image_px": [
+        262.874,
+        1260.818,
+        1058.485,
+        1321.752
+      ],
+      "source_refs": [
+        "pdf.line.p1.0045",
+        "pdf.line.p1.0046"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0024",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "指标用途：反映企业长期资本结构，衡量长期负债占长期资本的比重，用于评估企\n业长期财务风险。",
+      "text_tail": "指标用途：反映企业长期资本结构，衡量长期负债占长期资本的比重，用于评估企\n业长期财务风险。",
+      "reading_order": 24,
+      "bbox_image_px": [
+        262.874,
+        1325.82,
+        1051.184,
+        1389.997
+      ],
+      "source_refs": [
+        "pdf.line.p1.0048",
+        "pdf.line.p1.0049"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0025",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 2,
+      "text": "9. 流动资产占比",
+      "text_tail": "9. 流动资产占比",
+      "reading_order": 25,
+      "bbox_image_px": [
+        187.827,
+        1390.822,
+        350.325,
+        1422.498
+      ],
+      "source_refs": [
+        "pdf.line.p1.0050"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0026",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "计算公式：流动资产合计除以资产总计再乘以 100%",
+      "text_tail": "计算公式：流动资产合计除以资产总计再乘以 100%",
+      "reading_order": 26,
+      "bbox_image_px": [
+        262.874,
+        1423.324,
+        768.108,
+        1455.0
+      ],
+      "source_refs": [
+        "pdf.line.p1.0052"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0027",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "指标用途：反映企业资产的流动性结构，用于判断企业整体资产的变现能力和经营\n灵活性。",
+      "text_tail": "指标用途：反映企业资产的流动性结构，用于判断企业整体资产的变现能力和经营\n灵活性。",
+      "reading_order": 27,
+      "bbox_image_px": [
+        262.874,
+        1455.825,
+        1051.184,
+        1520.002
+      ],
+      "source_refs": [
+        "pdf.line.p1.0054",
+        "pdf.line.p1.0055"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0028",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 2,
+      "text": "10. 非流动资产占比",
+      "text_tail": "10. 非流动资产占比",
+      "reading_order": 28,
+      "bbox_image_px": [
+        187.827,
+        1520.827,
+        387.432,
+        1552.503
+      ],
+      "source_refs": [
+        "pdf.line.p1.0056"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0029",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "计算公式：非流动资产合计除以资产总计再乘以 100%",
+      "text_tail": "计算公式：非流动资产合计除以资产总计再乘以 100%",
+      "reading_order": 29,
+      "bbox_image_px": [
+        225.351,
+        1553.328,
+        789.997,
+        1585.204
+      ],
+      "source_refs": [
+        "pdf.line.p1.0057",
+        "pdf.line.p1.0058"
+      ]
+    }
+  ]
+}

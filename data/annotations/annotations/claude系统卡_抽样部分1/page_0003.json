@@ -1,0 +1,261 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "claude系统卡_抽样部分1",
+  "page": 3,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-22T15:17:49+00:00",
+  "base_signature_at_write": "8c5e8203ac051255",
+  "signature": "8c5e8203ac051255",
+  "chain_blocks": 5,
+  "annotated_blocks": 5,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0003",
+      "at": "2026-10-22T15:17:49+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p3.0001",
+      "type": "title",
+      "text": "Abstract",
+      "bbox_image_px": [
+        199,
+        211,
+        396,
+        257
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "level": 2,
+      "bbox_pdf_pt": [
+        199.0,
+        211.0,
+        396.0,
+        257.0
+      ],
+      "bbox_normalized": [
+        0.11705882,
+        0.09590909,
+        0.23294118,
+        0.11681818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0002",
+      "type": "text",
+      "text": "This System Card describes Claude Mythos Preview, a large language model from Anthropic. Claude Mythos Preview is our most capable frontier model to date, and shows a striking leap in scores on many evaluation benchmarks compared to our previous frontier model, Claude Opus 4.6.",
+      "bbox_image_px": [
+        199,
+        293,
+        1491,
+        466
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        199.0,
+        293.0,
+        1491.0,
+        466.0
+      ],
+      "bbox_normalized": [
+        0.11705882,
+        0.13318182,
+        0.87705882,
+        0.21181818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0003",
+      "type": "text",
+      "text": "This System Card assesses the model's capabilities and reports many detailed safety evaluations. It covers tests relating to our Responsible Scaling Policy and our Frontier Compliance Framework, tests of cybersecurity skills, a wide-ranging alignment assessment, a model welfare assessment, and a new, largely qualitative section describing users' experiences with the model.",
+      "bbox_image_px": [
+        199,
+        517,
+        1499,
+        735
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "cross_page_text": {
+        "status": "PASS",
+        "method": "manual_annotation_link",
+        "continues_block_id": null,
+        "continued_by_block_id": null
+      },
+      "bbox_pdf_pt": [
+        199.0,
+        517.0,
+        1499.0,
+        735.0
+      ],
+      "bbox_normalized": [
+        0.11705882,
+        0.235,
+        0.88176471,
+        0.33409091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0004",
+      "type": "text",
+      "text": "Claude Mythos Preview's large increase in capabilities has led us to decide not to make it generally available. Instead, we are using it as part of a defensive cybersecurity program with a limited set of partners. The findings described in this System Card will be used to inform the release of future Claude models, as well as their associated safeguards.",
+      "bbox_image_px": [
+        199,
+        788,
+        1460,
+        961
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        199.0,
+        788.0,
+        1460.0,
+        961.0
+      ],
+      "bbox_normalized": [
+        0.11705882,
+        0.35818182,
+        0.85882353,
+        0.43681818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0005",
+      "type": "page_number",
+      "text": "3",
+      "bbox_image_px": [
+        1397,
+        2066,
+        1413,
+        2090
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        1397.0,
+        2066.0,
+        1413.0,
+        2090.0
+      ],
+      "bbox_normalized": [
+        0.82176471,
+        0.93909091,
+        0.83117647,
+        0.95
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p3.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

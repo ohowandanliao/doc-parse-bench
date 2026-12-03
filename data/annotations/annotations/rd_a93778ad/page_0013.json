@@ -1,0 +1,213 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_a93778ad",
+  "page": 13,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-27T03:11:51+00:00",
+  "base_signature_at_write": "090911443cfb439c",
+  "signature": "f2dc9c939c5d6cab",
+  "chain_blocks": 4,
+  "annotated_blocks": 4,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p13.0001",
+      "at": "2026-10-27T03:11:51+00:00",
+      "fields": [
+        "order 1→2"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p13.0002",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        399,
+        196,
+        1652,
+        805
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        399.0,
+        196.0,
+        1652.0,
+        805.0
+      ],
+      "bbox_normalized": [
+        0.24123337,
+        0.08379649,
+        0.99879081,
+        0.34416417
+      ]
+    },
+    {
+      "block_id": "candidate.block.p13.0001",
+      "type": "image_caption",
+      "text": "图 2",
+      "bbox_image_px": [
+        868,
+        837,
+        935,
+        872
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "parent_id": "candidate.block.p13.0002",
+      "bbox_pdf_pt": [
+        868.0,
+        837.0,
+        935.0,
+        872.0
+      ],
+      "bbox_normalized": [
+        0.52478839,
+        0.35784523,
+        0.56529625,
+        0.37280889
+      ]
+    },
+    {
+      "block_id": "candidate.block.p13.0003",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        399,
+        903,
+        1652,
+        1511
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        399.0,
+        903.0,
+        1652.0,
+        1511.0
+      ],
+      "bbox_normalized": [
+        0.24123337,
+        0.38606242,
+        0.99879081,
+        0.64600257
+      ]
+    },
+    {
+      "block_id": "candidate.block.p13.0004",
+      "type": "text",
+      "text": "2、去天启-基础-云停车基础配置-通行规则管理-项目配置-第三方支付二维码，要开启。如下图：",
+      "bbox_image_px": [
+        346,
+        1621,
+        1384,
+        1724
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        346.0,
+        1621.0,
+        1384.0,
+        1724.0
+      ],
+      "bbox_normalized": [
+        0.20918984,
+        0.69303121,
+        0.83675937,
+        0.73706712
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p13.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p13.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p13.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p13.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

@@ -1,0 +1,1042 @@
+{
+  "status": "PASS",
+  "sample_id": "rd_427a8b79d0b7",
+  "page": 1,
+  "task_count": 2,
+  "trace_count": 2,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_427a8b79d0b7",
+    "page": 1,
+    "revision": 2,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p1.0000",
+        "type": "title",
+        "bbox_image_px": [
+          447.678,
+          149.986,
+          793.834,
+          198.255
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.line.p1.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0000",
+          "paddle.block.p1.0000"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "中医AI 大模型发展现状",
+        "level": 1,
+        "bbox_pdf_pt": [
+          214.7498,
+          71.9907,
+          380.7998,
+          95.159
+        ],
+        "bbox_normalized": [
+          0.36073973,
+          0.08551083,
+          0.63967284,
+          0.11303022
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0001",
+        "type": "title",
+        "bbox_image_px": [
+          150.303,
+          239.948,
+          431.627,
+          279.166
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p1.0001"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0001",
+          "paddle.block.p1.0001"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "一、中医AI 大模型概览",
+        "level": 2,
+        "bbox_pdf_pt": [
+          72.0999,
+          115.1709,
+          207.0502,
+          133.9949
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.13680046,
+          0.3478058,
+          0.15915964
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0002",
+        "type": "text",
+        "bbox_image_px": [
+          150.303,
+          301.012,
+          1084.747,
+          487.219
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p1.0002",
+          "pdf.line.p1.0003",
+          "pdf.line.p1.0004",
+          "pdf.line.p1.0005",
+          "pdf.line.p1.0006"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0002",
+          "paddle.block.p1.0002"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "近年来，随着大语言模型（LLM）技术的突破性发展，中医AI 大模型如雨后春笋\n般涌现。这些模型将传统中医理论与现代人工智能技术深度融合，在辅助诊疗、知识\n传承、药物研发等领域展现出巨大潜力。截至2025 年，国内已公开的主要中医AI 大\n模型包括砭石大模型、岐黄问道、华佗GPT、神农中医药大模型、TCMLLM、左医\nGPT、仲景中医大语言模型、中医大脑、小医中医大模型等。",
+        "bbox_pdf_pt": [
+          72.0999,
+          144.4806,
+          520.3499,
+          233.8567
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.1716146,
+          0.87409106,
+          0.27777594
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0003",
+        "type": "title",
+        "bbox_image_px": [
+          150.303,
+          518.812,
+          394.207,
+          558.03
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.line.p1.0007"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0003",
+          "paddle.block.p1.0003"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "二、代表性模型介绍",
+        "level": 2,
+        "bbox_pdf_pt": [
+          72.0999,
+          249.0208,
+          189.0999,
+          267.8448
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.29578791,
+          0.3176527,
+          0.31814709
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0004",
+        "type": "text",
+        "bbox_image_px": [
+          150.303,
+          579.877,
+          1078.076,
+          803.585
+        ],
+        "reading_order": 4,
+        "source_refs": [
+          "pdf.line.p1.0008",
+          "pdf.line.p1.0009",
+          "pdf.line.p1.0010",
+          "pdf.line.p1.0011",
+          "pdf.line.p1.0012",
+          "pdf.line.p1.0013"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0004",
+          "paddle.block.p1.0004"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "（1）砭石大模型：由智慧眼公司打造，是一款多模态医学智能问诊模型。该模\n型支持文本、图像、视频、音频等多种输入形式，能够进行智能问诊、诊断辅助和智\n能用药推荐。其个性化医疗能力突出，可根据患者年龄、体质、病史等因素提供定制\n化医疗建议。 （2）岐黄问道：由南京大经中医药信息研发，致力于将传统中医理论\n与现代科技相结合。该模型包含已确诊疾病临床诊疗模块、症状体征临床诊疗模块和\n中医养生调理模块，已在\"学习强国\"App 上线，为用户提供个性化中医调理建议。 ",
+        "bbox_pdf_pt": [
+          72.0999,
+          278.331,
+          517.1498,
+          385.707
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.33060262,
+          0.86871555,
+          0.45814424
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0005",
+        "type": "text",
+        "bbox_image_px": [
+          150.303,
+          804.885,
+          1087.145,
+          878.587
+        ],
+        "reading_order": 5,
+        "source_refs": [
+          "pdf.line.p1.0014",
+          "pdf.line.p1.0015"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0005"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "（3）华佗GPT（HuatuoGPT）：由香港中文大学（深圳）和深圳市大数据研究院联\n合开发。该模型不仅具备强大的中医基础知识库，还能进行精准的病理分析。",
+        "bbox_pdf_pt": [
+          72.0999,
+          386.3309,
+          521.5002,
+          421.7066
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.4588854,
+          0.87602337,
+          0.50090479
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0006",
+        "type": "text",
+        "bbox_image_px": [
+          150.303,
+          879.887,
+          1100.903,
+          1253.601
+        ],
+        "reading_order": 6,
+        "source_refs": [
+          "pdf.line.p1.0016",
+          "pdf.line.p1.0017",
+          "pdf.line.p1.0018",
+          "pdf.line.p1.0019",
+          "pdf.line.p1.0020",
+          "pdf.line.p1.0021",
+          "pdf.line.p1.0022",
+          "pdf.line.p1.0023",
+          "pdf.line.p1.0024",
+          "pdf.line.p1.0025"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0006",
+          "paddle.block.p1.0005"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "HuatuoGPT-II 在中文医疗语境下的回答优于GPT-4 等通用大模型，并完成了2023\n年中国执业药师资格考试，成绩优于大多数大语言模型。 （4）神农中医药大模型\n（ShenNong-TCM-LLM）：由华东师范大学开发，是开源中文中医药大模型。该模\n型具有丰富的中医药知识图谱，能够理解和生成中医诊疗方案，特别适用于中医药知\n识问答和临床辅助诊疗。 （5）TCMLLM：由北京交通大学医学智能团队开发，专注\n于中医临床辅助诊疗。该模型基于中文LlaMA-7b 进行LoRA 微调，整合中医经典教\n材、药典数据及三甲医院病历数据，擅长病证诊断和处方推荐。 （6）中医大脑：由\n上海问止中医团队研发，以经方医学为核心，融合历代中医经典著作和海量临床案例。\n该系统能够根据患者症状、舌象、脉象等信息进行综合分析，已在问止中医的线上线\n下诊疗服务中广泛应用。",
+        "bbox_pdf_pt": [
+          72.0999,
+          422.3306,
+          528.0998,
+          601.7069
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.50164595,
+          0.88710959,
+          0.71470981
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0007",
+        "type": "title",
+        "bbox_image_px": [
+          150.303,
+          1285.194,
+          394.207,
+          1324.412
+        ],
+        "reading_order": 7,
+        "source_refs": [
+          "pdf.line.p1.0026"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0007",
+          "paddle.block.p1.0006"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "三、技术特点与趋势",
+        "level": 2,
+        "bbox_pdf_pt": [
+          72.0999,
+          616.871,
+          189.0999,
+          635.6949
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.73272178,
+          0.3176527,
+          0.75508096
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0008",
+        "type": "text",
+        "bbox_image_px": [
+          150.303,
+          1346.258,
+          1087.562,
+          1532.465
+        ],
+        "reading_order": 8,
+        "source_refs": [
+          "pdf.line.p1.0027",
+          "pdf.line.p1.0028",
+          "pdf.line.p1.0029",
+          "pdf.line.p1.0030",
+          "pdf.line.p1.0031"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0008",
+          "paddle.block.p1.0007"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "当前中医AI 大模型呈现以下技术特点和发展趋势： （1）多模态融合：从单一文\n本处理向文本、图像、语音、传感器数据等多模态融合方向发展，实现更全面的信息\n采集和分析。 （2）知识增强：采用RAG（检索增强生成）架构，将大模型与中医知\n识库相结合，提高回答的准确性和可靠性，减少幻觉现象。 （3）个性化适配：通过\nLoRA 等微调技术，为不同名医打造个性化诊疗模型，实现\"一人一方\"的AI 适配。 ",
+        "bbox_pdf_pt": [
+          72.0999,
+          646.1806,
+          521.7002,
+          735.5568
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.76753592,
+          0.87635939,
+          0.87369726
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0009",
+        "type": "text",
+        "bbox_image_px": [
+          150.303,
+          1533.765,
+          1068.904,
+          1569.966
+        ],
+        "reading_order": 9,
+        "source_refs": [
+          "pdf.line.p1.0032"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0009",
+          "paddle.block.p1.0008"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "（4）临床对接：与医院HIS 系统、电子病历系统对接，实现诊疗全流程的智能化辅",
+        "bbox_pdf_pt": [
+          72.0999,
+          736.1808,
+          512.75,
+          753.5566
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.87443843,
+          0.86132474,
+          0.89507754
+        ],
+        "cross_page_text": {
+          "continues_block_id": null,
+          "continued_by_block_id": "candidate.block.p2.0000",
+          "status": "PASS",
+          "method": "document_cross_page_text_flow_reverse"
+        }
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p1.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0000",
+            "evidence_refs": [
+              "pdf.line.p1.0000"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0000"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_heading_sequence",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          }
+        },
+        "candidate.block.p1.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0001",
+              "mineru.block.p1.0001",
+              "paddle.block.p1.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0001",
+            "evidence_refs": [
+              "pdf.line.p1.0001"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0001"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0001",
+              "mineru.block.p1.0001",
+              "paddle.block.p1.0001"
+            ]
+          }
+        },
+        "candidate.block.p1.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0002",
+              "paddle.block.p1.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0002",
+            "evidence_refs": [
+              "pdf.line.p1.0002",
+              "pdf.line.p1.0003",
+              "pdf.line.p1.0004",
+              "pdf.line.p1.0005",
+              "pdf.line.p1.0006"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0002",
+              "pdf.line.p1.0003",
+              "pdf.line.p1.0004",
+              "pdf.line.p1.0005",
+              "pdf.line.p1.0006"
+            ]
+          }
+        },
+        "candidate.block.p1.0003": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0007",
+              "mineru.block.p1.0003",
+              "paddle.block.p1.0003"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0003",
+            "evidence_refs": [
+              "pdf.line.p1.0007"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0007"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0007",
+              "mineru.block.p1.0003",
+              "paddle.block.p1.0003"
+            ]
+          }
+        },
+        "candidate.block.p1.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0004",
+              "paddle.block.p1.0004"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0004",
+            "evidence_refs": [
+              "pdf.line.p1.0008",
+              "pdf.line.p1.0009",
+              "pdf.line.p1.0010",
+              "pdf.line.p1.0011",
+              "pdf.line.p1.0012",
+              "pdf.line.p1.0013"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0008",
+              "pdf.line.p1.0009",
+              "pdf.line.p1.0010",
+              "pdf.line.p1.0011",
+              "pdf.line.p1.0012",
+              "pdf.line.p1.0013"
+            ]
+          }
+        },
+        "candidate.block.p1.0005": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p1.0014",
+              "pdf.line.p1.0015",
+              "mineru.block.p1.0005"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0005",
+            "evidence_refs": [
+              "pdf.line.p1.0014",
+              "pdf.line.p1.0015"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0014",
+              "pdf.line.p1.0015"
+            ]
+          }
+        },
+        "candidate.block.p1.0006": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0006",
+              "paddle.block.p1.0005"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "paddle.block.p1.0005",
+            "evidence_refs": [
+              "pdf.line.p1.0016",
+              "pdf.line.p1.0017",
+              "pdf.line.p1.0018",
+              "pdf.line.p1.0019",
+              "pdf.line.p1.0020",
+              "pdf.line.p1.0021",
+              "pdf.line.p1.0022",
+              "pdf.line.p1.0023",
+              "pdf.line.p1.0024",
+              "pdf.line.p1.0025"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0016",
+              "pdf.line.p1.0017",
+              "pdf.line.p1.0018",
+              "pdf.line.p1.0019",
+              "pdf.line.p1.0020",
+              "pdf.line.p1.0021",
+              "pdf.line.p1.0022",
+              "pdf.line.p1.0023",
+              "pdf.line.p1.0024",
+              "pdf.line.p1.0025"
+            ]
+          }
+        },
+        "candidate.block.p1.0007": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0026",
+              "mineru.block.p1.0007",
+              "paddle.block.p1.0006"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0007",
+            "evidence_refs": [
+              "pdf.line.p1.0026"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0026"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0026",
+              "mineru.block.p1.0007",
+              "paddle.block.p1.0006"
+            ]
+          }
+        },
+        "candidate.block.p1.0008": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0008",
+              "paddle.block.p1.0007"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0008",
+            "evidence_refs": [
+              "pdf.line.p1.0027",
+              "pdf.line.p1.0028",
+              "pdf.line.p1.0029",
+              "pdf.line.p1.0030",
+              "pdf.line.p1.0031"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0027",
+              "pdf.line.p1.0028",
+              "pdf.line.p1.0029",
+              "pdf.line.p1.0030",
+              "pdf.line.p1.0031"
+            ]
+          }
+        },
+        "candidate.block.p1.0009": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0009",
+              "paddle.block.p1.0008"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0009",
+            "evidence_refs": [
+              "pdf.line.p1.0032"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0032"
+            ]
+          },
+          "cross_page_text": {
+            "status": "PASS",
+            "method": "document_cross_page_text_flow_reverse",
+            "evidence_refs": []
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [
+      {
+        "task_id": "rd_427a8b79d0b7.p1.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p1.0000",
+            "type": "title",
+            "level": 1,
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0001",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p1.0001",
+              "mineru.block.p1.0001",
+              "paddle.block.p1.0001"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0003",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p1.0007",
+              "mineru.block.p1.0003",
+              "paddle.block.p1.0003"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0005",
+            "type": "text",
+            "evidence_refs": [
+              "pdf.line.p1.0014",
+              "pdf.line.p1.0015",
+              "mineru.block.p1.0005"
+            ]
+          }
+        ],
+        "unresolved": []
+      },
+      {
+        "task_id": "rd_427a8b79d0b7.p1.semantic.2",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p1.0007",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p1.0026",
+              "mineru.block.p1.0007",
+              "paddle.block.p1.0006"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "PASS",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 0,
+    "unresolved_fields": [],
+    "required_evidence": 33,
+    "claimed_required_evidence": 33,
+    "errors": []
+  },
+  "input_sha256": "e3dc7be6ba252f413caf9d2fd9861f631f7187e4afd0d0272d0c540ccc80b6dd",
+  "first_pass_title_context": {
+    "confirmed": [
+      {
+        "block_id": "candidate.block.p1.0000",
+        "page": 1,
+        "text": "中医AI 大模型发展现状",
+        "level": 1,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0001",
+        "page": 1,
+        "text": "一、中医AI 大模型概览",
+        "level": 2,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0003",
+        "page": 1,
+        "text": "二、代表性模型介绍",
+        "level": 2,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0007",
+        "page": 1,
+        "text": "三、技术特点与趋势",
+        "level": 2,
+        "status": "provisional_model_decision"
+      }
+    ],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p1.0002",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "近年来，随着大语言模型（LLM）技术的突破性发展，中医AI 大模型如雨后春笋\n般涌现。这些模型将传统中医理论与现代人工智能技术深度融合，在辅助诊疗、知识\n传承、药物研发等领域展现出巨大潜力。截至2025 年，国内已公开的主要中医AI 大\n模型包括砭石大模型、岐黄问道、华佗GPT、神农中医药大模型、TCMLLM、左医\nGPT、仲景中医大语言模型、中医大脑、小医中医大模型等。",
+      "text_tail": "近年来，随着大语言模型（LLM）技术的突破性发展，中医AI 大模型如雨后春笋\n般涌现。这些模型将传统中医理论与现代人工智能技术深度融合，在辅助诊疗、知识\n传承、药物研发等领域展现出巨大潜力。截至2025 年，国内已公开的主要中医AI 大\n模型包括砭石大模型、岐黄问道、华佗GPT、神农中医药大模型、TCMLLM、左医\nGPT、仲景中医大语言模型、中医大脑、小医中医大模型等。",
+      "reading_order": 2,
+      "bbox_image_px": [
+        150.303,
+        301.012,
+        1084.747,
+        487.219
+      ],
+      "source_refs": [
+        "pdf.line.p1.0002",
+        "pdf.line.p1.0003",
+        "pdf.line.p1.0004",
+        "pdf.line.p1.0005",
+        "pdf.line.p1.0006"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0003",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 2,
+      "text": "二、代表性模型介绍",
+      "text_tail": "二、代表性模型介绍",
+      "reading_order": 3,
+      "bbox_image_px": [
+        150.303,
+        518.812,
+        394.207,
+        558.03
+      ],
+      "source_refs": [
+        "pdf.line.p1.0007"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0004",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "（1）砭石大模型：由智慧眼公司打造，是一款多模态医学智能问诊模型。该模\n型支持文本、图像、视频、音频等多种输入形式，能够进行智能问诊、诊断辅助和智\n能用药推荐。其个性化医疗能力突出，可根据患者年龄、体质、病史等因素提供定制\n化医疗建议。 （2）岐黄问道：由南京大经中医药信息研发，致力于将传统中医理论\n与现代科技相结合。该模型包含已确诊疾病临床诊疗模块、症状体征临床诊疗模块和\n中医养生调理模块，已在\"学习强国\"App 上线，为用户提供个性化中医调理建议。 ",
+      "text_tail": "（1）砭石大模型：由智慧眼公司打造，是一款多模态医学智能问诊模型。该模\n型支持文本、图像、视频、音频等多种输入形式，能够进行智能问诊、诊断辅助和智\n能用药推荐。其个性化医疗能力突出，可根据患者年龄、体质、病史等因素提供定制\n化医疗建议。 （2）岐黄问道：由南京大经中医药信息研发，致力于将传统中医理论\n与现代科技相结合。该模型包含已确诊疾病临床诊疗模块、症状体征临床诊疗模块和\n中医养生调理模块，已在\"学习强国\"App 上线，为用户提供个性化中医调理建议。 ",
+      "reading_order": 4,
+      "bbox_image_px": [
+        150.303,
+        579.877,
+        1078.076,
+        803.585
+      ],
+      "source_refs": [
+        "pdf.line.p1.0008",
+        "pdf.line.p1.0009",
+        "pdf.line.p1.0010",
+        "pdf.line.p1.0011",
+        "pdf.line.p1.0012",
+        "pdf.line.p1.0013"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0005",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "（3）华佗GPT（HuatuoGPT）：由香港中文大学（深圳）和深圳市大数据研究院联\n合开发。该模型不仅具备强大的中医基础知识库，还能进行精准的病理分析。",
+      "text_tail": "（3）华佗GPT（HuatuoGPT）：由香港中文大学（深圳）和深圳市大数据研究院联\n合开发。该模型不仅具备强大的中医基础知识库，还能进行精准的病理分析。",
+      "reading_order": 5,
+      "bbox_image_px": [
+        150.303,
+        804.885,
+        1087.145,
+        878.587
+      ],
+      "source_refs": [
+        "pdf.line.p1.0014",
+        "pdf.line.p1.0015"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0006",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "HuatuoGPT-II 在中文医疗语境下的回答优于GPT-4 等通用大模型，并完成了2023\n年中国执业药师资格考试，成绩优于大多数大语言模型。 （4）神农中医药大模型\n（ShenNong-TCM-LLM）：由华东师范大学开发，是开源中文中医药大模型。该模\n型具有丰富的中医药知识图谱，能够理解和生成中医诊疗方案，特别适用于中医药知\n识问答和临床辅助诊疗。 （5）TCMLLM：由北京交通大学医学智能团队开发，专注\n于中医临床辅助诊疗。该模型基于中文LlaMA-7b 进行LoR",
+      "text_tail": "识图谱，能够理解和生成中医诊疗方案，特别适用于中医药知\n识问答和临床辅助诊疗。 （5）TCMLLM：由北京交通大学医学智能团队开发，专注\n于中医临床辅助诊疗。该模型基于中文LlaMA-7b 进行LoRA 微调，整合中医经典教\n材、药典数据及三甲医院病历数据，擅长病证诊断和处方推荐。 （6）中医大脑：由\n上海问止中医团队研发，以经方医学为核心，融合历代中医经典著作和海量临床案例。\n该系统能够根据患者症状、舌象、脉象等信息进行综合分析，已在问止中医的线上线\n下诊疗服务中广泛应用。",
+      "reading_order": 6,
+      "bbox_image_px": [
+        150.303,
+        879.887,
+        1100.903,
+        1253.601
+      ],
+      "source_refs": [
+        "pdf.line.p1.0016",
+        "pdf.line.p1.0017",
+        "pdf.line.p1.0018",
+        "pdf.line.p1.0019",
+        "pdf.line.p1.0020",
+        "pdf.line.p1.0021",
+        "pdf.line.p1.0022",
+        "pdf.line.p1.0023",
+        "pdf.line.p1.0024",
+        "pdf.line.p1.0025"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0007",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 2,
+      "text": "三、技术特点与趋势",
+      "text_tail": "三、技术特点与趋势",
+      "reading_order": 7,
+      "bbox_image_px": [
+        150.303,
+        1285.194,
+        394.207,
+        1324.412
+      ],
+      "source_refs": [
+        "pdf.line.p1.0026"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0008",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "当前中医AI 大模型呈现以下技术特点和发展趋势： （1）多模态融合：从单一文\n本处理向文本、图像、语音、传感器数据等多模态融合方向发展，实现更全面的信息\n采集和分析。 （2）知识增强：采用RAG（检索增强生成）架构，将大模型与中医知\n识库相结合，提高回答的准确性和可靠性，减少幻觉现象。 （3）个性化适配：通过\nLoRA 等微调技术，为不同名医打造个性化诊疗模型，实现\"一人一方\"的AI 适配。 ",
+      "text_tail": "当前中医AI 大模型呈现以下技术特点和发展趋势： （1）多模态融合：从单一文\n本处理向文本、图像、语音、传感器数据等多模态融合方向发展，实现更全面的信息\n采集和分析。 （2）知识增强：采用RAG（检索增强生成）架构，将大模型与中医知\n识库相结合，提高回答的准确性和可靠性，减少幻觉现象。 （3）个性化适配：通过\nLoRA 等微调技术，为不同名医打造个性化诊疗模型，实现\"一人一方\"的AI 适配。 ",
+      "reading_order": 8,
+      "bbox_image_px": [
+        150.303,
+        1346.258,
+        1087.562,
+        1532.465
+      ],
+      "source_refs": [
+        "pdf.line.p1.0027",
+        "pdf.line.p1.0028",
+        "pdf.line.p1.0029",
+        "pdf.line.p1.0030",
+        "pdf.line.p1.0031"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0009",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "（4）临床对接：与医院HIS 系统、电子病历系统对接，实现诊疗全流程的智能化辅",
+      "text_tail": "（4）临床对接：与医院HIS 系统、电子病历系统对接，实现诊疗全流程的智能化辅",
+      "reading_order": 9,
+      "bbox_image_px": [
+        150.303,
+        1533.765,
+        1068.904,
+        1569.966
+      ],
+      "source_refs": [
+        "pdf.line.p1.0032"
+      ]
+    }
+  ]
+}

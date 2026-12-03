@@ -1,0 +1,777 @@
+{
+  "status": "CHECK",
+  "sample_id": "rd_082c267c48af",
+  "page": 2,
+  "task_count": 1,
+  "trace_count": 1,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_082c267c48af",
+    "page": 2,
+    "revision": 1,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p2.0000",
+        "type": "text",
+        "bbox_image_px": [
+          231.432,
+          167.916,
+          836.589,
+          197.166
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.line.p2.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0000.item000",
+          "paddle.block.p2.0000"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "1.政府及相关部门按照职责做好防大风工作； ",
+        "bbox_pdf_pt": [
+          111.0202,
+          80.5997,
+          401.32,
+          94.6397
+        ],
+        "bbox_normalized": [
+          0.18648832,
+          0.09573318,
+          0.6741249,
+          0.11240935
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0001",
+        "type": "text",
+        "bbox_image_px": [
+          231.432,
+          232.916,
+          1068.271,
+          327.166
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p2.0001",
+          "pdf.line.p2.0002"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0000.item001",
+          "paddle.block.p2.0001"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "2.关好门窗，加固围板、棚架、广告牌等易被风吹动的搭建物，\n对可能影响的电力、通信设施等重点部位，认真排查，提早预防； ",
+        "bbox_pdf_pt": [
+          111.0202,
+          111.7997,
+          512.4602,
+          157.0397
+        ],
+        "bbox_normalized": [
+          0.18648832,
+          0.13279133,
+          0.86081467,
+          0.18652566
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0002",
+        "type": "text",
+        "bbox_image_px": [
+          231.432,
+          362.916,
+          1053.845,
+          457.166
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p2.0003",
+          "pdf.line.p2.0004"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0000.item002",
+          "paddle.block.p2.0002"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "3.出行使用防风用品，减少骑行，不要在广告牌、临时搭建物等\n下面逗留； ",
+        "bbox_pdf_pt": [
+          111.0202,
+          174.1997,
+          505.5399,
+          219.4397
+        ],
+        "bbox_normalized": [
+          0.18648832,
+          0.20690764,
+          0.84919017,
+          0.26064196
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0003",
+        "type": "text",
+        "bbox_image_px": [
+          231.432,
+          492.978,
+          975.673,
+          522.228
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.line.p2.0005"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0000.item003",
+          "paddle.block.p2.0003"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "4.机场、高速公路等单位应当采取保障交通安全的措施； ",
+        "bbox_pdf_pt": [
+          111.0202,
+          236.6294,
+          468.04,
+          250.6694
+        ],
+        "bbox_normalized": [
+          0.18648832,
+          0.28105929,
+          0.78619903,
+          0.29773546
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0004",
+        "type": "text",
+        "bbox_image_px": [
+          231.432,
+          557.978,
+          1063.268,
+          587.228
+        ],
+        "reading_order": 4,
+        "source_refs": [
+          "pdf.line.p2.0006"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0000.item004",
+          "paddle.block.p2.0004"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "5.有关部门和单位注意森林、草原等防火，禁止户外祭祀活动； ",
+        "bbox_pdf_pt": [
+          111.0202,
+          267.8294,
+          510.0602,
+          281.8694
+        ],
+        "bbox_normalized": [
+          0.18648832,
+          0.31811745,
+          0.85678324,
+          0.33479361
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0005",
+        "type": "text",
+        "bbox_image_px": [
+          231.432,
+          622.978,
+          1067.814,
+          717.228
+        ],
+        "reading_order": 5,
+        "source_refs": [
+          "pdf.line.p2.0007",
+          "pdf.line.p2.0008"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0000.item005",
+          "paddle.block.p2.0005"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "6.排查企业厂房和大型设备的安全隐患，户外施工设备防护加固，\n作业人员做好防护工作； ",
+        "bbox_pdf_pt": [
+          111.0202,
+          299.0294,
+          512.241,
+          344.2694
+        ],
+        "bbox_normalized": [
+          0.18648832,
+          0.3551756,
+          0.86044641,
+          0.40890992
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0006",
+        "type": "text",
+        "bbox_image_px": [
+          231.432,
+          752.978,
+          771.237,
+          782.228
+        ],
+        "reading_order": 6,
+        "source_refs": [
+          "pdf.line.p2.0009"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0000.item006",
+          "paddle.block.p2.0006"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "7.做好农牧业生产设施的防风加固工作。 ",
+        "bbox_pdf_pt": [
+          111.0202,
+          361.4294,
+          369.97,
+          375.4694
+        ],
+        "bbox_normalized": [
+          0.18648832,
+          0.4292919,
+          0.62146414,
+          0.44596807
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0007",
+        "type": "text",
+        "bbox_image_px": [
+          589.475,
+          877.0,
+          775.625,
+          913.834
+        ],
+        "reading_order": 7,
+        "source_refs": [],
+        "support_refs": [
+          "mineru.block.p2.0001",
+          "paddle.block.p2.0007"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "制作人：唐强",
+        "bbox_pdf_pt": [
+          282.777,
+          420.96,
+          372.075,
+          438.6403
+        ],
+        "bbox_normalized": [
+          0.475,
+          0.5,
+          0.625,
+          0.521
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0009",
+        "type": "text",
+        "bbox_image_px": [
+          187.663,
+          948.02,
+          806.946,
+          977.898
+        ],
+        "text": "签发人：阙龙凯",
+        "reading_order": 8,
+        "source_refs": [
+          "pdf.line.p2.0011"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0002",
+          "paddle.block.p2.0008"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [
+          "model_missed_pdf_text",
+          "collapsed_model_duplicate_type_review"
+        ],
+        "bbox_pdf_pt": [
+          90.0238,
+          455.0496,
+          387.1,
+          469.391
+        ],
+        "bbox_normalized": [
+          0.15121918,
+          0.54049031,
+          0.65023852,
+          0.55752452
+        ]
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p2.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p2.0000.item000",
+              "paddle.block.p2.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0000.item000",
+            "evidence_refs": [
+              "pdf.line.p2.0000"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0000"
+            ]
+          }
+        },
+        "candidate.block.p2.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p2.0000.item001",
+              "paddle.block.p2.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0000.item001",
+            "evidence_refs": [
+              "pdf.line.p2.0001",
+              "pdf.line.p2.0002"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0001",
+              "pdf.line.p2.0002"
+            ]
+          }
+        },
+        "candidate.block.p2.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p2.0000.item002",
+              "paddle.block.p2.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0000.item002",
+            "evidence_refs": [
+              "pdf.line.p2.0003",
+              "pdf.line.p2.0004"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0003",
+              "pdf.line.p2.0004"
+            ]
+          }
+        },
+        "candidate.block.p2.0003": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p2.0000.item003",
+              "paddle.block.p2.0003"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0000.item003",
+            "evidence_refs": [
+              "pdf.line.p2.0005"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0005"
+            ]
+          }
+        },
+        "candidate.block.p2.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p2.0000.item004",
+              "paddle.block.p2.0004"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0000.item004",
+            "evidence_refs": [
+              "pdf.line.p2.0006"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0006"
+            ]
+          }
+        },
+        "candidate.block.p2.0005": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p2.0000.item005",
+              "paddle.block.p2.0005"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0000.item005",
+            "evidence_refs": [
+              "pdf.line.p2.0007",
+              "pdf.line.p2.0008"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0007",
+              "pdf.line.p2.0008"
+            ]
+          }
+        },
+        "candidate.block.p2.0006": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p2.0000.item006",
+              "paddle.block.p2.0006"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0000.item006",
+            "evidence_refs": [
+              "pdf.line.p2.0009"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0009"
+            ]
+          }
+        },
+        "candidate.block.p2.0007": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p2.0001",
+              "paddle.block.p2.0007"
+            ]
+          },
+          "bbox": {
+            "status": "CHECK",
+            "method": "model_bbox_unverified",
+            "base_bbox_ref": "mineru.block.p2.0001",
+            "evidence_refs": []
+          },
+          "text": {
+            "status": "CHECK",
+            "method": "model_text_unverified",
+            "evidence_refs": []
+          }
+        },
+        "candidate.block.p2.0009": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p2.0011",
+              "mineru.block.p2.0002",
+              "paddle.block.p2.0008"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_span_union",
+            "evidence_refs": [
+              "pdf.line.p2.0011"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0011"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [
+      {
+        "task_id": "rd_082c267c48af.p2.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p2.0009",
+            "type": "text",
+            "evidence_refs": [
+              "pdf.line.p2.0011",
+              "mineru.block.p2.0002",
+              "paddle.block.p2.0008"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "CHECK",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 2,
+    "unresolved_fields": [
+      {
+        "block_id": "candidate.block.p2.0007",
+        "field": "text",
+        "status": "CHECK"
+      },
+      {
+        "block_id": "candidate.block.p2.0007",
+        "field": "bbox",
+        "status": "CHECK"
+      }
+    ],
+    "required_evidence": 11,
+    "claimed_required_evidence": 11,
+    "errors": []
+  },
+  "input_sha256": "be8d19d26e73958b009b0ce83b2cad54090f657e6ae57f733e43086668898294",
+  "first_pass_title_context": {
+    "confirmed": [],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "2.关好门窗，加固围板、棚架、广告牌等易被风吹动的搭建物，\n对可能影响的电力、通信设施等重点部位，认真排查，提早预防； ",
+      "text_tail": "2.关好门窗，加固围板、棚架、广告牌等易被风吹动的搭建物，\n对可能影响的电力、通信设施等重点部位，认真排查，提早预防； ",
+      "reading_order": 1,
+      "bbox_image_px": [
+        231.432,
+        232.916,
+        1068.271,
+        327.166
+      ],
+      "source_refs": [
+        "pdf.line.p2.0001",
+        "pdf.line.p2.0002"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "3.出行使用防风用品，减少骑行，不要在广告牌、临时搭建物等\n下面逗留； ",
+      "text_tail": "3.出行使用防风用品，减少骑行，不要在广告牌、临时搭建物等\n下面逗留； ",
+      "reading_order": 2,
+      "bbox_image_px": [
+        231.432,
+        362.916,
+        1053.845,
+        457.166
+      ],
+      "source_refs": [
+        "pdf.line.p2.0003",
+        "pdf.line.p2.0004"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0003",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "4.机场、高速公路等单位应当采取保障交通安全的措施； ",
+      "text_tail": "4.机场、高速公路等单位应当采取保障交通安全的措施； ",
+      "reading_order": 3,
+      "bbox_image_px": [
+        231.432,
+        492.978,
+        975.673,
+        522.228
+      ],
+      "source_refs": [
+        "pdf.line.p2.0005"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0004",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "5.有关部门和单位注意森林、草原等防火，禁止户外祭祀活动； ",
+      "text_tail": "5.有关部门和单位注意森林、草原等防火，禁止户外祭祀活动； ",
+      "reading_order": 4,
+      "bbox_image_px": [
+        231.432,
+        557.978,
+        1063.268,
+        587.228
+      ],
+      "source_refs": [
+        "pdf.line.p2.0006"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0005",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "6.排查企业厂房和大型设备的安全隐患，户外施工设备防护加固，\n作业人员做好防护工作； ",
+      "text_tail": "6.排查企业厂房和大型设备的安全隐患，户外施工设备防护加固，\n作业人员做好防护工作； ",
+      "reading_order": 5,
+      "bbox_image_px": [
+        231.432,
+        622.978,
+        1067.814,
+        717.228
+      ],
+      "source_refs": [
+        "pdf.line.p2.0007",
+        "pdf.line.p2.0008"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0006",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "7.做好农牧业生产设施的防风加固工作。 ",
+      "text_tail": "7.做好农牧业生产设施的防风加固工作。 ",
+      "reading_order": 6,
+      "bbox_image_px": [
+        231.432,
+        752.978,
+        771.237,
+        782.228
+      ],
+      "source_refs": [
+        "pdf.line.p2.0009"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0007",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "制作人：唐强",
+      "text_tail": "制作人：唐强",
+      "reading_order": 7,
+      "bbox_image_px": [
+        589.475,
+        877.0,
+        775.625,
+        913.834
+      ],
+      "source_refs": []
+    },
+    {
+      "block_id": "candidate.block.p2.0009",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "签发人：阙龙凯",
+      "text_tail": "签发人：阙龙凯",
+      "reading_order": 8,
+      "bbox_image_px": [
+        187.663,
+        948.02,
+        806.946,
+        977.898
+      ],
+      "source_refs": [
+        "pdf.line.p2.0011"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1716 @@
+{
+  "status": "CHECK",
+  "sample_id": "rd_67c51d420056",
+  "page": 18,
+  "task_count": 3,
+  "trace_count": 2,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_67c51d420056",
+    "page": 18,
+    "revision": 3,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p18.0010",
+        "type": "image",
+        "bbox_image_px": [
+          187.618,
+          12.919,
+          1047.432,
+          161.153
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.image.p18.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p18.0006",
+          "mineru.block.p18.0007",
+          "mineru.block.p18.0008",
+          "mineru.block.p18.0009",
+          "paddle.block.p18.0000",
+          "paddle.block.p18.0001"
+        ],
+        "type_candidates": [
+          "image"
+        ],
+        "issues": [],
+        "bbox_pdf_pt": [
+          89.9998,
+          6.2009,
+          502.45,
+          77.3507
+        ],
+        "bbox_normalized": [
+          0.15118292,
+          0.00736545,
+          0.84402256,
+          0.09187742
+        ]
+      },
+      {
+        "block_id": "candidate.block.p18.0000",
+        "type": "title",
+        "bbox_image_px": [
+          187.827,
+          209.176,
+          484.785,
+          254.427
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p18.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p18.0000",
+          "paddle.block.p18.0002"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "IPsecVPN 可选模块",
+        "level": 3,
+        "bbox_pdf_pt": [
+          90.1,
+          100.4009,
+          232.5499,
+          122.1206
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.11925656,
+          0.39064061,
+          0.1450553
+        ]
+      },
+      {
+        "block_id": "candidate.block.p18.0001",
+        "type": "table_caption",
+        "bbox_image_px": [
+          489.371,
+          302.033,
+          752.037,
+          333.709
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p18.0001"
+        ],
+        "support_refs": [
+          "paddle.block.p18.0003"
+        ],
+        "type_candidates": [
+          "image_caption",
+          "table_caption",
+          "text",
+          "title"
+        ],
+        "issues": [],
+        "text": "表4 IPsecVPN 可选模块表",
+        "bbox_pdf_pt": [
+          234.7498,
+          144.9706,
+          360.7499,
+          160.1746
+        ],
+        "bbox_normalized": [
+          0.39433602,
+          0.17219669,
+          0.60599275,
+          0.19025599
+        ],
+        "parent_id": "candidate.block.p18.0002"
+      },
+      {
+        "block_id": "candidate.block.p18.0002",
+        "type": "table",
+        "bbox_image_px": [
+          195.123,
+          343.243,
+          1081.516,
+          482.414
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.line.p18.0002",
+          "pdf.line.p18.0003",
+          "pdf.line.p18.0004",
+          "pdf.line.p18.0005"
+        ],
+        "support_refs": [
+          "mineru.block.p18.0001",
+          "paddle.block.p18.0004",
+          "word.table.0004"
+        ],
+        "type_candidates": [
+          "table"
+        ],
+        "issues": [],
+        "html": "<table><tr><td>NSG-IPSecVPN-50</td><td>IPSEC VPN 软件模块,支持 50 条隧道。</td></tr><tr><td>NSG-IPSecVPN-100</td><td>IPSEC VPN 软件模块,支持 100 隧道。</td></tr></table>",
+        "text": "NSG-IPSecVPN-50\nIPSEC VPN 软件模块，支持50 条隧道。\nNSG-IPSecVPN-100\nIPSEC VPN 软件模块，支持100 隧道。",
+        "bbox_pdf_pt": [
+          93.5999,
+          164.7507,
+          518.8,
+          231.5504
+        ],
+        "bbox_normalized": [
+          0.15723046,
+          0.19569156,
+          0.87148751,
+          0.27503649
+        ],
+        "table_cell_geometry": [
+          {
+            "row": 0,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              195.12349999999998,
+              343.24300000000005,
+              455.496,
+              429.288
+            ],
+            "text": ""
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              455.496,
+              343.24300000000005,
+              1081.516,
+              429.288
+            ],
+            "text": ""
+          },
+          {
+            "row": 1,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              195.12349999999998,
+              429.288,
+              455.496,
+              482.4145
+            ],
+            "text": ""
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              455.496,
+              429.288,
+              1081.516,
+              482.4145
+            ],
+            "text": ""
+          }
+        ],
+        "table_grid_evidence": {
+          "rows": 2,
+          "cols": 2,
+          "physical_cells": 4,
+          "method": "pdf_ruled_line_segments"
+        },
+        "word_table_ref": "word.table.0004",
+        "word_table_match_score": 1.0,
+        "word_table_shape": [
+          2,
+          2
+        ],
+        "word_table_binding_scope": "table_fragment",
+        "word_row_range": [
+          0,
+          1
+        ],
+        "word_row_match_score": 1.0,
+        "cross_page_table": {
+          "document_table_identity": null,
+          "continues_block_id": null,
+          "continued_by_block_id": null,
+          "truncated_at_page_end": false,
+          "truncated_at_page_start": false,
+          "repeated_header": null,
+          "has_closing_rule": true,
+          "status": "PASS",
+          "method": "word_table_row_coverage_page_state",
+          "evidence_refs": [
+            "pdf.drawing.p18.0000",
+            "pdf.drawing.p18.0001",
+            "pdf.drawing.p18.0004",
+            "pdf.drawing.p18.0005",
+            "pdf.drawing.p18.0008",
+            "pdf.drawing.p18.0009",
+            "pdf.drawing.p18.0010",
+            "pdf.drawing.p18.0011",
+            "pdf.drawing.p18.0012",
+            "pdf.drawing.p18.0013"
+          ]
+        }
+      },
+      {
+        "block_id": "candidate.block.p18.0003",
+        "type": "title",
+        "bbox_image_px": [
+          187.827,
+          540.646,
+          466.857,
+          585.898
+        ],
+        "reading_order": 4,
+        "source_refs": [
+          "pdf.line.p18.0006"
+        ],
+        "support_refs": [
+          "mineru.block.p18.0002",
+          "paddle.block.p18.0005"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "SSL VPN 可选模块",
+        "level": 3,
+        "bbox_pdf_pt": [
+          90.1,
+          259.5008,
+          223.9499,
+          281.2209
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.30823603,
+          0.3761942,
+          0.33403535
+        ]
+      },
+      {
+        "block_id": "candidate.block.p18.0004",
+        "type": "table_caption",
+        "bbox_image_px": [
+          493.958,
+          633.504,
+          747.451,
+          665.18
+        ],
+        "reading_order": 5,
+        "source_refs": [
+          "pdf.line.p18.0007"
+        ],
+        "support_refs": [
+          "paddle.block.p18.0006"
+        ],
+        "type_candidates": [
+          "image_caption",
+          "table_caption",
+          "text",
+          "title"
+        ],
+        "issues": [],
+        "text": "表5 SSL VPN 可选模块表",
+        "bbox_pdf_pt": [
+          236.9502,
+          304.071,
+          358.55,
+          319.2749
+        ],
+        "bbox_normalized": [
+          0.39803223,
+          0.36117674,
+          0.60229734,
+          0.37923603
+        ],
+        "parent_id": "candidate.block.p18.0005"
+      },
+      {
+        "block_id": "candidate.block.p18.0005",
+        "type": "table",
+        "bbox_image_px": [
+          202.419,
+          674.714,
+          1089.021,
+          811.177
+        ],
+        "reading_order": 6,
+        "source_refs": [
+          "pdf.line.p18.0008",
+          "pdf.line.p18.0009",
+          "pdf.line.p18.0010",
+          "pdf.line.p18.0011"
+        ],
+        "support_refs": [
+          "mineru.block.p18.0003",
+          "paddle.block.p18.0007",
+          "word.table.0005"
+        ],
+        "type_candidates": [
+          "table"
+        ],
+        "issues": [],
+        "html": "<table><tr><td>NSG-SSLVPN-50</td><td>SSLVPN 软件模块,支持 50 个 SSLVPN 在线用户数。</td></tr><tr><td>NSG-SSLVPN-100</td><td>SSLVPN 软件模块,支持 100 个 SSLVPN 在线用户数。</td></tr></table>",
+        "text": "NSG-SSLVPN-50\nSSLVPN 软件模块，支持50 个SSLVPN 在线用户数。\nNSG-SSLVPN-100\nSSLVPN 软件模块，支持100 个SSLVPN 在线用户数。",
+        "bbox_pdf_pt": [
+          97.0998,
+          323.8511,
+          522.4001,
+          389.351
+        ],
+        "bbox_normalized": [
+          0.16310959,
+          0.38467161,
+          0.87753505,
+          0.46247263
+        ],
+        "table_cell_geometry": [
+          {
+            "row": 0,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              202.4195,
+              674.7135000000001,
+              455.7045,
+              758.0495000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              455.7045,
+              674.7135000000001,
+              1089.0210000000002,
+              758.0495000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 1,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              202.4195,
+              758.0495000000001,
+              455.7045,
+              811.1765
+            ],
+            "text": ""
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              455.7045,
+              758.0495000000001,
+              1089.0210000000002,
+              811.1765
+            ],
+            "text": ""
+          }
+        ],
+        "table_grid_evidence": {
+          "rows": 2,
+          "cols": 2,
+          "physical_cells": 4,
+          "method": "pdf_ruled_line_segments"
+        },
+        "word_table_ref": "word.table.0005",
+        "word_table_match_score": 1.0,
+        "word_table_shape": [
+          2,
+          2
+        ],
+        "word_table_binding_scope": "table_fragment",
+        "word_row_range": [
+          0,
+          1
+        ],
+        "word_row_match_score": 1.0,
+        "cross_page_table": {
+          "document_table_identity": null,
+          "continues_block_id": null,
+          "continued_by_block_id": null,
+          "truncated_at_page_end": false,
+          "truncated_at_page_start": false,
+          "repeated_header": null,
+          "has_closing_rule": true,
+          "status": "PASS",
+          "method": "word_table_row_coverage_page_state",
+          "evidence_refs": [
+            "pdf.drawing.p18.0002",
+            "pdf.drawing.p18.0003",
+            "pdf.drawing.p18.0006",
+            "pdf.drawing.p18.0007",
+            "pdf.drawing.p18.0014",
+            "pdf.drawing.p18.0015",
+            "pdf.drawing.p18.0016",
+            "pdf.drawing.p18.0017",
+            "pdf.drawing.p18.0018",
+            "pdf.drawing.p18.0019"
+          ]
+        }
+      },
+      {
+        "block_id": "candidate.block.p18.0006",
+        "type": "title",
+        "bbox_image_px": [
+          187.827,
+          876.804,
+          312.906,
+          922.056
+        ],
+        "reading_order": 7,
+        "source_refs": [
+          "pdf.line.p18.0012"
+        ],
+        "support_refs": [
+          "mineru.block.p18.0004",
+          "paddle.block.p18.0008"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "接口模块",
+        "level": 3,
+        "bbox_pdf_pt": [
+          90.1,
+          420.8508,
+          150.1001,
+          442.571
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.49988826,
+          0.25214021,
+          0.52568757
+        ]
+      },
+      {
+        "block_id": "candidate.block.p18.0007",
+        "type": "table_caption",
+        "bbox_image_px": [
+          541.905,
+          969.661,
+          699.504,
+          1001.338
+        ],
+        "reading_order": 8,
+        "source_refs": [
+          "pdf.line.p18.0013"
+        ],
+        "support_refs": [
+          "paddle.block.p18.0009"
+        ],
+        "type_candidates": [
+          "image_caption",
+          "table_caption",
+          "text",
+          "title"
+        ],
+        "issues": [],
+        "text": "表6接口模块表",
+        "bbox_pdf_pt": [
+          259.9502,
+          465.4206,
+          335.55,
+          480.625
+        ],
+        "bbox_normalized": [
+          0.43666801,
+          0.55282839,
+          0.56366156,
+          0.57088826
+        ],
+        "parent_id": "candidate.block.p18.0008"
+      },
+      {
+        "block_id": "candidate.block.p18.0008",
+        "type": "table",
+        "bbox_image_px": [
+          199.501,
+          1010.976,
+          1085.894,
+          1268.901
+        ],
+        "reading_order": 9,
+        "source_refs": [
+          "pdf.line.p18.0014",
+          "pdf.line.p18.0015",
+          "pdf.line.p18.0016",
+          "pdf.line.p18.0017",
+          "pdf.line.p18.0018",
+          "pdf.line.p18.0019",
+          "pdf.line.p18.0020",
+          "pdf.line.p18.0021",
+          "pdf.line.p18.0022"
+        ],
+        "support_refs": [
+          "mineru.block.p18.0005",
+          "paddle.block.p18.0010",
+          "word.table.0006"
+        ],
+        "type_candidates": [
+          "table"
+        ],
+        "issues": [],
+        "html": "<table><tr><td>GT-SFP-SX</td><td>千兆多模光口 SFP 模块,波长 850nm,有效传输距离 0.55km,LC 接口</td></tr><tr><td>GT-SFP-LX</td><td>千兆单模光口 SFP 模块,波长 1310nm,有效传输距离 10km,LC 接口</td></tr><tr><td>GT-SFP-ZX</td><td>千兆长距单模光口 SFP 模块,波长 1550nm,有效传输距离 80km,LC 接口</td></tr><tr><td>GT-SFP-T</td><td>千兆电口 SFP 模块,有效传输距离 100m,RJ45 接口</td></tr></table>",
+        "text": "GT-SFP-SX\n千兆多模光口SFP 模块，波长850nm，有效传输距离0.55km，LC 接口\nGT-SFP-LX\n千兆单模光口SFP 模块，波长1310nm，有效传输距离10km，LC 接口\n千兆长距单模光口SFP 模块，波长1550nm，有效传输距离80km，LC\nGT-SFP-ZX\n接口\nGT-SFP-T\n千兆电口SFP 模块，有效传输距离100m，RJ45 接口",
+        "bbox_pdf_pt": [
+          95.7,
+          485.2511,
+          520.9001,
+          609.0506
+        ],
+        "bbox_normalized": [
+          0.16075826,
+          0.57638312,
+          0.87501531,
+          0.72343273
+        ],
+        "table_cell_geometry": [
+          {
+            "row": 0,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              199.501,
+              1010.9755,
+              455.496,
+              1071.8110000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              455.496,
+              1010.9755,
+              1085.894,
+              1071.8110000000001
+            ],
+            "text": ""
+          },
+          {
+            "row": 1,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              199.501,
+              1071.8110000000001,
+              455.496,
+              1131.188
+            ],
+            "text": ""
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              455.496,
+              1071.8110000000001,
+              1085.894,
+              1131.188
+            ],
+            "text": ""
+          },
+          {
+            "row": 2,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              199.501,
+              1131.188,
+              455.496,
+              1212.6495
+            ],
+            "text": ""
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              455.496,
+              1131.188,
+              1085.894,
+              1212.6495
+            ],
+            "text": ""
+          },
+          {
+            "row": 3,
+            "col": 0,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              199.501,
+              1212.6495,
+              455.496,
+              1268.9015
+            ],
+            "text": ""
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "rowspan": 1,
+            "colspan": 1,
+            "bbox_image_px": [
+              455.496,
+              1212.6495,
+              1085.894,
+              1268.9015
+            ],
+            "text": ""
+          }
+        ],
+        "table_grid_evidence": {
+          "rows": 4,
+          "cols": 2,
+          "physical_cells": 8,
+          "method": "pdf_ruled_line_segments"
+        },
+        "word_table_ref": "word.table.0006",
+        "word_table_match_score": 0.948,
+        "word_table_shape": [
+          4,
+          2
+        ],
+        "word_table_binding_scope": "table_fragment",
+        "word_row_range": [
+          0,
+          3
+        ],
+        "word_row_match_score": 0.948,
+        "cross_page_table": {
+          "document_table_identity": null,
+          "continues_block_id": null,
+          "continued_by_block_id": null,
+          "truncated_at_page_end": false,
+          "truncated_at_page_start": false,
+          "repeated_header": null,
+          "has_closing_rule": true,
+          "status": "PASS",
+          "method": "word_table_row_coverage_page_state",
+          "evidence_refs": [
+            "pdf.drawing.p18.0020",
+            "pdf.drawing.p18.0021",
+            "pdf.drawing.p18.0022",
+            "pdf.drawing.p18.0023",
+            "pdf.drawing.p18.0024",
+            "pdf.drawing.p18.0025",
+            "pdf.drawing.p18.0026",
+            "pdf.drawing.p18.0027"
+          ]
+        }
+      },
+      {
+        "block_id": "candidate.block.p18.0009",
+        "type": "footer",
+        "bbox_image_px": [
+          388.996,
+          1618.206,
+          852.401,
+          1645.356
+        ],
+        "reading_order": 10,
+        "source_refs": [
+          "pdf.line.p18.0023"
+        ],
+        "support_refs": [
+          "mineru.block.p18.0010",
+          "paddle.block.p18.0011"
+        ],
+        "type_candidates": [
+          "footer"
+        ],
+        "issues": [],
+        "text": "© 奇安信集团 股票简称：奇安信 股票代码：688561",
+        "bbox_pdf_pt": [
+          186.6002,
+          776.711,
+          408.8942,
+          789.7425
+        ],
+        "bbox_normalized": [
+          0.31345367,
+          0.92258039,
+          0.68686624,
+          0.93805929
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "footer",
+          "repeat_count": 19,
+          "document_page_count": 19,
+          "at_expected_edge": true
+        }
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p18.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p18.0000",
+              "mineru.block.p18.0000",
+              "paddle.block.p18.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p18.0000",
+            "evidence_refs": [
+              "pdf.line.p18.0000"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p18.0000"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p18.0000",
+              "mineru.block.p18.0000",
+              "paddle.block.p18.0002"
+            ]
+          }
+        },
+        "candidate.block.p18.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p18.0001",
+              "paddle.block.p18.0003"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "paddle.block.p18.0003",
+            "evidence_refs": [
+              "pdf.line.p18.0001"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p18.0001"
+            ]
+          },
+          "parent_id": {
+            "status": "PASS",
+            "method": "caption_neighbour_binding",
+            "evidence_refs": [
+              "pdf.line.p18.0001",
+              "paddle.block.p18.0003"
+            ]
+          }
+        },
+        "candidate.block.p18.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "model_table_pdf_ruled_cell_matrix",
+            "evidence_refs": [
+              "mineru.block.p18.0001",
+              "paddle.block.p18.0004",
+              "pdf.line.p18.0002",
+              "pdf.line.p18.0003",
+              "pdf.line.p18.0004",
+              "pdf.line.p18.0005",
+              "pdf.drawing.p18.0008",
+              "pdf.drawing.p18.0009",
+              "pdf.drawing.p18.0010",
+              "pdf.drawing.p18.0011",
+              "pdf.drawing.p18.0012",
+              "pdf.drawing.p18.0013"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_ruled_line_segments_union",
+            "evidence_refs": [
+              "pdf.drawing.p18.0008",
+              "pdf.drawing.p18.0009",
+              "pdf.drawing.p18.0010",
+              "pdf.drawing.p18.0011",
+              "pdf.drawing.p18.0012",
+              "pdf.drawing.p18.0013"
+            ]
+          },
+          "html": {
+            "status": "PASS",
+            "method": "model_html_pdf_ruled_cell_matrix_exact",
+            "evidence_refs": [
+              "mineru.block.p18.0001",
+              "paddle.block.p18.0004",
+              "pdf.line.p18.0002",
+              "pdf.line.p18.0003",
+              "pdf.line.p18.0004",
+              "pdf.line.p18.0005",
+              "pdf.drawing.p18.0008",
+              "pdf.drawing.p18.0009",
+              "pdf.drawing.p18.0010",
+              "pdf.drawing.p18.0011",
+              "pdf.drawing.p18.0012",
+              "pdf.drawing.p18.0013"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p18.0002",
+              "pdf.line.p18.0003",
+              "pdf.line.p18.0004",
+              "pdf.line.p18.0005"
+            ]
+          },
+          "cross_page_table": {
+            "status": "PASS",
+            "method": "word_table_row_coverage_page_state",
+            "evidence_refs": [
+              "pdf.drawing.p18.0000",
+              "pdf.drawing.p18.0001",
+              "pdf.drawing.p18.0004",
+              "pdf.drawing.p18.0005",
+              "pdf.drawing.p18.0008",
+              "pdf.drawing.p18.0009",
+              "pdf.drawing.p18.0010",
+              "pdf.drawing.p18.0011",
+              "pdf.drawing.p18.0012",
+              "pdf.drawing.p18.0013"
+            ]
+          }
+        },
+        "candidate.block.p18.0003": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p18.0006",
+              "mineru.block.p18.0002",
+              "paddle.block.p18.0005"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p18.0002",
+            "evidence_refs": [
+              "pdf.line.p18.0006"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p18.0006"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p18.0006",
+              "mineru.block.p18.0002",
+              "paddle.block.p18.0005"
+            ]
+          }
+        },
+        "candidate.block.p18.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p18.0007",
+              "paddle.block.p18.0006"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "paddle.block.p18.0006",
+            "evidence_refs": [
+              "pdf.line.p18.0007"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p18.0007"
+            ]
+          },
+          "parent_id": {
+            "status": "PASS",
+            "method": "caption_neighbour_binding",
+            "evidence_refs": [
+              "pdf.line.p18.0007",
+              "paddle.block.p18.0006"
+            ]
+          }
+        },
+        "candidate.block.p18.0005": {
+          "type": {
+            "status": "PASS",
+            "method": "model_table_pdf_ruled_cell_matrix",
+            "evidence_refs": [
+              "mineru.block.p18.0003",
+              "paddle.block.p18.0007",
+              "pdf.line.p18.0008",
+              "pdf.line.p18.0009",
+              "pdf.line.p18.0010",
+              "pdf.line.p18.0011",
+              "pdf.drawing.p18.0014",
+              "pdf.drawing.p18.0015",
+              "pdf.drawing.p18.0016",
+              "pdf.drawing.p18.0017",
+              "pdf.drawing.p18.0018",
+              "pdf.drawing.p18.0019"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_ruled_line_segments_union",
+            "evidence_refs": [
+              "pdf.drawing.p18.0014",
+              "pdf.drawing.p18.0015",
+              "pdf.drawing.p18.0016",
+              "pdf.drawing.p18.0017",
+              "pdf.drawing.p18.0018",
+              "pdf.drawing.p18.0019"
+            ]
+          },
+          "html": {
+            "status": "PASS",
+            "method": "model_html_pdf_ruled_cell_matrix_exact",
+            "evidence_refs": [
+              "mineru.block.p18.0003",
+              "paddle.block.p18.0007",
+              "pdf.line.p18.0008",
+              "pdf.line.p18.0009",
+              "pdf.line.p18.0010",
+              "pdf.line.p18.0011",
+              "pdf.drawing.p18.0014",
+              "pdf.drawing.p18.0015",
+              "pdf.drawing.p18.0016",
+              "pdf.drawing.p18.0017",
+              "pdf.drawing.p18.0018",
+              "pdf.drawing.p18.0019"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p18.0008",
+              "pdf.line.p18.0009",
+              "pdf.line.p18.0010",
+              "pdf.line.p18.0011"
+            ]
+          },
+          "cross_page_table": {
+            "status": "PASS",
+            "method": "word_table_row_coverage_page_state",
+            "evidence_refs": [
+              "pdf.drawing.p18.0002",
+              "pdf.drawing.p18.0003",
+              "pdf.drawing.p18.0006",
+              "pdf.drawing.p18.0007",
+              "pdf.drawing.p18.0014",
+              "pdf.drawing.p18.0015",
+              "pdf.drawing.p18.0016",
+              "pdf.drawing.p18.0017",
+              "pdf.drawing.p18.0018",
+              "pdf.drawing.p18.0019"
+            ]
+          }
+        },
+        "candidate.block.p18.0006": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p18.0012",
+              "mineru.block.p18.0004",
+              "paddle.block.p18.0008"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p18.0004",
+            "evidence_refs": [
+              "pdf.line.p18.0012"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p18.0012"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p18.0012",
+              "mineru.block.p18.0004",
+              "paddle.block.p18.0008"
+            ]
+          }
+        },
+        "candidate.block.p18.0007": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p18.0013",
+              "paddle.block.p18.0009"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "paddle.block.p18.0009",
+            "evidence_refs": [
+              "pdf.line.p18.0013"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p18.0013"
+            ]
+          },
+          "parent_id": {
+            "status": "PASS",
+            "method": "caption_neighbour_binding",
+            "evidence_refs": [
+              "pdf.line.p18.0013",
+              "paddle.block.p18.0009"
+            ]
+          }
+        },
+        "candidate.block.p18.0008": {
+          "type": {
+            "status": "PASS",
+            "method": "model_table_pdf_ruled_cell_matrix",
+            "evidence_refs": [
+              "mineru.block.p18.0005",
+              "paddle.block.p18.0010",
+              "pdf.line.p18.0014",
+              "pdf.line.p18.0015",
+              "pdf.line.p18.0016",
+              "pdf.line.p18.0017",
+              "pdf.line.p18.0018",
+              "pdf.line.p18.0019",
+              "pdf.line.p18.0020",
+              "pdf.line.p18.0021",
+              "pdf.line.p18.0022",
+              "pdf.drawing.p18.0020",
+              "pdf.drawing.p18.0021",
+              "pdf.drawing.p18.0022",
+              "pdf.drawing.p18.0023",
+              "pdf.drawing.p18.0024",
+              "pdf.drawing.p18.0025",
+              "pdf.drawing.p18.0026",
+              "pdf.drawing.p18.0027"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_ruled_line_segments_union",
+            "evidence_refs": [
+              "pdf.drawing.p18.0020",
+              "pdf.drawing.p18.0021",
+              "pdf.drawing.p18.0022",
+              "pdf.drawing.p18.0023",
+              "pdf.drawing.p18.0024",
+              "pdf.drawing.p18.0025",
+              "pdf.drawing.p18.0026",
+              "pdf.drawing.p18.0027"
+            ]
+          },
+          "html": {
+            "status": "PASS",
+            "method": "model_html_pdf_ruled_cell_matrix_exact",
+            "evidence_refs": [
+              "mineru.block.p18.0005",
+              "paddle.block.p18.0010",
+              "pdf.line.p18.0014",
+              "pdf.line.p18.0015",
+              "pdf.line.p18.0016",
+              "pdf.line.p18.0017",
+              "pdf.line.p18.0018",
+              "pdf.line.p18.0019",
+              "pdf.line.p18.0020",
+              "pdf.line.p18.0021",
+              "pdf.line.p18.0022",
+              "pdf.drawing.p18.0020",
+              "pdf.drawing.p18.0021",
+              "pdf.drawing.p18.0022",
+              "pdf.drawing.p18.0023",
+              "pdf.drawing.p18.0024",
+              "pdf.drawing.p18.0025",
+              "pdf.drawing.p18.0026",
+              "pdf.drawing.p18.0027"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p18.0014",
+              "pdf.line.p18.0015",
+              "pdf.line.p18.0016",
+              "pdf.line.p18.0017",
+              "pdf.line.p18.0018",
+              "pdf.line.p18.0019",
+              "pdf.line.p18.0020",
+              "pdf.line.p18.0021",
+              "pdf.line.p18.0022"
+            ]
+          },
+          "cross_page_table": {
+            "status": "PASS",
+            "method": "word_table_row_coverage_page_state",
+            "evidence_refs": [
+              "pdf.drawing.p18.0020",
+              "pdf.drawing.p18.0021",
+              "pdf.drawing.p18.0022",
+              "pdf.drawing.p18.0023",
+              "pdf.drawing.p18.0024",
+              "pdf.drawing.p18.0025",
+              "pdf.drawing.p18.0026",
+              "pdf.drawing.p18.0027"
+            ]
+          }
+        },
+        "candidate.block.p18.0009": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": [
+              "mineru.block.p18.0010",
+              "paddle.block.p18.0011"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p18.0010",
+            "evidence_refs": [
+              "pdf.line.p18.0023"
+            ]
+          },
+          "text": {
+            "status": "CHECK",
+            "method": "pdf_text_unusable_model_text_kept",
+            "evidence_refs": [
+              "pdf.line.p18.0023"
+            ]
+          }
+        },
+        "candidate.block.p18.0010": {
+          "type": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p18.0000",
+              "mineru.block.p18.0006",
+              "mineru.block.p18.0007",
+              "mineru.block.p18.0008",
+              "mineru.block.p18.0009",
+              "paddle.block.p18.0000",
+              "paddle.block.p18.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p18.0000",
+              "mineru.block.p18.0006",
+              "mineru.block.p18.0007",
+              "mineru.block.p18.0008",
+              "mineru.block.p18.0009",
+              "paddle.block.p18.0000",
+              "paddle.block.p18.0001"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [
+      {
+        "field": "document_relation",
+        "issue": "document_relation returned no valid decision after 3 attempts: document relation response has invalid boundary_before [json:invalid_content:None:569chars; plain:invalid_content:None:462chars; plain_compact_no_reasoning:invalid_content:None:480chars]",
+        "target": null,
+        "task_id": "rd_67c51d420056.p18.document_relation.1",
+        "evidence_refs": []
+      }
+    ],
+    "operation_log": [
+      {
+        "task_id": "rd_67c51d420056.p18.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p18.0000",
+            "type": "title",
+            "level": 3,
+            "evidence_refs": [
+              "pdf.line.p18.0000",
+              "mineru.block.p18.0000",
+              "paddle.block.p18.0002"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p18.0001",
+            "type": "table_caption",
+            "parent_id": "candidate.block.p18.0002",
+            "evidence_refs": [
+              "pdf.line.p18.0001",
+              "paddle.block.p18.0003"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p18.0003",
+            "type": "title",
+            "level": 3,
+            "evidence_refs": [
+              "pdf.line.p18.0006",
+              "mineru.block.p18.0002",
+              "paddle.block.p18.0005"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p18.0004",
+            "type": "table_caption",
+            "parent_id": "candidate.block.p18.0005",
+            "evidence_refs": [
+              "pdf.line.p18.0007",
+              "paddle.block.p18.0006"
+            ]
+          }
+        ],
+        "unresolved": []
+      },
+      {
+        "task_id": "rd_67c51d420056.p18.semantic.2",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p18.0006",
+            "type": "title",
+            "level": 3,
+            "evidence_refs": [
+              "pdf.line.p18.0012",
+              "mineru.block.p18.0004",
+              "paddle.block.p18.0008"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p18.0007",
+            "type": "table_caption",
+            "parent_id": "candidate.block.p18.0008",
+            "evidence_refs": [
+              "pdf.line.p18.0013",
+              "paddle.block.p18.0009"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "CHECK",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 1,
+    "unresolved_field_count": 1,
+    "unresolved_fields": [
+      {
+        "block_id": "candidate.block.p18.0009",
+        "field": "text",
+        "status": "CHECK"
+      }
+    ],
+    "required_evidence": 24,
+    "claimed_required_evidence": 24,
+    "errors": []
+  },
+  "input_sha256": "8b0406b95b0ef56b22f4de9a05b87f4fbb18d8e21a7796916271960c8b93ef92",
+  "first_pass_title_context": {
+    "confirmed": [
+      {
+        "block_id": "candidate.block.p18.0000",
+        "page": 18,
+        "text": "IPsecVPN 可选模块",
+        "level": 3,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p18.0003",
+        "page": 18,
+        "text": "SSL VPN 可选模块",
+        "level": 3,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p18.0006",
+        "page": 18,
+        "text": "接口模块",
+        "level": 3,
+        "status": "provisional_model_decision"
+      }
+    ],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p18.0002",
+      "type": "table",
+      "type_candidates": [
+        "table"
+      ],
+      "level": null,
+      "text": "NSG-IPSecVPN-50\nIPSEC VPN 软件模块，支持50 条隧道。\nNSG-IPSecVPN-100\nIPSEC VPN 软件模块，支持100 隧道。",
+      "text_tail": "NSG-IPSecVPN-50\nIPSEC VPN 软件模块，支持50 条隧道。\nNSG-IPSecVPN-100\nIPSEC VPN 软件模块，支持100 隧道。",
+      "reading_order": 3,
+      "bbox_image_px": [
+        195.123,
+        343.243,
+        1081.516,
+        482.414
+      ],
+      "source_refs": [
+        "pdf.line.p18.0002",
+        "pdf.line.p18.0003",
+        "pdf.line.p18.0004",
+        "pdf.line.p18.0005"
+      ],
+      "cross_page_table": {
+        "document_table_identity": null,
+        "continues_block_id": null,
+        "continued_by_block_id": null,
+        "truncated_at_page_end": false,
+        "truncated_at_page_start": false,
+        "repeated_header": null,
+        "has_closing_rule": true,
+        "status": "PASS",
+        "method": "word_table_row_coverage_page_state",
+        "evidence_refs": [
+          "pdf.drawing.p18.0000",
+          "pdf.drawing.p18.0001",
+          "pdf.drawing.p18.0004",
+          "pdf.drawing.p18.0005",
+          "pdf.drawing.p18.0008",
+          "pdf.drawing.p18.0009",
+          "pdf.drawing.p18.0010",
+          "pdf.drawing.p18.0011",
+          "pdf.drawing.p18.0012",
+          "pdf.drawing.p18.0013"
+        ]
+      },
+      "word_table_ref": "word.table.0004",
+      "word_row_range": [
+        0,
+        1
+      ],
+      "word_table_shape": [
+        2,
+        2
+      ],
+      "table_content": [
+        "<table><tr><td>NSG-IPSecVPN-50</td><td>IPSEC VPN 软件模块,支持 50 条隧道。</td></tr><tr><td>NSG-IPSecVPN-100</td><td>IPSEC VPN 软件模块,支持 100 隧道。</td></tr></table>",
+        "<table><tr><td>NSG-IPSecVPN-50</td><td>IPSEC VPN 软件模块，支持 50 条隧道。</td></tr><tr><td>NSG-IPSecVPN-100</td><td>IPSEC VPN 软件模块，支持 100 隧道。</td></tr></table>"
+      ],
+      "column_boundaries": [
+        195.1,
+        455.5,
+        1081.5
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0003",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 3,
+      "text": "SSL VPN 可选模块",
+      "text_tail": "SSL VPN 可选模块",
+      "reading_order": 4,
+      "bbox_image_px": [
+        187.827,
+        540.646,
+        466.857,
+        585.898
+      ],
+      "source_refs": [
+        "pdf.line.p18.0006"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0004",
+      "type": "table_caption",
+      "type_candidates": [
+        "image_caption",
+        "table_caption",
+        "text",
+        "title"
+      ],
+      "level": null,
+      "text": "表5 SSL VPN 可选模块表",
+      "text_tail": "表5 SSL VPN 可选模块表",
+      "reading_order": 5,
+      "bbox_image_px": [
+        493.958,
+        633.504,
+        747.451,
+        665.18
+      ],
+      "source_refs": [
+        "pdf.line.p18.0007"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0005",
+      "type": "table",
+      "type_candidates": [
+        "table"
+      ],
+      "level": null,
+      "text": "NSG-SSLVPN-50\nSSLVPN 软件模块，支持50 个SSLVPN 在线用户数。\nNSG-SSLVPN-100\nSSLVPN 软件模块，支持100 个SSLVPN 在线用户数。",
+      "text_tail": "NSG-SSLVPN-50\nSSLVPN 软件模块，支持50 个SSLVPN 在线用户数。\nNSG-SSLVPN-100\nSSLVPN 软件模块，支持100 个SSLVPN 在线用户数。",
+      "reading_order": 6,
+      "bbox_image_px": [
+        202.419,
+        674.714,
+        1089.021,
+        811.177
+      ],
+      "source_refs": [
+        "pdf.line.p18.0008",
+        "pdf.line.p18.0009",
+        "pdf.line.p18.0010",
+        "pdf.line.p18.0011"
+      ],
+      "cross_page_table": {
+        "document_table_identity": null,
+        "continues_block_id": null,
+        "continued_by_block_id": null,
+        "truncated_at_page_end": false,
+        "truncated_at_page_start": false,
+        "repeated_header": null,
+        "has_closing_rule": true,
+        "status": "PASS",
+        "method": "word_table_row_coverage_page_state",
+        "evidence_refs": [
+          "pdf.drawing.p18.0002",
+          "pdf.drawing.p18.0003",
+          "pdf.drawing.p18.0006",
+          "pdf.drawing.p18.0007",
+          "pdf.drawing.p18.0014",
+          "pdf.drawing.p18.0015",
+          "pdf.drawing.p18.0016",
+          "pdf.drawing.p18.0017",
+          "pdf.drawing.p18.0018",
+          "pdf.drawing.p18.0019"
+        ]
+      },
+      "word_table_ref": "word.table.0005",
+      "word_row_range": [
+        0,
+        1
+      ],
+      "word_table_shape": [
+        2,
+        2
+      ],
+      "table_content": [
+        "<table><tr><td>NSG-SSLVPN-50</td><td>SSLVPN 软件模块,支持 50 个 SSLVPN 在线用户数。</td></tr><tr><td>NSG-SSLVPN-100</td><td>SSLVPN 软件模块,支持 100 个 SSLVPN 在线用户数。</td></tr></table>",
+        "<table><tr><td>NSG-SSLVPN-50</td><td>SSLVPN 软件模块，支持 50 个 SSLVPN 在线用户数。</td></tr><tr><td>NSG-SSLVPN-100</td><td>SSLVPN 软件模块，支持 100 个 SSLVPN 在线用户数。</td></tr></table>"
+      ],
+      "column_boundaries": [
+        202.4,
+        455.7,
+        1089.0
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0006",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 3,
+      "text": "接口模块",
+      "text_tail": "接口模块",
+      "reading_order": 7,
+      "bbox_image_px": [
+        187.827,
+        876.804,
+        312.906,
+        922.056
+      ],
+      "source_refs": [
+        "pdf.line.p18.0012"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0007",
+      "type": "table_caption",
+      "type_candidates": [
+        "image_caption",
+        "table_caption",
+        "text",
+        "title"
+      ],
+      "level": null,
+      "text": "表6接口模块表",
+      "text_tail": "表6接口模块表",
+      "reading_order": 8,
+      "bbox_image_px": [
+        541.905,
+        969.661,
+        699.504,
+        1001.338
+      ],
+      "source_refs": [
+        "pdf.line.p18.0013"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0008",
+      "type": "table",
+      "type_candidates": [
+        "table"
+      ],
+      "level": null,
+      "text": "GT-SFP-SX\n千兆多模光口SFP 模块，波长850nm，有效传输距离0.55km，LC 接口\nGT-SFP-LX\n千兆单模光口SFP 模块，波长1310nm，有效传输距离10km，LC 接口\n千兆长距单模光口SFP 模块，波长1550nm，有效传输距离80km，LC\nGT-SFP-ZX\n接口\nGT-SFP-T\n千兆电口SFP 模块，有效传输距离100m，RJ45 接口",
+      "text_tail": "GT-SFP-SX\n千兆多模光口SFP 模块，波长850nm，有效传输距离0.55km，LC 接口\nGT-SFP-LX\n千兆单模光口SFP 模块，波长1310nm，有效传输距离10km，LC 接口\n千兆长距单模光口SFP 模块，波长1550nm，有效传输距离80km，LC\nGT-SFP-ZX\n接口\nGT-SFP-T\n千兆电口SFP 模块，有效传输距离100m，RJ45 接口",
+      "reading_order": 9,
+      "bbox_image_px": [
+        199.501,
+        1010.976,
+        1085.894,
+        1268.901
+      ],
+      "source_refs": [
+        "pdf.line.p18.0014",
+        "pdf.line.p18.0015",
+        "pdf.line.p18.0016",
+        "pdf.line.p18.0017",
+        "pdf.line.p18.0018",
+        "pdf.line.p18.0019",
+        "pdf.line.p18.0020",
+        "pdf.line.p18.0021",
+        "pdf.line.p18.0022"
+      ],
+      "cross_page_table": {
+        "document_table_identity": null,
+        "continues_block_id": null,
+        "continued_by_block_id": null,
+        "truncated_at_page_end": false,
+        "truncated_at_page_start": false,
+        "repeated_header": null,
+        "has_closing_rule": true,
+        "status": "PASS",
+        "method": "word_table_row_coverage_page_state",
+        "evidence_refs": [
+          "pdf.drawing.p18.0020",
+          "pdf.drawing.p18.0021",
+          "pdf.drawing.p18.0022",
+          "pdf.drawing.p18.0023",
+          "pdf.drawing.p18.0024",
+          "pdf.drawing.p18.0025",
+          "pdf.drawing.p18.0026",
+          "pdf.drawing.p18.0027"
+        ]
+      },
+      "word_table_ref": "word.table.0006",
+      "word_row_range": [
+        0,
+        3
+      ],
+      "word_table_shape": [
+        4,
+        2
+      ],
+      "table_content": [
+        "<table><tr><td>GT-SFP-SX</td><td>千兆多模光口 SFP 模块,波长 850nm,有效传输距离 0.55km,LC 接口</td></tr><tr><td>GT-SFP-LX</td><td>千兆单模光口 SFP 模块,波长 1310nm,有效传输距离 10km,LC 接口</td></tr><tr><td>GT-SFP-ZX</td><td>千兆长距单模光口 SFP 模块,波长 1550nm,有效传输距离 80km,LC 接口</td></tr><tr><td>GT-SFP-T</td><td>千兆电口 SFP 模块,有效传输距离 100m,RJ45 接口</td></tr></table>",
+        "<table><tr><td>GT-SFP-SX</td><td>千兆多模光口 SFP 模块，波长 850nm，有效传输距离 0.55km，LC 接口</td></tr><tr><td>GT-SFP-LX</td><td>千兆单模光口 SFP 模块，波长 1310nm，有效传输距离 10km，LC 接口</td></tr><tr><td>GT-SFP-ZX</td><td>千兆长距单模光口 SFP 模块，波长 1550nm，有效传输距离 80km，LC 接口</td></tr><tr><td>GT-SFP-T</td><td>千兆电口 SFP 模块，有效传输距离 100m，RJ45 接口</td></tr></table>"
+      ],
+      "column_boundaries": [
+        199.5,
+        455.5,
+        1085.9
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0009",
+      "type": "footer",
+      "type_candidates": [
+        "footer"
+      ],
+      "level": null,
+      "text": "© 奇安信集团 股票简称：奇安信 股票代码：688561",
+      "text_tail": "© 奇安信集团 股票简称：奇安信 股票代码：688561",
+      "reading_order": 10,
+      "bbox_image_px": [
+        388.996,
+        1618.206,
+        852.401,
+        1645.356
+      ],
+      "source_refs": [
+        "pdf.line.p18.0023"
+      ]
+    }
+  ]
+}

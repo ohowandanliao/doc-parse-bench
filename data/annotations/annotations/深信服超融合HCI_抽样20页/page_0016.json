@@ -1,0 +1,974 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "深信服超融合HCI_抽样20页",
+  "page": 16,
+  "annotator": "anonymous",
+  "revision": 4,
+  "updated_at": "2026-10-26T07:42:23+00:00",
+  "base_signature_at_write": "bc9d2ee22fa252d2",
+  "signature": "6c97bd5f59480bc8",
+  "chain_blocks": 21,
+  "annotated_blocks": 21,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p16.0014",
+      "at": "2026-10-26T07:40:57+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p16.0016",
+      "at": "2026-10-26T07:41:01+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p16.0017",
+      "at": "2026-10-26T07:41:03+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p16.0016",
+      "at": "2026-10-26T07:42:23+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p16.0001",
+      "type": "header",
+      "text": "深信服_超融合HCI_HCI 6.11.1_安装部署",
+      "bbox_image_px": [
+        36,
+        9,
+        450,
+        42
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        36.0,
+        9.0,
+        450.0,
+        42.0
+      ],
+      "bbox_normalized": [
+        0.02177858,
+        0.0038478,
+        0.2722323,
+        0.01795639
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0002",
+      "type": "header",
+      "text": "密级：公开",
+      "bbox_image_px": [
+        1494,
+        9,
+        1613,
+        40
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1494.0,
+        9.0,
+        1613.0,
+        40.0
+      ],
+      "bbox_normalized": [
+        0.90381125,
+        0.0038478,
+        0.97580157,
+        0.01710133
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0003",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        169,
+        129,
+        1230,
+        533
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        169.0,
+        129.0,
+        1230.0,
+        533.0
+      ],
+      "bbox_normalized": [
+        0.10223835,
+        0.05515177,
+        0.74410163,
+        0.22787516
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0004",
+      "type": "title",
+      "text": "HCI虚拟化系统安装",
+      "bbox_image_px": [
+        94,
+        592,
+        483,
+        646
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "level": 2,
+      "bbox_pdf_pt": [
+        94.0,
+        592.0,
+        483.0,
+        646.0
+      ],
+      "bbox_normalized": [
+        0.0568663,
+        0.25309962,
+        0.29219601,
+        0.2761864
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0005",
+      "type": "title",
+      "text": "aServer一体机",
+      "bbox_image_px": [
+        93,
+        690,
+        332,
+        730
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "level": 3,
+      "bbox_pdf_pt": [
+        93.0,
+        690.0,
+        332.0,
+        730.0
+      ],
+      "bbox_normalized": [
+        0.05626134,
+        0.29499786,
+        0.20084694,
+        0.31209919
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0006",
+      "type": "text",
+      "text": "aServer 一体机出厂时已预装超融合操作系统，并设置 ETH0 接口为管理接口，默认 IP 地址是 10.250.0.7/24 。使用 PC 配置同网段 IP 地址，直连 ETH0 口，用浏览器打开 https://10.250.0.7/ 可以登录 aServer 一体机的控制台。",
+      "bbox_image_px": [
+        157,
+        772,
+        1554,
+        908
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        157.0,
+        772.0,
+        1554.0,
+        908.0
+      ],
+      "bbox_normalized": [
+        0.09497883,
+        0.33005558,
+        0.94010889,
+        0.38820009
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0007",
+      "type": "text",
+      "text": "默认的管理员账号和密码均为 admin ，首次登录会提示修改默认密码，使用一个月后强制修改默认密码。",
+      "bbox_image_px": [
+        157,
+        945,
+        1508,
+        985
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        157.0,
+        945.0,
+        1508.0,
+        985.0
+      ],
+      "bbox_normalized": [
+        0.09497883,
+        0.40401881,
+        0.9122807,
+        0.42112014
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0008",
+      "type": "text",
+      "text": "首次登录成功后会提示修改默认 IP 地址。如果有多台 aServer 主机，需要在组建集群之前分别登录以修改默认 IP 地址，且要求 IP 地址在同网段。",
+      "bbox_image_px": [
+        157,
+        1022,
+        1554,
+        1109
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        157.0,
+        1022.0,
+        1554.0,
+        1109.0
+      ],
+      "bbox_normalized": [
+        0.09497883,
+        0.43693886,
+        0.94010889,
+        0.47413425
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0009",
+      "type": "text",
+      "text": "aServer 一体机经过签名处理，只能使用具有签名的磁盘（原厂发货），如果一体机插入第三方磁盘，在虚拟存储中不能识别使用，只能用于本地存储。",
+      "bbox_image_px": [
+        157,
+        1148,
+        1569,
+        1233
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        157.0,
+        1148.0,
+        1569.0,
+        1233.0
+      ],
+      "bbox_normalized": [
+        0.09497883,
+        0.49080804,
+        0.9491833,
+        0.52714835
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0010",
+      "type": "text",
+      "text": "使用了虚拟存储时，不支持删除主机，禁止将集群拆开后把主机拿出去单独使用。",
+      "bbox_image_px": [
+        159,
+        1272,
+        1200,
+        1310
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        159.0,
+        1272.0,
+        1200.0,
+        1310.0
+      ],
+      "bbox_normalized": [
+        0.09618875,
+        0.54382215,
+        0.72595281,
+        0.56006841
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0011",
+      "type": "text",
+      "text": "一体机不可重装系统，重装系统后需要对主机和磁盘重新签名。",
+      "bbox_image_px": [
+        187,
+        1350,
+        997,
+        1387
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        187.0,
+        1350.0,
+        997.0,
+        1387.0
+      ],
+      "bbox_normalized": [
+        0.11312765,
+        0.57716973,
+        0.6031458,
+        0.59298846
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0012",
+      "type": "text",
+      "text": "一体机磁盘不要进行低级格式化，格式化后需要重新签名。",
+      "bbox_image_px": [
+        187,
+        1427,
+        939,
+        1464
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        187.0,
+        1427.0,
+        939.0,
+        1464.0
+      ],
+      "bbox_normalized": [
+        0.11312765,
+        0.61008978,
+        0.56805808,
+        0.62590851
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0013",
+      "type": "text",
+      "text": "配置 IPMI 接口方法请参考下面 “BIOS 配置” 章节。",
+      "bbox_image_px": [
+        157,
+        1504,
+        866,
+        1541
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        157.0,
+        1504.0,
+        866.0,
+        1541.0
+      ],
+      "bbox_normalized": [
+        0.09497883,
+        0.64300983,
+        0.52389595,
+        0.65882856
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0014",
+      "type": "title",
+      "text": "第三方服务器",
+      "bbox_image_px": [
+        94,
+        1586,
+        307,
+        1628
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "level": 3,
+      "bbox_pdf_pt": [
+        94.0,
+        1586.0,
+        307.0,
+        1628.0
+      ],
+      "bbox_normalized": [
+        0.0568663,
+        0.67806755,
+        0.18572293,
+        0.69602394
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0015",
+      "type": "text",
+      "text": "第三方服务器安装系统可以使用 IPMI 进行 ISO 安装和 U 盘安装两种方式。两种方式的区别主要在于挂载镜像部分，安装部分是完全相同的。",
+      "bbox_image_px": [
+        157,
+        1670,
+        1570,
+        1757
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "bbox_pdf_pt": [
+        157.0,
+        1670.0,
+        1570.0,
+        1757.0
+      ],
+      "bbox_normalized": [
+        0.09497883,
+        0.71398033,
+        0.94978826,
+        0.75117572
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0016",
+      "type": "text",
+      "text": "服务器配置",
+      "bbox_image_px": [
+        94,
+        1803,
+        248,
+        1841
+      ],
+      "source_refs": [],
+      "reading_order": 15,
+      "bbox_pdf_pt": [
+        94.0,
+        1803.0,
+        248.0,
+        1841.0
+      ],
+      "bbox_normalized": [
+        0.0568663,
+        0.77084224,
+        0.15003025,
+        0.7870885
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0017",
+      "type": "text",
+      "text": "硬件配置要求",
+      "bbox_image_px": [
+        159,
+        1888,
+        344,
+        1925
+      ],
+      "source_refs": [],
+      "reading_order": 16,
+      "bbox_pdf_pt": [
+        159.0,
+        1888.0,
+        344.0,
+        1925.0
+      ],
+      "bbox_normalized": [
+        0.09618875,
+        0.80718256,
+        0.20810647,
+        0.82300128
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0018",
+      "type": "text",
+      "text": "使用第三方服务器安装超融合时，要求每台主机硬件必须满足以下最低配置要求。为了保证最佳使用效果，建议按推荐配置选配服务器硬件。",
+      "bbox_image_px": [
+        157,
+        1965,
+        1569,
+        2051
+      ],
+      "source_refs": [],
+      "reading_order": 17,
+      "bbox_pdf_pt": [
+        157.0,
+        1965.0,
+        1569.0,
+        2051.0
+      ],
+      "bbox_normalized": [
+        0.09497883,
+        0.84010261,
+        0.9491833,
+        0.87687046
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0019",
+      "type": "text",
+      "text": "注意",
+      "bbox_image_px": [
+        160,
+        2084,
+        286,
+        2131
+      ],
+      "source_refs": [],
+      "reading_order": 18,
+      "bbox_pdf_pt": [
+        160.0,
+        2084.0,
+        286.0,
+        2131.0
+      ],
+      "bbox_normalized": [
+        0.09679371,
+        0.89097905,
+        0.17301875,
+        0.91107311
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0020",
+      "type": "footer",
+      "text": "版权所有：深信服科技股份有限公司",
+      "bbox_image_px": [
+        36,
+        2266,
+        398,
+        2297
+      ],
+      "source_refs": [],
+      "reading_order": 19,
+      "bbox_pdf_pt": [
+        36.0,
+        2266.0,
+        398.0,
+        2297.0
+      ],
+      "bbox_normalized": [
+        0.02177858,
+        0.96879008,
+        0.24077435,
+        0.98204361
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0021",
+      "type": "page_number",
+      "text": "第16页",
+      "bbox_image_px": [
+        1537,
+        2266,
+        1613,
+        2297
+      ],
+      "source_refs": [],
+      "reading_order": 20,
+      "bbox_pdf_pt": [
+        1537.0,
+        2266.0,
+        1613.0,
+        2297.0
+      ],
+      "bbox_normalized": [
+        0.92982456,
+        0.96879008,
+        0.97580157,
+        0.98204361
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p16.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0016": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0017": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0018": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0019": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0020": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0021": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

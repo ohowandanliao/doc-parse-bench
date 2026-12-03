@@ -1,0 +1,284 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_567fbc16",
+  "page": 37,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-10-24T07:20:30+00:00",
+  "base_signature_at_write": "8e3a144eee3e8774",
+  "signature": "1087ed4bbf0daed9",
+  "chain_blocks": 5,
+  "annotated_blocks": 5,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p37.0005",
+      "at": "2026-10-24T07:20:12+00:00",
+      "fields": [
+        "order 5→2"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p37.0002",
+      "at": "2026-10-24T07:20:17+00:00",
+      "fields": [
+        "type",
+        "table_caption→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p37.0003",
+      "at": "2026-10-24T07:20:30+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p37.0001",
+      "type": "header",
+      "text": "INNER MONGOLIA YILI INDUSTRIAL GROUP CO.,LTD.",
+      "bbox_image_px": [
+        78,
+        29,
+        794,
+        62
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        78.0,
+        29.0,
+        794.0,
+        62.0
+      ],
+      "bbox_normalized": [
+        0.04588235,
+        0.01318182,
+        0.46705882,
+        0.02818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p37.0005",
+      "type": "table_caption",
+      "text": "现金流量表",
+      "bbox_image_px": [
+        634,
+        90,
+        879,
+        145
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "parent_id": "candidate.block.p37.0003",
+      "bbox_pdf_pt": [
+        634.0,
+        90.0,
+        879.0,
+        145.0
+      ],
+      "bbox_normalized": [
+        0.37294118,
+        0.04090909,
+        0.51705882,
+        0.06590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p37.0002",
+      "type": "text",
+      "text": "单位：（人民币）元",
+      "bbox_image_px": [
+        1192,
+        187,
+        1501,
+        229
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        1192.0,
+        187.0,
+        1501.0,
+        229.0
+      ],
+      "bbox_normalized": [
+        0.70117647,
+        0.085,
+        0.88294118,
+        0.10409091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p37.0003",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>项目</td><td>合并</td><td>母公司</td></tr><tr><td>四、汇率变动对现金流量的影响</td><td></td><td></td></tr><tr><td>汇率变动对现金的影响额</td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td>五、现金及现金等价物净增加额</td><td></td><td></td></tr><tr><td>现金及现金等价物净增加额</td><td>-161,200,037.9300</td><td>-160,727,561.1200</td></tr><tr><td></td><td></td><td></td></tr><tr><td>六、不涉及现金收支的投资和筹资活动</td><td></td><td></td></tr><tr><td>以固定资产偿还债务</td><td></td><td></td></tr><tr><td>以投资偿还债务</td><td></td><td></td></tr><tr><td>以固定资产进行长期投资</td><td></td><td></td></tr><tr><td>以存货偿还债务</td><td></td><td></td></tr><tr><td>融资租赁固定资产</td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td>七、将净利润调节为经营活动的现金流量</td><td></td><td></td></tr><tr><td>净利润</td><td>89,274,944.51</td><td>89,274,944.51</td></tr><tr><td>加：少数股东损益</td><td></td><td></td></tr><tr><td>计提的坏帐准备或转销的坏帐</td><td>4,626,114.10</td><td>3,843,391.89</td></tr><tr><td>固定资产折旧</td><td>27,470,598.50</td><td>23,768,327.83</td></tr><tr><td>无形资产摊销</td><td>1,412,094.07</td><td>979,086.74</td></tr><tr><td>处置固定资产、无形资产和其他长期资产的损失（减：收益）</td><td>-43,470.20</td><td>-41,800.20</td></tr><tr><td>固定资产报废损失</td><td>725,964.66</td><td>518,011.98</td></tr><tr><td>财务费用</td><td>-4,546,413.82</td><td>-6,774,666.75</td></tr><tr><td>投资损失（减：收益）</td><td></td><td>-6,364,555.93</td></tr><tr><td>递延税款贷项（减：借项）</td><td></td><td></td></tr><tr><td>存货的减少（减：增加）</td><td>-636,708.22</td><td>-7,419,496.19</td></tr><tr><td>经营性应收项目的减少（减：增加）</td><td>29,273,278.54</td><td>29,876,903.48</td></tr><tr><td>经营性应付项目的增加（减：减少）</td><td>-691,890.37</td><td>12,713,268.50</td></tr><tr><td>增值税增加净额（减：减少）</td><td>-7,400,224.21</td><td>-9,080,223.76</td></tr><tr><td>其他</td><td>12,526,907.21</td><td>10,710,725.69</td></tr><tr><td>经营活动产生的现金流量净额</td><td>151,991,194.77</td><td>142,003,917.7900</td></tr><tr><td></td><td></td><td></td></tr></table>",
+      "bbox_image_px": [
+        26,
+        244,
+        1673,
+        2090
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "html": "<!-- rd_567fbc16 p37 -->\n<!-- 表: 现金流量表 单位:人民币元 -->\n<table border=\"1\">\n<tr><td>项　目</td><td>合并</td><td>母公司</td></tr>\n<tr><td>四、汇率变动对现金流量的影响</td><td></td><td></td></tr>\n<tr><td>汇率变动对现金的影响额</td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td></tr>\n<tr><td>五、现金及现金等价物净增加额</td><td></td><td></td></tr>\n<tr><td>现金及现金等价物净增加额</td><td>-161,200,037.9300</td><td>-160,727,561.1200</td></tr>\n<tr><td></td><td></td><td></td></tr>\n<tr><td>六、不涉及现金收支的投资和筹资活动</td><td></td><td></td></tr>\n<tr><td>以固定资产偿还债务</td><td></td><td></td></tr>\n<tr><td>以投资偿还债务</td><td></td><td></td></tr>\n<tr><td>以固定资产进行长期投资</td><td></td><td></td></tr>\n<tr><td>以存货偿还债务</td><td></td><td></td></tr>\n<tr><td>融资租赁固定资产</td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td></tr>\n<tr><td>七、将净利润调节为经营活动的现金流量</td><td></td><td></td></tr>\n<tr><td>净利润</td><td>89,274,944.51</td><td>89,274,944.51</td></tr>\n<tr><td>加：少数股东损益</td><td></td><td></td></tr>\n<tr><td>计提的坏帐准备或转销的坏帐</td><td>4,626,114.10</td><td>3,843,391.89</td></tr>\n<tr><td>固定资产折旧</td><td>27,470,598.50</td><td>23,768,327.83</td></tr>\n<tr><td>无形资产摊销</td><td>1,412,094.07</td><td>979,086.74</td></tr>\n<tr><td>处置固定资产、无形资产和其他长期资产的损失（减：收益）</td><td>-43,470.20</td><td>-41,800.20</td></tr>\n<tr><td>固定资产报废损失</td><td>725,964.66</td><td>518,011.98</td></tr>\n<tr><td>财务费用</td><td>-4,546,413.82</td><td>-6,774,666.75</td></tr>\n<tr><td>投资损失（减：收益）</td><td></td><td>-6,364,555.93</td></tr>\n<tr><td>递延税款贷项（减：借项）</td><td></td><td></td></tr>\n<tr><td>存货的减少（减：增加）</td><td>-636,708.22</td><td>-7,419,496.19</td></tr>\n<tr><td>经营性应收项目的减少（减：增加）</td><td>29,273,278.54</td><td>29,876,903.48</td></tr>\n<tr><td>经营性应付项目的增加（减：减少）</td><td>-691,890.37</td><td>12,713,268.50</td></tr>\n<tr><td>增值税增加净额（减：减少）</td><td>-7,400,224.21</td><td>-9,080,223.76</td></tr>\n<tr><td>其他</td><td>12,526,907.21</td><td>10,710,725.69</td></tr>\n<tr><td>经营活动产生的现金流量净额</td><td>151,991,194.77</td><td>142,003,917.7900</td></tr>\n<tr><td></td><td></td><td></td></tr>\n</table>\n",
+      "bbox_pdf_pt": [
+        26.0,
+        244.0,
+        1673.0,
+        2090.0
+      ],
+      "bbox_normalized": [
+        0.01529412,
+        0.11090909,
+        0.98411765,
+        0.95
+      ]
+    },
+    {
+      "block_id": "candidate.block.p37.0004",
+      "type": "page_number",
+      "text": "[37]",
+      "bbox_image_px": [
+        818,
+        2147,
+        870,
+        2180
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        818.0,
+        2147.0,
+        870.0,
+        2180.0
+      ],
+      "bbox_normalized": [
+        0.48117647,
+        0.97590909,
+        0.51176471,
+        0.99090909
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p37.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p37.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p37.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p37.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p37.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

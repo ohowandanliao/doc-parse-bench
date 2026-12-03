@@ -1,0 +1,303 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "深信服超融合HCI_抽样20页",
+  "page": 19,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-26T07:00:15+00:00",
+  "base_signature_at_write": "9a3cbd40386a36c7",
+  "signature": "794c2e7f8f98a334",
+  "chain_blocks": 6,
+  "annotated_blocks": 6,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p19.0004",
+      "at": "2026-10-26T07:00:15+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p19.0001",
+      "type": "header",
+      "text": "深信服_超融合HCI_HCI 6.11.1 安装部署",
+      "bbox_image_px": [
+        36,
+        9,
+        450,
+        44
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        36.0,
+        9.0,
+        450.0,
+        44.0
+      ],
+      "bbox_normalized": [
+        0.02177858,
+        0.0038478,
+        0.2722323,
+        0.01881146
+      ]
+    },
+    {
+      "block_id": "candidate.block.p19.0002",
+      "type": "header",
+      "text": "密级：公开",
+      "bbox_image_px": [
+        1494,
+        9,
+        1613,
+        40
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1494.0,
+        9.0,
+        1613.0,
+        40.0
+      ],
+      "bbox_normalized": [
+        0.90381125,
+        0.0038478,
+        0.97580157,
+        0.01710133
+      ]
+    },
+    {
+      "block_id": "candidate.block.p19.0003",
+      "type": "table_caption",
+      "text": "表7 CPU 节能模式",
+      "bbox_image_px": [
+        160,
+        133,
+        402,
+        171
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "parent_id": "candidate.block.p19.0004",
+      "bbox_pdf_pt": [
+        160.0,
+        133.0,
+        402.0,
+        171.0
+      ],
+      "bbox_normalized": [
+        0.09679371,
+        0.05686191,
+        0.24319419,
+        0.07310817
+      ]
+    },
+    {
+      "block_id": "candidate.block.p19.0004",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>CPU状态</td><td>状态解释</td><td>状态类型</td><td>使用建议</td></tr><tr><td>C0</td><td>Operating State</td><td>CPU正常工作状态</td><td>----</td></tr><tr><td>C1</td><td>Halt</td><td rowspan=\"8\">不同级别、不同深度的CPU休眠状态，均建议禁用。</td><td>Disable</td></tr><tr><td>C1E</td><td>Enhanced Halt</td><td>Disable</td></tr><tr><td>C2</td><td>Stop Grant/Clock</td><td>Disable</td></tr><tr><td>C2E</td><td>Extended Stop Grant</td><td>Disable</td></tr><tr><td>C3</td><td>Sleep</td><td>Disable</td></tr><tr><td>C4</td><td>Deeper Sleep</td><td>Disable</td></tr><tr><td>C4E/C5</td><td>Enhanced Deeper Sleep</td><td>Disable</td></tr><tr><td>C6</td><td>Deep Power Down</td><td>Disable</td></tr><tr><td>EIST</td><td>Enhanced Intel SpeedStep Technology</td><td>自动调节处理器的电压和频率。</td><td>Disable</td></tr></table>",
+      "bbox_image_px": [
+        96,
+        201,
+        1577,
+        1888
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "html": "<table border=\"1\"><tr><td>CPU状态</td><td>状态解释</td><td>状态类型</td><td>使用建议</td></tr><tr><td>C0</td><td>Operating State</td><td>CPU正常工作状态</td><td>----</td></tr><tr><td>C1</td><td>Halt</td><td rowspan=\"8\">不同级别、不同深度的CPU休眠状态，均建议禁用。</td><td>Disable</td></tr><tr><td>C1E</td><td>Enhanced Halt</td><td>Disable</td></tr><tr><td>C2</td><td>Stop Grant/Clock</td><td>Disable</td></tr><tr><td>C2E</td><td>Extended Stop Grant</td><td>Disable</td></tr><tr><td>C3</td><td>Sleep</td><td>Disable</td></tr><tr><td>C4</td><td>Deeper Sleep</td><td>Disable</td></tr><tr><td>C4E/C5</td><td>Enhanced Deeper Sleep</td><td>Disable</td></tr><tr><td>C6</td><td>Deep Power Down</td><td>Disable</td></tr><tr><td>EIST</td><td>Enhanced Intel SpeedStep Technology</td><td>自动调节处理器的电压和频率。</td><td>Disable</td></tr></table>",
+      "bbox_pdf_pt": [
+        96.0,
+        201.0,
+        1577.0,
+        1888.0
+      ],
+      "bbox_normalized": [
+        0.05807623,
+        0.08593416,
+        0.95402299,
+        0.80718256
+      ]
+    },
+    {
+      "block_id": "candidate.block.p19.0005",
+      "type": "footer",
+      "text": "版权所有：深信服科技股份有限公司",
+      "bbox_image_px": [
+        38,
+        2266,
+        398,
+        2297
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        38.0,
+        2266.0,
+        398.0,
+        2297.0
+      ],
+      "bbox_normalized": [
+        0.02298851,
+        0.96879008,
+        0.24077435,
+        0.98204361
+      ]
+    },
+    {
+      "block_id": "candidate.block.p19.0006",
+      "type": "page_number",
+      "text": "第19页",
+      "bbox_image_px": [
+        1537,
+        2266,
+        1613,
+        2297
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        1537.0,
+        2266.0,
+        1613.0,
+        2297.0
+      ],
+      "bbox_normalized": [
+        0.92982456,
+        0.96879008,
+        0.97580157,
+        0.98204361
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p19.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p19.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p19.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p19.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p19.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p19.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

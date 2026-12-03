@@ -1,0 +1,708 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_ce66f547",
+  "page": 1,
+  "annotator": "anonymous",
+  "revision": 4,
+  "updated_at": "2026-10-26T06:47:53+00:00",
+  "base_signature_at_write": "64e5a94d4881aa60",
+  "signature": "6fc31ad1dba97715",
+  "chain_blocks": 15,
+  "annotated_blocks": 15,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0006",
+      "at": "2026-10-26T06:28:36+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p1.0015",
+      "at": "2026-10-26T06:47:29+00:00",
+      "fields": [
+        "order 15→12"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p1.0013",
+      "at": "2026-10-26T06:47:47+00:00",
+      "fields": [
+        "order 14→13"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p1.0014",
+      "at": "2026-10-26T06:47:53+00:00",
+      "fields": [
+        "order 15→14"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p1.0001",
+      "type": "header",
+      "text": "FXHY-B-CD-20201124265",
+      "bbox_image_px": [
+        4524,
+        45,
+        6075,
+        253
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        4524.0,
+        45.0,
+        6075.0,
+        253.0
+      ],
+      "bbox_normalized": [
+        0.6619842,
+        0.00498725,
+        0.88893766,
+        0.02803945
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0002",
+      "type": "header",
+      "text": "9",
+      "bbox_image_px": [
+        4832,
+        226,
+        5378,
+        677
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        4832.0,
+        226.0,
+        5378.0,
+        677.0
+      ],
+      "bbox_normalized": [
+        0.70705297,
+        0.0250471,
+        0.78694761,
+        0.07503048
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0003",
+      "type": "header",
+      "text": "贵州农信",
+      "bbox_image_px": [
+        5447,
+        316,
+        6233,
+        514
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        5447.0,
+        316.0,
+        6233.0,
+        514.0
+      ],
+      "bbox_normalized": [
+        0.79704419,
+        0.03502161,
+        0.91205736,
+        0.05696553
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0004",
+      "type": "header",
+      "text": "GZRC",
+      "bbox_image_px": [
+        5597,
+        523,
+        6103,
+        659
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        5597.0,
+        523.0,
+        6103.0,
+        659.0
+      ],
+      "bbox_normalized": [
+        0.81899327,
+        0.05796298,
+        0.89303483,
+        0.07303558
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0005",
+      "type": "header",
+      "text": "www.gznxbank.com",
+      "bbox_image_px": [
+        4996,
+        785,
+        5959,
+        902
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        4996.0,
+        785.0,
+        5959.0,
+        902.0
+      ],
+      "bbox_normalized": [
+        0.73105063,
+        0.08699989,
+        0.87196371,
+        0.09996675
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0006",
+      "type": "title",
+      "text": "贵州省农村信用社合同",
+      "bbox_image_px": [
+        1093,
+        2147,
+        5310,
+        2590
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "level": 1,
+      "bbox_pdf_pt": [
+        1093.0,
+        2147.0,
+        5310.0,
+        2590.0
+      ],
+      "bbox_normalized": [
+        0.15993562,
+        0.23794747,
+        0.77699737,
+        0.28704422
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0007",
+      "type": "text",
+      "text": "合同编号：GZRCU(科)-2020-091",
+      "bbox_image_px": [
+        1859,
+        2896,
+        4551,
+        3122
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        1859.0,
+        2896.0,
+        4551.0,
+        3122.0
+      ],
+      "bbox_normalized": [
+        0.27202224,
+        0.32095755,
+        0.66593503,
+        0.34600465
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0008",
+      "type": "text",
+      "text": "合同名称：贵州农信科技大楼 2-9 楼无线 wifi 接入网络采购合同",
+      "bbox_image_px": [
+        1401,
+        3618,
+        5611,
+        4205
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        1401.0,
+        3618.0,
+        5611.0,
+        4205.0
+      ],
+      "bbox_normalized": [
+        0.20500439,
+        0.40097529,
+        0.82104185,
+        0.46603125
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0009",
+      "type": "text",
+      "text": "甲方：贵州省农村信用社联合社",
+      "bbox_image_px": [
+        1401,
+        4304,
+        4661,
+        4566
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        1401.0,
+        4304.0,
+        4661.0,
+        4566.0
+      ],
+      "bbox_normalized": [
+        0.20500439,
+        0.47700321,
+        0.68203102,
+        0.50604012
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0010",
+      "type": "text",
+      "text": "乙方：中铁信弘远（北京）软件科技有限责 任公司",
+      "bbox_image_px": [
+        1401,
+        4656,
+        5577,
+        5224
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        1401.0,
+        4656.0,
+        5577.0,
+        5224.0
+      ],
+      "bbox_normalized": [
+        0.20500439,
+        0.51601463,
+        0.81606673,
+        0.57896487
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0011",
+      "type": "text",
+      "text": "签约地点：贵阳",
+      "bbox_image_px": [
+        1401,
+        5324,
+        2945,
+        5585
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        1401.0,
+        5324.0,
+        2945.0,
+        5585.0
+      ],
+      "bbox_normalized": [
+        0.20500439,
+        0.59004766,
+        0.43093357,
+        0.61897373
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0015",
+      "type": "seal",
+      "text": "",
+      "bbox_image_px": [
+        6041,
+        3411,
+        6356,
+        4548
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        6041.0,
+        3411.0,
+        6356.0,
+        4548.0
+      ],
+      "bbox_normalized": [
+        0.88396254,
+        0.37803391,
+        0.9300556,
+        0.50404522
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0013",
+      "type": "seal",
+      "text": "",
+      "bbox_image_px": [
+        5898,
+        4872,
+        6356,
+        6100
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        5898.0,
+        4872.0,
+        6356.0,
+        6100.0
+      ],
+      "bbox_normalized": [
+        0.86303775,
+        0.53995345,
+        0.9300556,
+        0.67605009
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0014",
+      "type": "seal",
+      "text": "",
+      "bbox_image_px": [
+        6159,
+        6424,
+        6369,
+        7272
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "bbox_pdf_pt": [
+        6159.0,
+        6424.0,
+        6369.0,
+        7272.0
+      ],
+      "bbox_normalized": [
+        0.90122915,
+        0.71195833,
+        0.93195786,
+        0.80594037
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0012",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        212,
+        7182,
+        6164,
+        8482
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "bbox_pdf_pt": [
+        212.0,
+        7182.0,
+        6164.0,
+        8482.0
+      ],
+      "bbox_normalized": [
+        0.03102136,
+        0.79596587,
+        0.90196078,
+        0.94004211
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p1.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

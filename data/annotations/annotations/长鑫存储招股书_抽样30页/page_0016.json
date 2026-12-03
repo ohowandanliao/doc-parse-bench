@@ -1,0 +1,229 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "长鑫存储招股书_抽样30页",
+  "page": 16,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-23T09:59:54+00:00",
+  "base_signature_at_write": "35efb43e5a9fc0e3",
+  "signature": "d2672b4806ac9594",
+  "chain_blocks": 4,
+  "annotated_blocks": 4,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p16.0003",
+      "at": "2026-10-23T09:59:51+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p16.0003",
+      "at": "2026-10-23T09:59:54+00:00",
+      "fields": [
+        "cross_page_table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p16.0001",
+      "type": "header",
+      "text": "长鑫科技集团股份有限公司",
+      "bbox_image_px": [
+        197,
+        119,
+        549,
+        152
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        197.0,
+        119.0,
+        549.0,
+        152.0
+      ],
+      "bbox_normalized": [
+        0.1191052,
+        0.05087644,
+        0.33192261,
+        0.06498504
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0002",
+      "type": "header",
+      "text": "招股说明书",
+      "bbox_image_px": [
+        1297,
+        119,
+        1449,
+        152
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1297.0,
+        119.0,
+        1449.0,
+        152.0
+      ],
+      "bbox_normalized": [
+        0.78415961,
+        0.05087644,
+        0.87605804,
+        0.06498504
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0003",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>Byte</td><td>指</td><td>字节,是计算机技术中一种数据计量单位,1Byte=8bit,常用于表示内存容量</td></tr><tr><td>Gb、GB、ZB</td><td>指</td><td>为计算机存储容量单位,Gb指Gigabit,GB指Giga Byte,ZB指Zetta Byte,1GB=8Gb,ZB=10244GB</td></tr><tr><td>MGB</td><td>指</td><td>MGB指Million GB,1MGB=106GB</td></tr><tr><td>Mbps</td><td>指</td><td>衡量数据交换能力的单位,1Mbps代表每秒传输1兆位(即1,000,000比特)</td></tr><tr><td>Die</td><td>指</td><td>由晶圆厂流片生产出来、具有复杂电路功能的单体芯片,经过封测后进一步形成芯片产品。在生产过程中常被称为“裸片”</td></tr><tr><td>ECC</td><td>指</td><td>错误检查和纠正(Error Checking and Correction)或错误校正编码(Error Correction Coding),是一种用于检测和修正数据传输或存储过程中产生的错误的算法</td></tr><tr><td>DIMM</td><td>指</td><td>Dual-Inline-Memory-Module,即双列直插内存模组,DRAM内存模组的主流规格之一,俗称“内存条”</td></tr><tr><td>RDIMM</td><td>指</td><td>Registered DIMM,即寄存式双列直插内存模组,采用了特定芯片对地址、命令、控制信号进行缓冲的内存模组,主要应用于服务器</td></tr><tr><td>UDIMM</td><td>指</td><td>Unbuffered DIMM,即无缓冲双列直插内存模组,指地址和控制信号不经缓冲器,无需做任何时序调整的内存模组,主要应用于台式机</td></tr><tr><td>SODIMM</td><td>指</td><td>Small Outline DIMM,即小型双列直插内存模组,主要应用于笔记本电脑</td></tr><tr><td>MRDIMM</td><td>指</td><td>Multiplexed Rank DIMM,即多路复用双列直插内存模组,是一种更高带宽的服务器内存模组</td></tr><tr><td>LPCAMM</td><td>指</td><td>Low Power Compression Attached Memory Module,是一种新型的内存模组标准,结合了LPDDR内存的低功耗特性与CAMM模组(一种新型内存模组标准,采用LPDDR5X内存颗粒,通过优化模组布局和使用更紧凑的连接器,实现更轻薄尺寸、更高容量、更低功耗和更优散热性能)的紧凑设计,旨在为轻薄笔记本、移动工作站等设备提供高性能、低功耗且可升级的内存解决方案</td></tr><tr><td>CXL</td><td>指</td><td>Compute Express Link,是一种开放性的互联协议标准,该标准于2019年推出,旨在提供CPU和专用加速器、高性能存储系统之间的高效、高速、低延时接口,以满足资源共享、内存池化和高效运算调度的需求</td></tr><tr><td>JEDEC</td><td>指</td><td>Joint Electron Device Engineering Council,即JEDEC固态技术协会,成立于1958年,是全球微电子产业的权威标准化机构,负责制定DRAM产品的全球行业标准和规范</td></tr><tr><td>IDM</td><td>指</td><td>Integrated Device Manufacturer,指垂直整合制造工厂,是集芯片设计、芯片制造、封装测试及产品销售于一体的整合元件制造商,属于半导体行业的一种业务模式</td></tr><tr><td>Fabless</td><td>指</td><td>无晶圆厂芯片设计企业,只从事芯片的设计和销售,将晶圆制造、封装和测试等步骤分别委托给专业厂商完成</td></tr><tr><td>Bank Group</td><td>指</td><td>存储库组,即芯片中用于组织和管理存储单元的基本结构单元,常用于DRAM芯片中以提高存储器的效率和访问速度</td></tr><tr><td>Row Hammer</td><td>指</td><td>一种安全漏洞,依赖于相邻内存单元之间的电荷泄漏,使威胁行为者能够翻转1和0并更改内存中的内容,这种现象被称为比特翻转(Bit Flips),可被利用获取更高的权限</td></tr><tr><td>RDL</td><td>指</td><td>Redistribution Layer,即重布线技术,通过晶圆级金属布线制</td></tr></table>",
+      "bbox_image_px": [
+        190,
+        196,
+        1462,
+        2124
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "html": "<table border=\"1\"><tr><td>Byte</td><td>指</td><td>字节,是计算机技术中一种数据计量单位,1Byte=8bit,常用于表示内存容量</td></tr><tr><td>Gb、GB、ZB</td><td>指</td><td>为计算机存储容量单位,Gb指Gigabit,GB指Giga Byte,ZB指Zetta Byte,1GB=8Gb,ZB=10244GB</td></tr><tr><td>MGB</td><td>指</td><td>MGB指Million GB,1MGB=106GB</td></tr><tr><td>Mbps</td><td>指</td><td>衡量数据交换能力的单位,1Mbps代表每秒传输1兆位(即1,000,000比特)</td></tr><tr><td>Die</td><td>指</td><td>由晶圆厂流片生产出来、具有复杂电路功能的单体芯片,经过封测后进一步形成芯片产品。在生产过程中常被称为“裸片”</td></tr><tr><td>ECC</td><td>指</td><td>错误检查和纠正(Error Checking and Correction)或错误校正编码(Error Correction Coding),是一种用于检测和修正数据传输或存储过程中产生的错误的算法</td></tr><tr><td>DIMM</td><td>指</td><td>Dual-Inline-Memory-Module,即双列直插内存模组,DRAM内存模组的主流规格之一,俗称“内存条”</td></tr><tr><td>RDIMM</td><td>指</td><td>Registered DIMM,即寄存式双列直插内存模组,采用了特定芯片对地址、命令、控制信号进行缓冲的内存模组,主要应用于服务器</td></tr><tr><td>UDIMM</td><td>指</td><td>Unbuffered DIMM,即无缓冲双列直插内存模组,指地址和控制信号不经缓冲器,无需做任何时序调整的内存模组,主要应用于台式机</td></tr><tr><td>SODIMM</td><td>指</td><td>Small Outline DIMM,即小型双列直插内存模组,主要应用于笔记本电脑</td></tr><tr><td>MRDIMM</td><td>指</td><td>Multiplexed Rank DIMM,即多路复用双列直插内存模组,是一种更高带宽的服务器内存模组</td></tr><tr><td>LPCAMM</td><td>指</td><td>Low Power Compression Attached Memory Module,是一种新型的内存模组标准,结合了LPDDR内存的低功耗特性与CAMM模组(一种新型内存模组标准,采用LPDDR5X内存颗粒,通过优化模组布局和使用更紧凑的连接器,实现更轻薄尺寸、更高容量、更低功耗和更优散热性能)的紧凑设计,旨在为轻薄笔记本、移动工作站等设备提供高性能、低功耗且可升级的内存解决方案</td></tr><tr><td>CXL</td><td>指</td><td>Compute Express Link,是一种开放性的互联协议标准,该标准于2019年推出,旨在提供CPU和专用加速器、高性能存储系统之间的高效、高速、低延时接口,以满足资源共享、内存池化和高效运算调度的需求</td></tr><tr><td>JEDEC</td><td>指</td><td>Joint Electron Device Engineering Council,即JEDEC固态技术协会,成立于1958年,是全球微电子产业的权威标准化机构,负责制定DRAM产品的全球行业标准和规范</td></tr><tr><td>IDM</td><td>指</td><td>Integrated Device Manufacturer,指垂直整合制造工厂,是集芯片设计、芯片制造、封装测试及产品销售于一体的整合元件制造商,属于半导体行业的一种业务模式</td></tr><tr><td>Fabless</td><td>指</td><td>无晶圆厂芯片设计企业,只从事芯片的设计和销售,将晶圆制造、封装和测试等步骤分别委托给专业厂商完成</td></tr><tr><td>Bank Group</td><td>指</td><td>存储库组,即芯片中用于组织和管理存储单元的基本结构单元,常用于DRAM芯片中以提高存储器的效率和访问速度</td></tr><tr><td>Row Hammer</td><td>指</td><td>一种安全漏洞,依赖于相邻内存单元之间的电荷泄漏,使威胁行为者能够翻转1和0并更改内存中的内容,这种现象被称为比特翻转(Bit Flips),可被利用获取更高的权限</td></tr><tr><td>RDL</td><td>指</td><td>Redistribution Layer,即重布线技术,通过晶圆级金属布线制</td></tr></table>",
+      "cross_page_table": {
+        "continues_block_id": "candidate.block.p15.0003",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        190.0,
+        196.0,
+        1462.0,
+        2124.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.08379649,
+        0.88391778,
+        0.90808038
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0004",
+      "type": "page_number",
+      "text": "1-1-15",
+      "bbox_image_px": [
+        792,
+        2173,
+        862,
+        2199
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        792.0,
+        2173.0,
+        862.0,
+        2199.0
+      ],
+      "bbox_normalized": [
+        0.47883918,
+        0.9290295,
+        0.52116082,
+        0.94014536
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p16.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

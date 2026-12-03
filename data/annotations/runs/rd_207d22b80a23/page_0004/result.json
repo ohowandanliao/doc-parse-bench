@@ -1,0 +1,811 @@
+{
+  "status": "PASS",
+  "sample_id": "rd_207d22b80a23",
+  "page": 4,
+  "task_count": 1,
+  "trace_count": 1,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_207d22b80a23",
+    "page": 4,
+    "revision": 1,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p4.0000",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          176.32,
+          1043.992,
+          342.526
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.line.p4.0000",
+          "pdf.line.p4.0001",
+          "pdf.line.p4.0002"
+        ],
+        "support_refs": [
+          "mineru.block.p4.0000",
+          "paddle.block.p4.0000"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "第十六条 银行业金融机构应当建立良好的数据文化，树立数据是重要资产\n和数据应真实客观的理念与准则，强化用数意识，遵循依规用数、科学用数的\n职业操守。",
+        "bbox_pdf_pt": [
+          90.1,
+          84.6306,
+          500.7998,
+          164.4066
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.10052452,
+          0.8412506,
+          0.19528278
+        ]
+      },
+      {
+        "block_id": "candidate.block.p4.0001",
+        "type": "title",
+        "bbox_image_px": [
+          527.521,
+          394.766,
+          713.888,
+          430.967
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p4.0003"
+        ],
+        "support_refs": [
+          "mineru.block.p4.0001",
+          "paddle.block.p4.0001"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "第三章  数据管理",
+        "level": 2,
+        "bbox_pdf_pt": [
+          253.0502,
+          189.4809,
+          342.4499,
+          206.8567
+        ],
+        "bbox_normalized": [
+          0.42507736,
+          0.22506613,
+          0.57525222,
+          0.24570525
+        ],
+        "document_heading_sequence_evidence": {
+          "style": "zh_chapter",
+          "local_group": 1,
+          "items": [
+            {
+              "page": 1,
+              "block_id": "candidate.block.p1.0001",
+              "text": "第一章  总则",
+              "current_type": "unknown"
+            },
+            {
+              "page": 2,
+              "block_id": "candidate.block.p2.0006",
+              "text": "第二章  数据治理架构",
+              "current_type": "title"
+            },
+            {
+              "page": 4,
+              "block_id": "candidate.block.p4.0001",
+              "text": "第三章  数据管理",
+              "current_type": "title"
+            },
+            {
+              "page": 6,
+              "block_id": "candidate.block.p6.0002",
+              "text": "第四章  数据质量控制",
+              "current_type": "title"
+            },
+            {
+              "page": 7,
+              "block_id": "candidate.block.p7.0003",
+              "text": "第五章  数据价值实现",
+              "current_type": "title"
+            },
+            {
+              "page": 9,
+              "block_id": "candidate.block.p9.0002",
+              "text": "第六章  监督管理",
+              "current_type": "title"
+            },
+            {
+              "page": 9,
+              "block_id": "candidate.block.p9.0009",
+              "text": "第七章  附则",
+              "current_type": "title"
+            }
+          ]
+        }
+      },
+      {
+        "block_id": "candidate.block.p4.0002",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          483.206,
+          1043.992,
+          584.41
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p4.0004",
+          "pdf.line.p4.0005"
+        ],
+        "support_refs": [
+          "mineru.block.p4.0002",
+          "paddle.block.p4.0002"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "第十七条 银行业金融机构应当结合自身发展战略、监管要求等，制定数据\n战略并确保有效执行和修订。",
+        "bbox_pdf_pt": [
+          90.1,
+          231.9306,
+          500.7998,
+          280.5067
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.27548803,
+          0.8412506,
+          0.333187
+        ]
+      },
+      {
+        "block_id": "candidate.block.p4.0003",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          636.649,
+          1043.992,
+          802.855
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.line.p4.0006",
+          "pdf.line.p4.0007",
+          "pdf.line.p4.0008"
+        ],
+        "support_refs": [
+          "mineru.block.p4.0003",
+          "paddle.block.p4.0003"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "第十八条 银行业金融机构应当制定全面科学有效的数据管理制度，包括但\n不限于组织管理、部门职责、协调机制、安全管控、系统保障、监督检查和数\n据质量控制等方面。",
+        "bbox_pdf_pt": [
+          90.1,
+          305.5805,
+          500.7998,
+          385.3566
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.36296978,
+          0.8412506,
+          0.45772805
+        ]
+      },
+      {
+        "block_id": "candidate.block.p4.0004",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          855.095,
+          1038.364,
+          956.298
+        ],
+        "reading_order": 4,
+        "source_refs": [
+          "pdf.line.p4.0009",
+          "pdf.line.p4.0010"
+        ],
+        "support_refs": [
+          "mineru.block.p4.0004",
+          "paddle.block.p4.0004"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "银行业金融机构应当根据监管要求和实际需要，持续评价更新数据管理制\n度。",
+        "bbox_pdf_pt": [
+          90.1,
+          410.4309,
+          498.1001,
+          459.0066
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.4875114,
+          0.83671555,
+          0.54520981
+        ]
+      },
+      {
+        "block_id": "candidate.block.p4.0005",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          1008.538,
+          1043.992,
+          1174.744
+        ],
+        "reading_order": 5,
+        "source_refs": [
+          "pdf.line.p4.0011",
+          "pdf.line.p4.0012",
+          "pdf.line.p4.0013"
+        ],
+        "support_refs": [
+          "mineru.block.p4.0005",
+          "paddle.block.p4.0005"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "第十九条 银行业金融机构应当制定与监管数据相关的监管统计管理制度和\n业务制度，及时发布并定期评价和更新，报银行业监督管理机构备案。制度出\n现重大变化的，应当及时向银行业监督管理机构报告。",
+        "bbox_pdf_pt": [
+          90.1,
+          484.0809,
+          500.7998,
+          563.8569
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.57499316,
+          0.8412506,
+          0.66975143
+        ]
+      },
+      {
+        "block_id": "candidate.block.p4.0006",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          1226.983,
+          1043.992,
+          1393.189
+        ],
+        "reading_order": 6,
+        "source_refs": [
+          "pdf.line.p4.0014",
+          "pdf.line.p4.0015",
+          "pdf.line.p4.0016"
+        ],
+        "support_refs": [
+          "mineru.block.p4.0006",
+          "paddle.block.p4.0006"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "第二十条 银行业金融机构应当建立覆盖全部数据的标准化规划，遵循统一\n的业务规范和技术标准。数据标准应当符合国家标准化政策及监管规定，并确\n保被有效执行。",
+        "bbox_pdf_pt": [
+          90.1,
+          588.9307,
+          500.7998,
+          668.7067
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.69953421,
+          0.8412506,
+          0.79429247
+        ]
+      },
+      {
+        "block_id": "candidate.block.p4.0007",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          1445.429,
+          1043.992,
+          1546.632
+        ],
+        "reading_order": 7,
+        "source_refs": [
+          "pdf.line.p4.0017",
+          "pdf.line.p4.0018"
+        ],
+        "support_refs": [
+          "mineru.block.p4.0007",
+          "paddle.block.p4.0007"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "第二十一条 银行业金融机构应当持续完善信息系统，覆盖各项业务和管理\n数据。信息系统应当有完备的数据字典和维护流程，并具有可拓展性。",
+        "bbox_pdf_pt": [
+          90.1,
+          693.781,
+          500.7998,
+          742.3567
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.82407583,
+          0.8412506,
+          0.88177423
+        ]
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p4.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p4.0000",
+              "paddle.block.p4.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p4.0000",
+            "evidence_refs": [
+              "pdf.line.p4.0000",
+              "pdf.line.p4.0001",
+              "pdf.line.p4.0002"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p4.0000",
+              "pdf.line.p4.0001",
+              "pdf.line.p4.0002"
+            ]
+          }
+        },
+        "candidate.block.p4.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p4.0003",
+              "mineru.block.p4.0001",
+              "paddle.block.p4.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p4.0001",
+            "evidence_refs": [
+              "pdf.line.p4.0003"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p4.0003"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_heading_sequence",
+            "evidence_refs": [
+              "pdf.line.p4.0003",
+              "mineru.block.p4.0001",
+              "paddle.block.p4.0001"
+            ]
+          }
+        },
+        "candidate.block.p4.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p4.0002",
+              "paddle.block.p4.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p4.0002",
+            "evidence_refs": [
+              "pdf.line.p4.0004",
+              "pdf.line.p4.0005"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p4.0004",
+              "pdf.line.p4.0005"
+            ]
+          }
+        },
+        "candidate.block.p4.0003": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p4.0003",
+              "paddle.block.p4.0003"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p4.0003",
+            "evidence_refs": [
+              "pdf.line.p4.0006",
+              "pdf.line.p4.0007",
+              "pdf.line.p4.0008"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p4.0006",
+              "pdf.line.p4.0007",
+              "pdf.line.p4.0008"
+            ]
+          }
+        },
+        "candidate.block.p4.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p4.0004",
+              "paddle.block.p4.0004"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p4.0004",
+            "evidence_refs": [
+              "pdf.line.p4.0009",
+              "pdf.line.p4.0010"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p4.0009",
+              "pdf.line.p4.0010"
+            ]
+          }
+        },
+        "candidate.block.p4.0005": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p4.0005",
+              "paddle.block.p4.0005"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p4.0005",
+            "evidence_refs": [
+              "pdf.line.p4.0011",
+              "pdf.line.p4.0012",
+              "pdf.line.p4.0013"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p4.0011",
+              "pdf.line.p4.0012",
+              "pdf.line.p4.0013"
+            ]
+          }
+        },
+        "candidate.block.p4.0006": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p4.0006",
+              "paddle.block.p4.0006"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p4.0006",
+            "evidence_refs": [
+              "pdf.line.p4.0014",
+              "pdf.line.p4.0015",
+              "pdf.line.p4.0016"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p4.0014",
+              "pdf.line.p4.0015",
+              "pdf.line.p4.0016"
+            ]
+          }
+        },
+        "candidate.block.p4.0007": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p4.0007",
+              "paddle.block.p4.0007"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p4.0007",
+            "evidence_refs": [
+              "pdf.line.p4.0017",
+              "pdf.line.p4.0018"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p4.0017",
+              "pdf.line.p4.0018"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [
+      {
+        "task_id": "rd_207d22b80a23.p4.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p4.0001",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p4.0003",
+              "mineru.block.p4.0001",
+              "paddle.block.p4.0001"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "PASS",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 0,
+    "unresolved_fields": [],
+    "required_evidence": 19,
+    "claimed_required_evidence": 19,
+    "errors": []
+  },
+  "input_sha256": "4d0ad140a696d5564fa42caf3dc176c02bec78a5c5526fbeac80019fd6b400ff",
+  "first_pass_title_context": {
+    "confirmed": [
+      {
+        "block_id": "candidate.block.p4.0001",
+        "page": 4,
+        "text": "第三章  数据管理",
+        "level": 2,
+        "status": "provisional_model_decision"
+      }
+    ],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p4.0000",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "第十六条 银行业金融机构应当建立良好的数据文化，树立数据是重要资产\n和数据应真实客观的理念与准则，强化用数意识，遵循依规用数、科学用数的\n职业操守。",
+      "text_tail": "第十六条 银行业金融机构应当建立良好的数据文化，树立数据是重要资产\n和数据应真实客观的理念与准则，强化用数意识，遵循依规用数、科学用数的\n职业操守。",
+      "reading_order": 0,
+      "bbox_image_px": [
+        187.827,
+        176.32,
+        1043.992,
+        342.526
+      ],
+      "source_refs": [
+        "pdf.line.p4.0000",
+        "pdf.line.p4.0001",
+        "pdf.line.p4.0002"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0001",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 2,
+      "text": "第三章  数据管理",
+      "text_tail": "第三章  数据管理",
+      "reading_order": 1,
+      "bbox_image_px": [
+        527.521,
+        394.766,
+        713.888,
+        430.967
+      ],
+      "source_refs": [
+        "pdf.line.p4.0003"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0002",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "第十七条 银行业金融机构应当结合自身发展战略、监管要求等，制定数据\n战略并确保有效执行和修订。",
+      "text_tail": "第十七条 银行业金融机构应当结合自身发展战略、监管要求等，制定数据\n战略并确保有效执行和修订。",
+      "reading_order": 2,
+      "bbox_image_px": [
+        187.827,
+        483.206,
+        1043.992,
+        584.41
+      ],
+      "source_refs": [
+        "pdf.line.p4.0004",
+        "pdf.line.p4.0005"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0003",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "第十八条 银行业金融机构应当制定全面科学有效的数据管理制度，包括但\n不限于组织管理、部门职责、协调机制、安全管控、系统保障、监督检查和数\n据质量控制等方面。",
+      "text_tail": "第十八条 银行业金融机构应当制定全面科学有效的数据管理制度，包括但\n不限于组织管理、部门职责、协调机制、安全管控、系统保障、监督检查和数\n据质量控制等方面。",
+      "reading_order": 3,
+      "bbox_image_px": [
+        187.827,
+        636.649,
+        1043.992,
+        802.855
+      ],
+      "source_refs": [
+        "pdf.line.p4.0006",
+        "pdf.line.p4.0007",
+        "pdf.line.p4.0008"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0004",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "银行业金融机构应当根据监管要求和实际需要，持续评价更新数据管理制\n度。",
+      "text_tail": "银行业金融机构应当根据监管要求和实际需要，持续评价更新数据管理制\n度。",
+      "reading_order": 4,
+      "bbox_image_px": [
+        187.827,
+        855.095,
+        1038.364,
+        956.298
+      ],
+      "source_refs": [
+        "pdf.line.p4.0009",
+        "pdf.line.p4.0010"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0005",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "第十九条 银行业金融机构应当制定与监管数据相关的监管统计管理制度和\n业务制度，及时发布并定期评价和更新，报银行业监督管理机构备案。制度出\n现重大变化的，应当及时向银行业监督管理机构报告。",
+      "text_tail": "第十九条 银行业金融机构应当制定与监管数据相关的监管统计管理制度和\n业务制度，及时发布并定期评价和更新，报银行业监督管理机构备案。制度出\n现重大变化的，应当及时向银行业监督管理机构报告。",
+      "reading_order": 5,
+      "bbox_image_px": [
+        187.827,
+        1008.538,
+        1043.992,
+        1174.744
+      ],
+      "source_refs": [
+        "pdf.line.p4.0011",
+        "pdf.line.p4.0012",
+        "pdf.line.p4.0013"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0006",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "第二十条 银行业金融机构应当建立覆盖全部数据的标准化规划，遵循统一\n的业务规范和技术标准。数据标准应当符合国家标准化政策及监管规定，并确\n保被有效执行。",
+      "text_tail": "第二十条 银行业金融机构应当建立覆盖全部数据的标准化规划，遵循统一\n的业务规范和技术标准。数据标准应当符合国家标准化政策及监管规定，并确\n保被有效执行。",
+      "reading_order": 6,
+      "bbox_image_px": [
+        187.827,
+        1226.983,
+        1043.992,
+        1393.189
+      ],
+      "source_refs": [
+        "pdf.line.p4.0014",
+        "pdf.line.p4.0015",
+        "pdf.line.p4.0016"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0007",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "第二十一条 银行业金融机构应当持续完善信息系统，覆盖各项业务和管理\n数据。信息系统应当有完备的数据字典和维护流程，并具有可拓展性。",
+      "text_tail": "第二十一条 银行业金融机构应当持续完善信息系统，覆盖各项业务和管理\n数据。信息系统应当有完备的数据字典和维护流程，并具有可拓展性。",
+      "reading_order": 7,
+      "bbox_image_px": [
+        187.827,
+        1445.429,
+        1043.992,
+        1546.632
+      ],
+      "source_refs": [
+        "pdf.line.p4.0017",
+        "pdf.line.p4.0018"
+      ]
+    }
+  ]
+}

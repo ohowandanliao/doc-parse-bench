@@ -1,0 +1,254 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_e3930ee6",
+  "page": 17,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-27T06:12:02+00:00",
+  "base_signature_at_write": "15f5d1ec2f252bc0",
+  "signature": "15f5d1ec2f252bc0",
+  "chain_blocks": 5,
+  "annotated_blocks": 5,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p17.0001",
+      "at": "2026-10-27T06:12:02+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p17.0001",
+      "type": "text",
+      "text": "不符合本法有关规定的，有权向招标人提出异议或者依法向有关行政监督部门投诉。",
+      "bbox_image_px": [
+        212,
+        306,
+        1452,
+        437
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p16.0009",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        212.0,
+        306.0,
+        1452.0,
+        437.0
+      ],
+      "bbox_normalized": [
+        0.12817412,
+        0.13082514,
+        0.87787183,
+        0.18683198
+      ]
+    },
+    {
+      "block_id": "candidate.block.p17.0002",
+      "type": "text",
+      "text": "第六十六条  涉及国家安全、国家秘密、抢险救灾或者属于利用扶贫资金实行以工代赈、需要使用农民工等特殊情况，不适宜进行招标的项目，按照国家有关规定可以不进行招标。",
+      "bbox_image_px": [
+        212,
+        465,
+        1454,
+        683
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        212.0,
+        465.0,
+        1454.0,
+        683.0
+      ],
+      "bbox_normalized": [
+        0.12817412,
+        0.19880291,
+        0.87908102,
+        0.29200513
+      ]
+    },
+    {
+      "block_id": "candidate.block.p17.0003",
+      "type": "text",
+      "text": "第六十七条 使用国际组织或者外国政府贷款、援助资金的项目进行招标，贷款方、资金提供方对招标投标的具体条件和程序有不同规定的，可以适用其规定，但违背中华人民共和国的社会公共利益的除外。",
+      "bbox_image_px": [
+        212,
+        706,
+        1456,
+        1001
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        212.0,
+        706.0,
+        1456.0,
+        1001.0
+      ],
+      "bbox_normalized": [
+        0.12817412,
+        0.30183839,
+        0.88029021,
+        0.42796067
+      ]
+    },
+    {
+      "block_id": "candidate.block.p17.0004",
+      "type": "text",
+      "text": "第六十八条 本法自2000年1月1日起施行。",
+      "bbox_image_px": [
+        298,
+        1029,
+        1189,
+        1090
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        298.0,
+        1029.0,
+        1189.0,
+        1090.0
+      ],
+      "bbox_normalized": [
+        0.18016929,
+        0.43993159,
+        0.71886336,
+        0.46601112
+      ]
+    },
+    {
+      "block_id": "candidate.block.p17.0005",
+      "type": "page_number",
+      "text": "-17-",
+      "bbox_image_px": [
+        1295,
+        2089,
+        1408,
+        2126
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        1295.0,
+        2089.0,
+        1408.0,
+        2126.0
+      ],
+      "bbox_normalized": [
+        0.78295042,
+        0.89311672,
+        0.85126965,
+        0.90893544
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p17.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p17.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p17.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p17.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p17.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

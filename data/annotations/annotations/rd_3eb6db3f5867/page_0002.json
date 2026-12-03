@@ -1,0 +1,1577 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "标注_已完成",
+  "sample_id": "rd_3eb6db3f5867",
+  "page": 2,
+  "annotator": "anonymous",
+  "revision": 11,
+  "updated_at": "2026-10-26T09:16:57+00:00",
+  "base_signature_at_write": "f250d2f93b7405d4",
+  "signature": "682303e633d8c541",
+  "chain_blocks": 22,
+  "annotated_blocks": 23,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p2.0004",
+      "at": "2026-09-21T03:32:45+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "retype",
+      "block_id": "candidate.block.p2.0007",
+      "at": "2026-09-21T03:32:45+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0000",
+      "at": "2026-10-26T08:49:37+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0000",
+      "at": "2026-10-26T08:57:04+00:00",
+      "fields": [
+        "revert"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0000",
+      "at": "2026-10-26T08:57:10+00:00",
+      "fields": [
+        "revert"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0000",
+      "at": "2026-10-26T08:57:10+00:00",
+      "fields": [
+        "revert"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0000",
+      "at": "2026-10-26T08:58:41+00:00",
+      "fields": [
+        "revert"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0004",
+      "at": "2026-10-26T09:01:30+00:00",
+      "fields": [
+        "text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0007",
+      "at": "2026-10-26T09:02:08+00:00",
+      "fields": [
+        "text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0007",
+      "at": "2026-10-26T09:02:12+00:00",
+      "fields": [
+        "text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0011",
+      "at": "2026-10-26T09:11:25+00:00",
+      "fields": [
+        "issues",
+        "cleared:geometric_heading_peer_review"
+      ],
+      "note": "人工确认后清除「疑似标题待定夺」",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p2.0002",
+      "at": "2026-10-26T09:16:51+00:00",
+      "fields": [
+        "type",
+        "text→title"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p2.0002",
+      "at": "2026-10-26T09:16:57+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p2.0000",
+      "type": "text",
+      "bbox_image_px": [
+        221.286,
+        129.944,
+        1009.283,
+        161.62
+      ],
+      "reading_order": 0,
+      "source_refs": [
+        "pdf.line.p2.0000"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0000.item000",
+        "paddle.block.p2.0000"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "（二）甲方应对乙方进行安全教育和岗位技能培训，实习学生不得从事特种作业。",
+      "cross_page_text": {
+        "status": "PASS",
+        "method": "manual_annotation_link",
+        "continues_block_id": null,
+        "continued_by_block_id": null
+      },
+      "bbox_pdf_pt": [
+        106.1502,
+        62.3709,
+        484.15,
+        77.5748
+      ],
+      "bbox_normalized": [
+        0.17831265,
+        0.07408438,
+        0.81328203,
+        0.09214367
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "text",
+      "bbox_image_px": [
+        177.508,
+        172.55,
+        1064.026,
+        247.04
+      ],
+      "reading_order": 1,
+      "source_refs": [
+        "pdf.line.p2.0001",
+        "pdf.line.p2.0002"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0000.item001",
+        "paddle.block.p2.0001"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "（三）甲方不得安排18 周岁以下的学生从事矿山井下、有毒、有害国家规定的第四级体力\n劳动强度和其他禁忌从事的工作。",
+      "bbox_pdf_pt": [
+        85.1501,
+        82.821,
+        510.4101,
+        118.5749
+      ],
+      "bbox_normalized": [
+        0.14303626,
+        0.09837514,
+        0.85739404,
+        0.14084379
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "text",
+      "bbox_image_px": [
+        177.508,
+        257.969,
+        1063.913,
+        332.459
+      ],
+      "reading_order": 2,
+      "source_refs": [
+        "pdf.line.p2.0003",
+        "pdf.line.p2.0004"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0000.item002",
+        "paddle.block.p2.0002"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "（四）甲方不得安排女实习生在经期从事高温、低温、冷水作业和国家规定的第三级体力劳\n动强度的工作。",
+      "bbox_pdf_pt": [
+        85.1501,
+        123.8207,
+        510.3559,
+        159.5746
+      ],
+      "bbox_normalized": [
+        0.14303626,
+        0.14707469,
+        0.85730298,
+        0.18954333
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0003",
+      "type": "text",
+      "bbox_image_px": [
+        177.508,
+        343.389,
+        1063.99,
+        417.879
+      ],
+      "reading_order": 3,
+      "source_refs": [
+        "pdf.line.p2.0005",
+        "pdf.line.p2.0006"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0000.item003",
+        "paddle.block.p2.0003"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "（五）乙方在实习工作过程中应严格遵守劳动安全卫生规程和操作规程，有权拒绝违章指\n挥，对甲方及其管理人员漠视人身安全和健康的行为有权拒绝执行、检举或控告。",
+      "bbox_pdf_pt": [
+        85.1501,
+        164.8208,
+        510.3928,
+        200.5747
+      ],
+      "bbox_normalized": [
+        0.14303626,
+        0.1957748,
+        0.85736503,
+        0.23824344
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0004",
+      "type": "text",
+      "bbox_image_px": [
+        221.286,
+        428.809,
+        385.764,
+        460.485
+      ],
+      "reading_order": 4,
+      "source_refs": [
+        "pdf.line.p2.0007"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0001",
+        "paddle.block.p2.0004"
+      ],
+      "type_candidates": [
+        "title"
+      ],
+      "issues": [],
+      "text": "第六条劳动纪律",
+      "bbox_pdf_pt": [
+        106.1502,
+        205.8209,
+        185.0498,
+        221.0249
+      ],
+      "bbox_normalized": [
+        0.17831265,
+        0.24447491,
+        0.31084932,
+        0.26253421
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0005",
+      "type": "text",
+      "bbox_image_px": [
+        221.286,
+        471.414,
+        987.394,
+        503.09
+      ],
+      "reading_order": 5,
+      "source_refs": [
+        "pdf.line.p2.0008"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0002.item000",
+        "paddle.block.p2.0005"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "（一）甲方有权按照国家及本市的有关规定及企业的规章制度对乙方实行管理。",
+      "bbox_pdf_pt": [
+        106.1502,
+        226.2706,
+        473.6499,
+        241.4745
+      ],
+      "bbox_normalized": [
+        0.17831265,
+        0.26876511,
+        0.79564384,
+        0.2868244
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0006",
+      "type": "text",
+      "bbox_image_px": [
+        221.286,
+        514.02,
+        1031.172,
+        545.696
+      ],
+      "reading_order": 6,
+      "source_refs": [
+        "pdf.line.p2.0009"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0002.item001",
+        "paddle.block.p2.0006"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "（二）乙方应遵守甲方依法制定的各项规章制度和劳动纪律，保守甲方的商业秘密。",
+      "bbox_pdf_pt": [
+        106.1502,
+        246.7207,
+        494.6501,
+        261.9247
+      ],
+      "bbox_normalized": [
+        0.17831265,
+        0.29305587,
+        0.83092023,
+        0.31111517
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0007",
+      "type": "text",
+      "bbox_image_px": [
+        221.286,
+        556.626,
+        560.875,
+        588.302
+      ],
+      "reading_order": 7,
+      "source_refs": [
+        "pdf.line.p2.0010"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0003",
+        "paddle.block.p2.0007"
+      ],
+      "type_candidates": [
+        "text",
+        "title"
+      ],
+      "issues": [],
+      "text": "第七条 本协议的解除、变更、终止",
+      "bbox_pdf_pt": [
+        106.1502,
+        267.1709,
+        269.05,
+        282.3748
+      ],
+      "bbox_normalized": [
+        0.17831265,
+        0.31734664,
+        0.45195407,
+        0.33540593
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0008",
+      "type": "text",
+      "bbox_image_px": [
+        221.286,
+        599.231,
+        746.617,
+        630.908
+      ],
+      "reading_order": 8,
+      "source_refs": [
+        "pdf.line.p2.0011"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0004.item000",
+        "paddle.block.p2.0008"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "（一）经甲乙双方协商同意，本协议可以变更或解除；",
+      "bbox_pdf_pt": [
+        106.1502,
+        287.6206,
+        358.1499,
+        302.825
+      ],
+      "bbox_normalized": [
+        0.17831265,
+        0.34163683,
+        0.6016253,
+        0.35969669
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0009",
+      "type": "text",
+      "bbox_image_px": [
+        221.286,
+        641.837,
+        648.405,
+        673.513
+      ],
+      "reading_order": 9,
+      "source_refs": [
+        "pdf.line.p2.0012"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0004.item001",
+        "paddle.block.p2.0009"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "（二）双方就本协议的解除条件约定如下：",
+      "bbox_pdf_pt": [
+        106.1502,
+        308.0707,
+        311.0379,
+        323.2746
+      ],
+      "bbox_normalized": [
+        0.17831265,
+        0.36592759,
+        0.5224859,
+        0.38398689
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0010",
+      "type": "text",
+      "bbox_image_px": [
+        177.508,
+        684.443,
+        449.867,
+        716.119
+      ],
+      "reading_order": 10,
+      "source_refs": [
+        "pdf.line.p2.0013"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0005"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "；",
+      "bbox_pdf_pt": [
+        85.1501,
+        328.5208,
+        215.7998,
+        343.7248
+      ],
+      "bbox_normalized": [
+        0.14303626,
+        0.39021836,
+        0.36250363,
+        0.40827765
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0011",
+      "type": "text",
+      "bbox_image_px": [
+        221.286,
+        727.049,
+        593.395,
+        758.725
+      ],
+      "reading_order": 11,
+      "source_refs": [
+        "pdf.line.p2.0014"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0006",
+        "paddle.block.p2.0010"
+      ],
+      "type_candidates": [
+        "text",
+        "title"
+      ],
+      "text": "（三）本协议到期即终止，不得续订。",
+      "geometric_heading_peer_evidence": {
+        "peer_block_ids": [
+          "candidate.block.p1.0016",
+          "candidate.block.p1.0018",
+          "candidate.block.p1.0020",
+          "candidate.block.p1.0022",
+          "candidate.block.p1.0026",
+          "candidate.block.p2.0004",
+          "candidate.block.p2.0007"
+        ],
+        "following_block_id": "candidate.block.p2.0012",
+        "same_left_edge_tolerance": 14.892,
+        "peer_shape": "plain"
+      },
+      "bbox_pdf_pt": [
+        106.1502,
+        348.971,
+        284.6498,
+        364.1749
+      ],
+      "bbox_normalized": [
+        0.17831265,
+        0.41450912,
+        0.47815874,
+        0.43256842
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0012",
+      "type": "text",
+      "bbox_image_px": [
+        177.508,
+        769.654,
+        735.985,
+        843.936
+      ],
+      "reading_order": 12,
+      "source_refs": [
+        "pdf.line.p2.0015",
+        "pdf.line.p2.0016"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0007",
+        "paddle.block.p2.0011",
+        "mineru.block.p2.0008"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "第八条违反本协议的责任及其双方约定的其它事项： \n；",
+      "bbox_pdf_pt": [
+        85.1501,
+        369.4207,
+        353.0498,
+        405.0747
+      ],
+      "bbox_normalized": [
+        0.14303626,
+        0.43879932,
+        0.59305802,
+        0.48114937
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0014",
+      "type": "text",
+      "bbox_image_px": [
+        221.286,
+        854.866,
+        911.096,
+        886.542
+      ],
+      "reading_order": 13,
+      "source_refs": [
+        "pdf.line.p2.0017"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0009",
+        "paddle.block.p2.0012"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "第九条甲乙双方因履行本协议发生的争议由企业及实习学生调解处理。",
+      "bbox_pdf_pt": [
+        106.1502,
+        410.3209,
+        437.05,
+        425.5249
+      ],
+      "bbox_normalized": [
+        0.17831265,
+        0.48738084,
+        0.73416277,
+        0.50544014
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0015",
+      "type": "text",
+      "bbox_image_px": [
+        177.508,
+        937.785,
+        330.73,
+        969.461
+      ],
+      "reading_order": 14,
+      "source_refs": [
+        "pdf.line.p2.0018"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0010",
+        "paddle.block.p2.0013"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "甲方：（盖章）",
+      "bbox_pdf_pt": [
+        85.1501,
+        450.1206,
+        158.6502,
+        465.3246
+      ],
+      "bbox_normalized": [
+        0.14303626,
+        0.53465507,
+        0.26650282,
+        0.55271437
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0016",
+      "type": "text",
+      "bbox_image_px": [
+        177.508,
+        979.558,
+        549.618,
+        1011.234
+      ],
+      "reading_order": 15,
+      "source_refs": [
+        "pdf.line.p2.0019"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0011",
+        "paddle.block.p2.0014"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "法定代表人（委托代理人）：（签名）",
+      "bbox_pdf_pt": [
+        85.1501,
+        470.171,
+        263.6501,
+        485.3749
+      ],
+      "bbox_normalized": [
+        0.14303626,
+        0.55847092,
+        0.44288316,
+        0.57653022
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0017",
+      "type": "text",
+      "bbox_image_px": [
+        177.508,
+        1021.33,
+        549.618,
+        1053.006
+      ],
+      "reading_order": 16,
+      "source_refs": [
+        "pdf.line.p2.0020"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0012",
+        "paddle.block.p2.0015"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "主要负责人（委托代理人）：（签名）",
+      "bbox_pdf_pt": [
+        85.1501,
+        490.2208,
+        263.6501,
+        505.4247
+      ],
+      "bbox_normalized": [
+        0.14303626,
+        0.5822862,
+        0.44288316,
+        0.6003455
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0018",
+      "type": "text",
+      "bbox_image_px": [
+        177.508,
+        1063.102,
+        359.185,
+        1094.778
+      ],
+      "reading_order": 17,
+      "source_refs": [
+        "pdf.line.p2.0021"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0013",
+        "paddle.block.p2.0016"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "年月日",
+      "bbox_pdf_pt": [
+        85.1501,
+        510.2706,
+        172.3,
+        525.4746
+      ],
+      "bbox_normalized": [
+        0.14303626,
+        0.60610148,
+        0.28943191,
+        0.62416078
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0020",
+      "type": "text",
+      "bbox_image_px": [
+        177.508,
+        1138.522,
+        330.73,
+        1170.198
+      ],
+      "reading_order": 18,
+      "source_refs": [
+        "pdf.line.p2.0022"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0014",
+        "paddle.block.p2.0017"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "乙方：（签名）",
+      "bbox_pdf_pt": [
+        85.1501,
+        546.4709,
+        158.6502,
+        561.6749
+      ],
+      "bbox_normalized": [
+        0.14303626,
+        0.64910034,
+        0.26650282,
+        0.66715964
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0021",
+      "type": "text",
+      "bbox_image_px": [
+        177.508,
+        1180.294,
+        359.185,
+        1211.97
+      ],
+      "reading_order": 19,
+      "source_refs": [
+        "pdf.line.p2.0023"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0015",
+        "paddle.block.p2.0018"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "年月日",
+      "bbox_pdf_pt": [
+        85.1501,
+        566.5208,
+        172.3,
+        581.7247
+      ],
+      "bbox_normalized": [
+        0.14303626,
+        0.67291562,
+        0.28943191,
+        0.69097491
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0023",
+      "type": "text",
+      "bbox_image_px": [
+        170.017,
+        1254.11,
+        358.649,
+        1283.928
+      ],
+      "reading_order": 20,
+      "source_refs": [],
+      "support_refs": [
+        "mineru.block.p2.0016",
+        "paddle.block.p2.0019"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "鉴证机关：（盖章）",
+      "pdf_partition_ref": "pdf.line.p2.0024",
+      "bbox_pdf_pt": [
+        81.5566,
+        601.9512,
+        172.0428,
+        616.2633
+      ],
+      "bbox_normalized": [
+        0.137,
+        0.715,
+        0.289,
+        0.732
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0024",
+      "type": "text",
+      "bbox_image_px": [
+        491.436,
+        1254.11,
+        658.971,
+        1283.928
+      ],
+      "reading_order": 21,
+      "source_refs": [],
+      "support_refs": [
+        "mineru.block.p2.0017",
+        "paddle.block.p2.0021"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "鉴证人：（签章）",
+      "pdf_partition_ref": "pdf.line.p2.0024",
+      "bbox_pdf_pt": [
+        235.7404,
+        601.9512,
+        316.1064,
+        616.2633
+      ],
+      "bbox_normalized": [
+        0.396,
+        0.715,
+        0.531,
+        0.732
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0025",
+      "type": "text",
+      "bbox_image_px": [
+        177.508,
+        1297.486,
+        359.185,
+        1329.162
+      ],
+      "reading_order": 22,
+      "source_refs": [
+        "pdf.line.p2.0025"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0018",
+        "paddle.block.p2.0020"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "年月日",
+      "bbox_pdf_pt": [
+        85.1501,
+        622.7709,
+        172.3,
+        637.9749
+      ],
+      "bbox_normalized": [
+        0.14303626,
+        0.73972976,
+        0.28943191,
+        0.75778905
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p2.0000": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p2.0000.item000",
+            "paddle.block.p2.0000"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0000.item000",
+          "evidence_refs": [
+            "pdf.line.p2.0000"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0000"
+          ]
+        }
+      },
+      "candidate.block.p2.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p2.0000.item001",
+            "paddle.block.p2.0001"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0000.item001",
+          "evidence_refs": [
+            "pdf.line.p2.0001",
+            "pdf.line.p2.0002"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0001",
+            "pdf.line.p2.0002"
+          ]
+        }
+      },
+      "candidate.block.p2.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p2.0000.item002",
+            "paddle.block.p2.0002"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0000.item002",
+          "evidence_refs": [
+            "pdf.line.p2.0003",
+            "pdf.line.p2.0004"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0003",
+            "pdf.line.p2.0004"
+          ]
+        }
+      },
+      "candidate.block.p2.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p2.0000.item003",
+            "paddle.block.p2.0003"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0000.item003",
+          "evidence_refs": [
+            "pdf.line.p2.0005",
+            "pdf.line.p2.0006"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0005",
+            "pdf.line.p2.0006"
+          ]
+        }
+      },
+      "candidate.block.p2.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "semantic_task",
+          "evidence_refs": [
+            "pdf.line.p2.0007",
+            "mineru.block.p2.0001",
+            "paddle.block.p2.0004"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0001",
+          "evidence_refs": [
+            "pdf.line.p2.0007"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0007"
+          ]
+        }
+      },
+      "candidate.block.p2.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "semantic_task",
+          "evidence_refs": [
+            "pdf.line.p2.0008",
+            "mineru.block.p2.0002.item000",
+            "paddle.block.p2.0005"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0002.item000",
+          "evidence_refs": [
+            "pdf.line.p2.0008"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0008"
+          ]
+        }
+      },
+      "candidate.block.p2.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p2.0002.item001",
+            "paddle.block.p2.0006"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0002.item001",
+          "evidence_refs": [
+            "pdf.line.p2.0009"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0009"
+          ]
+        }
+      },
+      "candidate.block.p2.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0010"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0010"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p2.0004.item000",
+            "paddle.block.p2.0008"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0004.item000",
+          "evidence_refs": [
+            "pdf.line.p2.0011"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0011"
+          ]
+        }
+      },
+      "candidate.block.p2.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p2.0004.item001",
+            "paddle.block.p2.0009"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0004.item001",
+          "evidence_refs": [
+            "pdf.line.p2.0012"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0012"
+          ]
+        }
+      },
+      "candidate.block.p2.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "semantic_task",
+          "evidence_refs": [
+            "pdf.line.p2.0013",
+            "mineru.block.p2.0005"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0005",
+          "evidence_refs": [
+            "pdf.line.p2.0013"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0013"
+          ]
+        }
+      },
+      "candidate.block.p2.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0014"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0014"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0007",
+            "paddle.block.p2.0011"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "paddle.block.p2.0011",
+          "evidence_refs": [
+            "pdf.line.p2.0015",
+            "pdf.line.p2.0016"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0015",
+            "pdf.line.p2.0016"
+          ]
+        },
+        "unanchored_text_inside_anchored": {
+          "status": "PASS",
+          "method": "pdf_line_region_ownership",
+          "evidence_refs": [
+            "pdf.line.p2.0015",
+            "pdf.line.p2.0016"
+          ]
+        }
+      },
+      "candidate.block.p2.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0009",
+            "paddle.block.p2.0012"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0009",
+          "evidence_refs": [
+            "pdf.line.p2.0017"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0017"
+          ]
+        }
+      },
+      "candidate.block.p2.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0018"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0018"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0016": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0019"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0019"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0017": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0020"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0020"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0018": {
+        "type": {
+          "status": "PASS",
+          "method": "semantic_task",
+          "evidence_refs": [
+            "pdf.line.p2.0021",
+            "mineru.block.p2.0013",
+            "paddle.block.p2.0016"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0013",
+          "evidence_refs": [
+            "pdf.line.p2.0021"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0021"
+          ]
+        }
+      },
+      "candidate.block.p2.0020": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0022"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0022"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0021": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0023"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p2.0023"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0023": {
+        "type": {
+          "status": "PASS",
+          "method": "semantic_task",
+          "evidence_refs": [
+            "mineru.block.p2.0016",
+            "paddle.block.p2.0019"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "cross_model_bbox_pdf_line_partition",
+          "evidence_refs": [
+            "mineru.block.p2.0016",
+            "paddle.block.p2.0019",
+            "pdf.line.p2.0024"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "cross_model_text_pdf_line_partition",
+          "evidence_refs": [
+            "mineru.block.p2.0016",
+            "paddle.block.p2.0019",
+            "pdf.line.p2.0024"
+          ]
+        }
+      },
+      "candidate.block.p2.0024": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0017",
+            "paddle.block.p2.0021"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "cross_model_bbox_pdf_line_partition",
+          "evidence_refs": [
+            "mineru.block.p2.0017",
+            "paddle.block.p2.0021",
+            "pdf.line.p2.0024"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "cross_model_text_pdf_line_partition",
+          "evidence_refs": [
+            "mineru.block.p2.0017",
+            "paddle.block.p2.0021",
+            "pdf.line.p2.0024"
+          ]
+        }
+      },
+      "candidate.block.p2.0025": {
+        "type": {
+          "status": "PASS",
+          "method": "semantic_task",
+          "evidence_refs": [
+            "pdf.line.p2.0025",
+            "mineru.block.p2.0018",
+            "paddle.block.p2.0020"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0018",
+          "evidence_refs": [
+            "pdf.line.p2.0025"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0025"
+          ]
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

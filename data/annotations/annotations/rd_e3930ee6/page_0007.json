@@ -1,0 +1,480 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_e3930ee6",
+  "page": 7,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-27T06:09:48+00:00",
+  "base_signature_at_write": "d34c1c47745bde9c",
+  "signature": "d34c1c47745bde9c",
+  "chain_blocks": 10,
+  "annotated_blocks": 10,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p7.0001",
+      "at": "2026-10-27T06:09:39+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p7.0009",
+      "at": "2026-10-27T06:09:48+00:00",
+      "fields": [
+        "cross_page_text.continued_by_block_id"
+      ],
+      "note": "reciprocal of candidate.block.p8.0001",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p7.0001",
+      "type": "text",
+      "text": "关规定对投标人资格条件或者招标文件对投标人资格条件有规定的，投标人应当具备规定的资格条件。",
+      "bbox_image_px": [
+        213,
+        304,
+        1452,
+        437
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p6.0009",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        213.0,
+        304.0,
+        1452.0,
+        437.0
+      ],
+      "bbox_normalized": [
+        0.12877872,
+        0.12997007,
+        0.87787183,
+        0.18683198
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0002",
+      "type": "text",
+      "text": "第二十七条 投标人应当按照招标文件的要求编制投标文件。投标文件应当对招标文件提出的实质性要求和条件作出响应。",
+      "bbox_image_px": [
+        213,
+        465,
+        1454,
+        601
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        213.0,
+        465.0,
+        1454.0,
+        601.0
+      ],
+      "bbox_normalized": [
+        0.12877872,
+        0.19880291,
+        0.87908102,
+        0.25694741
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0003",
+      "type": "text",
+      "text": "招标项目属于建设施工的，投标文件的内容应当包括拟派出的项目负责人与主要技术人员的简历、业绩和拟用于完成招标项目的机械设备等。",
+      "bbox_image_px": [
+        213,
+        627,
+        1454,
+        840
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        213.0,
+        627.0,
+        1454.0,
+        840.0
+      ],
+      "bbox_normalized": [
+        0.12877872,
+        0.26806327,
+        0.87908102,
+        0.35912783
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0004",
+      "type": "text",
+      "text": "第二十八条 投标人应当在招标文件要求提交投标文件的截止时间前，将投标文件送达投标地点。招标人收到投标文件后，应当签收保存，不得开启。投标人少于三个的，招标人应当依照本法重新招标。",
+      "bbox_image_px": [
+        212,
+        868,
+        1454,
+        1160
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        212.0,
+        868.0,
+        1454.0,
+        1160.0
+      ],
+      "bbox_normalized": [
+        0.12817412,
+        0.37109876,
+        0.87908102,
+        0.49593844
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0005",
+      "type": "text",
+      "text": "在招标文件要求提交投标文件的截止时间后送达的投标文件，招标人应当拒收。",
+      "bbox_image_px": [
+        213,
+        1188,
+        1452,
+        1324
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        213.0,
+        1188.0,
+        1452.0,
+        1324.0
+      ],
+      "bbox_normalized": [
+        0.12877872,
+        0.50790936,
+        0.87787183,
+        0.56605387
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0006",
+      "type": "text",
+      "text": "第二十九条 投标人在招标文件要求提交投标文件的截止时间前，可以补充、修改或者撤回已提交的投标文件，并书面通知招标人。补充、修改的内容为投标文件的组成部分。",
+      "bbox_image_px": [
+        212,
+        1350,
+        1452,
+        1565
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        212.0,
+        1350.0,
+        1452.0,
+        1565.0
+      ],
+      "bbox_normalized": [
+        0.12817412,
+        0.57716973,
+        0.87787183,
+        0.66908935
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0007",
+      "type": "text",
+      "text": "第三十条 投标人根据招标文件载明的项目实际情况，拟在中标后将中标项目的部分非主体、非关键性工作进行分包的，应当在投标文件中载明。",
+      "bbox_image_px": [
+        215,
+        1591,
+        1452,
+        1806
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        215.0,
+        1591.0,
+        1452.0,
+        1806.0
+      ],
+      "bbox_normalized": [
+        0.12998791,
+        0.68020522,
+        0.87787183,
+        0.77212484
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0008",
+      "type": "text",
+      "text": "第三十一条 两个以上法人或者其他组织可以组成一个联合体，以一个投标人的身份共同投标。",
+      "bbox_image_px": [
+        213,
+        1834,
+        1452,
+        1965
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        213.0,
+        1834.0,
+        1452.0,
+        1965.0
+      ],
+      "bbox_normalized": [
+        0.12877872,
+        0.78409577,
+        0.87787183,
+        0.84010261
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0009",
+      "type": "text",
+      "text": "联合体各方均应当具备承担招标项目的相应能力；国家有关",
+      "bbox_image_px": [
+        299,
+        1993,
+        1447,
+        2047
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "cross_page_text": {
+        "continued_by_block_id": "candidate.block.p8.0001",
+        "status": "CHECK",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        299.0,
+        1993.0,
+        1447.0,
+        2047.0
+      ],
+      "bbox_normalized": [
+        0.18077388,
+        0.85207354,
+        0.87484885,
+        0.87516032
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0010",
+      "type": "page_number",
+      "text": "-7-",
+      "bbox_image_px": [
+        1312,
+        2091,
+        1408,
+        2126
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        1312.0,
+        2091.0,
+        1408.0,
+        2126.0
+      ],
+      "bbox_normalized": [
+        0.79322854,
+        0.89397178,
+        0.85126965,
+        0.90893544
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p7.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

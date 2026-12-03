@@ -1,0 +1,317 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_27e7d6ca",
+  "page": 2,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-23T02:36:58+00:00",
+  "base_signature_at_write": "831866adcad27a80",
+  "signature": "ab55f494b0df7d1d",
+  "chain_blocks": 5,
+  "annotated_blocks": 5,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0001",
+      "at": "2026-10-23T02:36:51+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0003",
+      "at": "2026-10-23T02:36:51+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00003",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0005",
+      "at": "2026-10-23T02:36:51+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0001",
+      "at": "2026-10-23T02:36:58+00:00",
+      "fields": [
+        "cross_page_table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>Receivable</td><td></td><td>0</td><td></td><td></td><td></td><td></td></tr><tr><td>Inventory</td><td>$8,000.00</td><td>$7,500.00</td><td>-$500.00</td><td>-6.25%</td><td>$7,000.00</td><td>$500.00</td></tr><tr><td>Total Current Assets</td><td>$48,000.00</td><td>$52,500.00</td><td>$4,500.00</td><td>9.38%</td><td>$44,000.00</td><td>$8,500.00</td></tr><tr><td>Net Fixed Assets</td><td>$40,000.00</td><td>$38,000.00</td><td>-$2,000.00</td><td>-5.00%</td><td>$39,000.00</td><td>$1,000.00</td></tr><tr><td>Total Assets</td><td>$88,000.00</td><td>$90,500.00</td><td>$2,500.00</td><td>2.84%</td><td>$83,000.00</td><td>$7,500.00</td></tr></table>",
+      "bbox_image_px": [
+        189,
+        191,
+        1496,
+        607
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "html": "\n<table>\n  <tr>\n    <td>Accounts Receivable</td>\n    <td>$15,000.00</td>\n    <td>$17,000.00</td>\n    <td>$2,000.00</td>\n    <td>13.33%</td>\n    <td>$14,000.00</td>\n    <td>$3,000.00</td>\n  </tr>\n  <tr>\n    <td>Inventory</td>\n    <td>$8,000.00</td>\n    <td>$7,500.00</td>\n    <td>-$500.00</td>\n    <td>-6.25%</td>\n    <td>$7,000.00</td>\n    <td>$500.00</td>\n  </tr>\n  <tr>\n    <td>Total Current Assets</td>\n    <td>$48,000.00</td>\n    <td>$52,500.00</td>\n    <td>$4,500.00</td>\n    <td>9.38%</td>\n    <td>$44,000.00</td>\n    <td>$8,500.00</td>\n  </tr>\n  <tr>\n    <td>Net Fixed Assets</td>\n    <td>$40,000.00</td>\n    <td>$38,000.00</td>\n    <td>-$2,000.00</td>\n    <td>-5.00%</td>\n    <td>$39,000.00</td>\n    <td>-$1,000.00</td>\n  </tr>\n  <tr>\n    <td>Total Assets</td>\n    <td>$88,000.00</td>\n    <td>$90,500.00</td>\n    <td>$2,500.00</td>\n    <td>2.84%</td>\n    <td>$83,000.00</td>\n    <td>$7,500.00</td>\n  </tr>\n</table>\n",
+      "cross_page_table": {
+        "continues_block_id": "candidate.block.p1.0004",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        189.0,
+        191.0,
+        1496.0,
+        607.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.08681818,
+        0.88,
+        0.27590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "table_caption",
+      "text": "Liabilities & Equity",
+      "bbox_image_px": [
+        670,
+        671,
+        1017,
+        717
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "parent_id": "candidate.block.p2.0003",
+      "bbox_pdf_pt": [
+        670.0,
+        671.0,
+        1017.0,
+        717.0
+      ],
+      "bbox_normalized": [
+        0.39411765,
+        0.305,
+        0.59823529,
+        0.32590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0003",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>Accounts payable</td><td>$9,000.00</td><td>$8,500.00</td><td>-$500.00</td><td>-5.56%</td><td>$8,000.00</td><td>$500.00</td></tr><tr><td>Short-Term Debt</td><td>$7,000.00</td><td>$6,000.00</td><td>- $1,000.00</td><td>-14.29%</td><td>$9,000.00</td><td>- $3,000.00</td></tr><tr><td>Total Current Liabilities</td><td>$16,000.00</td><td>$14,500.00</td><td>- $1,500.00</td><td>-9.38%</td><td>$17,000.00</td><td>- $2,500.00</td></tr><tr><td>Long-Term Debt</td><td>$30,000.00</td><td>$28,000.00</td><td>- $2,000.00</td><td>-6.67%</td><td>$29,000.00</td><td>- $1,000.00</td></tr><tr><td>Total Liabilities</td><td>$46,000.00</td><td>$42,500.00</td><td>- $3,500.00</td><td>-7.61%</td><td>$46,000.00</td><td>- $3,500.00</td></tr><tr><td>Equity</td><td>$42,000.00</td><td>$48,000.00</td><td>$6,000.00</td><td>14.29%</td><td>$37,000.00</td><td>$11,000.00</td></tr><tr><td>Total Liab. + Equity</td><td>$88,000.00</td><td>$90,500.00</td><td>$2,500.00</td><td>2.84%</td><td>$83,000.00</td><td>$7,500.00</td></tr><tr><td>Balance Check</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td>0</td><td>$0.00</td><td>$0.00</td></tr></table>",
+      "bbox_image_px": [
+        189,
+        722,
+        1496,
+        1454
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "html": "\n<table>\n  <tr>\n    <td>Accounts Payable</td>\n    <td>$9,000.00</td>\n    <td>$8,500.00</td>\n    <td>-$500.00</td>\n    <td>-5.56%</td>\n    <td>$8,000.00</td>\n    <td>$500.00</td>\n  </tr>\n  <tr>\n    <td>Short-Term Debt</td>\n    <td>$7,000.00</td>\n    <td>$6,000.00</td>\n    <td>-$1,000.00</td>\n    <td>-14.29%</td>\n    <td>$9,000.00</td>\n    <td>-$3,000.00</td>\n  </tr>\n  <tr>\n    <td>Total Current Liabilities</td>\n    <td>$16,000.00</td>\n    <td>$14,500.00</td>\n    <td>-$1,500.00</td>\n    <td>-9.38%</td>\n    <td>$17,000.00</td>\n    <td>-$2,500.00</td>\n  </tr>\n  <tr>\n    <td>Long-Term Debt</td>\n    <td>$30,000.00</td>\n    <td>$28,000.00</td>\n    <td>-$2,000.00</td>\n    <td>-6.67%</td>\n    <td>$29,000.00</td>\n    <td>-$1,000.00</td>\n  </tr>\n  <tr>\n    <td>Total Liabilities</td>\n    <td>$46,000.00</td>\n    <td>$42,500.00</td>\n    <td>-$3,500.00</td>\n    <td>-7.61%</td>\n    <td>$46,000.00</td>\n    <td>-$3,500.00</td>\n  </tr>\n  <tr>\n    <td>Equity</td>\n    <td>$42,000.00</td>\n    <td>$48,000.00</td>\n    <td>$6,000.00</td>\n    <td>14.29%</td>\n    <td>$37,000.00</td>\n    <td>$11,000.00</td>\n  </tr>\n  <tr>\n    <td>Total Liab. + Equity</td>\n    <td>$88,000.00</td>\n    <td>$90,500.00</td>\n    <td>$2,500.00</td>\n    <td>2.84%</td>\n    <td>$83,000.00</td>\n    <td>$7,500.00</td>\n  </tr>\n  <tr>\n    <td>Balance Check</td>\n    <td>$0.00</td>\n    <td>$0.00</td>\n    <td>$0.00</td>\n    <td>0</td>\n    <td>$0.00</td>\n    <td>$0.00</td>\n  </tr>\n</table>\n",
+      "bbox_pdf_pt": [
+        189.0,
+        722.0,
+        1496.0,
+        1454.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.32818182,
+        0.88,
+        0.66090909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0004",
+      "type": "table_caption",
+      "text": "FINANCIAL RATIOS",
+      "bbox_image_px": [
+        658,
+        1518,
+        1028,
+        1560
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "parent_id": "candidate.block.p2.0005",
+      "bbox_pdf_pt": [
+        658.0,
+        1518.0,
+        1028.0,
+        1560.0
+      ],
+      "bbox_normalized": [
+        0.38705882,
+        0.69,
+        0.60470588,
+        0.70909091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0005",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>Gross Margin</td><td>$0.67</td><td>$0.67</td><td>$0.00</td><td>0.43%</td><td>$0.67</td><td>$0.00</td></tr><tr><td>Net Profit Margin</td><td>$0.21</td><td>$0.19</td><td>-$0.02</td><td>-10.26%</td><td>$0.19</td><td>$0.00</td></tr><tr><td>Current Ratio</td><td>300.00%</td><td>362.07%</td><td>62.07%</td><td>20.69%</td><td>258.82%</td><td>103.25%</td></tr><tr><td>Debt-to-Equity</td><td>$1.10</td><td>$0.89</td><td>-$0.21</td><td>-19.16%</td><td>$1.24</td><td>-$0.36</td></tr><tr><td>Working Capital</td><td>$32,000.00</td><td>$38,000.00</td><td>$6,000.00</td><td>18.75%</td><td>$27,000.00</td><td>$11,000.00</td></tr><tr><td>Quick Ratio</td><td>250.00%</td><td>310.34%</td><td>60.34%</td><td>24.14%</td><td>217.65%</td><td>92.70%</td></tr></table>",
+      "bbox_image_px": [
+        189,
+        1571,
+        1496,
+        1969
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "html": "\n<table>\n  <tr>\n    <th colspan=\"7\">FINANCIAL RATIOS</th>\n  </tr>\n  <tr>\n    <td>Gross Margin</td>\n    <td>$0.67</td>\n    <td>$0.67</td>\n    <td>$0.00</td>\n    <td>0.43%</td>\n    <td>$0.67</td>\n    <td>$0.00</td>\n  </tr>\n  <tr>\n    <td>Net Profit Margin</td>\n    <td>$0.21</td>\n    <td>$0.19</td>\n    <td>-$0.02</td>\n    <td>-10.26%</td>\n    <td>$0.19</td>\n    <td>$0.00</td>\n  </tr>\n  <tr>\n    <td>Current Ratio</td>\n    <td>300.00%</td>\n    <td>362.07%</td>\n    <td>62.07%</td>\n    <td>20.69%</td>\n    <td>258.82%</td>\n    <td>103.25%</td>\n  </tr>\n  <tr>\n    <td>Debt-to-Equity</td>\n    <td>$1.10</td>\n    <td>$0.89</td>\n    <td>-$0.21</td>\n    <td>-19.16%</td>\n    <td>$1.24</td>\n    <td>-$0.36</td>\n  </tr>\n  <tr>\n    <td>Working Capital</td>\n    <td>$32,000.00</td>\n    <td>$38,000.00</td>\n    <td>$6,000.00</td>\n    <td>18.75%</td>\n    <td>$27,000.00</td>\n    <td>$11,000.00</td>\n  </tr>\n  <tr>\n    <td>Quick Ratio</td>\n    <td>250.00%</td>\n    <td>310.34%</td>\n    <td>60.34%</td>\n    <td>24.14%</td>\n    <td>217.65%</td>\n    <td>92.70%</td>\n  </tr>\n</table>\n",
+      "bbox_pdf_pt": [
+        189.0,
+        1571.0,
+        1496.0,
+        1969.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.71409091,
+        0.88,
+        0.895
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p2.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

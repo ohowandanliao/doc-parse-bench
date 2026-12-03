@@ -1,0 +1,170 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "商务英语选读_抽样25页",
+  "page": 10,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-26T06:06:44+00:00",
+  "base_signature_at_write": "24d74deb75eef197",
+  "signature": "24d74deb75eef197",
+  "chain_blocks": 3,
+  "annotated_blocks": 3,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p10.0001",
+      "at": "2026-10-26T06:06:44+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p10.0001",
+      "type": "text",
+      "text": "又是口头表述，书面作业、小组研究、商务写作练习及课外阅读的基础。附录是进行口头表述、总结、短文写作以及项目研究报告的指南。除此之外，附录还提供了总结、短文、综合、商务信号和备忘录的实例。",
+      "bbox_image_px": [
+        84,
+        143,
+        576,
+        198
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p9.0014",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        84.0,
+        143.0,
+        576.0,
+        198.0
+      ],
+      "bbox_normalized": [
+        0.12669683,
+        0.15409483,
+        0.86877828,
+        0.21336207
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0002",
+      "type": "text",
+      "text": "大批外国学生来到美国学习商务。这些学生已经掌握了英语口头和笔头的基础知识，但是他们可能对自己所需的难度大的读物和进行评判性分析尚无准备。《商务英语选读》正是为这些学习商务的学生编写的一本最新的综合性高级课本。本书呈现给他们的是由学术专家、新闻记者和企业领导所撰写的高水平的趣味横生的文章，涉及到当今社会中有关商务的重要问题及其理论。",
+      "bbox_image_px": [
+        84,
+        200,
+        577,
+        294
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        84.0,
+        200.0,
+        577.0,
+        294.0
+      ],
+      "bbox_normalized": [
+        0.12669683,
+        0.21551724,
+        0.87028658,
+        0.31681034
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0003",
+      "type": "text",
+      "text": "本教材的课文是以学生为中心来撰写的，阅读是读者、作者和课文相互作用的过程。读者不仅通过分析课文而且通过利用他们自己的亲身经历和知识来作出预言，处理信息和回答问题。学生要对文章中的观点作出反映，给出答案（口头或笔头），并且要证实这些答案。这样，学完了本教材也就全面掌握了英语作为第二语言的学习所要求的听、说、读、写四种交际技能。",
+      "bbox_image_px": [
+        85,
+        296,
+        577,
+        392
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        85.0,
+        296.0,
+        577.0,
+        392.0
+      ],
+      "bbox_normalized": [
+        0.12820513,
+        0.31896552,
+        0.87028658,
+        0.42241379
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p10.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

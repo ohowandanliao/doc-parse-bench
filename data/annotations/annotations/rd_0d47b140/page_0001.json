@@ -1,0 +1,846 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_0d47b140",
+  "page": 1,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-10-22T15:26:05+00:00",
+  "base_signature_at_write": "b8b691ae29f4b29c",
+  "signature": "2d7ec312308a0942",
+  "chain_blocks": 18,
+  "annotated_blocks": 18,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0001",
+      "at": "2026-10-22T15:25:57+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0002",
+      "at": "2026-10-22T15:26:02+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0002",
+      "at": "2026-10-22T15:26:02+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0003",
+      "at": "2026-10-22T15:26:05+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p1.0001",
+      "type": "title",
+      "text": "《BOM申请》操作标准",
+      "bbox_image_px": [
+        220,
+        189,
+        890,
+        271
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "level": 1,
+      "bbox_pdf_pt": [
+        220.0,
+        189.0,
+        890.0,
+        271.0
+      ],
+      "bbox_normalized": [
+        0.13301088,
+        0.08080376,
+        0.53808948,
+        0.11586148
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0002",
+      "type": "title",
+      "text": "1. BOM申请",
+      "bbox_image_px": [
+        192,
+        325,
+        490,
+        386
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "level": 2,
+      "bbox_pdf_pt": [
+        192.0,
+        325.0,
+        490.0,
+        386.0
+      ],
+      "bbox_normalized": [
+        0.11608222,
+        0.13894827,
+        0.29625151,
+        0.16502779
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0003",
+      "type": "title",
+      "text": "1.1 字段解析",
+      "bbox_image_px": [
+        192,
+        426,
+        457,
+        482
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "level": 3,
+      "bbox_pdf_pt": [
+        192.0,
+        426.0,
+        457.0,
+        482.0
+      ],
+      "bbox_normalized": [
+        0.11608222,
+        0.18212912,
+        0.27629988,
+        0.20607097
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0004",
+      "type": "text",
+      "text": "1）首单数量：不支持修改，来源产能备案维护信息或者订单下达申请中的订单数量",
+      "bbox_image_px": [
+        189,
+        522,
+        1317,
+        566
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        189.0,
+        522.0,
+        1317.0,
+        566.0
+      ],
+      "bbox_normalized": [
+        0.11426844,
+        0.2231723,
+        0.79625151,
+        0.24198375
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0005",
+      "type": "text",
+      "text": "2）BOM类型：",
+      "bbox_image_px": [
+        190,
+        580,
+        400,
+        620
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        190.0,
+        580.0,
+        400.0,
+        620.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.24796922,
+        0.24183797,
+        0.26507054
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0006",
+      "type": "text",
+      "text": "正常大货：需提供标准样板给BOM组，QAD代码：新建",
+      "bbox_image_px": [
+        189,
+        643,
+        898,
+        685
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        189.0,
+        643.0,
+        898.0,
+        685.0
+      ],
+      "bbox_normalized": [
+        0.11426844,
+        0.27490381,
+        0.54292624,
+        0.2928602
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0007",
+      "type": "text",
+      "text": "成品外购：P件，纯外购产品，QAD代码：新建",
+      "bbox_image_px": [
+        189,
+        718,
+        784,
+        758
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        189.0,
+        718.0,
+        784.0,
+        758.0
+      ],
+      "bbox_normalized": [
+        0.11426844,
+        0.30696879,
+        0.47400242,
+        0.32407012
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0008",
+      "type": "text",
+      "text": "新产品订料：需提供样板给BOM组，QAD代码：新建，仅支持订料",
+      "bbox_image_px": [
+        189,
+        793,
+        1039,
+        835
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        189.0,
+        793.0,
+        1039.0,
+        835.0
+      ],
+      "bbox_normalized": [
+        0.11426844,
+        0.33903378,
+        0.62817412,
+        0.35699017
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0009",
+      "type": "text",
+      "text": "拷贝BOM：无需提供样板给BOM组，QAD代码：新建；中荣已有此产品正在量产状态，某个客户也生成此代码，但是基于送货名称或者送货要求不一样或者产品外箱不一样，导致无法共用同一个库位；选择拷贝BOM流程后系统自动在新产品下创建方案（与被拷贝的方案一致）包装方式支持修改",
+      "bbox_image_px": [
+        187,
+        870,
+        1462,
+        1034
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        187.0,
+        870.0,
+        1462.0,
+        1034.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.37195383,
+        0.88391778,
+        0.44206926
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0010",
+      "type": "text",
+      "text": "EO单：需提供标准样板给BOM组，QAD代码：新建",
+      "bbox_image_px": [
+        189,
+        1069,
+        855,
+        1106
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        189.0,
+        1069.0,
+        855.0,
+        1106.0
+      ],
+      "bbox_normalized": [
+        0.11426844,
+        0.45703292,
+        0.51692866,
+        0.47285165
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0011",
+      "type": "text",
+      "text": "多物一码：无需提供样板，产品新建保存那刻即产生与指定产品的物料号一样；QAD材料代码：不新建不打样转产：内部未走打样流程，纯外购，直接转产",
+      "bbox_image_px": [
+        189,
+        1141,
+        1441,
+        1251
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        189.0,
+        1141.0,
+        1441.0,
+        1251.0
+      ],
+      "bbox_normalized": [
+        0.11426844,
+        0.48781531,
+        0.87122128,
+        0.53484395
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0012",
+      "type": "text",
+      "text": "3）送货地址：按需维护（来源产品ID的报价测试，如果一个产品ID多个地址报价申请单，则自行选择）",
+      "bbox_image_px": [
+        189,
+        1282,
+        1416,
+        1380
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        189.0,
+        1282.0,
+        1416.0,
+        1380.0
+      ],
+      "bbox_normalized": [
+        0.11426844,
+        0.54809748,
+        0.85610641,
+        0.58999572
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0013",
+      "type": "text",
+      "text": "4）交付资料：非必填，按需维护，如果是BOM流程无需提供样板，则选择其他",
+      "bbox_image_px": [
+        189,
+        1413,
+        1176,
+        1453
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        189.0,
+        1413.0,
+        1176.0,
+        1453.0
+      ],
+      "bbox_normalized": [
+        0.11426844,
+        0.60410432,
+        0.71100363,
+        0.62120564
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0014",
+      "type": "text",
+      "text": "5）包装方式：按需维护",
+      "bbox_image_px": [
+        190,
+        1485,
+        498,
+        1523
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "bbox_pdf_pt": [
+        190.0,
+        1485.0,
+        498.0,
+        1523.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.6348867,
+        0.30108827,
+        0.65113296
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0015",
+      "type": "text",
+      "text": "6）包装要求：按需维护（例：50个一箱、红色胶箱、白色胶箱、等等说明）",
+      "bbox_image_px": [
+        189,
+        1555,
+        1128,
+        1593
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "bbox_pdf_pt": [
+        189.0,
+        1555.0,
+        1128.0,
+        1593.0
+      ],
+      "bbox_normalized": [
+        0.11426844,
+        0.66481402,
+        0.68198307,
+        0.68106028
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0016",
+      "type": "text",
+      "text": "7）箱唛：默认为空白箱；登康、华纳达、美泰及雅培、不给默认值，需用户按需维护",
+      "bbox_image_px": [
+        189,
+        1619,
+        1348,
+        1661
+      ],
+      "source_refs": [],
+      "reading_order": 15,
+      "bbox_pdf_pt": [
+        189.0,
+        1619.0,
+        1348.0,
+        1661.0
+      ],
+      "bbox_normalized": [
+        0.11426844,
+        0.69217614,
+        0.81499395,
+        0.71013254
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0017",
+      "type": "text",
+      "text": "通过领汇下单、终端客户为：广州宝洁商贸有限公司、宝洁（中国）营销有限公司、广州宝洁有限公司三个公司箱唛默认：领汇-宝洁营销包装标准",
+      "bbox_image_px": [
+        187,
+        1679,
+        1462,
+        1761
+      ],
+      "source_refs": [],
+      "reading_order": 16,
+      "bbox_pdf_pt": [
+        187.0,
+        1679.0,
+        1462.0,
+        1761.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.71782813,
+        0.88391778,
+        0.75288585
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0018",
+      "type": "text",
+      "text": "7）由方案人员确认转产方案：是/否（来源于方案经理在做任务书的时候判断是否需要转产的是否方案经理）",
+      "bbox_image_px": [
+        187,
+        1773,
+        1452,
+        1876
+      ],
+      "source_refs": [],
+      "reading_order": 17,
+      "bbox_pdf_pt": [
+        187.0,
+        1773.0,
+        1452.0,
+        1876.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.75801625,
+        0.87787183,
+        0.80205216
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p1.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0016": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0017": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0018": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

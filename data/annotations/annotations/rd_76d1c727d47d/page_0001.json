@@ -1,0 +1,566 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "标注_batch1",
+  "sample_id": "rd_76d1c727d47d",
+  "page": 1,
+  "annotator": "anonymous",
+  "revision": 5,
+  "updated_at": "2026-11-10T09:48:17+00:00",
+  "base_signature_at_write": "20605a048c8c1729",
+  "signature": "17f6153f5ff6d2a7",
+  "chain_blocks": 7,
+  "annotated_blocks": 7,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p1.0006",
+      "at": "2026-09-23T01:55:37+00:00",
+      "fields": [
+        "type",
+        "footer→footnote"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p1.0007",
+      "at": "2026-09-23T01:55:43+00:00",
+      "fields": [
+        "type",
+        "header→title"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "retype",
+      "block_id": "candidate.block.p1.0007",
+      "at": "2026-09-23T01:55:43+00:00",
+      "fields": [
+        "type",
+        "title→image"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p1.0000",
+      "at": "2026-09-23T01:55:46+00:00",
+      "fields": [
+        "type",
+        "header→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p1.0007",
+      "at": "2026-10-20T15:50:56+00:00",
+      "fields": [
+        "type",
+        "image→header"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p1.0000",
+      "at": "2026-11-10T09:48:17+00:00",
+      "fields": [
+        "type",
+        "text→header"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p1.0000",
+      "type": "header",
+      "bbox_image_px": [
+        30.9,
+        26.196,
+        514.458,
+        58.971
+      ],
+      "reading_order": 0,
+      "source_refs": [
+        "pdf.line.p1.0000"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0008",
+        "paddle.block.p1.0000"
+      ],
+      "type_candidates": [
+        "header",
+        "text",
+        "title"
+      ],
+      "issues": [],
+      "text": "投资咨询业务资格：证监许可【2012】31号",
+      "cross_page_role_evidence": {
+        "candidate_role": "header",
+        "repeat_count": 1,
+        "document_page_count": 38,
+        "at_expected_edge": true
+      },
+      "bbox_pdf_pt": [
+        14.832,
+        12.5741,
+        246.9398,
+        28.3061
+      ],
+      "bbox_normalized": [
+        0.01545,
+        0.02328533,
+        0.257229,
+        0.05241867
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0007",
+      "type": "header",
+      "bbox_image_px": [
+        1605.104,
+        54.583,
+        1949.479,
+        106.354
+      ],
+      "reading_order": 1,
+      "source_refs": [
+        "pdf.image.p1.0001"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0009",
+        "paddle.block.p1.0001"
+      ],
+      "type_candidates": [
+        "header"
+      ],
+      "issues": [],
+      "cross_page_role_evidence": {
+        "candidate_role": "header",
+        "repeat_count": 8,
+        "document_page_count": 38,
+        "at_expected_edge": true
+      },
+      "text": "",
+      "bbox_pdf_pt": [
+        770.4499,
+        26.1998,
+        935.7499,
+        51.0499
+      ],
+      "bbox_normalized": [
+        0.802552,
+        0.04851822,
+        0.9747395,
+        0.09453689
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0001",
+      "type": "title",
+      "bbox_image_px": [
+        381.354,
+        222.369,
+        1619.05,
+        481.604
+      ],
+      "reading_order": 2,
+      "source_refs": [
+        "pdf.line.p1.0001",
+        "pdf.line.p1.0002"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0000",
+        "mineru.block.p1.0001",
+        "paddle.block.p1.0002"
+      ],
+      "type_candidates": [
+        "title"
+      ],
+      "issues": [],
+      "text": "【液化石油气（LPG）投资周报】\n地缘情绪僵持，PG维持高位震荡",
+      "level": 1,
+      "bbox_pdf_pt": [
+        183.0499,
+        106.7371,
+        777.144,
+        231.1699
+      ],
+      "bbox_normalized": [
+        0.190677,
+        0.19766133,
+        0.809525,
+        0.42809244
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0002",
+      "type": "text",
+      "bbox_image_px": [
+        574.208,
+        565.38,
+        1451.454,
+        633.552
+      ],
+      "reading_order": 3,
+      "source_refs": [
+        "pdf.line.p1.0003"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0002",
+        "paddle.block.p1.0003"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "国贸期货能源化工研究中心 2026-2-2",
+      "bbox_pdf_pt": [
+        275.6198,
+        271.3824,
+        696.6979,
+        304.105
+      ],
+      "bbox_normalized": [
+        0.287104,
+        0.50256,
+        0.725727,
+        0.56315733
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0003",
+      "type": "text",
+      "bbox_image_px": [
+        1530.292,
+        893.866,
+        1794.643,
+        990.019
+      ],
+      "reading_order": 4,
+      "source_refs": [
+        "pdf.line.p1.0004",
+        "pdf.line.p1.0005",
+        "pdf.line.p1.0006"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0004",
+        "mineru.block.p1.0005",
+        "paddle.block.p1.0004",
+        "mineru.block.p1.0003"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "国贸期货研究院：叶海文\n从业资格证号：F3071622\n投资咨询证号：Z0014205",
+      "bbox_pdf_pt": [
+        734.5402,
+        429.0557,
+        861.4286,
+        475.2091
+      ],
+      "bbox_normalized": [
+        0.765146,
+        0.79454756,
+        0.8973215,
+        0.88001689
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0005",
+      "type": "text",
+      "bbox_image_px": [
+        1530.292,
+        1032.866,
+        1961.354,
+        1096.019
+      ],
+      "reading_order": 5,
+      "source_refs": [
+        "pdf.line.p1.0007",
+        "pdf.line.p1.0008"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0006",
+        "mineru.block.p1.0007",
+        "paddle.block.p1.0005"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "国贸期货研究院（助理分析师）：施宇龙\n从业资格证号：F03137502",
+      "bbox_pdf_pt": [
+        734.5402,
+        495.7757,
+        941.4499,
+        526.0891
+      ],
+      "bbox_normalized": [
+        0.765146,
+        0.91810311,
+        0.980677,
+        0.97423911
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0006",
+      "type": "footnote",
+      "bbox_image_px": [
+        39,
+        1093.213,
+        995.25,
+        1117.794
+      ],
+      "reading_order": 6,
+      "source_refs": [
+        "pdf.line.p1.0009"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0010",
+        "paddle.block.p1.0006"
+      ],
+      "type_candidates": [
+        "footer"
+      ],
+      "issues": [],
+      "text": "本报告非期货交易咨询业务项下服务，其中的观点和信息仅供参考，不构成任何投资建议；期市有风险，投资需谨慎",
+      "cross_page_role_evidence": {
+        "candidate_role": "footer",
+        "repeat_count": 38,
+        "document_page_count": 38,
+        "at_expected_edge": true
+      },
+      "bbox_pdf_pt": [
+        18.72,
+        524.7422,
+        477.72,
+        536.5411
+      ],
+      "bbox_normalized": [
+        0.0195,
+        0.97174489,
+        0.497625,
+        0.99359467
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p1.0000": {
+        "type": {
+          "status": "PASS",
+          "method": "semantic_task",
+          "evidence_refs": [
+            "pdf.line.p1.0000",
+            "mineru.block.p1.0008",
+            "paddle.block.p1.0000"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0008",
+          "evidence_refs": [
+            "pdf.line.p1.0000"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0000"
+          ]
+        }
+      },
+      "candidate.block.p1.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.image.p1.0001"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.image.p1.0001"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "semantic_task",
+          "evidence_refs": [
+            "pdf.line.p1.0001",
+            "pdf.line.p1.0002",
+            "mineru.block.p1.0000",
+            "mineru.block.p1.0001",
+            "paddle.block.p1.0002"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "paddle.block.p1.0002",
+          "evidence_refs": [
+            "pdf.line.p1.0001",
+            "pdf.line.p1.0002"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0001",
+            "pdf.line.p1.0002"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "document_heading_sequence",
+          "evidence_refs": [
+            "pdf.line.p1.0001",
+            "pdf.line.p1.0002",
+            "mineru.block.p1.0000",
+            "mineru.block.p1.0001",
+            "paddle.block.p1.0002"
+          ]
+        }
+      },
+      "candidate.block.p1.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0002",
+            "paddle.block.p1.0003"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0002",
+          "evidence_refs": [
+            "pdf.line.p1.0003"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0003"
+          ]
+        }
+      },
+      "candidate.block.p1.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0004",
+            "mineru.block.p1.0005",
+            "paddle.block.p1.0004"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "paddle.block.p1.0004",
+          "evidence_refs": [
+            "pdf.line.p1.0004",
+            "pdf.line.p1.0005",
+            "pdf.line.p1.0006"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0004",
+            "pdf.line.p1.0005",
+            "pdf.line.p1.0006"
+          ]
+        }
+      },
+      "candidate.block.p1.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0006",
+            "mineru.block.p1.0007",
+            "paddle.block.p1.0005"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "paddle.block.p1.0005",
+          "evidence_refs": [
+            "pdf.line.p1.0007",
+            "pdf.line.p1.0008"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0007",
+            "pdf.line.p1.0008"
+          ]
+        }
+      },
+      "candidate.block.p1.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p1.0009"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p1.0009"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

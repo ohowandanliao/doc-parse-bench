@@ -1,0 +1,637 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "标注_batch3",
+  "sample_id": "rd_33a0623bb942",
+  "page": 1,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-21T08:35:31+00:00",
+  "base_signature_at_write": "fc5730d2b7ff3f41",
+  "signature": "fc5730d2b7ff3f41",
+  "chain_blocks": 9,
+  "annotated_blocks": 9,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0009",
+      "at": "2026-10-21T08:35:31+00:00",
+      "fields": [
+        "cross_page_text.continued_by_block_id"
+      ],
+      "note": "reciprocal of candidate.block.p2.0000",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p1.0000",
+      "type": "title",
+      "bbox_image_px": [
+        187.827,
+        177.8,
+        539.507,
+        210.984
+      ],
+      "reading_order": 0,
+      "source_refs": [
+        "pdf.line.p1.0000"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0000",
+        "paddle.block.p1.0000"
+      ],
+      "type_candidates": [
+        "text",
+        "title"
+      ],
+      "issues": [],
+      "text": "受权发布|中国共产党党内统计公报",
+      "level": 1,
+      "bbox_pdf_pt": [
+        90.1,
+        85.3409,
+        258.7999,
+        101.2687
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.1013683,
+        0.4347357,
+        0.12028734
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0001",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        264.365,
+        233.689,
+        297.55
+      ],
+      "reading_order": 1,
+      "source_refs": [
+        "pdf.line.p1.0001"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0001",
+        "paddle.block.p1.0001"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "其他",
+      "bbox_pdf_pt": [
+        90.1,
+        126.8906,
+        112.0999,
+        142.8189
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.15072121,
+        0.18830701,
+        0.16964082
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0002",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        350.931,
+        353.482,
+        384.115
+      ],
+      "reading_order": 2,
+      "source_refs": [
+        "pdf.line.p1.0002"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0002",
+        "paddle.block.p1.0002"
+      ],
+      "type_candidates": [
+        "text",
+        "title"
+      ],
+      "issues": [],
+      "text": "中共中央组织部 ",
+      "bbox_pdf_pt": [
+        90.1,
+        168.4408,
+        169.5642,
+        184.3686
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.20007469,
+        0.28483642,
+        0.21899373
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0003",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        437.497,
+        1022.729,
+        545.371
+      ],
+      "reading_order": 3,
+      "source_refs": [
+        "pdf.line.p1.0003",
+        "pdf.line.p1.0004"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0003",
+        "paddle.block.p1.0003"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "截至2024 年12 月31 日,中国共产党党员总数为10027.1 万名,比2023 年底净增\n108.6 万名,增幅为1.1%。 ",
+      "bbox_pdf_pt": [
+        90.1,
+        209.991,
+        490.6,
+        261.7687
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.24942816,
+        0.82411684,
+        0.31092987
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0004",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        598.752,
+        1056.786,
+        706.627
+      ],
+      "reading_order": 4,
+      "source_refs": [
+        "pdf.line.p1.0005",
+        "pdf.line.p1.0006"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0004",
+        "paddle.block.p1.0004"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "中国共产党现有基层组织525.0 万个,比2023 年底净增7.4 万个,增幅为1.4%。其中,\n基层党委30.6 万个,总支部33.0 万个,支部461.4 万个。 ",
+      "bbox_pdf_pt": [
+        90.1,
+        287.3906,
+        506.9371,
+        339.1688
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.34136374,
+        0.85156003,
+        0.40286602
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0005",
+      "type": "title",
+      "bbox_image_px": [
+        187.827,
+        760.008,
+        376.413,
+        793.193
+      ],
+      "reading_order": 5,
+      "source_refs": [
+        "pdf.line.p1.0007"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0005",
+        "paddle.block.p1.0005"
+      ],
+      "type_candidates": [
+        "title"
+      ],
+      "issues": [],
+      "text": "一、党员队伍情况 ",
+      "level": 2,
+      "bbox_pdf_pt": [
+        90.1,
+        364.7907,
+        180.5642,
+        380.719
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.43329989,
+        0.30331426,
+        0.4522195
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0006",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        846.574,
+        1049.934,
+        954.448
+      ],
+      "reading_order": 6,
+      "source_refs": [
+        "pdf.line.p1.0008",
+        "pdf.line.p1.0009"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0006"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "党员的性别、民族和学历。女党员3099.5 万名,占党员总数的30.9%。少数民族党员\n773.4 万名,占7.7%。大专及以上学历党员5778.6 万名,占57.6%。 ",
+      "bbox_pdf_pt": [
+        90.1,
+        406.3409,
+        503.6502,
+        458.1186
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.48265336,
+        0.84603868,
+        0.54415507
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0007",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        1007.829,
+        1046.285,
+        1426.34
+      ],
+      "reading_order": 7,
+      "source_refs": [
+        "pdf.line.p1.0010",
+        "pdf.line.p1.0011",
+        "pdf.line.p1.0012",
+        "pdf.line.p1.0013",
+        "pdf.line.p1.0014",
+        "pdf.line.p1.0015"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0007",
+        "paddle.block.p1.0006",
+        "mineru.block.p1.0008"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "党员的年龄。30 岁及以下党员1227.2 万名,31 至35 岁党员1076.4 万名,36 至40\n岁党员1147.5 万名,41 至45 岁党员968.7 万名,46 至50 岁党员904.1 万名,51 至\n55 岁党员941.2 万名,56 至60 岁党员864.6 万名,61 岁及以上党员2897.3 万名。 \n党员的入党时间。新中国成立前入党的5.4 万名,新中国成立后至党的十一届三中全会\n前入党的1230.9 万名,党的十一届三中全会后至党的十八大前入党的5980.0 万名,党\n的十八大以来入党的2810.8 万名。 ",
+      "bbox_pdf_pt": [
+        90.1,
+        483.7406,
+        501.8998,
+        684.6186
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.57458894,
+        0.84309831,
+        0.8131927
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0009",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        1479.721,
+        1045.035,
+        1512.906
+      ],
+      "reading_order": 8,
+      "source_refs": [
+        "pdf.line.p1.0016"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0009",
+        "paddle.block.p1.0007"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "党员的职业。工人(工勤技能人员)663.9 万名,农牧渔民2614.4 万名,企事业单位、社",
+      "cross_page_text": {
+        "continues_block_id": null,
+        "continued_by_block_id": "candidate.block.p2.0000",
+        "status": "CHECK",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        90.1,
+        710.2406,
+        501.3001,
+        726.1688
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.84362657,
+        0.84209106,
+        0.86254618
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p1.0000": {
+        "type": {
+          "status": "PASS",
+          "method": "document_title_alignment_review",
+          "evidence_refs": [
+            "pdf.line.p1.0000",
+            "paddle.block.p1.0000"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0000",
+          "evidence_refs": [
+            "pdf.line.p1.0000"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0000"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "document_title_alignment_review",
+          "evidence_refs": [
+            "pdf.line.p1.0000",
+            "paddle.block.p1.0000"
+          ]
+        }
+      },
+      "candidate.block.p1.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0001",
+            "paddle.block.p1.0001"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0001",
+          "evidence_refs": [
+            "pdf.line.p1.0001"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0001"
+          ]
+        }
+      },
+      "candidate.block.p1.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "document_title_alignment_review",
+          "evidence_refs": [
+            "pdf.line.p1.0002",
+            "mineru.block.p1.0002"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0002",
+          "evidence_refs": [
+            "pdf.line.p1.0002"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0002"
+          ]
+        }
+      },
+      "candidate.block.p1.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0003",
+            "paddle.block.p1.0003"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0003",
+          "evidence_refs": [
+            "pdf.line.p1.0003",
+            "pdf.line.p1.0004"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0003",
+            "pdf.line.p1.0004"
+          ]
+        }
+      },
+      "candidate.block.p1.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0004",
+            "paddle.block.p1.0004"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0004",
+          "evidence_refs": [
+            "pdf.line.p1.0005",
+            "pdf.line.p1.0006"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0005",
+            "pdf.line.p1.0006"
+          ]
+        }
+      },
+      "candidate.block.p1.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p1.0007",
+            "mineru.block.p1.0005",
+            "paddle.block.p1.0005"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0005",
+          "evidence_refs": [
+            "pdf.line.p1.0007"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0007"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p1.0007",
+            "mineru.block.p1.0005",
+            "paddle.block.p1.0005"
+          ]
+        }
+      },
+      "candidate.block.p1.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "semantic_task",
+          "evidence_refs": [
+            "pdf.line.p1.0008",
+            "pdf.line.p1.0009",
+            "mineru.block.p1.0006"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0006",
+          "evidence_refs": [
+            "pdf.line.p1.0008",
+            "pdf.line.p1.0009"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0008",
+            "pdf.line.p1.0009"
+          ]
+        }
+      },
+      "candidate.block.p1.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0007",
+            "paddle.block.p1.0006"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "paddle.block.p1.0006",
+          "evidence_refs": [
+            "pdf.line.p1.0010",
+            "pdf.line.p1.0011",
+            "pdf.line.p1.0012",
+            "pdf.line.p1.0013",
+            "pdf.line.p1.0014",
+            "pdf.line.p1.0015"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0010",
+            "pdf.line.p1.0011",
+            "pdf.line.p1.0012",
+            "pdf.line.p1.0013",
+            "pdf.line.p1.0014",
+            "pdf.line.p1.0015"
+          ]
+        }
+      },
+      "candidate.block.p1.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0009",
+            "paddle.block.p1.0007"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0009",
+          "evidence_refs": [
+            "pdf.line.p1.0016"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0016"
+          ]
+        },
+        "cross_page_text": {
+          "status": "PASS",
+          "method": "document_cross_page_text_flow_reverse",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

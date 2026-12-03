@@ -1,0 +1,1463 @@
+{
+  "status": "PASS",
+  "sample_id": "rd_9dc8657d4f19",
+  "page": 1,
+  "task_count": 2,
+  "trace_count": 2,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_9dc8657d4f19",
+    "page": 1,
+    "revision": 2,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p1.0000",
+        "type": "title",
+        "bbox_image_px": [
+          407.34,
+          162.445,
+          834.172,
+          194.121
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.line.p1.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0000",
+          "paddle.block.p1.0000"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "中华人民共和国劳动合同法第七章法律责任",
+        "level": 1,
+        "bbox_pdf_pt": [
+          195.3998,
+          77.9708,
+          400.1498,
+          93.1747
+        ],
+        "bbox_normalized": [
+          0.32823529,
+          0.09261403,
+          0.67217728,
+          0.11067332
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0001",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          194.946,
+          341.049,
+          226.622
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p1.0001"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0001",
+          "paddle.block.p1.0001"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [
+          "title_level_review"
+        ],
+        "text": "最新劳动法全文",
+        "bbox_pdf_pt": [
+          90.1,
+          93.5707,
+          163.6002,
+          108.7747
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.11114367,
+          0.27481789,
+          0.12920296
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0002",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          227.447,
+          1053.692,
+          291.625
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p1.0002",
+          "pdf.line.p1.0003"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0002",
+          "paddle.block.p1.0002"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "第八十条　用人单位直接涉及劳动者切身利益的规章制度违反法律、法规规定的，由劳动\n行政部门责令改正，给予警告；给劳动者造成损害的，应当承担赔偿责任。",
+        "bbox_pdf_pt": [
+          90.1,
+          109.1706,
+          505.4529,
+          139.975
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.12967332,
+          0.84906688,
+          0.16626283
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0003",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          324.951,
+          1056.901,
+          421.629
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.line.p1.0004",
+          "pdf.line.p1.0005",
+          "pdf.line.p1.0006"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0003",
+          "paddle.block.p1.0003"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "第八十一条　用人单位提供的劳动合同文本未载明本法规定的劳动合同必备条款或者用\n人单位未将劳动合同文本交付劳动者的，由劳动行政部门责令改正；给劳动者造成损害的，\n应当承担赔偿责任。",
+        "bbox_pdf_pt": [
+          90.1,
+          155.9709,
+          506.9922,
+          202.3747
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.18526283,
+          0.8516527,
+          0.24038141
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0004",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          454.955,
+          1051.401,
+          519.133
+        ],
+        "reading_order": 4,
+        "source_refs": [
+          "pdf.line.p1.0007",
+          "pdf.line.p1.0008"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0004",
+          "paddle.block.p1.0004"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "第八十二条　用人单位自用工之日起超过一个月不满一年未与劳动者订立书面劳动合同\n的，应当向劳动者每月支付二倍的工资。",
+        "bbox_pdf_pt": [
+          90.1,
+          218.3706,
+          504.3539,
+          249.1749
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.25938141,
+          0.84722079,
+          0.29597092
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0005",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          519.958,
+          341.049,
+          551.634
+        ],
+        "reading_order": 5,
+        "source_refs": [
+          "pdf.line.p1.0009"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0005",
+          "paddle.block.p1.0005"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [
+          "title_level_review"
+        ],
+        "text": "最新劳动法全文",
+        "bbox_pdf_pt": [
+          90.1,
+          249.5709,
+          163.6002,
+          264.7748
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.29644128,
+          0.27481789,
+          0.31450057
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0006",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          584.96,
+          1051.401,
+          649.137
+        ],
+        "reading_order": 6,
+        "source_refs": [
+          "pdf.line.p1.0010",
+          "pdf.line.p1.0011"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0006",
+          "paddle.block.p1.0006"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "用人单位违反本法规定不与劳动者订立无固定期限劳动合同的，自应当订立无固定期限\n劳动合同之日起向劳动者每月支付二倍的工资。",
+        "bbox_pdf_pt": [
+          90.1,
+          280.7707,
+          504.3539,
+          311.5746
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.33350057,
+          0.84722079,
+          0.37008951
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0007",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          649.962,
+          1061.507,
+          746.641
+        ],
+        "reading_order": 7,
+        "source_refs": [
+          "pdf.line.p1.0012",
+          "pdf.line.p1.0013",
+          "pdf.line.p1.0014"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0007",
+          "paddle.block.p1.0007"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "第八十三条　用人单位违反本法规定与劳动者约定试用期的，由劳动行政部门责令改正；\n违法约定的试用期已经履行的，由用人单位以劳动者试用期满月工资为标准，按已经履行的\n超过法定试用期的期间向劳动者支付赔偿金。",
+        "bbox_pdf_pt": [
+          90.1,
+          311.9706,
+          509.2017,
+          358.3748
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.37055986,
+          0.85536422,
+          0.42567902
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0008",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          779.967,
+          1053.692,
+          844.144
+        ],
+        "reading_order": 8,
+        "source_refs": [
+          "pdf.line.p1.0015",
+          "pdf.line.p1.0016"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0008",
+          "paddle.block.p1.0008"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "第八十四条　用人单位违反本法规定，扣押劳动者居民身份证等证件的，由劳动行政部门\n责令限期退还劳动者本人，并依照有关法律规定给予处罚。",
+        "bbox_pdf_pt": [
+          90.1,
+          374.3707,
+          505.4529,
+          405.1746
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.44467902,
+          0.84906688,
+          0.48126796
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0009",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          877.471,
+          1053.792,
+          974.149
+        ],
+        "reading_order": 9,
+        "source_refs": [
+          "pdf.line.p1.0017",
+          "pdf.line.p1.0018",
+          "pdf.line.p1.0019"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0009",
+          "paddle.block.p1.0009"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "用人单位违反本法规定，以担保或者其他名义向劳动者收取财物的，由劳动行政部门责令\n限期退还劳动者本人，并以每人五百元以上二千元以下的标准处以罚款；给劳动者造成损害\n的，应当承担赔偿责任。",
+        "bbox_pdf_pt": [
+          90.1,
+          421.171,
+          505.5008,
+          467.5747
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.50026853,
+          0.84914746,
+          0.55538712
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0010",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          1007.475,
+          1053.692,
+          1071.653
+        ],
+        "reading_order": 10,
+        "source_refs": [
+          "pdf.line.p1.0020",
+          "pdf.line.p1.0021"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0010",
+          "paddle.block.p1.0010"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "劳动者依法解除或者终止劳动合同，用人单位扣押劳动者档案或者其他物品的，依照前款\n规定处罚。",
+        "bbox_pdf_pt": [
+          90.1,
+          483.5706,
+          505.4529,
+          514.375
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.57438712,
+          0.84906688,
+          0.61097662
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0011",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          1104.979,
+          1061.497,
+          1201.657
+        ],
+        "reading_order": 11,
+        "source_refs": [
+          "pdf.line.p1.0022",
+          "pdf.line.p1.0023",
+          "pdf.line.p1.0024"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0011",
+          "paddle.block.p1.0011"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "第八十五条　用人单位有下列情形之一的，由劳动行政部门责令限期支付劳动报酬、加班\n费或者经济补偿；劳动报酬低于当地最低工资标准的，应当支付其差额部分；逾期不支付的，\n责令用人单位按应付金额百分之五十以上百分之一百以下的标准向劳动者加付赔偿金：",
+        "bbox_pdf_pt": [
+          90.1,
+          530.3709,
+          509.1969,
+          576.7746
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.62997662,
+          0.85535616,
+          0.68509521
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0012",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          1202.482,
+          341.049,
+          1234.158
+        ],
+        "reading_order": 12,
+        "source_refs": [
+          "pdf.line.p1.0025"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0012",
+          "paddle.block.p1.0012"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [
+          "title_level_review"
+        ],
+        "text": "最新劳动法全文",
+        "bbox_pdf_pt": [
+          90.1,
+          577.1706,
+          163.6002,
+          592.3746
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.68556556,
+          0.27481789,
+          0.70362486
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0013",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          1234.984,
+          959.877,
+          1266.66
+        ],
+        "reading_order": 13,
+        "source_refs": [
+          "pdf.line.p1.0026"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0013.item000",
+          "paddle.block.p1.0013"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "（一）未按照劳动合同的约定或者国家规定及时足额支付劳动者劳动报酬的；",
+        "bbox_pdf_pt": [
+          90.1,
+          592.771,
+          460.4501,
+          607.975
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.70409578,
+          0.77347059,
+          0.72215507
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0014",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          1299.986,
+          697.211,
+          1331.662
+        ],
+        "reading_order": 14,
+        "source_refs": [
+          "pdf.line.p1.0027"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0013.item001",
+          "paddle.block.p1.0014"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "（二）低于当地最低工资标准支付劳动者工资的；",
+        "bbox_pdf_pt": [
+          90.1,
+          623.9709,
+          334.45,
+          639.1748
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.74115507,
+          0.56181386,
+          0.75921437
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0015",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          1364.988,
+          543.989,
+          1396.664
+        ],
+        "reading_order": 15,
+        "source_refs": [
+          "pdf.line.p1.0028"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0013.item002",
+          "paddle.block.p1.0015"
+        ],
+        "type_candidates": [
+          "text",
+          "title"
+        ],
+        "issues": [
+          "geometric_heading_peer_review"
+        ],
+        "text": "（三）安排加班不支付加班费的；",
+        "bbox_pdf_pt": [
+          90.1,
+          655.1707,
+          260.9499,
+          670.3746
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.77821437,
+          0.4383473,
+          0.79627366
+        ],
+        "geometric_heading_peer_evidence": {
+          "peer_block_ids": [
+            "candidate.block.p1.0001",
+            "candidate.block.p1.0005",
+            "candidate.block.p1.0012",
+            "candidate.block.p2.0001",
+            "candidate.block.p2.0010",
+            "candidate.block.p2.0014"
+          ],
+          "following_block_id": "candidate.block.p1.0016",
+          "same_left_edge_tolerance": 14.892,
+          "peer_shape": "plain"
+        }
+      },
+      {
+        "block_id": "candidate.block.p1.0016",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          1429.99,
+          937.988,
+          1461.667
+        ],
+        "reading_order": 16,
+        "source_refs": [
+          "pdf.line.p1.0029"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0013.item003",
+          "paddle.block.p1.0016"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "（四）解除或者终止劳动合同，未依照本法规定向劳动者支付经济补偿的。",
+        "bbox_pdf_pt": [
+          90.1,
+          686.3706,
+          449.95,
+          701.575
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.81527366,
+          0.75583239,
+          0.83333352
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0017",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          1494.993,
+          1053.692,
+          1559.17
+        ],
+        "reading_order": 17,
+        "source_refs": [
+          "pdf.line.p1.0030",
+          "pdf.line.p1.0031"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0014",
+          "paddle.block.p1.0017"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "第八十六条　劳动合同依照本法第二十六条规定被确认无效，给对方造成损害的，有过错\n的一方应当承担赔偿责任。",
+        "bbox_pdf_pt": [
+          90.1,
+          717.5709,
+          505.4529,
+          748.3747
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.85233352,
+          0.84906688,
+          0.88892246
+        ]
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p1.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0000",
+            "evidence_refs": [
+              "pdf.line.p1.0000"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0000"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_heading_sequence",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          }
+        },
+        "candidate.block.p1.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_alignment_review",
+            "evidence_refs": [
+              "pdf.line.p1.0001",
+              "mineru.block.p1.0001",
+              "paddle.block.p1.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0001",
+            "evidence_refs": [
+              "pdf.line.p1.0001"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0001"
+            ]
+          }
+        },
+        "candidate.block.p1.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0002",
+              "paddle.block.p1.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0002",
+            "evidence_refs": [
+              "pdf.line.p1.0002",
+              "pdf.line.p1.0003"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0002",
+              "pdf.line.p1.0003"
+            ]
+          }
+        },
+        "candidate.block.p1.0003": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0003",
+              "paddle.block.p1.0003"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0003",
+            "evidence_refs": [
+              "pdf.line.p1.0004",
+              "pdf.line.p1.0005",
+              "pdf.line.p1.0006"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0004",
+              "pdf.line.p1.0005",
+              "pdf.line.p1.0006"
+            ]
+          }
+        },
+        "candidate.block.p1.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "document_cover_title_stack_review",
+            "evidence_refs": [
+              "pdf.line.p1.0007"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0004",
+            "evidence_refs": [
+              "pdf.line.p1.0007",
+              "pdf.line.p1.0008"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0007",
+              "pdf.line.p1.0008"
+            ]
+          }
+        },
+        "candidate.block.p1.0005": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_alignment_review",
+            "evidence_refs": [
+              "pdf.line.p1.0009",
+              "mineru.block.p1.0005",
+              "paddle.block.p1.0005"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0005",
+            "evidence_refs": [
+              "pdf.line.p1.0009"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0009"
+            ]
+          }
+        },
+        "candidate.block.p1.0006": {
+          "type": {
+            "status": "PASS",
+            "method": "document_cover_title_stack_review",
+            "evidence_refs": [
+              "pdf.line.p1.0010"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0006",
+            "evidence_refs": [
+              "pdf.line.p1.0010",
+              "pdf.line.p1.0011"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0010",
+              "pdf.line.p1.0011"
+            ]
+          }
+        },
+        "candidate.block.p1.0007": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0007",
+              "paddle.block.p1.0007"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0007",
+            "evidence_refs": [
+              "pdf.line.p1.0012",
+              "pdf.line.p1.0013",
+              "pdf.line.p1.0014"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0012",
+              "pdf.line.p1.0013",
+              "pdf.line.p1.0014"
+            ]
+          }
+        },
+        "candidate.block.p1.0008": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0008",
+              "paddle.block.p1.0008"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0008",
+            "evidence_refs": [
+              "pdf.line.p1.0015",
+              "pdf.line.p1.0016"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0015",
+              "pdf.line.p1.0016"
+            ]
+          }
+        },
+        "candidate.block.p1.0009": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0009",
+              "paddle.block.p1.0009"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0009",
+            "evidence_refs": [
+              "pdf.line.p1.0017",
+              "pdf.line.p1.0018",
+              "pdf.line.p1.0019"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0017",
+              "pdf.line.p1.0018",
+              "pdf.line.p1.0019"
+            ]
+          }
+        },
+        "candidate.block.p1.0010": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0010",
+              "paddle.block.p1.0010"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0010",
+            "evidence_refs": [
+              "pdf.line.p1.0020",
+              "pdf.line.p1.0021"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0020",
+              "pdf.line.p1.0021"
+            ]
+          }
+        },
+        "candidate.block.p1.0011": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0011",
+              "paddle.block.p1.0011"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0011",
+            "evidence_refs": [
+              "pdf.line.p1.0022",
+              "pdf.line.p1.0023",
+              "pdf.line.p1.0024"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0022",
+              "pdf.line.p1.0023",
+              "pdf.line.p1.0024"
+            ]
+          }
+        },
+        "candidate.block.p1.0012": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_alignment_review",
+            "evidence_refs": [
+              "pdf.line.p1.0025",
+              "mineru.block.p1.0012",
+              "paddle.block.p1.0012"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0012",
+            "evidence_refs": [
+              "pdf.line.p1.0025"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0025"
+            ]
+          }
+        },
+        "candidate.block.p1.0013": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0013.item000",
+              "paddle.block.p1.0013"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0013.item000",
+            "evidence_refs": [
+              "pdf.line.p1.0026"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0026"
+            ]
+          }
+        },
+        "candidate.block.p1.0014": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0013.item001",
+              "paddle.block.p1.0014"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0013.item001",
+            "evidence_refs": [
+              "pdf.line.p1.0027"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0027"
+            ]
+          }
+        },
+        "candidate.block.p1.0015": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0028",
+              "mineru.block.p1.0013.item002",
+              "paddle.block.p1.0015"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0013.item002",
+            "evidence_refs": [
+              "pdf.line.p1.0028"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0028"
+            ]
+          }
+        },
+        "candidate.block.p1.0016": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0013.item003",
+              "paddle.block.p1.0016"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0013.item003",
+            "evidence_refs": [
+              "pdf.line.p1.0029"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0029"
+            ]
+          }
+        },
+        "candidate.block.p1.0017": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0014",
+              "paddle.block.p1.0017"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0014",
+            "evidence_refs": [
+              "pdf.line.p1.0030",
+              "pdf.line.p1.0031"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0030",
+              "pdf.line.p1.0031"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [
+      {
+        "field": "type",
+        "target": "candidate.block.p1.0001",
+        "issue": "Repeated page furniture/header text '最新劳动法全文' does not name and govern following content as a title; no allowed type (text/title) accurately captures header/footer.",
+        "evidence_refs": []
+      },
+      {
+        "field": "type",
+        "target": "candidate.block.p1.0005",
+        "issue": "Repeated page furniture/header text '最新劳动法全文' does not name and govern following content as a title; no allowed type (text/title) accurately captures header/footer.",
+        "evidence_refs": []
+      },
+      {
+        "field": "type",
+        "target": "candidate.block.p1.0012",
+        "issue": "Repeated page furniture/header text '最新劳动法全文' does not name and govern following content as a title; no allowed type (text/title) accurately captures header/footer.",
+        "evidence_refs": []
+      }
+    ],
+    "operation_log": [
+      {
+        "task_id": "rd_9dc8657d4f19.p1.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p1.0000",
+            "type": "title",
+            "level": 1,
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          }
+        ],
+        "unresolved": [
+          {
+            "block_id": "candidate.block.p1.0001",
+            "field": "type",
+            "reason": "Repeated page furniture/header text '最新劳动法全文' does not name and govern following content as a title; no allowed type (text/title) accurately captures header/footer."
+          },
+          {
+            "block_id": "candidate.block.p1.0005",
+            "field": "type",
+            "reason": "Repeated page furniture/header text '最新劳动法全文' does not name and govern following content as a title; no allowed type (text/title) accurately captures header/footer."
+          },
+          {
+            "block_id": "candidate.block.p1.0012",
+            "field": "type",
+            "reason": "Repeated page furniture/header text '最新劳动法全文' does not name and govern following content as a title; no allowed type (text/title) accurately captures header/footer."
+          }
+        ]
+      },
+      {
+        "task_id": "rd_9dc8657d4f19.p1.semantic.2",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p1.0015",
+            "type": "text",
+            "evidence_refs": [
+              "pdf.line.p1.0028",
+              "mineru.block.p1.0013.item002",
+              "paddle.block.p1.0015"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "PASS",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 3,
+    "unresolved_field_count": 0,
+    "unresolved_fields": [],
+    "required_evidence": 32,
+    "claimed_required_evidence": 32,
+    "errors": []
+  },
+  "input_sha256": "1b885907c001caa76ec58bb4f7a2912665b3c8521d1a1b0eb643bb8b32434bf7",
+  "first_pass_title_context": {
+    "confirmed": [
+      {
+        "block_id": "candidate.block.p1.0000",
+        "page": 1,
+        "text": "中华人民共和国劳动合同法第七章法律责任",
+        "level": 1,
+        "status": "provisional_model_decision"
+      }
+    ],
+    "candidates": [
+      {
+        "block_id": "candidate.block.p1.0001",
+        "page": 1,
+        "text": "最新劳动法全文",
+        "level": 1,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0005",
+        "page": 1,
+        "text": "最新劳动法全文",
+        "level": 1,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0012",
+        "page": 1,
+        "text": "最新劳动法全文",
+        "level": 1,
+        "status": "provisional_model_decision"
+      }
+    ]
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p1.0010",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "劳动者依法解除或者终止劳动合同，用人单位扣押劳动者档案或者其他物品的，依照前款\n规定处罚。",
+      "text_tail": "劳动者依法解除或者终止劳动合同，用人单位扣押劳动者档案或者其他物品的，依照前款\n规定处罚。",
+      "reading_order": 10,
+      "bbox_image_px": [
+        187.827,
+        1007.475,
+        1053.692,
+        1071.653
+      ],
+      "source_refs": [
+        "pdf.line.p1.0020",
+        "pdf.line.p1.0021"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0011",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "第八十五条　用人单位有下列情形之一的，由劳动行政部门责令限期支付劳动报酬、加班\n费或者经济补偿；劳动报酬低于当地最低工资标准的，应当支付其差额部分；逾期不支付的，\n责令用人单位按应付金额百分之五十以上百分之一百以下的标准向劳动者加付赔偿金：",
+      "text_tail": "第八十五条　用人单位有下列情形之一的，由劳动行政部门责令限期支付劳动报酬、加班\n费或者经济补偿；劳动报酬低于当地最低工资标准的，应当支付其差额部分；逾期不支付的，\n责令用人单位按应付金额百分之五十以上百分之一百以下的标准向劳动者加付赔偿金：",
+      "reading_order": 11,
+      "bbox_image_px": [
+        187.827,
+        1104.979,
+        1061.497,
+        1201.657
+      ],
+      "source_refs": [
+        "pdf.line.p1.0022",
+        "pdf.line.p1.0023",
+        "pdf.line.p1.0024"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0012",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 1,
+      "text": "最新劳动法全文",
+      "text_tail": "最新劳动法全文",
+      "reading_order": 12,
+      "bbox_image_px": [
+        187.827,
+        1202.482,
+        341.049,
+        1234.158
+      ],
+      "source_refs": [
+        "pdf.line.p1.0025"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0013",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "（一）未按照劳动合同的约定或者国家规定及时足额支付劳动者劳动报酬的；",
+      "text_tail": "（一）未按照劳动合同的约定或者国家规定及时足额支付劳动者劳动报酬的；",
+      "reading_order": 13,
+      "bbox_image_px": [
+        187.827,
+        1234.984,
+        959.877,
+        1266.66
+      ],
+      "source_refs": [
+        "pdf.line.p1.0026"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0014",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "（二）低于当地最低工资标准支付劳动者工资的；",
+      "text_tail": "（二）低于当地最低工资标准支付劳动者工资的；",
+      "reading_order": 14,
+      "bbox_image_px": [
+        187.827,
+        1299.986,
+        697.211,
+        1331.662
+      ],
+      "source_refs": [
+        "pdf.line.p1.0027"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0015",
+      "type": "text",
+      "type_candidates": [
+        "text",
+        "title"
+      ],
+      "level": null,
+      "text": "（三）安排加班不支付加班费的；",
+      "text_tail": "（三）安排加班不支付加班费的；",
+      "reading_order": 15,
+      "bbox_image_px": [
+        187.827,
+        1364.988,
+        543.989,
+        1396.664
+      ],
+      "source_refs": [
+        "pdf.line.p1.0028"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0016",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "（四）解除或者终止劳动合同，未依照本法规定向劳动者支付经济补偿的。",
+      "text_tail": "（四）解除或者终止劳动合同，未依照本法规定向劳动者支付经济补偿的。",
+      "reading_order": 16,
+      "bbox_image_px": [
+        187.827,
+        1429.99,
+        937.988,
+        1461.667
+      ],
+      "source_refs": [
+        "pdf.line.p1.0029"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0017",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "第八十六条　劳动合同依照本法第二十六条规定被确认无效，给对方造成损害的，有过错\n的一方应当承担赔偿责任。",
+      "text_tail": "第八十六条　劳动合同依照本法第二十六条规定被确认无效，给对方造成损害的，有过错\n的一方应当承担赔偿责任。",
+      "reading_order": 17,
+      "bbox_image_px": [
+        187.827,
+        1494.993,
+        1053.692,
+        1559.17
+      ],
+      "source_refs": [
+        "pdf.line.p1.0030",
+        "pdf.line.p1.0031"
+      ]
+    }
+  ]
+}

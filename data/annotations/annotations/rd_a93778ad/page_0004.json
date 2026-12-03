@@ -1,0 +1,412 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_a93778ad",
+  "page": 4,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-10-26T08:44:58+00:00",
+  "base_signature_at_write": "6dae5449f026dcd0",
+  "signature": "49807aa764bc89e3",
+  "chain_blocks": 8,
+  "annotated_blocks": 8,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p4.0002",
+      "at": "2026-10-26T08:44:18+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p4.0004",
+      "at": "2026-10-26T08:44:21+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p4.0006",
+      "at": "2026-10-26T08:44:58+00:00",
+      "fields": [
+        "type",
+        "title→image_caption"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "retype",
+      "block_id": "candidate.block.p4.0006",
+      "at": "2026-10-26T08:44:58+00:00",
+      "fields": [
+        "type",
+        "image_caption→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p4.0001",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        246,
+        208,
+        1517,
+        840
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        246.0,
+        208.0,
+        1517.0,
+        840.0
+      ],
+      "bbox_normalized": [
+        0.14873035,
+        0.08892689,
+        0.9171705,
+        0.35912783
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0002",
+      "type": "text",
+      "text": "(2) 通道类型不对",
+      "bbox_image_px": [
+        245,
+        961,
+        488,
+        1001
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        245.0,
+        961.0,
+        488.0,
+        1001.0
+      ],
+      "bbox_normalized": [
+        0.14812576,
+        0.41085934,
+        0.29504232,
+        0.42796067
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0003",
+      "type": "text",
+      "text": "通过抓拍图片路径判断：NISSP_IMG_PARK_OUT为出口类型；NISSP_IMG_PARK_IN",
+      "bbox_image_px": [
+        301,
+        1048,
+        1384,
+        1090
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        301.0,
+        1048.0,
+        1384.0,
+        1090.0
+      ],
+      "bbox_normalized": [
+        0.18198307,
+        0.44805472,
+        0.83675937,
+        0.46601112
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0004",
+      "type": "text",
+      "text": "为入口类型",
+      "bbox_image_px": [
+        245,
+        1134,
+        399,
+        1172
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        245.0,
+        1134.0,
+        399.0,
+        1172.0
+      ],
+      "bbox_normalized": [
+        0.14812576,
+        0.48482257,
+        0.24123337,
+        0.50106883
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0005",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        245,
+        1207,
+        1517,
+        1878
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        245.0,
+        1207.0,
+        1517.0,
+        1878.0
+      ],
+      "bbox_normalized": [
+        0.14812576,
+        0.51603249,
+        0.9171705,
+        0.80290723
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0006",
+      "type": "text",
+      "text": "2. 支付不开闸",
+      "bbox_image_px": [
+        243,
+        1916,
+        458,
+        1953
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        243.0,
+        1916.0,
+        458.0,
+        1953.0
+      ],
+      "bbox_normalized": [
+        0.14691657,
+        0.81915348,
+        0.27690447,
+        0.83497221
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0007",
+      "type": "text",
+      "text": "一般为在支付完成前，通道缓存被移除了，找不到缓存记录一般为前面车辆有判断过通",
+      "bbox_image_px": [
+        301,
+        2002,
+        1408,
+        2042
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        301.0,
+        2002.0,
+        1408.0,
+        2042.0
+      ],
+      "bbox_normalized": [
+        0.18198307,
+        0.85592133,
+        0.85126965,
+        0.87302266
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0008",
+      "type": "text",
+      "text": "行，或者倒车，导致支付完成不会下发开闸。",
+      "bbox_image_px": [
+        241,
+        2089,
+        819,
+        2128
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        241.0,
+        2089.0,
+        819.0,
+        2128.0
+      ],
+      "bbox_normalized": [
+        0.14570738,
+        0.89311672,
+        0.49516324,
+        0.90979051
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p4.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

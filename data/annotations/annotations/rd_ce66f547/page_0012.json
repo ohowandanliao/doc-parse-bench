@@ -1,0 +1,830 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_ce66f547",
+  "page": 12,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-10-26T12:17:22+00:00",
+  "base_signature_at_write": "3a3b4909595eb1a6",
+  "signature": "b969a167178dada9",
+  "chain_blocks": 18,
+  "annotated_blocks": 18,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p12.0002",
+      "at": "2026-10-26T12:17:13+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p12.0015",
+      "at": "2026-10-26T12:17:19+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p12.0017",
+      "at": "2026-10-26T12:17:22+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p12.0001",
+      "type": "text",
+      "text": "除明确标识为公开材料的外，涉及本合同及相关附件的一切资料，均为保密材料，甲乙双方均应严格保密，详见附件一《安全与保密协议》。",
+      "bbox_image_px": [
+        331,
+        646,
+        4773,
+        1203
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        331.0,
+        646.0,
+        4773.0,
+        1203.0
+      ],
+      "bbox_normalized": [
+        0.05706897,
+        0.07195366,
+        0.82293103,
+        0.13399421
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0002",
+      "type": "title",
+      "text": "第十条 合同的解除",
+      "bbox_image_px": [
+        563,
+        1167,
+        1717,
+        1356
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "level": 3,
+      "bbox_pdf_pt": [
+        563.0,
+        1167.0,
+        1717.0,
+        1356.0
+      ],
+      "bbox_normalized": [
+        0.09706897,
+        0.12998441,
+        0.29603448,
+        0.15103587
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0003",
+      "type": "text",
+      "text": "有下列情形之一的，甲方可以单方解除本合同部分或全部内容：",
+      "bbox_image_px": [
+        557,
+        1436,
+        4118,
+        1733
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        557.0,
+        1436.0,
+        4118.0,
+        1733.0
+      ],
+      "bbox_normalized": [
+        0.09603448,
+        0.15994654,
+        0.71,
+        0.1930274
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0004",
+      "type": "text",
+      "text": "(1) 乙方未按合同约定的时间履行交付、安装调试等合同义务，且延期超过 $_{15}$ 日。甲方要求延迟交货、安装调试的除外。",
+      "bbox_image_px": [
+        319,
+        1715,
+        4791,
+        2218
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        319.0,
+        1715.0,
+        4791.0,
+        2218.0
+      ],
+      "bbox_normalized": [
+        0.055,
+        0.1910225,
+        0.82603448,
+        0.24704834
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0005",
+      "type": "text",
+      "text": "(2) 乙方提供的设备中任一单独设备验收不合格，经甲方书面同意，在甲方指定的期限内整改后仍未通过验收。",
+      "bbox_image_px": [
+        319,
+        2244,
+        4785,
+        2711
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        319.0,
+        2244.0,
+        4785.0,
+        2711.0
+      ],
+      "bbox_normalized": [
+        0.055,
+        0.24994431,
+        0.825,
+        0.30196035
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0006",
+      "type": "text",
+      "text": "(3) 合同设备更换_3次后，仍不能达到设备技术资料所规定的各项指标，无法通过验收。",
+      "bbox_image_px": [
+        319,
+        2792,
+        4727,
+        3214
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        319.0,
+        2792.0,
+        4727.0,
+        3214.0
+      ],
+      "bbox_normalized": [
+        0.055,
+        0.3109824,
+        0.815,
+        0.35798619
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0007",
+      "type": "text",
+      "text": "(4) 乙方提供的设备在保修期内出现质量问题，经维修3次以后，仍未解决。",
+      "bbox_image_px": [
+        319,
+        3331,
+        4797,
+        3753
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        319.0,
+        3331.0,
+        4797.0,
+        3753.0
+      ],
+      "bbox_normalized": [
+        0.055,
+        0.37101804,
+        0.82706897,
+        0.41802183
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0008",
+      "type": "text",
+      "text": "(5) 乙方应履行设备保修、支持服务义务，在甲方发出通知15日后仍未履行的。",
+      "bbox_image_px": [
+        319,
+        3878,
+        4808,
+        4300
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        319.0,
+        3878.0,
+        4808.0,
+        4300.0
+      ],
+      "bbox_normalized": [
+        0.055,
+        0.43194475,
+        0.82896552,
+        0.47894854
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0009",
+      "type": "text",
+      "text": "(6) 乙方明确表示不履行合同。",
+      "bbox_image_px": [
+        615,
+        4426,
+        2424,
+        4606
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        615.0,
+        4426.0,
+        2424.0,
+        4606.0
+      ],
+      "bbox_normalized": [
+        0.10603448,
+        0.49298285,
+        0.41793103,
+        0.51303186
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0010",
+      "type": "text",
+      "text": "(7) 乙方发生其他任何违约情形。",
+      "bbox_image_px": [
+        615,
+        4704,
+        2552,
+        4884
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        615.0,
+        4704.0,
+        2552.0,
+        4884.0
+      ],
+      "bbox_normalized": [
+        0.10603448,
+        0.52394743,
+        0.44,
+        0.54399644
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0011",
+      "type": "text",
+      "text": "有下列情形之一的，乙方可以单方解除本合同部分或全部内容：",
+      "bbox_image_px": [
+        545,
+        4974,
+        4141,
+        5153
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        545.0,
+        4974.0,
+        4141.0,
+        5153.0
+      ],
+      "bbox_normalized": [
+        0.09396552,
+        0.55402094,
+        0.71396552,
+        0.57395857
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0012",
+      "type": "text",
+      "text": "（1）甲方在本合同约定的付款义务期限届满 3 个月后，无故未履行付款义务。",
+      "bbox_image_px": [
+        319,
+        5252,
+        4808,
+        5665
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        319.0,
+        5252.0,
+        4808.0,
+        5665.0
+      ],
+      "bbox_normalized": [
+        0.055,
+        0.58498552,
+        0.82896552,
+        0.63098686
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0013",
+      "type": "text",
+      "text": "(2) 甲方明确表示不再履行合同。",
+      "bbox_image_px": [
+        609,
+        5800,
+        2558,
+        5979
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        609.0,
+        5800.0,
+        2558.0,
+        5979.0
+      ],
+      "bbox_normalized": [
+        0.105,
+        0.64602361,
+        0.44103448,
+        0.66596124
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0014",
+      "type": "text",
+      "text": "因上述原因导致合同解除后，尚未履行的，终止履行；已经履行的，双方应采取相互返还设备、价款等措施；违约方还应按本合同相关规定承担违约责任。",
+      "bbox_image_px": [
+        313,
+        6051,
+        4814,
+        6518
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "bbox_pdf_pt": [
+        313.0,
+        6051.0,
+        4814.0,
+        6518.0
+      ],
+      "bbox_normalized": [
+        0.05396552,
+        0.67398084,
+        0.83,
+        0.72599688
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0015",
+      "type": "title",
+      "text": "第十一条 违约及赔偿责任",
+      "bbox_image_px": [
+        545,
+        6626,
+        2129,
+        6814
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "level": 3,
+      "bbox_pdf_pt": [
+        545.0,
+        6626.0,
+        2129.0,
+        6814.0
+      ],
+      "bbox_normalized": [
+        0.09396552,
+        0.73802629,
+        0.36706897,
+        0.75896636
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0016",
+      "type": "text",
+      "text": "11.1 本合同生效后，甲乙双方均应履行本合同约定的义务，任何一方不履行或不完全履行本合同约定义务和保证的，应当承担相应的违约责任，并赔偿由此给对方造成的损失。",
+      "bbox_image_px": [
+        307,
+        6841,
+        4814,
+        7658
+      ],
+      "source_refs": [],
+      "reading_order": 15,
+      "bbox_pdf_pt": [
+        307.0,
+        6841.0,
+        4814.0,
+        7658.0
+      ],
+      "bbox_normalized": [
+        0.05293103,
+        0.76197371,
+        0.83,
+        0.85297394
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0017",
+      "type": "text",
+      "text": "11.2 甲方违约",
+      "bbox_image_px": [
+        557,
+        7757,
+        1444,
+        7937
+      ],
+      "source_refs": [],
+      "reading_order": 16,
+      "bbox_pdf_pt": [
+        557.0,
+        7757.0,
+        1444.0,
+        7937.0
+      ],
+      "bbox_normalized": [
+        0.09603448,
+        0.86400089,
+        0.24896552,
+        0.8840499
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0018",
+      "type": "page_number",
+      "text": "11/22",
+      "bbox_image_px": [
+        2436,
+        8269,
+        2778,
+        8421
+      ],
+      "source_refs": [],
+      "reading_order": 17,
+      "bbox_pdf_pt": [
+        2436.0,
+        8269.0,
+        2778.0,
+        8421.0
+      ],
+      "bbox_normalized": [
+        0.42,
+        0.92102918,
+        0.47896552,
+        0.93795946
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p12.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0016": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0017": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0018": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

@@ -1,0 +1,527 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_0d47b140",
+  "page": 3,
+  "annotator": "anonymous",
+  "revision": 5,
+  "updated_at": "2026-10-22T15:26:52+00:00",
+  "base_signature_at_write": "a66033c72c24653c",
+  "signature": "76525a12229b6147",
+  "chain_blocks": 11,
+  "annotated_blocks": 10,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0002",
+      "at": "2026-10-22T15:26:34+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0003",
+      "at": "2026-10-22T15:26:37+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0006",
+      "at": "2026-10-22T15:26:42+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0007",
+      "at": "2026-10-22T15:26:48+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "delete",
+      "block_id": "candidate.block.p3.0011",
+      "at": "2026-10-22T15:26:52+00:00",
+      "fields": [
+        "deleted"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p3.0001",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        195,
+        185,
+        1457,
+        725
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        195.0,
+        185.0,
+        1457.0,
+        725.0
+      ],
+      "bbox_normalized": [
+        0.11789601,
+        0.07909363,
+        0.8808948,
+        0.30996152
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0002",
+      "type": "title",
+      "text": "1.2 状态说明",
+      "bbox_image_px": [
+        195,
+        912,
+        442,
+        973
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "level": 3,
+      "bbox_pdf_pt": [
+        195.0,
+        912.0,
+        442.0,
+        973.0
+      ],
+      "bbox_normalized": [
+        0.11789601,
+        0.38991022,
+        0.26723096,
+        0.41598974
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0003",
+      "type": "title",
+      "text": "1.3 功能说明",
+      "bbox_image_px": [
+        195,
+        1003,
+        438,
+        1060
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "level": 3,
+      "bbox_pdf_pt": [
+        195.0,
+        1003.0,
+        438.0,
+        1060.0
+      ],
+      "bbox_normalized": [
+        0.11789601,
+        0.42881573,
+        0.26481258,
+        0.45318512
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0004",
+      "type": "text",
+      "text": "1）批量导入（按导入模板）",
+      "bbox_image_px": [
+        194,
+        1099,
+        574,
+        1141
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        194.0,
+        1099.0,
+        574.0,
+        1141.0
+      ],
+      "bbox_normalized": [
+        0.11729141,
+        0.46985891,
+        0.34703748,
+        0.48781531
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0005",
+      "type": "text",
+      "text": "2）快速创建（产品-产品列表勾选）",
+      "bbox_image_px": [
+        192,
+        1158,
+        673,
+        1195
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        192.0,
+        1158.0,
+        673.0,
+        1195.0
+      ],
+      "bbox_normalized": [
+        0.11608222,
+        0.49508337,
+        0.40689238,
+        0.51090209
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0006",
+      "type": "title",
+      "text": "1.4 标准操作说明",
+      "bbox_image_px": [
+        194,
+        1214,
+        541,
+        1265
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "level": 3,
+      "bbox_pdf_pt": [
+        194.0,
+        1214.0,
+        541.0,
+        1265.0
+      ],
+      "bbox_normalized": [
+        0.11729141,
+        0.51902522,
+        0.32708585,
+        0.54082941
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0007",
+      "type": "title",
+      "text": "1.4.1 快速发起BOM申请",
+      "bbox_image_px": [
+        194,
+        1303,
+        610,
+        1352
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "level": 4,
+      "bbox_pdf_pt": [
+        194.0,
+        1303.0,
+        610.0,
+        1352.0
+      ],
+      "bbox_normalized": [
+        0.11729141,
+        0.55707567,
+        0.3688029,
+        0.5780248
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0008",
+      "type": "text",
+      "text": "1) 产品-产品列表-勾选-BOM申请",
+      "bbox_image_px": [
+        194,
+        1389,
+        633,
+        1429
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        194.0,
+        1389.0,
+        633.0,
+        1429.0
+      ],
+      "bbox_normalized": [
+        0.11729141,
+        0.59384352,
+        0.38270859,
+        0.61094485
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0009",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        195,
+        1441,
+        1462,
+        1934
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        195.0,
+        1441.0,
+        1462.0,
+        1934.0
+      ],
+      "bbox_normalized": [
+        0.11789601,
+        0.61607525,
+        0.88391778,
+        0.82684908
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0010",
+      "type": "text",
+      "text": "2）按需维护---点击创建",
+      "bbox_image_px": [
+        189,
+        1946,
+        524,
+        1986
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        189.0,
+        1946.0,
+        524.0,
+        1986.0
+      ],
+      "bbox_normalized": [
+        0.11426844,
+        0.83197948,
+        0.31680774,
+        0.8490808
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p3.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

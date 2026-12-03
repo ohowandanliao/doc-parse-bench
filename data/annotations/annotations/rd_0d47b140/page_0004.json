@@ -1,0 +1,238 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_0d47b140",
+  "page": 4,
+  "annotator": "anonymous",
+  "revision": 4,
+  "updated_at": "2026-10-22T15:28:03+00:00",
+  "base_signature_at_write": "6cec74001a6c62a9",
+  "signature": "38d3be58ce5c7d92",
+  "chain_blocks": 4,
+  "annotated_blocks": 4,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p4.0002",
+      "at": "2026-10-22T15:27:42+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p4.0003",
+      "at": "2026-10-22T15:27:50+00:00",
+      "fields": [
+        "type",
+        "image→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p4.0003",
+      "at": "2026-10-22T15:27:58+00:00",
+      "fields": [
+        "type",
+        "text→image"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p4.0004",
+      "at": "2026-10-22T15:28:03+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p4.0001",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        194,
+        185,
+        1464,
+        833
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        194.0,
+        185.0,
+        1464.0,
+        833.0
+      ],
+      "bbox_normalized": [
+        0.11729141,
+        0.07909363,
+        0.88512696,
+        0.3561351
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0002",
+      "type": "text",
+      "text": "3 ）创建BOM成功",
+      "bbox_image_px": [
+        190,
+        837,
+        438,
+        879
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        190.0,
+        837.0,
+        438.0,
+        879.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.35784523,
+        0.26481258,
+        0.37580162
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0003",
+      "type": "image",
+      "bbox_image_px": [
+        194,
+        896,
+        1462,
+        1434
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        194.0,
+        896.0,
+        1462.0,
+        1434.0
+      ],
+      "bbox_normalized": [
+        0.11729141,
+        0.38306969,
+        0.88391778,
+        0.61308251
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0004",
+      "type": "text",
+      "text": "4）BOM申请产线序号（一个产品ID一个序号）",
+      "bbox_image_px": [
+        190,
+        1434,
+        827,
+        1476
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        190.0,
+        1434.0,
+        827.0,
+        1476.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.61308251,
+        0.5,
+        0.63103891
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p4.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

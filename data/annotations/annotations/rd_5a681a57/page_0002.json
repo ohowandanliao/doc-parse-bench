@@ -1,0 +1,859 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_5a681a57",
+  "page": 2,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-26T15:10:19+00:00",
+  "base_signature_at_write": "e193cbf668065809",
+  "signature": "6b23cc5af322b3c9",
+  "chain_blocks": 18,
+  "annotated_blocks": 18,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0004",
+      "at": "2026-10-26T15:09:58+00:00",
+      "fields": [
+        "cross_page_table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p2.0011",
+      "at": "2026-10-26T15:10:19+00:00",
+      "fields": [
+        "order 11→10"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "header",
+      "text": "0",
+      "bbox_image_px": [
+        147,
+        70,
+        207,
+        124
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        147.0,
+        70.0,
+        207.0,
+        124.0
+      ],
+      "bbox_normalized": [
+        0.08887545,
+        0.02992732,
+        0.12515115,
+        0.05301411
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "header",
+      "text": "Statistical Communique",
+      "bbox_image_px": [
+        243,
+        87,
+        450,
+        112
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        243.0,
+        87.0,
+        450.0,
+        112.0
+      ],
+      "bbox_normalized": [
+        0.14691657,
+        0.03719538,
+        0.27206771,
+        0.04788371
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0003",
+      "type": "table_caption",
+      "text": "续表",
+      "bbox_image_px": [
+        172,
+        150,
+        237,
+        180
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "parent_id": "candidate.block.p2.0004",
+      "bbox_pdf_pt": [
+        172.0,
+        150.0,
+        237.0,
+        180.0
+      ],
+      "bbox_normalized": [
+        0.10399033,
+        0.06412997,
+        0.143289,
+        0.07695596
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0004",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>指标</td><td>全省</td><td>城市</td><td>农村</td></tr><tr><td>猪肉</td><td>86.1</td><td>86.7</td><td>84.8</td></tr><tr><td>鸡蛋</td><td>99.6</td><td>98.9</td><td>101.1</td></tr><tr><td>鲜果</td><td>103.6</td><td>104.0</td><td>101.8</td></tr><tr><td>衣着</td><td>100.6</td><td>100.9</td><td>99.7</td></tr><tr><td>居住</td><td>100.1</td><td>100.1</td><td>100.1</td></tr><tr><td>生活用品及服务</td><td>100.0</td><td>100.1</td><td>99.6</td></tr><tr><td>交通通信</td><td>97.7</td><td>97.7</td><td>97.6</td></tr><tr><td>教育文化娱乐</td><td>102.0</td><td>102.1</td><td>101.6</td></tr><tr><td>健身活动</td><td>99.9</td><td>99.9</td><td>99.4</td></tr><tr><td>旅游</td><td>111.7</td><td>112.3</td><td>106.1</td></tr><tr><td>医疗保健</td><td>100.2</td><td>100.2</td><td>100.0</td></tr><tr><td>其他用品及服务</td><td>103.7</td><td>104.0</td><td>102.5</td></tr><tr><td>养老服务</td><td>100.9</td><td>100.5</td><td>102.7</td></tr></table>",
+      "bbox_image_px": [
+        157,
+        189,
+        796,
+        910
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "html": "<table border=\"1\"><tr><td>指标</td><td>全省</td><td>城市</td><td>农村</td></tr><tr><td>猪肉</td><td>86.1</td><td>86.7</td><td>84.8</td></tr><tr><td>鸡蛋</td><td>99.6</td><td>98.9</td><td>101.1</td></tr><tr><td>鲜果</td><td>103.6</td><td>104.0</td><td>101.8</td></tr><tr><td>衣着</td><td>100.6</td><td>100.9</td><td>99.7</td></tr><tr><td>居住</td><td>100.1</td><td>100.1</td><td>100.1</td></tr><tr><td>生活用品及服务</td><td>100.0</td><td>100.1</td><td>99.6</td></tr><tr><td>交通通信</td><td>97.7</td><td>97.7</td><td>97.6</td></tr><tr><td>教育文化娱乐</td><td>102.0</td><td>102.1</td><td>101.6</td></tr><tr><td>健身活动</td><td>99.9</td><td>99.9</td><td>99.4</td></tr><tr><td>旅游</td><td>111.7</td><td>112.3</td><td>106.1</td></tr><tr><td>医疗保健</td><td>100.2</td><td>100.2</td><td>100.0</td></tr><tr><td>其他用品及服务</td><td>103.7</td><td>104.0</td><td>102.5</td></tr><tr><td>养老服务</td><td>100.9</td><td>100.5</td><td>102.7</td></tr></table>",
+      "cross_page_table": {
+        "continues_block_id": "candidate.block.p1.0020",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        157.0,
+        189.0,
+        796.0,
+        910.0
+      ],
+      "bbox_normalized": [
+        0.0949214,
+        0.08080376,
+        0.48125756,
+        0.38905515
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0005",
+      "type": "text",
+      "text": "新产业新业态新模式较快成长。规模以上工业中，高技术制造业增加值比上年增长 5.6%，占规模以上工业增加值的比重为 9.7%；装备制造业增加值增长 9.7%，占比为 22.8% 。工业机器人产量 13184 套，增长 9.7%；太阳能电池（光伏电池）产量 45.5 万千瓦，增长 5.8% 。现代服务业增加值 25268.5 亿元，增长 5.4% 。电子商务交易额 33290.3 亿元，增长 6.8% 。新登记市场主体 216.0 万户，年末市场主体总数 1465.9 万户。",
+      "bbox_image_px": [
+        141,
+        917,
+        807,
+        1310
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        141.0,
+        917.0,
+        807.0,
+        1310.0
+      ],
+      "bbox_normalized": [
+        0.08524788,
+        0.39204788,
+        0.4879081,
+        0.56006841
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0006",
+      "type": "text",
+      "text": "区域协调发展稳步推进。省会、胶东、鲁南三大经济圈实现地区生产总值分别为34392.6亿元、39433.2亿元和18242.9亿元，比上年分别增长6.0%、5.9%和 6.4% ，对全省经济增长的贡献率分别为37.3%、41.4%和21.3% 。济南、青岛、烟台合计实现地区生产总值 38680.2亿元，对全省经济增长的贡献率为42.0%。",
+      "bbox_image_px": [
+        141,
+        1324,
+        809,
+        1616
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        141.0,
+        1324.0,
+        809.0,
+        1616.0
+      ],
+      "bbox_normalized": [
+        0.08524788,
+        0.56605387,
+        0.48911729,
+        0.69089354
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0007",
+      "type": "text",
+      "text": "绿色转型发展迈出新步伐。水电、核电、风电、太阳能发电等清洁能源发电量1584.7亿千瓦时，比上年增长21.9%。新能源和可再生能源装机容量为9794.1万千瓦，增长28.6%，占全部装机容量比重为46.3%，比上年提高6.1个百分点。",
+      "bbox_image_px": [
+        141,
+        1630,
+        809,
+        1874
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        141.0,
+        1630.0,
+        809.0,
+        1874.0
+      ],
+      "bbox_normalized": [
+        0.08524788,
+        0.69687901,
+        0.48911729,
+        0.80119709
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0008",
+      "type": "title",
+      "text": "二、农业",
+      "bbox_image_px": [
+        400,
+        1932,
+        552,
+        1967
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "level": 2,
+      "bbox_pdf_pt": [
+        400.0,
+        1932.0,
+        552.0,
+        1967.0
+      ],
+      "bbox_normalized": [
+        0.24183797,
+        0.82599401,
+        0.3337364,
+        0.84095767
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0009",
+      "type": "text",
+      "text": "全年农林牧渔业产值12531.9亿元，按可比价格计算，比上年增长 5.1% 。粮食再获丰收，粮食总产量 5655.3万吨，比上年增加 111.5万吨，增长 2.0%。",
+      "bbox_image_px": [
+        141,
+        2026,
+        809,
+        2166
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        141.0,
+        2026.0,
+        809.0,
+        2166.0
+      ],
+      "bbox_normalized": [
+        0.08524788,
+        0.86618213,
+        0.48911729,
+        0.92603677
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0011",
+      "type": "chart",
+      "text": "",
+      "bbox_image_px": [
+        875,
+        159,
+        1464,
+        505
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        875.0,
+        159.0,
+        1464.0,
+        505.0
+      ],
+      "bbox_normalized": [
+        0.52902056,
+        0.06797777,
+        0.88512696,
+        0.21590423
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0010",
+      "type": "image_caption",
+      "text": "图 3 2019-2023 年粮食产量",
+      "bbox_image_px": [
+        1002,
+        531,
+        1346,
+        566
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "parent_id": "candidate.block.p2.0011",
+      "bbox_pdf_pt": [
+        1002.0,
+        531.0,
+        1346.0,
+        566.0
+      ],
+      "bbox_normalized": [
+        0.60580411,
+        0.22702009,
+        0.81378476,
+        0.24198375
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0012",
+      "type": "table_caption",
+      "text": "表 2 2023 年农林牧渔业产值及增长速度",
+      "bbox_image_px": [
+        926,
+        596,
+        1422,
+        634
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "parent_id": "candidate.block.p2.0013",
+      "bbox_pdf_pt": [
+        926.0,
+        596.0,
+        1422.0,
+        634.0
+      ],
+      "bbox_normalized": [
+        0.5598549,
+        0.25480975,
+        0.85973398,
+        0.27105601
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0013",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>指标</td><td>总产值 (亿元)</td><td>比上年增长 (%)</td></tr><tr><td>农林牧渔业</td><td>12531.9</td><td>5.1</td></tr><tr><td>农业</td><td>6462.4</td><td>4.1</td></tr><tr><td>林业</td><td>244.5</td><td>9.9</td></tr><tr><td>牧业</td><td>2973.7</td><td>6.4</td></tr><tr><td>渔业</td><td>1807.6</td><td>4.4</td></tr><tr><td>农林牧渔专业及辅助性活动</td><td>1043.7</td><td>8.2</td></tr></table>",
+      "bbox_image_px": [
+        857,
+        657,
+        1497,
+        1043
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "html": "<table border=\"1\"><tr><td>指标</td><td>总产值 (亿元)</td><td>比上年增长 (%)</td></tr><tr><td>农林牧渔业</td><td>12531.9</td><td>5.1</td></tr><tr><td>农业</td><td>6462.4</td><td>4.1</td></tr><tr><td>林业</td><td>244.5</td><td>9.9</td></tr><tr><td>牧业</td><td>2973.7</td><td>6.4</td></tr><tr><td>渔业</td><td>1807.6</td><td>4.4</td></tr><tr><td>农林牧渔专业及辅助性活动</td><td>1043.7</td><td>8.2</td></tr></table>",
+      "bbox_pdf_pt": [
+        857.0,
+        657.0,
+        1497.0,
+        1043.0
+      ],
+      "bbox_normalized": [
+        0.51813785,
+        0.28088927,
+        0.9050786,
+        0.44591706
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0014",
+      "type": "table_caption",
+      "text": "表 3 2023 年主要农产品产量及增长速度",
+      "bbox_image_px": [
+        926,
+        1062,
+        1422,
+        1099
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "parent_id": "candidate.block.p2.0015",
+      "bbox_pdf_pt": [
+        926.0,
+        1062.0,
+        1422.0,
+        1099.0
+      ],
+      "bbox_normalized": [
+        0.5598549,
+        0.45404019,
+        0.85973398,
+        0.46985891
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0015",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>指标</td><td>产量 (万吨)</td><td>比上年增长 (%)</td></tr><tr><td>粮食</td><td>5655.3</td><td>2.0</td></tr><tr><td>夏粮</td><td>2674.1</td><td>1.2</td></tr><tr><td>秋粮</td><td>2981.2</td><td>2.7</td></tr><tr><td>棉花</td><td>12.6</td><td>-13.1</td></tr><tr><td>油料</td><td>280.7</td><td>2.5</td></tr><tr><td>蔬菜及食用菌</td><td>9272.4</td><td>2.5</td></tr><tr><td>水果</td><td>3208.2</td><td>3.6</td></tr><tr><td>园林水果</td><td>2042.1</td><td>3.9</td></tr></table>",
+      "bbox_image_px": [
+        857,
+        1125,
+        1499,
+        1600
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "html": "<table border=\"1\"><tr><td>指标</td><td>产量 (万吨)</td><td>比上年增长 (%)</td></tr><tr><td>粮食</td><td>5655.3</td><td>2.0</td></tr><tr><td>夏粮</td><td>2674.1</td><td>1.2</td></tr><tr><td>秋粮</td><td>2981.2</td><td>2.7</td></tr><tr><td>棉花</td><td>12.6</td><td>-13.1</td></tr><tr><td>油料</td><td>280.7</td><td>2.5</td></tr><tr><td>蔬菜及食用菌</td><td>9272.4</td><td>2.5</td></tr><tr><td>水果</td><td>3208.2</td><td>3.6</td></tr><tr><td>园林水果</td><td>2042.1</td><td>3.9</td></tr></table>",
+      "bbox_pdf_pt": [
+        857.0,
+        1125.0,
+        1499.0,
+        1600.0
+      ],
+      "bbox_normalized": [
+        0.51813785,
+        0.48097478,
+        0.90628779,
+        0.68405301
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0016",
+      "type": "text",
+      "text": "森林面积224.6万公顷，森林覆盖率14.2%。猪牛羊禽肉产量905.3万吨，比上年增长8.0%；禽蛋产量 （不含小品种）462.2万吨，增长 5.5% ：牛奶产量318.1万吨，增长 4.5% 。水产品总产量（不含远洋渔业产量） 876.8万吨，增长 3.9% 。其中，海水产品产量753.3万吨，增长 3.9% ：淡水产品产量123.5万吨，增长 3.7% 。年末专业远洋渔船550艘。",
+      "bbox_image_px": [
+        840,
+        1614,
+        1507,
+        1955
+      ],
+      "source_refs": [],
+      "reading_order": 15,
+      "bbox_pdf_pt": [
+        840.0,
+        1614.0,
+        1507.0,
+        1955.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.69003848,
+        0.91112455,
+        0.83582728
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0017",
+      "type": "text",
+      "text": "现代农业加快发展。累计建成高标准农田 7643.7 万亩，发展高效节水灌溉 5136.6 万亩。高标准创建国家级水产健康养殖和生态养殖示范区 9 个。实施水产绿色健康养殖 “五大行动”，重点培树 80 个骨干基地。",
+      "bbox_image_px": [
+        840,
+        1972,
+        1507,
+        2164
+      ],
+      "source_refs": [],
+      "reading_order": 16,
+      "bbox_pdf_pt": [
+        840.0,
+        1972.0,
+        1507.0,
+        2164.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.84309534,
+        0.91112455,
+        0.9251817
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0018",
+      "type": "page_number",
+      "text": "590",
+      "bbox_image_px": [
+        227,
+        2194,
+        273,
+        2222
+      ],
+      "source_refs": [],
+      "reading_order": 17,
+      "bbox_pdf_pt": [
+        227.0,
+        2194.0,
+        273.0,
+        2222.0
+      ],
+      "bbox_normalized": [
+        0.13724305,
+        0.9380077,
+        0.16505441,
+        0.94997862
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p2.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0016": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0017": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0018": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

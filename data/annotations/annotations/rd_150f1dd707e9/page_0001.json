@@ -1,0 +1,578 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "标注_batch3",
+  "sample_id": "rd_150f1dd707e9",
+  "page": 1,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-21T08:18:17+00:00",
+  "base_signature_at_write": "c8982139b952d8a1",
+  "signature": "9c4c745cdc35cb9c",
+  "chain_blocks": 10,
+  "annotated_blocks": 7,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "merge",
+      "block_id": "candidate.block.p1.0004",
+      "at": "2026-10-21T08:18:17+00:00",
+      "fields": [
+        "merged 4 blocks",
+        "candidate.block.p1.0005",
+        "candidate.block.p1.0006",
+        "candidate.block.p1.0009"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p1.0000",
+      "type": "title",
+      "bbox_image_px": [
+        453.932,
+        149.986,
+        787.476,
+        198.255
+      ],
+      "reading_order": 0,
+      "source_refs": [
+        "pdf.line.p1.0000"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0000",
+        "paddle.block.p1.0000"
+      ],
+      "type_candidates": [
+        "title"
+      ],
+      "issues": [],
+      "text": "中医病理模型构建方法",
+      "level": 1,
+      "bbox_pdf_pt": [
+        217.7498,
+        71.9907,
+        377.7499,
+        95.159
+      ],
+      "bbox_normalized": [
+        0.36577921,
+        0.08551083,
+        0.63454956,
+        0.11303022
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0001",
+      "type": "title",
+      "bbox_image_px": [
+        150.303,
+        239.948,
+        448.408,
+        279.166
+      ],
+      "reading_order": 1,
+      "source_refs": [
+        "pdf.line.p1.0001"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0001",
+        "paddle.block.p1.0001"
+      ],
+      "type_candidates": [
+        "title"
+      ],
+      "issues": [],
+      "text": "一、中医病理模型的概念",
+      "level": 2,
+      "bbox_pdf_pt": [
+        72.0999,
+        115.1709,
+        215.1,
+        133.9949
+      ],
+      "bbox_normalized": [
+        0.12111442,
+        0.13680046,
+        0.36132796,
+        0.15915964
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0002",
+      "type": "text",
+      "bbox_image_px": [
+        150.303,
+        301.012,
+        1098.819,
+        562.222
+      ],
+      "reading_order": 2,
+      "source_refs": [
+        "pdf.line.p1.0002",
+        "pdf.line.p1.0003",
+        "pdf.line.p1.0004",
+        "pdf.line.p1.0005",
+        "pdf.line.p1.0006",
+        "pdf.line.p1.0008",
+        "pdf.line.p1.0007"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0002",
+        "paddle.block.p1.0002"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "中医病理模型是指运用数学建模、计算机仿真、系统生物学等方法，对中医理论\n中的病因、病机、证候演变规律进行抽象化和定量化的描述。它将中医的整体观、动\n态观、辨证观转化为可计算、可模拟、可验证的数学模型，为中医理论的现代诠释和\n临床应用的精准化提供科学基础。 中医病理模型与西医的病理模型不同。西医病理模\n型通常聚焦于特定器官、组织或细胞的形态和功能改变，而中医病理模型更注重整体\n功能状态的失调和动态演变过程。例如，\"肝郁脾虚\"不是指肝脏或脾脏的组织学改变，\n而是指肝的疏泄功能和脾的运化功能失调所导致的一系列临床表现。",
+      "bbox_pdf_pt": [
+        72.0999,
+        144.4806,
+        527.1002,
+        269.8569
+      ],
+      "bbox_normalized": [
+        0.12111442,
+        0.1716146,
+        0.8854303,
+        0.32053706
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0003",
+      "type": "title",
+      "bbox_image_px": [
+        150.303,
+        593.815,
+        312.906,
+        633.033
+      ],
+      "reading_order": 3,
+      "source_refs": [
+        "pdf.line.p1.0009"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0003",
+        "paddle.block.p1.0003"
+      ],
+      "type_candidates": [
+        "title"
+      ],
+      "issues": [],
+      "text": "二、建模方法",
+      "level": 2,
+      "bbox_pdf_pt": [
+        72.0999,
+        285.021,
+        150.1001,
+        303.8449
+      ],
+      "bbox_normalized": [
+        0.12111442,
+        0.33854903,
+        0.25214021,
+        0.36090821
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0004",
+      "type": "text",
+      "bbox_image_px": [
+        150.303,
+        654.879,
+        1108.929,
+        1141.097
+      ],
+      "reading_order": 4,
+      "source_refs": [
+        "pdf.line.p1.0010",
+        "pdf.line.p1.0011",
+        "pdf.line.p1.0012",
+        "pdf.line.p1.0013",
+        "pdf.line.p1.0014",
+        "pdf.line.p1.0015",
+        "pdf.line.p1.0016",
+        "pdf.line.p1.0017",
+        "pdf.line.p1.0018",
+        "pdf.line.p1.0019",
+        "pdf.line.p1.0020",
+        "pdf.line.p1.0021",
+        "pdf.line.p1.0022"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0004.item000",
+        "paddle.block.p1.0004",
+        "mineru.block.p1.0004.item001",
+        "paddle.block.p1.0005",
+        "mineru.block.p1.0004.item002",
+        "paddle.block.p1.0006"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "中医病理模型的构建方法主要包括以下几类： （1）基于系统动力学的方法：将\n中医病机视为一个动态系统，运用微分方程或差分方程描述各要素之间的相互作用和\n演化规律。例如，建立阴阳消长的动力学模型，描述阴阳平衡状态的维持和失调过程。\n（2）基于复杂网络的方法：将中医理论中的脏腑、经络、气血等要素抽象为网络节\n点，将它们之间的生理病理关系抽象为边，构建中医复杂网络模型。通过网络拓扑分\n析（如度分布、聚类系数、中心性等），揭示中医系统的结构特征和功能机制。\n（3）基于贝叶斯网络的方法：将中医辨证论治过程建模为概率图模型。节点表示症\n状、证候、病机等随机变量，边表示变量间的条件依赖关系。通过贝叶斯推理，实现\n从症状到证候的概率推断。 （4）基于智能体建模（ABM）的方法：将人体内的细胞、\n组织、器官等抽象为自主决策的智能体，通过模拟智能体之间的交互行为，涌现宏观\n的病理现象。例如，模拟气虚状态下免疫细胞的活性变化。 （5）基于数据驱动的方\n法：利用机器学习算法从大量临床数据中自动学习病理规律。例如，利用关联规则挖\n掘发现症状-证候的关联模式，利用因果推断算法识别病因-病机的因果关系。",
+      "bbox_pdf_pt": [
+        72.0999,
+        314.3306,
+        531.9499,
+        547.7069
+      ],
+      "bbox_normalized": [
+        0.12111442,
+        0.37336317,
+        0.89357695,
+        0.65056842
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0007",
+      "type": "title",
+      "bbox_image_px": [
+        150.303,
+        1172.69,
+        312.906,
+        1211.908
+      ],
+      "reading_order": 5,
+      "source_refs": [
+        "pdf.line.p1.0023"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0005",
+        "paddle.block.p1.0007"
+      ],
+      "type_candidates": [
+        "title"
+      ],
+      "issues": [],
+      "text": "三、证候模型",
+      "level": 2,
+      "bbox_pdf_pt": [
+        72.0999,
+        562.871,
+        150.1001,
+        581.695
+      ],
+      "bbox_normalized": [
+        0.12111442,
+        0.66858039,
+        0.25214021,
+        0.69093957
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0008",
+      "type": "text",
+      "bbox_image_px": [
+        150.303,
+        1233.754,
+        1112.89,
+        1532.465
+      ],
+      "reading_order": 6,
+      "source_refs": [
+        "pdf.line.p1.0024",
+        "pdf.line.p1.0025",
+        "pdf.line.p1.0026",
+        "pdf.line.p1.0027",
+        "pdf.line.p1.0028",
+        "pdf.line.p1.0029",
+        "pdf.line.p1.0030",
+        "pdf.line.p1.0031"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0006",
+        "paddle.block.p1.0008"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "证候是中医病理模型的核心概念。证候模型旨在揭示症状组合与证候之间的映射\n关系，以及证候的演变规律。 （1）症状-证候关联模型：利用关联规则挖掘、贝叶斯\n网络、深度神经网络等方法，建立症状组合到证候的预测模型。例如，\"胁痛+情志不\n畅+脉弦→肝郁气滞\"的关联规则。 （2）证候演变模型：利用马尔可夫链、隐马尔可\n夫模型（HMM）、动态贝叶斯网络等方法，模拟证候在疾病过程中的动态演变。例如，\n外感风寒→表寒证→里热证→气阴两虚的演变路径。 （3）证候量化模型：将定性描\n述的证候转化为定量指标。例如，建立气虚证的量化评分体系，包括神疲乏力、少气\n懒言、自汗、舌淡、脉虚等症状的加权评分。",
+      "bbox_pdf_pt": [
+        72.0999,
+        592.1807,
+        533.85,
+        735.5568
+      ],
+      "bbox_normalized": [
+        0.12111442,
+        0.70339453,
+        0.89676873,
+        0.87369726
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p1.0000": {
+        "type": {
+          "status": "PASS",
+          "method": "semantic_task",
+          "evidence_refs": [
+            "pdf.line.p1.0000",
+            "mineru.block.p1.0000",
+            "paddle.block.p1.0000"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0000",
+          "evidence_refs": [
+            "pdf.line.p1.0000"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0000"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "document_heading_sequence",
+          "evidence_refs": [
+            "pdf.line.p1.0000",
+            "mineru.block.p1.0000",
+            "paddle.block.p1.0000"
+          ]
+        }
+      },
+      "candidate.block.p1.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p1.0001",
+            "mineru.block.p1.0001",
+            "paddle.block.p1.0001"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0001",
+          "evidence_refs": [
+            "pdf.line.p1.0001"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0001"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p1.0001",
+            "mineru.block.p1.0001",
+            "paddle.block.p1.0001"
+          ]
+        }
+      },
+      "candidate.block.p1.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0002",
+            "paddle.block.p1.0002"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "pdf_inline_fragment_union",
+          "evidence_refs": [
+            "pdf.line.p1.0002",
+            "pdf.line.p1.0003",
+            "pdf.line.p1.0004",
+            "pdf.line.p1.0005",
+            "pdf.line.p1.0006",
+            "pdf.line.p1.0008",
+            "pdf.line.p1.0007"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_inline_reading_flow",
+          "evidence_refs": [
+            "pdf.line.p1.0002",
+            "pdf.line.p1.0003",
+            "pdf.line.p1.0004",
+            "pdf.line.p1.0005",
+            "pdf.line.p1.0006",
+            "pdf.line.p1.0008",
+            "pdf.line.p1.0007"
+          ]
+        }
+      },
+      "candidate.block.p1.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p1.0009",
+            "mineru.block.p1.0003",
+            "paddle.block.p1.0003"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0003",
+          "evidence_refs": [
+            "pdf.line.p1.0009"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0009"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p1.0009",
+            "mineru.block.p1.0003",
+            "paddle.block.p1.0003"
+          ]
+        }
+      },
+      "candidate.block.p1.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p1.0010",
+            "pdf.line.p1.0011",
+            "pdf.line.p1.0012",
+            "pdf.line.p1.0013",
+            "pdf.line.p1.0014",
+            "pdf.line.p1.0015",
+            "pdf.line.p1.0016",
+            "pdf.line.p1.0017",
+            "pdf.line.p1.0018",
+            "pdf.line.p1.0019",
+            "pdf.line.p1.0020",
+            "pdf.line.p1.0021"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p1.0010",
+            "pdf.line.p1.0011",
+            "pdf.line.p1.0012",
+            "pdf.line.p1.0013",
+            "pdf.line.p1.0014",
+            "pdf.line.p1.0015",
+            "pdf.line.p1.0016",
+            "pdf.line.p1.0017",
+            "pdf.line.p1.0018",
+            "pdf.line.p1.0019",
+            "pdf.line.p1.0020",
+            "pdf.line.p1.0021"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p1.0023",
+            "mineru.block.p1.0005",
+            "paddle.block.p1.0007"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0005",
+          "evidence_refs": [
+            "pdf.line.p1.0023"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0023"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p1.0023",
+            "mineru.block.p1.0005",
+            "paddle.block.p1.0007"
+          ]
+        }
+      },
+      "candidate.block.p1.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0006",
+            "paddle.block.p1.0008"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "paddle.block.p1.0008",
+          "evidence_refs": [
+            "pdf.line.p1.0024",
+            "pdf.line.p1.0025",
+            "pdf.line.p1.0026",
+            "pdf.line.p1.0027",
+            "pdf.line.p1.0028",
+            "pdf.line.p1.0029",
+            "pdf.line.p1.0030",
+            "pdf.line.p1.0031"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0024",
+            "pdf.line.p1.0025",
+            "pdf.line.p1.0026",
+            "pdf.line.p1.0027",
+            "pdf.line.p1.0028",
+            "pdf.line.p1.0029",
+            "pdf.line.p1.0030",
+            "pdf.line.p1.0031"
+          ]
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

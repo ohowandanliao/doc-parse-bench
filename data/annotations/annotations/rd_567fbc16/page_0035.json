@@ -1,0 +1,284 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_567fbc16",
+  "page": 35,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-10-24T07:19:41+00:00",
+  "base_signature_at_write": "f902e04724d98b75",
+  "signature": "a031f752924655b7",
+  "chain_blocks": 5,
+  "annotated_blocks": 5,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p35.0005",
+      "at": "2026-10-24T07:19:27+00:00",
+      "fields": [
+        "order 5→2"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p35.0002",
+      "at": "2026-10-24T07:19:30+00:00",
+      "fields": [
+        "type",
+        "table_caption→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p35.0003",
+      "at": "2026-10-24T07:19:41+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p35.0001",
+      "type": "header",
+      "text": "INNER MONGOLIA YILI INDUSTRIAL GROUP CO.,LTD.",
+      "bbox_image_px": [
+        78,
+        29,
+        794,
+        62
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        78.0,
+        29.0,
+        794.0,
+        62.0
+      ],
+      "bbox_normalized": [
+        0.04588235,
+        0.01318182,
+        0.46705882,
+        0.02818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p35.0005",
+      "type": "table_caption",
+      "text": "现金流量表",
+      "bbox_image_px": [
+        634,
+        90,
+        879,
+        145
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "parent_id": "candidate.block.p35.0003",
+      "bbox_pdf_pt": [
+        634.0,
+        90.0,
+        879.0,
+        145.0
+      ],
+      "bbox_normalized": [
+        0.37294118,
+        0.04090909,
+        0.51705882,
+        0.06590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p35.0002",
+      "type": "text",
+      "text": "单位：（人民币）元",
+      "bbox_image_px": [
+        1192,
+        189,
+        1501,
+        229
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        1192.0,
+        189.0,
+        1501.0,
+        229.0
+      ],
+      "bbox_normalized": [
+        0.70117647,
+        0.08590909,
+        0.88294118,
+        0.10409091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p35.0003",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>项目</td><td>合并</td><td>母公司</td></tr><tr><td>一、经营活动产生的现金流量</td><td></td><td></td></tr><tr><td>销售商品、提供劳务收到的现金</td><td>1,147,066,048.08</td><td>1,167,746,071.05</td></tr><tr><td>收取的租金</td><td></td><td></td></tr><tr><td>收到的增值税销项税和退回的增值税款</td><td>210,297,287.36</td><td>193,157,753.73</td></tr><tr><td>收到的除增值税以外的其他税费返还</td><td></td><td></td></tr><tr><td>收到的其他与经营活动有关的现金</td><td>6,202,129.90</td><td>2,640,438.76</td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td>经营活动现金流入小计</td><td>1,363,565,465.3400</td><td>1,363,544,263.54</td></tr><tr><td>购买商品、接收劳务所支付的现金</td><td>716,085,624.40</td><td>765,981,612.22</td></tr><tr><td>经营租赁所支付的现金</td><td></td><td></td></tr><tr><td>支付给职工以及为职工支付的现金</td><td>86,400,591.47</td><td>78,497,767.61</td></tr><tr><td>支付的增值税款</td><td>217,697,511.57</td><td>202,237,977.49</td></tr><tr><td>支付的所得税款</td><td>21,982,677.95</td><td>18,746,829.17</td></tr><tr><td>支付的除增值税、所得税以外的其他税费</td><td>20,550,955.29</td><td>14,579,744.15</td></tr><tr><td>支付的其他与经营活动有关的现金</td><td>148,856,909.89</td><td>141,496,415.11</td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td>经营活动现金流出小计</td><td>1,211,574,270.5700</td><td>1,221,540,345.75</td></tr><tr><td>经营活动产生的现金流量净额</td><td>151,991,194.77</td><td>142,003,917.79</td></tr><tr><td></td><td></td><td></td></tr><tr><td>二、投资活动产生的现金流量</td><td></td><td></td></tr><tr><td>收回投资所收到的现金</td><td></td><td></td></tr><tr><td>分得股利或利润所收到的现金</td><td></td><td></td></tr><tr><td>取得债券利息收入所收到的现金</td><td></td><td></td></tr><tr><td>处置固定资产、无形资产和其他长期资产而收回的现金净额</td><td>431,635.77</td><td>421,880.77</td></tr><tr><td>收到的其他与投资活动有关的现金</td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td>投资活动现金流入小计</td><td>431,635.77</td><td>421,880.77</td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></table>",
+      "bbox_image_px": [
+        26,
+        244,
+        1673,
+        2090
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "html": "<!-- rd_567fbc16 p35 -->\n<!-- 表: 现金流量表 单位:人民币元 -->\n<table border=\"1\">\n<tr><td>项　目</td><td>合并</td><td>母公司</td></tr>\n<tr><td>一、经营活动产生的现金流量</td><td></td><td></td></tr>\n<tr><td>销售商品、提供劳务收到的现金</td><td>1,147,066,048.08</td><td>1,167,746,071.05</td></tr>\n<tr><td>收取的租金</td><td></td><td></td></tr>\n<tr><td>收到的增值税销项税和退回的增值税款</td><td>210,297,287.36</td><td>193,157,753.73</td></tr>\n<tr><td>收到的除增值税以外的其他税费返还</td><td></td><td></td></tr>\n<tr><td>收到的其他与经营活动有关的现金</td><td>6,202,129.90</td><td>2,640,438.76</td></tr>\n<tr><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td></tr>\n<tr><td>经营活动现金流入小计</td><td>1,363,565,465.3400</td><td>1,363,544,263.54</td></tr>\n<tr><td>购买商品、接收劳务所支付的现金</td><td>716,085,624.40</td><td>765,981,612.22</td></tr>\n<tr><td>经营租赁所支付的现金</td><td></td><td></td></tr>\n<tr><td>支付给职工以及为职工支付的现金</td><td>86,400,591.47</td><td>78,497,767.61</td></tr>\n<tr><td>支付的增值税款</td><td>217,697,511.57</td><td>202,237,977.49</td></tr>\n<tr><td>支付的所得税款</td><td>21,982,677.95</td><td>18,746,829.17</td></tr>\n<tr><td>支付的除增值税、所得税以外的其他税费</td><td>20,550,955.29</td><td>14,579,744.15</td></tr>\n<tr><td>支付的其他与经营活动有关的现金</td><td>148,856,909.89</td><td>141,496,415.11</td></tr>\n<tr><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td></tr>\n<tr><td>经营活动现金流出小计</td><td>1,211,574,270.5700</td><td>1,221,540,345.75</td></tr>\n<tr><td>经营活动产生的现金流量净额</td><td>151,991,194.77</td><td>142,003,917.79</td></tr>\n<tr><td></td><td></td><td></td></tr>\n<tr><td>二、投资活动产生的现金流量</td><td></td><td></td></tr>\n<tr><td>收回投资所收到的现金</td><td></td><td></td></tr>\n<tr><td>分得股利或利润所收到的现金</td><td></td><td></td></tr>\n<tr><td>取得债券利息收入所收到的现金</td><td></td><td></td></tr>\n<tr><td>处置固定资产、无形资产和其他长期资产而收回的现金净额</td><td>431,635.77</td><td>421,880.77</td></tr>\n<tr><td>收到的其他与投资活动有关的现金</td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td></tr>\n<tr><td>投资活动现金流入小计</td><td>431,635.77</td><td>421,880.77</td></tr>\n<tr><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td></tr>\n</table>\n",
+      "bbox_pdf_pt": [
+        26.0,
+        244.0,
+        1673.0,
+        2090.0
+      ],
+      "bbox_normalized": [
+        0.01529412,
+        0.11090909,
+        0.98411765,
+        0.95
+      ]
+    },
+    {
+      "block_id": "candidate.block.p35.0004",
+      "type": "page_number",
+      "text": "[35]",
+      "bbox_image_px": [
+        818,
+        2147,
+        870,
+        2180
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        818.0,
+        2147.0,
+        870.0,
+        2180.0
+      ],
+      "bbox_normalized": [
+        0.48117647,
+        0.97590909,
+        0.51176471,
+        0.99090909
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p35.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p35.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p35.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p35.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p35.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

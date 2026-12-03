@@ -1,0 +1,438 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_4d1cec1e",
+  "page": 3,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-10-27T09:56:54+00:00",
+  "base_signature_at_write": "9a7291dce56dae19",
+  "signature": "f008fe18845cacbe",
+  "chain_blocks": 9,
+  "annotated_blocks": 8,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p3.0009",
+      "at": "2026-10-26T09:36:10+00:00",
+      "fields": [
+        "order 9→5"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "delete",
+      "block_id": "candidate.block.p3.0008",
+      "at": "2026-10-26T09:36:10+00:00",
+      "fields": [
+        "deleted"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0003",
+      "at": "2026-10-27T09:56:42+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0004",
+      "at": "2026-10-27T09:56:54+00:00",
+      "fields": [
+        "cross_page_text.continued_by_block_id"
+      ],
+      "note": "reciprocal of candidate.block.p4.0003",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p3.0001",
+      "type": "header",
+      "text": "中华血液学杂志2025年10月第46卷第10期 Chin J Hematol, October 2025, Vol. 46, No. 10",
+      "bbox_image_px": [
+        228,
+        205,
+        1112,
+        236
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        228.0,
+        205.0,
+        1112.0,
+        236.0
+      ],
+      "bbox_normalized": [
+        0.12694878,
+        0.08591785,
+        0.61915367,
+        0.09891031
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0002",
+      "type": "page_number",
+      "text": "·883·",
+      "bbox_image_px": [
+        1510,
+        208,
+        1570,
+        234
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1510.0,
+        208.0,
+        1570.0,
+        234.0
+      ],
+      "bbox_normalized": [
+        0.84075724,
+        0.08717519,
+        0.87416481,
+        0.09807209
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0003",
+      "type": "text",
+      "text": "疗后，骨髓MRD的不可检测状态(MRD<0.01%)是独立的有利预后因素 $^{[20]}$ 。对于NMZL，FL的FLIPI评分也具有一定指导价值。近期研究提出一项涵盖所有MZL的MZL-IPI预后模型，该评分系统基于5个临床因素：LDH升高且大于正常上限值、淋巴细胞绝对计数 $<1 \\times1 0^{\\circ} / L$ 、HGB<120 g/L、PLT< 100×109/L以及NMZL或播散型MZL。根据危险因素数量，患者被分为低危（0个因素）、中危（1~2个因素）和高危（3~5个因素）三组，对应的5年无",
+      "bbox_image_px": [
+        217,
+        270,
+        873,
+        659
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p2.0026",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        217.0,
+        270.0,
+        873.0,
+        659.0
+      ],
+      "bbox_normalized": [
+        0.12082405,
+        0.1131601,
+        0.48608018,
+        0.27619447
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0004",
+      "type": "text",
+      "text": "进展生存(PFS)率分别为85%、66%和37%。该模型不仅可以预测PFS，也具有预测总生存(OS)的能力，值得进一步推广 $^{[21]}$ 。与其他淋巴瘤亚型一样，疾病早期进展也与较差的预后相关。在Mayo队列中，诊断后前12个月内实现无事件生存(EFS)的患者，其OS期与年龄匹配的正常人群相近，而在12或24个月内发生复发或进展的患者则表现出显著较差的OS $^{[22]}$ 。此外，还有其他研究表明诊断时检测到伴有M蛋白以及高Ki-67表达(>20%)与组织学转",
+      "bbox_image_px": [
+        918,
+        270,
+        1572,
+        659
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "cross_page_text": {
+        "continued_by_block_id": "candidate.block.p4.0003",
+        "status": "CHECK",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        918.0,
+        270.0,
+        1572.0,
+        659.0
+      ],
+      "bbox_normalized": [
+        0.51113586,
+        0.1131601,
+        0.8752784,
+        0.27619447
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0009",
+      "type": "table_caption",
+      "text": "表1 不同边缘区淋巴瘤亚型特点 $^{[9-12]}$",
+      "bbox_image_px": [
+        688,
+        706,
+        1101,
+        740
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "parent_id": "candidate.block.p3.0005",
+      "bbox_pdf_pt": [
+        688.0,
+        706.0,
+        1101.0,
+        740.0
+      ],
+      "bbox_normalized": [
+        0.3830735,
+        0.29589271,
+        0.61302895,
+        0.3101425
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0005",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>诊断</td><td>原发部位</td><td>病原学(发生率,%)</td><td>合并症</td><td>特殊检查</td><td>重现性易位</td><td>高频突变基因(突变频率,%)</td><td>首选治疗</td></tr><tr><td rowspan=\"7\">MALT淋巴瘤</td><td>胃</td><td>Hp(85)</td><td>-</td><td>EGD;Hp检查(IHC,或粪便抗原/4C-尿素呼气试验)</td><td>+3,+18,t(14;18)(q32;q21) IGH/MALT1,t(11;18)(q21;q21) BIRC3/MALT1(15%~50%),t(1;14)(p22;q32) BCL10/IGH</td><td>-</td><td>利妥昔单抗或放疗</td></tr><tr><td>眼附属器</td><td>鹦鹉热衣原体(0~80)</td><td>SS</td><td>头颈眼眶MRI;或眼科检查</td><td>+3,+18,t(14;18)(q32;q21) IGH/MALT1(15%~20%),t(3;14)(p14.1;q32) FOXP1/IGH(10%)</td><td>TNFAIP3(35)</td><td>手术切除或局部放疗</td></tr><tr><td>肺</td><td>-</td><td>-</td><td>支气管镜;或支气管肺泡灌洗;或EGD</td><td>+3,+18,t(11;18)(q21;q21) BIRC3/MALT1</td><td>-</td><td>肺叶切除或利妥昔单抗a</td></tr><tr><td>小肠</td><td>空肠弯曲菌</td><td>-</td><td>-</td><td>+3,+18,t(11;18)(q21;q21) BIRC3/MALT1,t(1;14)(p22;q32) BCL10/IGH</td><td>-</td><td>手术切除或利妥昔单抗a</td></tr><tr><td>唾液腺</td><td>HCV</td><td>SS、慢性涎腺炎(70%)</td><td>头颈部MRI;耳鼻喉检查;EGD</td><td>+3,+18,t(14;18)(q32;q21) IGH/MALT1</td><td>TBL1XR1;GPR34(19)</td><td>手术切除或利妥昔单抗</td></tr><tr><td>甲状腺</td><td>-</td><td>桥本甲状腺炎</td><td>超声;或甲状腺功能检查</td><td>+3,+18,t(14;18)(q32;q21) IGH/MALT1,t(3;14)(p14.1;q32) FOXP1/IGH</td><td>CD274(68);TNFRSF14(53);TET2(86)</td><td>手术切除或利妥昔单抗a</td></tr><tr><td>乳腺</td><td>-</td><td>-</td><td>乳腺钼靶X线;或超声;或MRI</td><td>-</td><td>-</td><td>结节切除或利妥昔单抗a</td></tr><tr><td>NMZL</td><td>淋巴结</td><td>丙型肝炎病毒</td><td>-</td><td>外周血或骨髓流式细胞术</td><td>+3,+12,+18,2p和6q扩增</td><td>KMT2D(34);PTPRD(约20);NOTCH2(20);KLF2(17)</td><td>-</td></tr><tr><td>SMZL</td><td>脾</td><td>丙型肝炎病毒</td><td>-</td><td>外周血或骨髓流式细胞术</td><td>+3,+18,del(7q31-32)(39%),t(2;7)(p11;q21) IGK/CDK6</td><td>KLF2(20~40);NOTCH2(20)</td><td>-</td></tr><tr><td>PCMZL</td><td>皮肤</td><td>伯氏疏螺旋体(欧洲常见)</td><td>-</td><td>-</td><td>+3,+18,t(14;18)(q32;q21) IGH/MALT1,t(3;14)(p14.1;q32) FOXP1/IGH</td><td>FAS(&gt;60)</td><td>单个病灶优选手术切除,次选放疗;连续病灶优选放疗;多发病灶优选利妥昔单抗</td></tr><tr><td>儿童</td><td>淋巴结</td><td>-</td><td>-</td><td>-</td><td>+18</td><td>-</td><td>-</td></tr><tr><td>NMZL</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>CBL-MZ</td><td>外周血</td><td>-</td><td>-</td><td>流式细胞术</td><td>-</td><td>-</td><td>观察随诊</td></tr></table>",
+      "bbox_image_px": [
+        223,
+        747,
+        1573,
+        2069
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "html": "<table><tr><td></td></tr></table>",
+      "bbox_pdf_pt": [
+        223.0,
+        747.0,
+        1573.0,
+        2069.0
+      ],
+      "bbox_normalized": [
+        0.12416481,
+        0.31307628,
+        0.87583519,
+        0.86714166
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0006",
+      "type": "footnote",
+      "text": "注 MALT：黏膜相关淋巴组织；Hp：幽门螺杆菌；EGD：食管/胃/十二指肠镜检查；IHC：免疫组织化学染色；SS：干燥综合征；MRI：磁共振成像；HCV：丙型肝炎病毒；NMZL：淋巴结边缘区淋巴瘤；SMZL：脾边缘区淋巴瘤；PCMZL：原发皮肤边缘区淋巴瘤；CBL-MZ：边缘区起源的克隆性B淋巴细胞增多；若已经明确诊断，可优选利妥昔单抗单药治疗，而不行手术切除；-：无内容",
+      "bbox_image_px": [
+        217,
+        2076,
+        1573,
+        2181
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        217.0,
+        2076.0,
+        1573.0,
+        2181.0
+      ],
+      "bbox_normalized": [
+        0.12082405,
+        0.87007544,
+        0.87583519,
+        0.91408215
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0007",
+      "type": "footer",
+      "text": "中梁器零令杂志社\nChinese Medical Association Publishing House",
+      "bbox_image_px": [
+        199,
+        2205,
+        472,
+        2274
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        199.0,
+        2205.0,
+        472.0,
+        2274.0
+      ],
+      "bbox_normalized": [
+        0.11080178,
+        0.92414082,
+        0.26280624,
+        0.95305951
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p3.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 1,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": [
+      {
+        "code": "empty_table_html",
+        "message": "table html has 1 cell(s) but no text content",
+        "block_ids": [
+          "candidate.block.p3.0005"
+        ]
+      }
+    ]
+  }
+}

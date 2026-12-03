@@ -1,0 +1,568 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_545b7a21",
+  "page": 24,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-26T11:28:02+00:00",
+  "base_signature_at_write": "ce2d888c7da2b2f1",
+  "signature": "afa39aa35a3391a2",
+  "chain_blocks": 12,
+  "annotated_blocks": 12,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p24.0009",
+      "at": "2026-10-26T11:28:02+00:00",
+      "fields": [
+        "type",
+        "table→image"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "retype",
+      "block_id": "candidate.block.p24.0009",
+      "at": "2026-10-26T11:28:02+00:00",
+      "fields": [
+        "type",
+        "image→table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p24.0001",
+      "type": "header",
+      "text": "PDF-XChange Viewer\n\nClick to buy NOW!\n\nwww.docu-track.com",
+      "bbox_image_px": [
+        0,
+        0,
+        203,
+        203
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        0.0,
+        0.0,
+        203.0,
+        203.0
+      ],
+      "bbox_normalized": [
+        0.0,
+        0.0,
+        0.12273277,
+        0.08682635
+      ]
+    },
+    {
+      "block_id": "candidate.block.p24.0002",
+      "type": "header",
+      "text": "AQ 1017—2005",
+      "bbox_image_px": [
+        179,
+        199,
+        387,
+        234
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        179.0,
+        199.0,
+        387.0,
+        234.0
+      ],
+      "bbox_normalized": [
+        0.10822249,
+        0.08511548,
+        0.23397823,
+        0.10008554
+      ]
+    },
+    {
+      "block_id": "candidate.block.p24.0003",
+      "type": "header",
+      "text": "PDF-XChange Viewer\n\nClick to buy NOW!\n\nwww.docu-track.com",
+      "bbox_image_px": [
+        1447,
+        0,
+        1652,
+        203
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        1447.0,
+        0.0,
+        1652.0,
+        203.0
+      ],
+      "bbox_normalized": [
+        0.87484885,
+        0.0,
+        0.99879081,
+        0.08682635
+      ]
+    },
+    {
+      "block_id": "candidate.block.p24.0004",
+      "type": "image_caption",
+      "text": "图 4 路标、名牌、提示标志的基本形状",
+      "bbox_image_px": [
+        566,
+        722,
+        1067,
+        762
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "parent_id": "candidate.block.p24.0005",
+      "bbox_pdf_pt": [
+        566.0,
+        722.0,
+        1067.0,
+        762.0
+      ],
+      "bbox_normalized": [
+        0.34220073,
+        0.30881095,
+        0.64510278,
+        0.32591959
+      ]
+    },
+    {
+      "block_id": "candidate.block.p24.0005",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        543,
+        306,
+        1088,
+        699
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        543.0,
+        306.0,
+        1088.0,
+        699.0
+      ],
+      "bbox_normalized": [
+        0.32829504,
+        0.13088109,
+        0.65779927,
+        0.29897348
+      ]
+    },
+    {
+      "block_id": "candidate.block.p24.0006",
+      "type": "text",
+      "text": "7.2 路标、名牌、提示标志的颜色为绿底（红底或黄底）、白图案（黑图案），白字或黑字。",
+      "bbox_image_px": [
+        174,
+        818,
+        1290,
+        860
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        174.0,
+        818.0,
+        1290.0,
+        860.0
+      ],
+      "bbox_normalized": [
+        0.10519952,
+        0.34987169,
+        0.77992745,
+        0.36783576
+      ]
+    },
+    {
+      "block_id": "candidate.block.p24.0007",
+      "type": "text",
+      "text": "7.3 路标、名牌、提示标志的基本尺寸应根据最大观察距离确定，按表 7 选取路标牌的尺寸根据实际需要可按比例放大。",
+      "bbox_image_px": [
+        174,
+        863,
+        1454,
+        935
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        174.0,
+        863.0,
+        1454.0,
+        935.0
+      ],
+      "bbox_normalized": [
+        0.10519952,
+        0.36911891,
+        0.87908102,
+        0.39991446
+      ]
+    },
+    {
+      "block_id": "candidate.block.p24.0008",
+      "type": "table_caption",
+      "text": "表 7 提示标志尺寸与最大观察距离的关系",
+      "bbox_image_px": [
+        551,
+        1001,
+        1077,
+        1040
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "parent_id": "candidate.block.p24.0009",
+      "bbox_pdf_pt": [
+        551.0,
+        1001.0,
+        1077.0,
+        1040.0
+      ],
+      "bbox_normalized": [
+        0.3331318,
+        0.42814371,
+        0.65114873,
+        0.44482464
+      ]
+    },
+    {
+      "block_id": "candidate.block.p24.0009",
+      "type": "table",
+      "bbox_image_px": [
+        175,
+        1050,
+        1454,
+        1489
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "html": "<table border=\"1\"><tr><td>种类</td><td colspan=\"2\">逆向反射标志</td></tr><tr><td>最大观察距离/m</td><td>10</td><td>15</td></tr><tr><td>短边长度b/mm</td><td>220</td><td>320</td></tr><tr><td>长边宽度l/mm</td><td>330</td><td>480</td></tr><tr><td>白边宽度e/mm</td><td>5</td><td>7</td></tr></table>",
+      "bbox_pdf_pt": [
+        175.0,
+        1050.0,
+        1454.0,
+        1489.0
+      ],
+      "bbox_normalized": [
+        0.10580411,
+        0.4491018,
+        0.87908102,
+        0.63686912
+      ]
+    },
+    {
+      "block_id": "candidate.block.p24.0010",
+      "type": "text",
+      "text": "7.4 路标、名牌、提示标志的种类及设置地点。",
+      "bbox_image_px": [
+        170,
+        1536,
+        761,
+        1573
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        170.0,
+        1536.0,
+        761.0,
+        1573.0
+      ],
+      "bbox_normalized": [
+        0.10278114,
+        0.65697177,
+        0.46009674,
+        0.67279726
+      ]
+    },
+    {
+      "block_id": "candidate.block.p24.0011",
+      "type": "text",
+      "text": "路标、名牌、提示标志的种类、名称、设置地点见表8。",
+      "bbox_image_px": [
+        222,
+        1578,
+        936,
+        1618
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        222.0,
+        1578.0,
+        936.0,
+        1618.0
+      ],
+      "bbox_normalized": [
+        0.13422007,
+        0.67493584,
+        0.56590085,
+        0.69204448
+      ]
+    },
+    {
+      "block_id": "candidate.block.p24.0012",
+      "type": "page_number",
+      "text": "136",
+      "bbox_image_px": [
+        179,
+        2170,
+        220,
+        2195
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        179.0,
+        2170.0,
+        220.0,
+        2195.0
+      ],
+      "bbox_normalized": [
+        0.10822249,
+        0.92814371,
+        0.13301088,
+        0.93883661
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p24.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p24.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p24.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p24.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p24.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p24.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p24.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p24.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p24.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p24.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p24.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p24.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "标注_batch1",
+  "sample_id": "rd_c20baa718a82",
+  "page": 2,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-20T09:01:12+00:00",
+  "base_signature_at_write": "18d2fc1c1e32cfb7",
+  "signature": "18d2fc1c1e32cfb7",
+  "chain_blocks": 2,
+  "annotated_blocks": 2,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0000",
+      "at": "2026-10-20T09:01:12+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p2.0000",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        162.028,
+        1041.491,
+        352.043
+      ],
+      "reading_order": 0,
+      "source_refs": [
+        "pdf.line.p2.0000",
+        "pdf.line.p2.0001",
+        "pdf.line.p2.0002",
+        "pdf.line.p2.0003",
+        "pdf.line.p2.0004",
+        "pdf.line.p2.0005"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0000",
+        "paddle.block.p2.0000"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "　　我们伟大的发展成就由人民创造，应该由人民共享。我了解人民群众最关心的就是教\n育、就业、收入、社保、医疗、养老、居住、环境等方面的事情，大家有许多收获，也有\n不少操心事、烦心事。我们的民生工作还有不少不如人意的地方，这就要求我们增强使命\n感和责任感，把为人民造福的事情真正办好办实。各级党委、政府和干部要把老百姓的安\n危冷暖时刻放在心上，以造福人民为最大政绩，想群众之所想，急群众之所急，让人民生\n活更加幸福美满。",
+      "cross_page_text": {
+        "status": "PASS",
+        "method": "manual_annotation_link",
+        "continues_block_id": null,
+        "continued_by_block_id": null
+      },
+      "bbox_pdf_pt": [
+        90.1,
+        77.7706,
+        499.6001,
+        168.9746
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.09237628,
+        0.83923529,
+        0.20070867
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        352.035,
+        341.049,
+        383.711
+      ],
+      "reading_order": 1,
+      "source_refs": [
+        "pdf.line.p2.0006"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0001",
+        "paddle.block.p2.0001"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "　　谢谢大家。",
+      "bbox_pdf_pt": [
+        90.1,
+        168.9707,
+        163.6002,
+        184.1747
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.2007041,
+        0.27481789,
+        0.2187634
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p2.0000": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0000",
+            "paddle.block.p2.0000"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0000",
+          "evidence_refs": [
+            "pdf.line.p2.0000",
+            "pdf.line.p2.0001",
+            "pdf.line.p2.0002",
+            "pdf.line.p2.0003",
+            "pdf.line.p2.0004",
+            "pdf.line.p2.0005"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0000",
+            "pdf.line.p2.0001",
+            "pdf.line.p2.0002",
+            "pdf.line.p2.0003",
+            "pdf.line.p2.0004",
+            "pdf.line.p2.0005"
+          ]
+        }
+      },
+      "candidate.block.p2.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0001",
+            "paddle.block.p2.0001"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0001",
+          "evidence_refs": [
+            "pdf.line.p2.0006"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0006"
+          ]
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

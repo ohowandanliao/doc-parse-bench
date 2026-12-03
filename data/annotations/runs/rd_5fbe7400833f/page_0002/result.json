@@ -1,0 +1,218 @@
+{
+  "status": "PASS",
+  "sample_id": "rd_5fbe7400833f",
+  "page": 2,
+  "task_count": 0,
+  "trace_count": 0,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_5fbe7400833f",
+    "page": 2,
+    "revision": 0,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p2.0000",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          177.8,
+          1050.872,
+          357.864
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.line.p2.0000",
+          "pdf.line.p2.0001",
+          "pdf.line.p2.0002"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0000.item000",
+          "paddle.block.p2.0000"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "3、根据需求的技术相关度，组员可能将多条需求的检索结果放在同一个检索结果\n文件中。例如，“检索结果：附件1-6、附件2-3”、“检索结果：附件1-1、附件1-\n2、附件1-3、附件1-4、附件1-10”。",
+        "bbox_pdf_pt": [
+          90.1,
+          85.3409,
+          504.1001,
+          171.7686
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.1013683,
+          0.84679452,
+          0.20402737
+        ]
+      },
+      {
+        "block_id": "candidate.block.p2.0001",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          414.787,
+          1013.452,
+          594.852
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p2.0003",
+          "pdf.line.p2.0004",
+          "pdf.line.p2.0005"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0001",
+          "paddle.block.p2.0001"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "4、为便于查找，检索结果中对应的高相关专利文件PDF，采用“序号+公开\n号”的方式命名，其中序号与所属检索报告序号对应。例如，PDF 文件名为“5 \nEP4490765A1”，表明其为“5 检索结果：附件1-9”中引用的高相关专利文件。",
+        "bbox_pdf_pt": [
+          90.1,
+          199.0906,
+          486.1499,
+          285.5187
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.23648062,
+          0.81664142,
+          0.33914025
+        ]
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p2.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p2.0000.item000",
+              "paddle.block.p2.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0000.item000",
+            "evidence_refs": [
+              "pdf.line.p2.0000",
+              "pdf.line.p2.0001",
+              "pdf.line.p2.0002"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0000",
+              "pdf.line.p2.0001",
+              "pdf.line.p2.0002"
+            ]
+          }
+        },
+        "candidate.block.p2.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p2.0001",
+              "paddle.block.p2.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0001",
+            "evidence_refs": [
+              "pdf.line.p2.0003",
+              "pdf.line.p2.0004",
+              "pdf.line.p2.0005"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0003",
+              "pdf.line.p2.0004",
+              "pdf.line.p2.0005"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "PASS",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 0,
+    "unresolved_fields": [],
+    "required_evidence": 6,
+    "claimed_required_evidence": 6,
+    "errors": []
+  },
+  "input_sha256": "2ca06d7f74173a0126ce5a4a242deee6f03bf7dafde2b23f8d35b4ef816f9cae",
+  "first_pass_title_context": {
+    "confirmed": [],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p2.0000",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "3、根据需求的技术相关度，组员可能将多条需求的检索结果放在同一个检索结果\n文件中。例如，“检索结果：附件1-6、附件2-3”、“检索结果：附件1-1、附件1-\n2、附件1-3、附件1-4、附件1-10”。",
+      "text_tail": "3、根据需求的技术相关度，组员可能将多条需求的检索结果放在同一个检索结果\n文件中。例如，“检索结果：附件1-6、附件2-3”、“检索结果：附件1-1、附件1-\n2、附件1-3、附件1-4、附件1-10”。",
+      "reading_order": 0,
+      "bbox_image_px": [
+        187.827,
+        177.8,
+        1050.872,
+        357.864
+      ],
+      "source_refs": [
+        "pdf.line.p2.0000",
+        "pdf.line.p2.0001",
+        "pdf.line.p2.0002"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "4、为便于查找，检索结果中对应的高相关专利文件PDF，采用“序号+公开\n号”的方式命名，其中序号与所属检索报告序号对应。例如，PDF 文件名为“5 \nEP4490765A1”，表明其为“5 检索结果：附件1-9”中引用的高相关专利文件。",
+      "text_tail": "4、为便于查找，检索结果中对应的高相关专利文件PDF，采用“序号+公开\n号”的方式命名，其中序号与所属检索报告序号对应。例如，PDF 文件名为“5 \nEP4490765A1”，表明其为“5 检索结果：附件1-9”中引用的高相关专利文件。",
+      "reading_order": 1,
+      "bbox_image_px": [
+        187.827,
+        414.787,
+        1013.452,
+        594.852
+      ],
+      "source_refs": [
+        "pdf.line.p2.0003",
+        "pdf.line.p2.0004",
+        "pdf.line.p2.0005"
+      ]
+    }
+  ]
+}

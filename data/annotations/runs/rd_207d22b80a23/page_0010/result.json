@@ -1,0 +1,290 @@
+{
+  "status": "PASS",
+  "sample_id": "rd_207d22b80a23",
+  "page": 10,
+  "task_count": 0,
+  "trace_count": 0,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_207d22b80a23",
+    "page": 10,
+    "revision": 0,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p10.0000",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          176.32,
+          1043.992,
+          277.524
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.line.p10.0000",
+          "pdf.line.p10.0001"
+        ],
+        "support_refs": [
+          "mineru.block.p10.0000",
+          "paddle.block.p10.0000"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "第五十三条 外国银行分行以及银行业监督管理机构负责监管的其他金融机\n构参照执行本指引。",
+        "bbox_pdf_pt": [
+          90.1,
+          84.6306,
+          500.7998,
+          133.2067
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.10052452,
+          0.8412506,
+          0.15822349
+        ]
+      },
+      {
+        "block_id": "candidate.block.p10.0001",
+        "type": "text",
+        "bbox_image_px": [
+          237.858,
+          329.763,
+          893.898,
+          365.965
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p10.0002"
+        ],
+        "support_refs": [
+          "mineru.block.p10.0001",
+          "paddle.block.p10.0001"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "第五十四条 本指引由国务院银行业监督管理机构负责解释。",
+        "bbox_pdf_pt": [
+          114.0998,
+          158.2806,
+          428.8002,
+          175.6569
+        ],
+        "bbox_normalized": [
+          0.1916664,
+          0.18800627,
+          0.72030459,
+          0.20864595
+        ]
+      },
+      {
+        "block_id": "candidate.block.p10.0002",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          418.204,
+          1043.992,
+          519.408
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p10.0003",
+          "pdf.line.p10.0004"
+        ],
+        "support_refs": [
+          "mineru.block.p10.0002",
+          "paddle.block.p10.0002"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "第五十五条 本指引自印发之日起施行。《银行监管统计数据质量管理良好\n标准（试行）》（银监发〔2011〕63 号）同时废止。",
+        "bbox_pdf_pt": [
+          90.1,
+          200.7307,
+          500.7998,
+          249.3069
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.23842873,
+          0.8412506,
+          0.29612771
+        ]
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p10.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p10.0000",
+              "paddle.block.p10.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p10.0000",
+            "evidence_refs": [
+              "pdf.line.p10.0000",
+              "pdf.line.p10.0001"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p10.0000",
+              "pdf.line.p10.0001"
+            ]
+          }
+        },
+        "candidate.block.p10.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p10.0001",
+              "paddle.block.p10.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p10.0001",
+            "evidence_refs": [
+              "pdf.line.p10.0002"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p10.0002"
+            ]
+          }
+        },
+        "candidate.block.p10.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p10.0002",
+              "paddle.block.p10.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p10.0002",
+            "evidence_refs": [
+              "pdf.line.p10.0003",
+              "pdf.line.p10.0004"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p10.0003",
+              "pdf.line.p10.0004"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "PASS",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 0,
+    "unresolved_fields": [],
+    "required_evidence": 5,
+    "claimed_required_evidence": 5,
+    "errors": []
+  },
+  "input_sha256": "aeee3751fa503ebc9a9ab5400dfd33082070fc548477763c2d3ecea6cff0c6a0",
+  "first_pass_title_context": {
+    "confirmed": [],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p10.0000",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "第五十三条 外国银行分行以及银行业监督管理机构负责监管的其他金融机\n构参照执行本指引。",
+      "text_tail": "第五十三条 外国银行分行以及银行业监督管理机构负责监管的其他金融机\n构参照执行本指引。",
+      "reading_order": 0,
+      "bbox_image_px": [
+        187.827,
+        176.32,
+        1043.992,
+        277.524
+      ],
+      "source_refs": [
+        "pdf.line.p10.0000",
+        "pdf.line.p10.0001"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0001",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "第五十四条 本指引由国务院银行业监督管理机构负责解释。",
+      "text_tail": "第五十四条 本指引由国务院银行业监督管理机构负责解释。",
+      "reading_order": 1,
+      "bbox_image_px": [
+        237.858,
+        329.763,
+        893.898,
+        365.965
+      ],
+      "source_refs": [
+        "pdf.line.p10.0002"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0002",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "第五十五条 本指引自印发之日起施行。《银行监管统计数据质量管理良好\n标准（试行）》（银监发〔2011〕63 号）同时废止。",
+      "text_tail": "第五十五条 本指引自印发之日起施行。《银行监管统计数据质量管理良好\n标准（试行）》（银监发〔2011〕63 号）同时废止。",
+      "reading_order": 2,
+      "bbox_image_px": [
+        187.827,
+        418.204,
+        1043.992,
+        519.408
+      ],
+      "source_refs": [
+        "pdf.line.p10.0003",
+        "pdf.line.p10.0004"
+      ]
+    }
+  ]
+}

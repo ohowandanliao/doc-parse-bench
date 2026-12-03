@@ -1,0 +1,703 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "标注_batch1",
+  "sample_id": "rd_67c51d420056",
+  "page": 15,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-27T07:12:26+00:00",
+  "base_signature_at_write": "836dd51b10340adc",
+  "signature": "d4409139ad005ad4",
+  "chain_blocks": 3,
+  "annotated_blocks": 3,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p15.0002",
+      "at": "2026-10-27T07:12:26+00:00",
+      "fields": [
+        "type",
+        "image→header"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p15.0002",
+      "type": "header",
+      "bbox_image_px": [
+        187.618,
+        12.919,
+        1047.432,
+        161.153
+      ],
+      "reading_order": 0,
+      "source_refs": [
+        "pdf.image.p15.0000"
+      ],
+      "support_refs": [
+        "mineru.block.p15.0001",
+        "mineru.block.p15.0002",
+        "mineru.block.p15.0003",
+        "mineru.block.p15.0004",
+        "paddle.block.p15.0000",
+        "paddle.block.p15.0001"
+      ],
+      "type_candidates": [
+        "image"
+      ],
+      "issues": [],
+      "text": "",
+      "bbox_pdf_pt": [
+        89.9998,
+        6.2009,
+        502.45,
+        77.3507
+      ],
+      "bbox_normalized": [
+        0.15118292,
+        0.00736545,
+        0.84402256,
+        0.09187742
+      ]
+    },
+    {
+      "block_id": "candidate.block.p15.0000",
+      "type": "table",
+      "bbox_image_px": [
+        188.661,
+        165.007,
+        1052.331,
+        1041.289
+      ],
+      "reading_order": 1,
+      "source_refs": [
+        "pdf.line.p15.0000",
+        "pdf.line.p15.0001",
+        "pdf.line.p15.0002",
+        "pdf.line.p15.0003",
+        "pdf.line.p15.0004",
+        "pdf.line.p15.0005",
+        "pdf.line.p15.0006",
+        "pdf.line.p15.0007",
+        "pdf.line.p15.0008",
+        "pdf.line.p15.0009",
+        "pdf.line.p15.0010",
+        "pdf.line.p15.0011",
+        "pdf.line.p15.0012",
+        "pdf.line.p15.0013",
+        "pdf.line.p15.0014",
+        "pdf.line.p15.0015",
+        "pdf.line.p15.0016",
+        "pdf.line.p15.0017",
+        "pdf.line.p15.0018",
+        "pdf.line.p15.0019",
+        "pdf.line.p15.0020",
+        "pdf.line.p15.0021",
+        "pdf.line.p15.0022",
+        "pdf.line.p15.0023",
+        "pdf.line.p15.0024",
+        "pdf.line.p15.0025",
+        "pdf.line.p15.0026",
+        "pdf.line.p15.0027",
+        "pdf.line.p15.0028",
+        "pdf.line.p15.0029",
+        "pdf.line.p15.0030",
+        "pdf.line.p15.0031",
+        "pdf.line.p15.0032"
+      ],
+      "support_refs": [
+        "mineru.block.p15.0000",
+        "paddle.block.p15.0002",
+        "word.table.0001"
+      ],
+      "type_candidates": [
+        "table"
+      ],
+      "issues": [],
+      "html": "<table><tr><td rowspan=\"6\"></td><td></td><td>略使用情况定位网络中的异常行为。</td></tr><tr><td>威胁分析</td><td>以威胁活动、访问恶意 URL 的主机、访问恶意域名的主机等策略为主视角，关注智慧防火墙捕捉到的网络中的高级威胁行为。从而判断内网中是否有主机已经失陷，或智慧防火墙当前的安全策略是否存在安全漏洞。</td></tr><tr><td>阻断分析</td><td>智慧防火墙通过展示应用、用户、威胁、内容、域名、URL 的阻断事件，用户可以判断网络中的恶意行为及有问题的用户，也可以判断安全策略中是否存在误拦截正常行为的情况。</td></tr><tr><td>日志输出</td><td>支持流量日志、威胁日志、域名日志、URL 过滤日志、邮件过滤日志、行为日志等多维度中文可视化分析和日志外发，并支持基于 IP、用户、接口、地区、应用等多达 90 多种过滤条件模糊搜索自定义时间段内的历史日志。</td></tr><tr><td>统计分析</td><td>支持按应用、IP、用户等类型对相应类型的字节数、会话数进行在指定时间范围内进行排序，支持基于接口、安全域的新建连接数、并发连接数的历史统计。\\n支持基于网络中的流量趋势及增长应用、下降应用、带宽消耗、威胁的排行统计。并支持威胁地图，帮助用户了解网络中威胁基于地理位置的分布的风险。</td></tr><tr><td>监控分析</td><td>支持会话监控、用户监控、资产监控、路由监控、系统资源监控</td></tr><tr><td rowspan=\"2\">协同防御</td><td>终端联动</td><td>智慧防火墙可以与奇安信天擎终端安全管理系统进行联动，增强防火墙对应用特征及木马特征的识别。</td></tr><tr><td>云端联动</td><td>智慧防火墙支持与奇安信安全云进行联动，实现病毒云查杀、URL 云识别、应用云识别、云沙箱、云端情报推送功能。</td></tr></table>",
+      "text": "略使用情况定位网络中的异常行为。\n威胁分析\n以威胁活动、访问恶意URL 的主机、访问恶意域名的主机等策略为主视\n角，关注智慧防火墙捕捉到的网络中的高级威胁行为。从而判断内网中是\n否有主机已经失陷，或智慧防火墙当前的安全策略是否存在安全漏洞。\n阻断分析\n智慧防火墙通过展示应用、用户、威胁、内容、域名、URL 的阻断事件，\n用户可以判断网络中的恶意行为及有问题的用户，也可以判断安全策略中\n是否存在误拦截正常行为的情况。\n日志输出\n支持流量日志、威胁日志、域名日志、URL 过滤日志、邮件过滤日志、行\n为日志等多维度中文可视化分析和日志外发，并支持基于IP、用户、接\n口、地区、应用等多达90 多种过滤条件模糊搜索自定义时间段内的历史\n日志。\n统计分析\n支持按应用、IP、用户等类型对相应类型的字节数、会话数进行在指定时\n间范围内进行排序，支持基于接口、安全域的新建连接数、并发连接数的\n历史统计。\n支持基于网络中的流量趋势及增长应用、下降应用、带宽消耗、威胁的排\n行统计。并支持威胁地图，帮助用户了解网络中威胁基于地理位置的分布\n的风险。\n监控分析\n支持会话监控、用户监控、资产监控、路由监控、系统资源监控\n终端联动\n智慧防火墙可以与奇安信天擎终端安全管理系统进行联动，增强防火墙对\n应用特征及木马特征的识别。\n协\n同\n防\n御\n云端联动\n智慧防火墙支持与奇安信安全云进行联动，实现病毒云查杀、URL 云识\n别、应用云识别、云沙箱、云端情报推送功能。",
+      "table_cell_geometry": [
+        {
+          "row": 0,
+          "col": 0,
+          "rowspan": 6,
+          "colspan": 1,
+          "bbox_image_px": [
+            188.6605,
+            165.0075,
+            258.0795,
+            876.283
+          ],
+          "text": ""
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            258.0795,
+            165.0075,
+            422.9755,
+            213.551
+          ],
+          "text": ""
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            422.9755,
+            165.0075,
+            1052.3310000000001,
+            213.551
+          ],
+          "text": ""
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            258.0795,
+            213.551,
+            422.9755,
+            330.0135
+          ],
+          "text": ""
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            422.9755,
+            213.551,
+            1052.3310000000001,
+            330.0135
+          ],
+          "text": ""
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            258.0795,
+            330.0135,
+            422.9755,
+            446.476
+          ],
+          "text": ""
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            422.9755,
+            330.0135,
+            1052.3310000000001,
+            446.476
+          ],
+          "text": ""
+        },
+        {
+          "row": 3,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            258.0795,
+            446.476,
+            422.9755,
+            596.898
+          ],
+          "text": ""
+        },
+        {
+          "row": 3,
+          "col": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            422.9755,
+            446.476,
+            1052.3310000000001,
+            596.898
+          ],
+          "text": ""
+        },
+        {
+          "row": 4,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            258.0795,
+            596.898,
+            422.9755,
+            827.7394999999999
+          ],
+          "text": ""
+        },
+        {
+          "row": 4,
+          "col": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            422.9755,
+            596.898,
+            1052.3310000000001,
+            827.7394999999999
+          ],
+          "text": ""
+        },
+        {
+          "row": 5,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            258.0795,
+            827.7394999999999,
+            422.9755,
+            876.283
+          ],
+          "text": ""
+        },
+        {
+          "row": 5,
+          "col": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            422.9755,
+            827.7394999999999,
+            1052.3310000000001,
+            876.283
+          ],
+          "text": ""
+        },
+        {
+          "row": 6,
+          "col": 0,
+          "rowspan": 2,
+          "colspan": 1,
+          "bbox_image_px": [
+            188.6605,
+            876.283,
+            258.0795,
+            1041.289
+          ],
+          "text": ""
+        },
+        {
+          "row": 6,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            258.0795,
+            876.283,
+            422.9755,
+            958.7860000000001
+          ],
+          "text": ""
+        },
+        {
+          "row": 6,
+          "col": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            422.9755,
+            876.283,
+            1052.3310000000001,
+            958.7860000000001
+          ],
+          "text": ""
+        },
+        {
+          "row": 7,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            258.0795,
+            958.7860000000001,
+            422.9755,
+            1041.289
+          ],
+          "text": ""
+        },
+        {
+          "row": 7,
+          "col": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            422.9755,
+            958.7860000000001,
+            1052.3310000000001,
+            1041.289
+          ],
+          "text": ""
+        }
+      ],
+      "table_grid_evidence": {
+        "rows": 8,
+        "cols": 3,
+        "physical_cells": 18,
+        "method": "pdf_ruled_line_segments"
+      },
+      "word_table_ref": "word.table.0001",
+      "word_table_match_score": 0.9932,
+      "word_table_shape": [
+        32,
+        3
+      ],
+      "word_table_binding_scope": "table_fragment",
+      "word_row_range": [
+        25,
+        31
+      ],
+      "word_row_match_score": 0.9754,
+      "document_table_identity": "rd_67c51d420056.table.candidate.block.p13.0002",
+      "cross_page_table": {
+        "document_table_identity": "rd_67c51d420056.table.candidate.block.p13.0002",
+        "continues_block_id": "candidate.block.p14.0000",
+        "continued_by_block_id": null,
+        "truncated_at_page_end": false,
+        "truncated_at_page_start": true,
+        "repeated_header": null,
+        "has_closing_rule": true,
+        "status": "PASS",
+        "method": "word_table_contiguous_row_ranges_cross_page",
+        "evidence_refs": [
+          "pdf.drawing.p15.0000",
+          "pdf.drawing.p15.0001",
+          "pdf.drawing.p15.0002",
+          "pdf.drawing.p15.0003",
+          "pdf.drawing.p15.0004",
+          "pdf.drawing.p15.0005",
+          "pdf.drawing.p15.0006",
+          "pdf.drawing.p15.0007",
+          "pdf.drawing.p15.0008",
+          "pdf.drawing.p15.0009",
+          "pdf.drawing.p15.0010",
+          "pdf.drawing.p15.0011"
+        ],
+        "part_index": 3,
+        "part_count": 3
+      },
+      "bbox_pdf_pt": [
+        90.5001,
+        79.2005,
+        504.8,
+        499.8008
+      ],
+      "bbox_normalized": [
+        0.15202337,
+        0.09407469,
+        0.84797019,
+        0.59366534
+      ]
+    },
+    {
+      "block_id": "candidate.block.p15.0001",
+      "type": "footer",
+      "bbox_image_px": [
+        388.996,
+        1618.206,
+        852.401,
+        1645.356
+      ],
+      "reading_order": 2,
+      "source_refs": [
+        "pdf.line.p15.0033"
+      ],
+      "support_refs": [
+        "mineru.block.p15.0005",
+        "paddle.block.p15.0003"
+      ],
+      "type_candidates": [
+        "footer"
+      ],
+      "issues": [],
+      "text": "© 奇安信集团 股票简称：奇安信 股票代码：688561",
+      "cross_page_role_evidence": {
+        "candidate_role": "footer",
+        "repeat_count": 19,
+        "document_page_count": 19,
+        "at_expected_edge": true
+      },
+      "bbox_pdf_pt": [
+        186.6002,
+        776.711,
+        408.8942,
+        789.7425
+      ],
+      "bbox_normalized": [
+        0.31345367,
+        0.92258039,
+        0.68686624,
+        0.93805929
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p15.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.image.p15.0000"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.image.p15.0000"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p15.0000": {
+        "type": {
+          "status": "PASS",
+          "method": "model_table_pdf_ruled_cell_matrix",
+          "evidence_refs": [
+            "mineru.block.p15.0000",
+            "paddle.block.p15.0002",
+            "pdf.line.p15.0000",
+            "pdf.line.p15.0001",
+            "pdf.line.p15.0002",
+            "pdf.line.p15.0003",
+            "pdf.line.p15.0004",
+            "pdf.line.p15.0005",
+            "pdf.line.p15.0006",
+            "pdf.line.p15.0007",
+            "pdf.line.p15.0008",
+            "pdf.line.p15.0009",
+            "pdf.line.p15.0010",
+            "pdf.line.p15.0011",
+            "pdf.line.p15.0012",
+            "pdf.line.p15.0013",
+            "pdf.line.p15.0014",
+            "pdf.line.p15.0015",
+            "pdf.line.p15.0016",
+            "pdf.line.p15.0017",
+            "pdf.line.p15.0018",
+            "pdf.line.p15.0019",
+            "pdf.line.p15.0020",
+            "pdf.line.p15.0021",
+            "pdf.line.p15.0022",
+            "pdf.line.p15.0023",
+            "pdf.line.p15.0024",
+            "pdf.line.p15.0025",
+            "pdf.line.p15.0026",
+            "pdf.line.p15.0027",
+            "pdf.line.p15.0028",
+            "pdf.line.p15.0029",
+            "pdf.line.p15.0030",
+            "pdf.line.p15.0031",
+            "pdf.line.p15.0032",
+            "pdf.drawing.p15.0000",
+            "pdf.drawing.p15.0001",
+            "pdf.drawing.p15.0002",
+            "pdf.drawing.p15.0003",
+            "pdf.drawing.p15.0004",
+            "pdf.drawing.p15.0005",
+            "pdf.drawing.p15.0006",
+            "pdf.drawing.p15.0007",
+            "pdf.drawing.p15.0008",
+            "pdf.drawing.p15.0009",
+            "pdf.drawing.p15.0010",
+            "pdf.drawing.p15.0011",
+            "pdf.drawing.p15.0012"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "pdf_ruled_line_segments_union",
+          "evidence_refs": [
+            "pdf.drawing.p15.0000",
+            "pdf.drawing.p15.0001",
+            "pdf.drawing.p15.0002",
+            "pdf.drawing.p15.0003",
+            "pdf.drawing.p15.0004",
+            "pdf.drawing.p15.0005",
+            "pdf.drawing.p15.0006",
+            "pdf.drawing.p15.0007",
+            "pdf.drawing.p15.0008",
+            "pdf.drawing.p15.0009",
+            "pdf.drawing.p15.0010",
+            "pdf.drawing.p15.0011",
+            "pdf.drawing.p15.0012"
+          ]
+        },
+        "html": {
+          "status": "PASS",
+          "method": "model_html_pdf_ruled_cell_matrix_exact",
+          "evidence_refs": [
+            "mineru.block.p15.0000",
+            "paddle.block.p15.0002",
+            "pdf.line.p15.0000",
+            "pdf.line.p15.0001",
+            "pdf.line.p15.0002",
+            "pdf.line.p15.0003",
+            "pdf.line.p15.0004",
+            "pdf.line.p15.0005",
+            "pdf.line.p15.0006",
+            "pdf.line.p15.0007",
+            "pdf.line.p15.0008",
+            "pdf.line.p15.0009",
+            "pdf.line.p15.0010",
+            "pdf.line.p15.0011",
+            "pdf.line.p15.0012",
+            "pdf.line.p15.0013",
+            "pdf.line.p15.0014",
+            "pdf.line.p15.0015",
+            "pdf.line.p15.0016",
+            "pdf.line.p15.0017",
+            "pdf.line.p15.0018",
+            "pdf.line.p15.0019",
+            "pdf.line.p15.0020",
+            "pdf.line.p15.0021",
+            "pdf.line.p15.0022",
+            "pdf.line.p15.0023",
+            "pdf.line.p15.0024",
+            "pdf.line.p15.0025",
+            "pdf.line.p15.0026",
+            "pdf.line.p15.0027",
+            "pdf.line.p15.0028",
+            "pdf.line.p15.0029",
+            "pdf.line.p15.0030",
+            "pdf.line.p15.0031",
+            "pdf.line.p15.0032",
+            "pdf.drawing.p15.0000",
+            "pdf.drawing.p15.0001",
+            "pdf.drawing.p15.0002",
+            "pdf.drawing.p15.0003",
+            "pdf.drawing.p15.0004",
+            "pdf.drawing.p15.0005",
+            "pdf.drawing.p15.0006",
+            "pdf.drawing.p15.0007",
+            "pdf.drawing.p15.0008",
+            "pdf.drawing.p15.0009",
+            "pdf.drawing.p15.0010",
+            "pdf.drawing.p15.0011",
+            "pdf.drawing.p15.0012"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p15.0000",
+            "pdf.line.p15.0001",
+            "pdf.line.p15.0002",
+            "pdf.line.p15.0003",
+            "pdf.line.p15.0004",
+            "pdf.line.p15.0005",
+            "pdf.line.p15.0006",
+            "pdf.line.p15.0007",
+            "pdf.line.p15.0008",
+            "pdf.line.p15.0009",
+            "pdf.line.p15.0010",
+            "pdf.line.p15.0011",
+            "pdf.line.p15.0012",
+            "pdf.line.p15.0013",
+            "pdf.line.p15.0014",
+            "pdf.line.p15.0015",
+            "pdf.line.p15.0016",
+            "pdf.line.p15.0017",
+            "pdf.line.p15.0018",
+            "pdf.line.p15.0019",
+            "pdf.line.p15.0020",
+            "pdf.line.p15.0021",
+            "pdf.line.p15.0022",
+            "pdf.line.p15.0023",
+            "pdf.line.p15.0024",
+            "pdf.line.p15.0025",
+            "pdf.line.p15.0026",
+            "pdf.line.p15.0027",
+            "pdf.line.p15.0028",
+            "pdf.line.p15.0029",
+            "pdf.line.p15.0030",
+            "pdf.line.p15.0031",
+            "pdf.line.p15.0032"
+          ]
+        },
+        "cross_page_table": {
+          "status": "PASS",
+          "method": "word_table_contiguous_row_ranges_cross_page",
+          "evidence_refs": [
+            "pdf.drawing.p15.0000",
+            "pdf.drawing.p15.0001",
+            "pdf.drawing.p15.0002",
+            "pdf.drawing.p15.0003",
+            "pdf.drawing.p15.0004",
+            "pdf.drawing.p15.0005",
+            "pdf.drawing.p15.0006",
+            "pdf.drawing.p15.0007",
+            "pdf.drawing.p15.0008",
+            "pdf.drawing.p15.0009",
+            "pdf.drawing.p15.0010",
+            "pdf.drawing.p15.0011"
+          ]
+        }
+      },
+      "candidate.block.p15.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_page_repeated_marginal_role",
+          "evidence_refs": [
+            "mineru.block.p15.0005",
+            "paddle.block.p15.0003"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p15.0005",
+          "evidence_refs": [
+            "pdf.line.p15.0033"
+          ]
+        },
+        "text": {
+          "status": "CHECK",
+          "method": "pdf_text_unusable_model_text_kept",
+          "evidence_refs": [
+            "pdf.line.p15.0033"
+          ]
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 1,
+    "errors": []
+  }
+}

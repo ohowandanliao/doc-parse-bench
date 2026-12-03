@@ -1,0 +1,426 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "标注_batch1",
+  "sample_id": "rd_67c51d420056",
+  "page": 8,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-10-28T02:00:09+00:00",
+  "base_signature_at_write": "f8b95fad4ea48a5f",
+  "signature": "ce8bf462f2081653",
+  "chain_blocks": 5,
+  "annotated_blocks": 5,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p8.0000",
+      "at": "2026-10-26T04:01:16+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p8.0004",
+      "at": "2026-10-27T03:34:50+00:00",
+      "fields": [
+        "type",
+        "image→header"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p8.0000",
+      "at": "2026-10-28T02:00:09+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p8.0004",
+      "type": "header",
+      "bbox_image_px": [
+        187.618,
+        12.919,
+        1047.432,
+        161.153
+      ],
+      "reading_order": 0,
+      "source_refs": [
+        "pdf.image.p8.0000"
+      ],
+      "support_refs": [
+        "mineru.block.p8.0003",
+        "mineru.block.p8.0004",
+        "mineru.block.p8.0005",
+        "mineru.block.p8.0006",
+        "mineru.block.p8.0007",
+        "mineru.block.p8.0008",
+        "mineru.block.p8.0009",
+        "paddle.block.p8.0000",
+        "paddle.block.p8.0001"
+      ],
+      "type_candidates": [
+        "image"
+      ],
+      "issues": [],
+      "text": "",
+      "bbox_pdf_pt": [
+        89.9998,
+        6.2009,
+        502.45,
+        77.3507
+      ],
+      "bbox_normalized": [
+        0.15118292,
+        0.00736545,
+        0.84402256,
+        0.09187742
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0000",
+      "type": "title",
+      "bbox_image_px": [
+        187.827,
+        173.633,
+        365.022,
+        221.901
+      ],
+      "reading_order": 1,
+      "source_refs": [
+        "pdf.line.p8.0000"
+      ],
+      "support_refs": [
+        "mineru.block.p8.0000",
+        "paddle.block.p8.0002"
+      ],
+      "type_candidates": [
+        "title"
+      ],
+      "issues": [],
+      "text": "1. 产品概述",
+      "level": 2,
+      "bbox_pdf_pt": [
+        90.1,
+        83.3408,
+        175.1,
+        106.5087
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.09899259,
+        0.29413537,
+        0.1265114
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0001",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        271.636,
+        1053.152,
+        919.11
+      ],
+      "reading_order": 2,
+      "source_refs": [
+        "pdf.line.p8.0001",
+        "pdf.line.p8.0002",
+        "pdf.line.p8.0003",
+        "pdf.line.p8.0004",
+        "pdf.line.p8.0005",
+        "pdf.line.p8.0006",
+        "pdf.line.p8.0007"
+      ],
+      "support_refs": [
+        "mineru.block.p8.0001",
+        "paddle.block.p8.0003"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "在信息化飞速发展的今天，网络形势正发生着日新月异的演变，层出不穷\n的新型威胁冲击着现有的安全防护体系。传统的安全设备，一是以本地规则库\n为核心，无法有效检测已知威胁；二是没有数据智能，无法感知未知威胁；三\n是没有联动智能，无法对网络进行协同防御。面对诸如0-day、APT 及未知威\n胁等越来越多样化和层次化的攻击，逐渐变得力不从心。归根结底，现在的安\n全和产品体系还在用单机的、私有的思路来解决网络的、公有的已知威胁。而\n面对未知的安全威胁，我们不能再孤军作战，而必须是协同共享。",
+      "bbox_pdf_pt": [
+        90.1,
+        130.3806,
+        505.1938,
+        441.157
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.15486659,
+        0.84863175,
+        0.52400798
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0002",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        968.953,
+        1078.598,
+        1514.548
+      ],
+      "reading_order": 3,
+      "source_refs": [
+        "pdf.line.p8.0008",
+        "pdf.line.p8.0009",
+        "pdf.line.p8.0010",
+        "pdf.line.p8.0011",
+        "pdf.line.p8.0012",
+        "pdf.line.p8.0013"
+      ],
+      "support_refs": [
+        "mineru.block.p8.0002",
+        "paddle.block.p8.0004"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "奇安信新一代智慧防火墙系统是奇安信自主创新的新一代防火墙安全系统，\n基于奇安信NDR（基于网络的检测与响应）安全体系。在强劲性能与更先进架\n构的支撑下，集成了防火墙、VPN、应用与身份识别、防病毒、入侵防御、虚\n拟系统、行为管理、应用层内容安全防护、威胁情报等综合安全防御功能，并\n完成了与奇安信天眼、天擎及病毒云、URL 云、应用云、云沙箱、情报云等多\n项系统的协同防御功能，在扩展了协同防御能力的基础上，由防火墙的分析中",
+      "cross_page_text": {
+        "continues_block_id": null,
+        "continued_by_block_id": "candidate.block.p9.0000",
+        "status": "PASS",
+        "method": "document_cross_page_text_flow_reverse"
+      },
+      "bbox_pdf_pt": [
+        90.1,
+        465.0807,
+        517.4002,
+        726.9569
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.55242474,
+        0.86913618,
+        0.86348233
+      ]
+    },
+    {
+      "block_id": "candidate.block.p8.0003",
+      "type": "footer",
+      "bbox_image_px": [
+        388.996,
+        1618.206,
+        852.401,
+        1645.356
+      ],
+      "reading_order": 4,
+      "source_refs": [
+        "pdf.line.p8.0014"
+      ],
+      "support_refs": [
+        "mineru.block.p8.0010",
+        "paddle.block.p8.0005"
+      ],
+      "type_candidates": [
+        "footer"
+      ],
+      "issues": [],
+      "text": "© 奇安信集团 股票简称：奇安信 股票代码：688561",
+      "cross_page_role_evidence": {
+        "candidate_role": "footer",
+        "repeat_count": 19,
+        "document_page_count": 19,
+        "at_expected_edge": true
+      },
+      "bbox_pdf_pt": [
+        186.6002,
+        776.711,
+        408.8942,
+        789.7425
+      ],
+      "bbox_normalized": [
+        0.31345367,
+        0.92258039,
+        0.68686624,
+        0.93805929
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p8.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.image.p8.0000"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.image.p8.0000"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0000": {
+        "type": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p8.0000",
+            "mineru.block.p8.0000",
+            "paddle.block.p8.0002"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p8.0000",
+          "evidence_refs": [
+            "pdf.line.p8.0000"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p8.0000"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p8.0000",
+            "mineru.block.p8.0000",
+            "paddle.block.p8.0002"
+          ]
+        }
+      },
+      "candidate.block.p8.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p8.0001",
+            "paddle.block.p8.0003"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p8.0001",
+          "evidence_refs": [
+            "pdf.line.p8.0001",
+            "pdf.line.p8.0002",
+            "pdf.line.p8.0003",
+            "pdf.line.p8.0004",
+            "pdf.line.p8.0005",
+            "pdf.line.p8.0006",
+            "pdf.line.p8.0007"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p8.0001",
+            "pdf.line.p8.0002",
+            "pdf.line.p8.0003",
+            "pdf.line.p8.0004",
+            "pdf.line.p8.0005",
+            "pdf.line.p8.0006",
+            "pdf.line.p8.0007"
+          ]
+        }
+      },
+      "candidate.block.p8.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p8.0002",
+            "paddle.block.p8.0004"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p8.0002",
+          "evidence_refs": [
+            "pdf.line.p8.0008",
+            "pdf.line.p8.0009",
+            "pdf.line.p8.0010",
+            "pdf.line.p8.0011",
+            "pdf.line.p8.0012",
+            "pdf.line.p8.0013"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p8.0008",
+            "pdf.line.p8.0009",
+            "pdf.line.p8.0010",
+            "pdf.line.p8.0011",
+            "pdf.line.p8.0012",
+            "pdf.line.p8.0013"
+          ]
+        },
+        "cross_page_text": {
+          "status": "PASS",
+          "method": "document_cross_page_text_flow_reverse",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p8.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_page_repeated_marginal_role",
+          "evidence_refs": [
+            "mineru.block.p8.0010",
+            "paddle.block.p8.0005"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p8.0010",
+          "evidence_refs": [
+            "pdf.line.p8.0014"
+          ]
+        },
+        "text": {
+          "status": "CHECK",
+          "method": "pdf_text_unusable_model_text_kept",
+          "evidence_refs": [
+            "pdf.line.p8.0014"
+          ]
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 1,
+    "errors": []
+  }
+}

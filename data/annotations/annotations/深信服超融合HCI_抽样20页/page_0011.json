@@ -1,0 +1,716 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "深信服超融合HCI_抽样20页",
+  "page": 11,
+  "annotator": "anonymous",
+  "revision": 6,
+  "updated_at": "2026-10-26T07:45:30+00:00",
+  "base_signature_at_write": "8e2357edc350b0cb",
+  "signature": "ba09e953b5784d9a",
+  "chain_blocks": 14,
+  "annotated_blocks": 14,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p11.0003",
+      "at": "2026-10-26T06:52:24+00:00",
+      "fields": [
+        "type",
+        "table→seal"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p11.0003",
+      "at": "2026-10-26T06:52:27+00:00",
+      "fields": [
+        "type",
+        "seal→title"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "retype",
+      "block_id": "candidate.block.p11.0003",
+      "at": "2026-10-26T06:52:27+00:00",
+      "fields": [
+        "type",
+        "title→table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p11.0003",
+      "at": "2026-10-26T06:52:30+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p11.0012",
+      "at": "2026-10-26T06:52:47+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p11.0003",
+      "at": "2026-10-26T06:52:52+00:00",
+      "fields": [
+        "cross_page_table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p11.0004",
+      "at": "2026-10-26T07:45:30+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p11.0001",
+      "type": "header",
+      "text": "深信服_超融合HCI_HCI 6.11.1_安装部署",
+      "bbox_image_px": [
+        36,
+        9,
+        450,
+        42
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        36.0,
+        9.0,
+        450.0,
+        42.0
+      ],
+      "bbox_normalized": [
+        0.02177858,
+        0.0038478,
+        0.2722323,
+        0.01795639
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0002",
+      "type": "header",
+      "text": "密级：公开",
+      "bbox_image_px": [
+        1494,
+        9,
+        1613,
+        40
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1494.0,
+        9.0,
+        1613.0,
+        40.0
+      ],
+      "bbox_normalized": [
+        0.90381125,
+        0.0038478,
+        0.97580157,
+        0.01710133
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0003",
+      "type": "table",
+      "bbox_image_px": [
+        98,
+        94,
+        1562,
+        1158
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "html": "<table><tr<table><tr><td rowspan=\"8\">接口配置</td><td>电口 ByPass</td><td>-</td></tr><tr><td>百兆电口</td><td>-</td></tr><tr><td>千兆电口</td><td>1</td></tr><tr><td>千兆光口 SFP</td><td>-</td></tr><tr><td>万兆光口 SFP+</td><td>-</td></tr><tr><td>串口 (RJ45)</td><td>-</td></tr><tr><td>接口类型</td><td>HDMI+HDMI+DP, 1000M 网卡 x1 ，音频二合一</td></tr><tr><td>USB</td><td>4 个 2.0+4 个 3.0</td></tr><tr><td>备注</td><td>特殊说明</td><td>适用于超融合 2+1 新建仲裁部署场景，<br>并非蜂鸟场景专用。</td></tr></table>><td></td></tr></table>",
+      "cross_page_table": {
+        "continues_block_id": "candidate.block.p10.0008",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        98.0,
+        94.0,
+        1562.0,
+        1158.0
+      ],
+      "bbox_normalized": [
+        0.05928615,
+        0.04018811,
+        0.94494858,
+        0.49508337
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0004",
+      "type": "text",
+      "text": "虚拟机配置要求",
+      "bbox_image_px": [
+        159,
+        1188,
+        374,
+        1228
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        159.0,
+        1188.0,
+        374.0,
+        1228.0
+      ],
+      "bbox_normalized": [
+        0.09618875,
+        0.50790936,
+        0.22625529,
+        0.52501069
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0005",
+      "type": "text",
+      "text": "防脑裂仲裁节点也可以采用虚拟化部署方式，部署在虚拟机上。",
+      "bbox_image_px": [
+        157,
+        1265,
+        967,
+        1305
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        157.0,
+        1265.0,
+        967.0,
+        1305.0
+      ],
+      "bbox_normalized": [
+        0.09497883,
+        0.54082941,
+        0.58499698,
+        0.55793074
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0006",
+      "type": "text",
+      "text": "配置要求如下：",
+      "bbox_image_px": [
+        159,
+        1345,
+        354,
+        1380
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        159.0,
+        1345.0,
+        354.0,
+        1380.0
+      ],
+      "bbox_normalized": [
+        0.09618875,
+        0.57503206,
+        0.21415608,
+        0.58999572
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0007",
+      "type": "text",
+      "text": "- 4核16G内存；\n- 支持安装在超融合集群或VMware集群；\n- 1个64G硬盘；\n- 1个网口。",
+      "bbox_image_px": [
+        169,
+        1422,
+        717,
+        1689
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        169.0,
+        1422.0,
+        717.0,
+        1689.0
+      ],
+      "bbox_normalized": [
+        0.10223835,
+        0.60795212,
+        0.43375681,
+        0.72210346
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0008",
+      "type": "text",
+      "text": "注意",
+      "bbox_image_px": [
+        159,
+        1724,
+        329,
+        1785
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        159.0,
+        1724.0,
+        329.0,
+        1785.0
+      ],
+      "bbox_normalized": [
+        0.09618875,
+        0.73706712,
+        0.19903206,
+        0.76314664
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0009",
+      "type": "text",
+      "text": "1. VMware镜像模板：网盘链接：https://pan.sangfor.com/index.html#doc/enterprise/683545。",
+      "bbox_image_px": [
+        159,
+        1824,
+        1433,
+        1862
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        159.0,
+        1824.0,
+        1433.0,
+        1862.0
+      ],
+      "bbox_normalized": [
+        0.09618875,
+        0.77982044,
+        0.86690865,
+        0.7960667
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0010",
+      "type": "text",
+      "text": "2. 硬盘配置要求：容量≥64GB的企业级SSD，虚拟化部署要求不低于1000 IOPS。",
+      "bbox_image_px": [
+        159,
+        1902,
+        1185,
+        1939
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        159.0,
+        1902.0,
+        1185.0,
+        1939.0
+      ],
+      "bbox_normalized": [
+        0.09618875,
+        0.81316802,
+        0.7168784,
+        0.82898675
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0011",
+      "type": "text",
+      "text": "两主机场景部分存储功能会有限制，具体如下：",
+      "bbox_image_px": [
+        159,
+        2012,
+        762,
+        2049
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        159.0,
+        2012.0,
+        762.0,
+        2049.0
+      ],
+      "bbox_normalized": [
+        0.09618875,
+        0.86019667,
+        0.46098004,
+        0.87601539
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0012",
+      "type": "table",
+      "text": "<table><tr><td>模块</td><td>功能</td><td>三主</td><td>两主</td><td>2+1 防脑裂（适用）</td><td>延伸集群</td></tr></table>",
+      "bbox_image_px": [
+        98,
+        2082,
+        1577,
+        2250
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "html": "<table><tr><td>模块</td><td>功能</td><td>三主</td><td>两主</td><td>2+1 防脑裂（适用）</td><td>延伸集群</td></tr></table>\n",
+      "bbox_pdf_pt": [
+        98.0,
+        2082.0,
+        1577.0,
+        2250.0
+      ],
+      "bbox_normalized": [
+        0.05928615,
+        0.89012398,
+        0.95402299,
+        0.96194955
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0013",
+      "type": "footer",
+      "text": "版权所有：深信服科技股份有限公司",
+      "bbox_image_px": [
+        36,
+        2266,
+        398,
+        2297
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        36.0,
+        2266.0,
+        398.0,
+        2297.0
+      ],
+      "bbox_normalized": [
+        0.02177858,
+        0.96879008,
+        0.24077435,
+        0.98204361
+      ]
+    },
+    {
+      "block_id": "candidate.block.p11.0014",
+      "type": "page_number",
+      "text": "第11页",
+      "bbox_image_px": [
+        1537,
+        2266,
+        1613,
+        2297
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "bbox_pdf_pt": [
+        1537.0,
+        2266.0,
+        1613.0,
+        2297.0
+      ],
+      "bbox_normalized": [
+        0.92982456,
+        0.96879008,
+        0.97580157,
+        0.98204361
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p11.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p11.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 1,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": [
+      {
+        "code": "invalid_table_html",
+        "message": "table=1, rows=9, cells=20, invalid_span=False",
+        "block_ids": [
+          "candidate.block.p11.0003"
+        ]
+      }
+    ]
+  }
+}

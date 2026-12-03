@@ -1,0 +1,694 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "深信服超融合HCI_抽样20页",
+  "page": 17,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-10-26T07:41:19+00:00",
+  "base_signature_at_write": "d6db7ebe381f79b7",
+  "signature": "76ade0da3da2b4fe",
+  "chain_blocks": 15,
+  "annotated_blocks": 15,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p17.0005",
+      "at": "2026-10-26T07:41:11+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p17.0008",
+      "at": "2026-10-26T07:41:15+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p17.0011",
+      "at": "2026-10-26T07:41:19+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p17.0001",
+      "type": "header",
+      "text": "深信服_超融合HCI_HCI 6.11.1_安装部署",
+      "bbox_image_px": [
+        36,
+        12,
+        450,
+        42
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        36.0,
+        12.0,
+        450.0,
+        42.0
+      ],
+      "bbox_normalized": [
+        0.02177858,
+        0.0051304,
+        0.2722323,
+        0.01795639
+      ]
+    },
+    {
+      "block_id": "candidate.block.p17.0002",
+      "type": "header",
+      "text": "密级：公开",
+      "bbox_image_px": [
+        1494,
+        12,
+        1613,
+        40
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1494.0,
+        12.0,
+        1613.0,
+        40.0
+      ],
+      "bbox_normalized": [
+        0.90381125,
+        0.0051304,
+        0.97580157,
+        0.01710133
+      ]
+    },
+    {
+      "block_id": "candidate.block.p17.0003",
+      "type": "text",
+      "text": "如果需要使用虚拟存储功能，则每台主机除系统盘以外，还必须配置至少 1 块 240GB 以上的企业级 SSD 固态硬盘（需要支持 TRIM/Discard 指令）作为缓存盘，以及若干块 1TB 以上的企业级 HDD 机械硬盘（转速大于等于 7200RPM）作为数据盘。",
+      "bbox_image_px": [
+        157,
+        133,
+        1570,
+        267
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        157.0,
+        133.0,
+        1570.0,
+        267.0
+      ],
+      "bbox_normalized": [
+        0.09497883,
+        0.05686191,
+        0.94978826,
+        0.11415135
+      ]
+    },
+    {
+      "block_id": "candidate.block.p17.0004",
+      "type": "text",
+      "text": "SSD 和 HDD 的个数比不能低于 1：6，最低不能低于 1：25，如果是读密集型 SSD，则禁止 SSD 缓存盘 /HDD 容量比例低于 7%。",
+      "bbox_image_px": [
+        155,
+        306,
+        1570,
+        391
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        155.0,
+        306.0,
+        1570.0,
+        391.0
+      ],
+      "bbox_normalized": [
+        0.09376891,
+        0.13082514,
+        0.94978826,
+        0.16716546
+      ]
+    },
+    {
+      "block_id": "candidate.block.p17.0005",
+      "type": "text",
+      "text": "RAID 卡配置要求",
+      "bbox_image_px": [
+        160,
+        465,
+        390,
+        503
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        160.0,
+        465.0,
+        390.0,
+        503.0
+      ],
+      "bbox_normalized": [
+        0.09679371,
+        0.19880291,
+        0.23593466,
+        0.21504917
+      ]
+    },
+    {
+      "block_id": "candidate.block.p17.0006",
+      "type": "text",
+      "text": "如果有 RAID 卡，建议选配支持 JBOD/Non-RAID 直通的 RAID 卡，支持 TRIM 指令透传。如果 RAID 卡不支持 JBOD/Non-RAID，则直接禁用 RAID 卡启用普通磁盘模式（AHCI/IDE）。",
+      "bbox_image_px": [
+        155,
+        543,
+        1554,
+        629
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        155.0,
+        543.0,
+        1554.0,
+        629.0
+      ],
+      "bbox_normalized": [
+        0.09376891,
+        0.23215049,
+        0.94010889,
+        0.26891834
+      ]
+    },
+    {
+      "block_id": "candidate.block.p17.0007",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        162,
+        660,
+        1233,
+        1378
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        162.0,
+        660.0,
+        1233.0,
+        1378.0
+      ],
+      "bbox_normalized": [
+        0.09800363,
+        0.28217187,
+        0.74591652,
+        0.58914066
+      ]
+    },
+    {
+      "block_id": "candidate.block.p17.0008",
+      "type": "text",
+      "text": "BIOS 配置要求",
+      "bbox_image_px": [
+        160,
+        1422,
+        362,
+        1460
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        160.0,
+        1422.0,
+        362.0,
+        1460.0
+      ],
+      "bbox_normalized": [
+        0.09679371,
+        0.60795212,
+        0.21899577,
+        0.62419838
+      ]
+    },
+    {
+      "block_id": "candidate.block.p17.0009",
+      "type": "text",
+      "text": "使用第三方服务器时，需要修改一些 BIOS 选项，确保超融合平台的高效运行。BIOS 配置要求：",
+      "bbox_image_px": [
+        157,
+        1499,
+        1405,
+        1539
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        157.0,
+        1499.0,
+        1405.0,
+        1539.0
+      ],
+      "bbox_normalized": [
+        0.09497883,
+        0.64087217,
+        0.84996975,
+        0.65797349
+      ]
+    },
+    {
+      "block_id": "candidate.block.p17.0010",
+      "type": "text",
+      "text": "• BIOS 时间同步\n\n·启用 VT-x 或者 VMX\n\n· 关闭节能模式\n\n· 开启加电自启\n\n· 配置 IPMI 地址（可选）",
+      "bbox_image_px": [
+        162,
+        1579,
+        504,
+        1923
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        162.0,
+        1579.0,
+        504.0,
+        1923.0
+      ],
+      "bbox_normalized": [
+        0.09800363,
+        0.67507482,
+        0.30490018,
+        0.82214622
+      ]
+    },
+    {
+      "block_id": "candidate.block.p17.0011",
+      "type": "text",
+      "text": "具体配置举例",
+      "bbox_image_px": [
+        160,
+        1965,
+        344,
+        2002
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        160.0,
+        1965.0,
+        344.0,
+        2002.0
+      ],
+      "bbox_normalized": [
+        0.09679371,
+        0.84010261,
+        0.20810647,
+        0.85592133
+      ]
+    },
+    {
+      "block_id": "candidate.block.p17.0012",
+      "type": "text",
+      "text": "进入 BIOS 的方法根据 BIOS 厂商自己定义的，通常是在服务器加电启动，到 POST 界面时，屏幕会提示按 DEL 、ESC 、F10 、F11 等按键进入 BIOS SETUP 界面。",
+      "bbox_image_px": [
+        155,
+        2042,
+        1539,
+        2126
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        155.0,
+        2042.0,
+        1539.0,
+        2126.0
+      ],
+      "bbox_normalized": [
+        0.09376891,
+        0.87302266,
+        0.93103448,
+        0.90893544
+      ]
+    },
+    {
+      "block_id": "candidate.block.p17.0013",
+      "type": "text",
+      "text": "1. BIOS 时间同步",
+      "bbox_image_px": [
+        134,
+        2161,
+        374,
+        2196
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        134.0,
+        2161.0,
+        374.0,
+        2196.0
+      ],
+      "bbox_normalized": [
+        0.08106473,
+        0.9238991,
+        0.22625529,
+        0.93886276
+      ]
+    },
+    {
+      "block_id": "candidate.block.p17.0014",
+      "type": "footer",
+      "text": "版权所有：深信服科技股份有限公司",
+      "bbox_image_px": [
+        35,
+        2266,
+        400,
+        2297
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "bbox_pdf_pt": [
+        35.0,
+        2266.0,
+        400.0,
+        2297.0
+      ],
+      "bbox_normalized": [
+        0.02117362,
+        0.96879008,
+        0.24198427,
+        0.98204361
+      ]
+    },
+    {
+      "block_id": "candidate.block.p17.0015",
+      "type": "page_number",
+      "text": "第17页",
+      "bbox_image_px": [
+        1537,
+        2266,
+        1613,
+        2297
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "bbox_pdf_pt": [
+        1537.0,
+        2266.0,
+        1613.0,
+        2297.0
+      ],
+      "bbox_normalized": [
+        0.92982456,
+        0.96879008,
+        0.97580157,
+        0.98204361
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p17.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p17.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p17.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p17.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p17.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p17.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p17.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p17.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p17.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p17.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p17.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p17.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p17.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p17.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p17.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

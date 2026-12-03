@@ -1,0 +1,1221 @@
+{
+  "status": "PASS",
+  "sample_id": "rd_3f0c87cff309",
+  "page": 1,
+  "task_count": 2,
+  "trace_count": 2,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_3f0c87cff309",
+    "page": 1,
+    "revision": 2,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p1.0000",
+        "type": "title",
+        "bbox_image_px": [
+          366.481,
+          149.986,
+          875.032,
+          198.255
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.line.p1.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0000",
+          "paddle.block.p1.0000"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "中医病理模型FAQ——证候模型篇",
+        "level": 1,
+        "bbox_pdf_pt": [
+          175.7998,
+          71.9907,
+          419.7502,
+          95.159
+        ],
+        "bbox_normalized": [
+          0.29531104,
+          0.08551083,
+          0.70510234,
+          0.11303022
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0001",
+        "type": "title",
+        "bbox_image_px": [
+          150.303,
+          239.948,
+          421.308,
+          279.166
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p1.0001"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0001",
+          "paddle.block.p1.0001"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "七、证候模型常见问题",
+        "level": 2,
+        "bbox_pdf_pt": [
+          72.0999,
+          115.1709,
+          202.1002,
+          133.9949
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.13680046,
+          0.33949073,
+          0.15915964
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0002",
+        "type": "title",
+        "bbox_image_px": [
+          150.303,
+          305.179,
+          657.29,
+          341.38
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p1.0002"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0002",
+          "paddle.block.p1.0002"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "Q：如何用数据挖掘方法发现症状-证候关联？",
+        "level": 3,
+        "bbox_pdf_pt": [
+          72.0999,
+          146.4807,
+          315.3,
+          163.8565
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.17399031,
+          0.52964545,
+          0.19462942
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0003",
+        "type": "text",
+        "bbox_image_px": [
+          150.303,
+          351.848,
+          1104.76,
+          533.054
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.line.p1.0003",
+          "pdf.line.p1.0004",
+          "pdf.line.p1.0005",
+          "pdf.line.p1.0006",
+          "pdf.line.p1.0007"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0003",
+          "paddle.block.p1.0003"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "A：发现症状-证候关联的数据挖掘方法包括：（1）关联规则挖掘：使用\nApriori、FP-Growth 等算法，发现频繁出现的症状-证候组合，如\"胁痛+情志不畅+\n脉弦→肝郁气滞\"；（2）贝叶斯网络：构建症状与证候之间的概率依赖图，量化症状\n对证候的诊断权重；（3）逻辑回归/SVM：训练分类模型，预测症状组合对应的证候；\n（4）深度神经网络：自动学习症状与证候之间的非线性映射关系。",
+        "bbox_pdf_pt": [
+          72.0999,
+          168.881,
+          529.95,
+          255.8567
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.20059749,
+          0.89021757,
+          0.30390764
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0004",
+        "type": "title",
+        "bbox_image_px": [
+          150.303,
+          559.147,
+          496.772,
+          595.348
+        ],
+        "reading_order": 4,
+        "source_refs": [
+          "pdf.line.p1.0008"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0004",
+          "paddle.block.p1.0004"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "Q：证候的量化评分如何建立？",
+        "level": 3,
+        "bbox_pdf_pt": [
+          72.0999,
+          268.3809,
+          238.3,
+          285.7568
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.31878392,
+          0.40029976,
+          0.33942303
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0005",
+        "type": "text",
+        "bbox_image_px": [
+          150.303,
+          605.815,
+          1086.207,
+          823.273
+        ],
+        "reading_order": 5,
+        "source_refs": [
+          "pdf.line.p1.0009",
+          "pdf.line.p1.0010",
+          "pdf.line.p1.0011",
+          "pdf.line.p1.0012",
+          "pdf.line.p1.0013",
+          "pdf.line.p1.0014"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0005",
+          "paddle.block.p1.0005"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "A：证候量化评分的建立方法包括：（1）文献研究法：系统收集中医文献中对证\n候的描述，提取核心症状作为评分条目；（2）专家咨询法：通过德尔菲法邀请多位\n专家对各症状在证候诊断中的权重进行评分；（3）统计分析法：利用因子分析、聚\n类分析等统计方法，从临床数据中提取证候的维度结构；（4）机器学习方法：利用\n特征重要性分析（如随机森林的Gini 重要性）确定各症状的权重。最终形成包含症状\n条目、权重和阈值的量化评分表。",
+        "bbox_pdf_pt": [
+          72.0999,
+          290.7808,
+          521.0502,
+          395.1569
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.34539054,
+          0.87526753,
+          0.46936887
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0006",
+        "type": "title",
+        "bbox_image_px": [
+          150.303,
+          849.365,
+          496.772,
+          885.567
+        ],
+        "reading_order": 6,
+        "source_refs": [
+          "pdf.line.p1.0015"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0006",
+          "paddle.block.p1.0006"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "Q：如何模拟证候的动态演变？",
+        "level": 3,
+        "bbox_pdf_pt": [
+          72.0999,
+          407.6806,
+          238.3,
+          425.0569
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.48424458,
+          0.40029976,
+          0.50488426
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0007",
+        "type": "text",
+        "bbox_image_px": [
+          150.303,
+          896.034,
+          1086.207,
+          1113.491
+        ],
+        "reading_order": 7,
+        "source_refs": [
+          "pdf.line.p1.0016",
+          "pdf.line.p1.0017",
+          "pdf.line.p1.0018",
+          "pdf.line.p1.0019",
+          "pdf.line.p1.0020",
+          "pdf.line.p1.0021"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0007",
+          "paddle.block.p1.0007"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "A：证候动态演变的模拟方法包括：（1）马尔可夫链：将证候视为离散状态，定\n义状态转移概率矩阵，模拟证候之间的随机转化；（2）隐马尔可夫模型（HMM）：\n将证候视为隐藏状态，症状为观测状态，通过症状序列推断证候的演变路径；（3）\n动态贝叶斯网络：构建时序概率图模型，描述证候、症状、治疗等变量随时间的动态\n依赖关系；（4）微分方程模型：将证候的强度视为连续变量，建立描述证候消长规\n律的微分方程。",
+        "bbox_pdf_pt": [
+          72.0999,
+          430.0809,
+          521.0502,
+          534.4565
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.51085177,
+          0.87526753,
+          0.63482953
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0008",
+        "type": "title",
+        "bbox_image_px": [
+          150.303,
+          1139.584,
+          521.788,
+          1175.785
+        ],
+        "reading_order": 8,
+        "source_refs": [
+          "pdf.line.p1.0022"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0008",
+          "paddle.block.p1.0008"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "Q：什么是复合证候，如何建模？",
+        "level": 3,
+        "bbox_pdf_pt": [
+          72.0999,
+          546.9807,
+          250.3001,
+          564.3565
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.64970582,
+          0.4204577,
+          0.67034493
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0009",
+        "type": "text",
+        "bbox_image_px": [
+          150.303,
+          1186.253,
+          1079.744,
+          1403.71
+        ],
+        "reading_order": 9,
+        "source_refs": [
+          "pdf.line.p1.0023",
+          "pdf.line.p1.0024",
+          "pdf.line.p1.0025",
+          "pdf.line.p1.0026",
+          "pdf.line.p1.0027",
+          "pdf.line.p1.0028"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0009",
+          "paddle.block.p1.0009"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "A：复合证候是指同时存在两种或多种基础证候的情况，如\"肝郁脾虚证\"\"气阴两\n虚证\"。复合证候的建模方法包括：（1）多标签分类：将复合证候识别视为多标签分\n类问题，每个标签对应一种基础证候；（2）张量分解：将症状-证候关系建模为高阶\n张量，通过分解发现复合证候的潜在结构；（3）图模型：在知识图谱中，复合证候\n作为多个基础证候的交集节点，通过图推理进行识别；（4）注意力机制：在深度学\n习模型中，使用多头注意力分别关注不同的证候维度。",
+        "bbox_pdf_pt": [
+          72.0999,
+          569.381,
+          517.9499,
+          673.7566
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.676313,
+          0.87005963,
+          0.80029076
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0010",
+        "type": "title",
+        "bbox_image_px": [
+          150.303,
+          1429.803,
+          646.867,
+          1466.004
+        ],
+        "reading_order": 10,
+        "source_refs": [
+          "pdf.line.p1.0029"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0010",
+          "paddle.block.p1.0010"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "Q：证候与西医指标之间能建立关联模型吗？",
+        "level": 3,
+        "bbox_pdf_pt": [
+          72.0999,
+          686.2808,
+          310.3001,
+          703.6567
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.81516705,
+          0.52124658,
+          0.83580616
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0011",
+        "type": "text",
+        "bbox_image_px": [
+          150.303,
+          1476.471,
+          1073.803,
+          1548.924
+        ],
+        "reading_order": 11,
+        "source_refs": [
+          "pdf.line.p1.0030",
+          "pdf.line.p1.0031"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0011",
+          "paddle.block.p1.0011"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "A：可以。证候与西医指标的关联模型是中西医结合研究的重要方向。例如，建\n立\"脾虚证\"与胃肠激素水平（如胃动素、胃泌素）、肠道菌群结构、免疫功能指标的",
+        "bbox_pdf_pt": [
+          72.0999,
+          708.6806,
+          515.1001,
+          743.4568
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.84177366,
+          0.86527236,
+          0.88308096
+        ],
+        "cross_page_text": {
+          "continues_block_id": null,
+          "continued_by_block_id": "candidate.block.p2.0000",
+          "status": "PASS",
+          "method": "document_cross_page_text_flow_reverse"
+        }
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p1.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0000",
+            "evidence_refs": [
+              "pdf.line.p1.0000"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0000"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_heading_sequence",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          }
+        },
+        "candidate.block.p1.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p1.0001",
+              "mineru.block.p1.0001",
+              "paddle.block.p1.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0001",
+            "evidence_refs": [
+              "pdf.line.p1.0001"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0001"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_heading_sequence",
+            "evidence_refs": [
+              "pdf.line.p1.0001",
+              "mineru.block.p1.0001",
+              "paddle.block.p1.0001"
+            ]
+          }
+        },
+        "candidate.block.p1.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p1.0002",
+              "mineru.block.p1.0002",
+              "paddle.block.p1.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0002",
+            "evidence_refs": [
+              "pdf.line.p1.0002"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0002"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_heading_sequence",
+            "evidence_refs": [
+              "pdf.line.p1.0002",
+              "mineru.block.p1.0002",
+              "paddle.block.p1.0002"
+            ]
+          }
+        },
+        "candidate.block.p1.0003": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0003",
+              "paddle.block.p1.0003"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0003",
+            "evidence_refs": [
+              "pdf.line.p1.0003",
+              "pdf.line.p1.0004",
+              "pdf.line.p1.0005",
+              "pdf.line.p1.0006",
+              "pdf.line.p1.0007"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0003",
+              "pdf.line.p1.0004",
+              "pdf.line.p1.0005",
+              "pdf.line.p1.0006",
+              "pdf.line.p1.0007"
+            ]
+          }
+        },
+        "candidate.block.p1.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0008",
+              "mineru.block.p1.0004",
+              "paddle.block.p1.0004"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0004",
+            "evidence_refs": [
+              "pdf.line.p1.0008"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0008"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0008",
+              "mineru.block.p1.0004",
+              "paddle.block.p1.0004"
+            ]
+          }
+        },
+        "candidate.block.p1.0005": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0005",
+              "paddle.block.p1.0005"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0005",
+            "evidence_refs": [
+              "pdf.line.p1.0009",
+              "pdf.line.p1.0010",
+              "pdf.line.p1.0011",
+              "pdf.line.p1.0012",
+              "pdf.line.p1.0013",
+              "pdf.line.p1.0014"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0009",
+              "pdf.line.p1.0010",
+              "pdf.line.p1.0011",
+              "pdf.line.p1.0012",
+              "pdf.line.p1.0013",
+              "pdf.line.p1.0014"
+            ]
+          }
+        },
+        "candidate.block.p1.0006": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0015",
+              "mineru.block.p1.0006",
+              "paddle.block.p1.0006"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0006",
+            "evidence_refs": [
+              "pdf.line.p1.0015"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0015"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0015",
+              "mineru.block.p1.0006",
+              "paddle.block.p1.0006"
+            ]
+          }
+        },
+        "candidate.block.p1.0007": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0007",
+              "paddle.block.p1.0007"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0007",
+            "evidence_refs": [
+              "pdf.line.p1.0016",
+              "pdf.line.p1.0017",
+              "pdf.line.p1.0018",
+              "pdf.line.p1.0019",
+              "pdf.line.p1.0020",
+              "pdf.line.p1.0021"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0016",
+              "pdf.line.p1.0017",
+              "pdf.line.p1.0018",
+              "pdf.line.p1.0019",
+              "pdf.line.p1.0020",
+              "pdf.line.p1.0021"
+            ]
+          }
+        },
+        "candidate.block.p1.0008": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0022",
+              "mineru.block.p1.0008",
+              "paddle.block.p1.0008"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0008",
+            "evidence_refs": [
+              "pdf.line.p1.0022"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0022"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0022",
+              "mineru.block.p1.0008",
+              "paddle.block.p1.0008"
+            ]
+          }
+        },
+        "candidate.block.p1.0009": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0009",
+              "paddle.block.p1.0009"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0009",
+            "evidence_refs": [
+              "pdf.line.p1.0023",
+              "pdf.line.p1.0024",
+              "pdf.line.p1.0025",
+              "pdf.line.p1.0026",
+              "pdf.line.p1.0027",
+              "pdf.line.p1.0028"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0023",
+              "pdf.line.p1.0024",
+              "pdf.line.p1.0025",
+              "pdf.line.p1.0026",
+              "pdf.line.p1.0027",
+              "pdf.line.p1.0028"
+            ]
+          }
+        },
+        "candidate.block.p1.0010": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0029",
+              "mineru.block.p1.0010",
+              "paddle.block.p1.0010"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0010",
+            "evidence_refs": [
+              "pdf.line.p1.0029"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0029"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0029",
+              "mineru.block.p1.0010",
+              "paddle.block.p1.0010"
+            ]
+          }
+        },
+        "candidate.block.p1.0011": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0011",
+              "paddle.block.p1.0011"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0011",
+            "evidence_refs": [
+              "pdf.line.p1.0030",
+              "pdf.line.p1.0031"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0030",
+              "pdf.line.p1.0031"
+            ]
+          },
+          "cross_page_text": {
+            "status": "PASS",
+            "method": "document_cross_page_text_flow_reverse",
+            "evidence_refs": []
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [
+      {
+        "task_id": "rd_3f0c87cff309.p1.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p1.0000",
+            "type": "title",
+            "level": 1,
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0001",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p1.0001",
+              "mineru.block.p1.0001",
+              "paddle.block.p1.0001"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0002",
+            "type": "title",
+            "level": 3,
+            "evidence_refs": [
+              "pdf.line.p1.0002",
+              "mineru.block.p1.0002",
+              "paddle.block.p1.0002"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0004",
+            "type": "title",
+            "level": 3,
+            "evidence_refs": [
+              "pdf.line.p1.0008",
+              "mineru.block.p1.0004",
+              "paddle.block.p1.0004"
+            ]
+          }
+        ],
+        "unresolved": []
+      },
+      {
+        "task_id": "rd_3f0c87cff309.p1.semantic.2",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p1.0006",
+            "type": "title",
+            "level": 3,
+            "evidence_refs": [
+              "pdf.line.p1.0015",
+              "mineru.block.p1.0006",
+              "paddle.block.p1.0006"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0008",
+            "type": "title",
+            "level": 3,
+            "evidence_refs": [
+              "pdf.line.p1.0022",
+              "mineru.block.p1.0008",
+              "paddle.block.p1.0008"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0010",
+            "type": "title",
+            "level": 3,
+            "evidence_refs": [
+              "pdf.line.p1.0029",
+              "mineru.block.p1.0010",
+              "paddle.block.p1.0010"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "PASS",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 0,
+    "unresolved_fields": [],
+    "required_evidence": 32,
+    "claimed_required_evidence": 32,
+    "errors": []
+  },
+  "input_sha256": "39b752c895850e130ae3d09f68da9c4da8cd52141a5a990dbb12a528415b5978",
+  "first_pass_title_context": {
+    "confirmed": [
+      {
+        "block_id": "candidate.block.p1.0000",
+        "page": 1,
+        "text": "中医病理模型FAQ——证候模型篇",
+        "level": 1,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0001",
+        "page": 1,
+        "text": "七、证候模型常见问题",
+        "level": 2,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0002",
+        "page": 1,
+        "text": "Q：如何用数据挖掘方法发现症状-证候关联？",
+        "level": 3,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0004",
+        "page": 1,
+        "text": "Q：证候的量化评分如何建立？",
+        "level": 3,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0006",
+        "page": 1,
+        "text": "Q：如何模拟证候的动态演变？",
+        "level": 3,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0008",
+        "page": 1,
+        "text": "Q：什么是复合证候，如何建模？",
+        "level": 3,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0010",
+        "page": 1,
+        "text": "Q：证候与西医指标之间能建立关联模型吗？",
+        "level": 3,
+        "status": "provisional_model_decision"
+      }
+    ],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p1.0004",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 3,
+      "text": "Q：证候的量化评分如何建立？",
+      "text_tail": "Q：证候的量化评分如何建立？",
+      "reading_order": 4,
+      "bbox_image_px": [
+        150.303,
+        559.147,
+        496.772,
+        595.348
+      ],
+      "source_refs": [
+        "pdf.line.p1.0008"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0005",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "A：证候量化评分的建立方法包括：（1）文献研究法：系统收集中医文献中对证\n候的描述，提取核心症状作为评分条目；（2）专家咨询法：通过德尔菲法邀请多位\n专家对各症状在证候诊断中的权重进行评分；（3）统计分析法：利用因子分析、聚\n类分析等统计方法，从临床数据中提取证候的维度结构；（4）机器学习方法：利用\n特征重要性分析（如随机森林的Gini 重要性）确定各症状的权重。最终形成包含症状\n条目、权重和阈值的量化评分表。",
+      "text_tail": "A：证候量化评分的建立方法包括：（1）文献研究法：系统收集中医文献中对证\n候的描述，提取核心症状作为评分条目；（2）专家咨询法：通过德尔菲法邀请多位\n专家对各症状在证候诊断中的权重进行评分；（3）统计分析法：利用因子分析、聚\n类分析等统计方法，从临床数据中提取证候的维度结构；（4）机器学习方法：利用\n特征重要性分析（如随机森林的Gini 重要性）确定各症状的权重。最终形成包含症状\n条目、权重和阈值的量化评分表。",
+      "reading_order": 5,
+      "bbox_image_px": [
+        150.303,
+        605.815,
+        1086.207,
+        823.273
+      ],
+      "source_refs": [
+        "pdf.line.p1.0009",
+        "pdf.line.p1.0010",
+        "pdf.line.p1.0011",
+        "pdf.line.p1.0012",
+        "pdf.line.p1.0013",
+        "pdf.line.p1.0014"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0006",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 3,
+      "text": "Q：如何模拟证候的动态演变？",
+      "text_tail": "Q：如何模拟证候的动态演变？",
+      "reading_order": 6,
+      "bbox_image_px": [
+        150.303,
+        849.365,
+        496.772,
+        885.567
+      ],
+      "source_refs": [
+        "pdf.line.p1.0015"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0007",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "A：证候动态演变的模拟方法包括：（1）马尔可夫链：将证候视为离散状态，定\n义状态转移概率矩阵，模拟证候之间的随机转化；（2）隐马尔可夫模型（HMM）：\n将证候视为隐藏状态，症状为观测状态，通过症状序列推断证候的演变路径；（3）\n动态贝叶斯网络：构建时序概率图模型，描述证候、症状、治疗等变量随时间的动态\n依赖关系；（4）微分方程模型：将证候的强度视为连续变量，建立描述证候消长规\n律的微分方程。",
+      "text_tail": "A：证候动态演变的模拟方法包括：（1）马尔可夫链：将证候视为离散状态，定\n义状态转移概率矩阵，模拟证候之间的随机转化；（2）隐马尔可夫模型（HMM）：\n将证候视为隐藏状态，症状为观测状态，通过症状序列推断证候的演变路径；（3）\n动态贝叶斯网络：构建时序概率图模型，描述证候、症状、治疗等变量随时间的动态\n依赖关系；（4）微分方程模型：将证候的强度视为连续变量，建立描述证候消长规\n律的微分方程。",
+      "reading_order": 7,
+      "bbox_image_px": [
+        150.303,
+        896.034,
+        1086.207,
+        1113.491
+      ],
+      "source_refs": [
+        "pdf.line.p1.0016",
+        "pdf.line.p1.0017",
+        "pdf.line.p1.0018",
+        "pdf.line.p1.0019",
+        "pdf.line.p1.0020",
+        "pdf.line.p1.0021"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0008",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 3,
+      "text": "Q：什么是复合证候，如何建模？",
+      "text_tail": "Q：什么是复合证候，如何建模？",
+      "reading_order": 8,
+      "bbox_image_px": [
+        150.303,
+        1139.584,
+        521.788,
+        1175.785
+      ],
+      "source_refs": [
+        "pdf.line.p1.0022"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0009",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "A：复合证候是指同时存在两种或多种基础证候的情况，如\"肝郁脾虚证\"\"气阴两\n虚证\"。复合证候的建模方法包括：（1）多标签分类：将复合证候识别视为多标签分\n类问题，每个标签对应一种基础证候；（2）张量分解：将症状-证候关系建模为高阶\n张量，通过分解发现复合证候的潜在结构；（3）图模型：在知识图谱中，复合证候\n作为多个基础证候的交集节点，通过图推理进行识别；（4）注意力机制：在深度学\n习模型中，使用多头注意力分别关注不同的证候维度。",
+      "text_tail": "A：复合证候是指同时存在两种或多种基础证候的情况，如\"肝郁脾虚证\"\"气阴两\n虚证\"。复合证候的建模方法包括：（1）多标签分类：将复合证候识别视为多标签分\n类问题，每个标签对应一种基础证候；（2）张量分解：将症状-证候关系建模为高阶\n张量，通过分解发现复合证候的潜在结构；（3）图模型：在知识图谱中，复合证候\n作为多个基础证候的交集节点，通过图推理进行识别；（4）注意力机制：在深度学\n习模型中，使用多头注意力分别关注不同的证候维度。",
+      "reading_order": 9,
+      "bbox_image_px": [
+        150.303,
+        1186.253,
+        1079.744,
+        1403.71
+      ],
+      "source_refs": [
+        "pdf.line.p1.0023",
+        "pdf.line.p1.0024",
+        "pdf.line.p1.0025",
+        "pdf.line.p1.0026",
+        "pdf.line.p1.0027",
+        "pdf.line.p1.0028"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0010",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 3,
+      "text": "Q：证候与西医指标之间能建立关联模型吗？",
+      "text_tail": "Q：证候与西医指标之间能建立关联模型吗？",
+      "reading_order": 10,
+      "bbox_image_px": [
+        150.303,
+        1429.803,
+        646.867,
+        1466.004
+      ],
+      "source_refs": [
+        "pdf.line.p1.0029"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0011",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "A：可以。证候与西医指标的关联模型是中西医结合研究的重要方向。例如，建\n立\"脾虚证\"与胃肠激素水平（如胃动素、胃泌素）、肠道菌群结构、免疫功能指标的",
+      "text_tail": "A：可以。证候与西医指标的关联模型是中西医结合研究的重要方向。例如，建\n立\"脾虚证\"与胃肠激素水平（如胃动素、胃泌素）、肠道菌群结构、免疫功能指标的",
+      "reading_order": 11,
+      "bbox_image_px": [
+        150.303,
+        1476.471,
+        1073.803,
+        1548.924
+      ],
+      "source_refs": [
+        "pdf.line.p1.0030",
+        "pdf.line.p1.0031"
+      ]
+    }
+  ]
+}

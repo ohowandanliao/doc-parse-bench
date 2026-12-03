@@ -1,0 +1,598 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "深信服超融合HCI_抽样20页",
+  "page": 20,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-26T07:41:44+00:00",
+  "base_signature_at_write": "a2459d2eee4792f1",
+  "signature": "66bf74a3dd1c7eb9",
+  "chain_blocks": 13,
+  "annotated_blocks": 13,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p20.0004",
+      "at": "2026-10-26T07:41:41+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p20.0010",
+      "at": "2026-10-26T07:41:44+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p20.0001",
+      "type": "header",
+      "text": "深信服_超融合HCI_HCI 6.11.1_安装部署",
+      "bbox_image_px": [
+        36,
+        9,
+        450,
+        42
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        36.0,
+        9.0,
+        450.0,
+        42.0
+      ],
+      "bbox_normalized": [
+        0.02177858,
+        0.0038478,
+        0.2722323,
+        0.01795639
+      ]
+    },
+    {
+      "block_id": "candidate.block.p20.0002",
+      "type": "header",
+      "text": "密级：公开",
+      "bbox_image_px": [
+        1494,
+        9,
+        1613,
+        40
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1494.0,
+        9.0,
+        1613.0,
+        40.0
+      ],
+      "bbox_normalized": [
+        0.90381125,
+        0.0038478,
+        0.97580157,
+        0.01710133
+      ]
+    },
+    {
+      "block_id": "candidate.block.p20.0003",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        164,
+        126,
+        1230,
+        798
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        164.0,
+        126.0,
+        1230.0,
+        798.0
+      ],
+      "bbox_normalized": [
+        0.09921355,
+        0.05386917,
+        0.74410163,
+        0.34117144
+      ]
+    },
+    {
+      "block_id": "candidate.block.p20.0004",
+      "type": "text",
+      "text": "4. IPMI 地址配置",
+      "bbox_image_px": [
+        132,
+        837,
+        377,
+        872
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        132.0,
+        837.0,
+        377.0,
+        872.0
+      ],
+      "bbox_normalized": [
+        0.07985481,
+        0.35784523,
+        0.22807018,
+        0.37280889
+      ]
+    },
+    {
+      "block_id": "candidate.block.p20.0005",
+      "type": "text",
+      "text": "登录到 BIOS 界面，选择 “Server Mgmt->BMC Network Configuration->BMC IPv4 Network",
+      "bbox_image_px": [
+        157,
+        908,
+        1352,
+        945
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        157.0,
+        908.0,
+        1352.0,
+        945.0
+      ],
+      "bbox_normalized": [
+        0.09497883,
+        0.38820009,
+        0.81790684,
+        0.40401881
+      ]
+    },
+    {
+      "block_id": "candidate.block.p20.0006",
+      "type": "text",
+      "text": "Configuration/BMC IPv6 Network Configuration”，按 Enter 键，可查看当前 BMC IPv4 和 BMC IPv6 网络参数的配置情况。",
+      "bbox_image_px": [
+        157,
+        954,
+        1542,
+        1041
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        157.0,
+        954.0,
+        1542.0,
+        1041.0
+      ],
+      "bbox_normalized": [
+        0.09497883,
+        0.40786661,
+        0.93284936,
+        0.44506199
+      ]
+    },
+    {
+      "block_id": "candidate.block.p20.0007",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        162,
+        1071,
+        1230,
+        1867
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        162.0,
+        1071.0,
+        1230.0,
+        1867.0
+      ],
+      "bbox_normalized": [
+        0.09800363,
+        0.45788799,
+        0.74410163,
+        0.79820436
+      ]
+    },
+    {
+      "block_id": "candidate.block.p20.0008",
+      "type": "text",
+      "text": "BMC Sharelink 是将 IPMI 地址复用在网卡第一个接口。BMC Dedicated 是为单独的 IPMI 接口配置地址。",
+      "bbox_image_px": [
+        155,
+        1911,
+        1537,
+        1948
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        155.0,
+        1911.0,
+        1537.0,
+        1948.0
+      ],
+      "bbox_normalized": [
+        0.09376891,
+        0.81701582,
+        0.92982456,
+        0.83283454
+      ]
+    },
+    {
+      "block_id": "candidate.block.p20.0009",
+      "type": "text",
+      "text": "在配置带外管理网络时，对 BMC Dedicated 进行修改，选择 “Manual” 人为写入 Static 地址。",
+      "bbox_image_px": [
+        157,
+        1958,
+        1422,
+        1995
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        157.0,
+        1958.0,
+        1422.0,
+        1995.0
+      ],
+      "bbox_normalized": [
+        0.09497883,
+        0.83710988,
+        0.86025408,
+        0.8529286
+      ]
+    },
+    {
+      "block_id": "candidate.block.p20.0010",
+      "type": "text",
+      "text": "5. 启用内存扫描（内存 ECC 功能需启用）",
+      "bbox_image_px": [
+        131,
+        2028,
+        684,
+        2065
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        131.0,
+        2028.0,
+        684.0,
+        2065.0
+      ],
+      "bbox_normalized": [
+        0.07924985,
+        0.8670372,
+        0.4137931,
+        0.88285592
+      ]
+    },
+    {
+      "block_id": "candidate.block.p20.0011",
+      "type": "text",
+      "text": "登录到 BIOS 界面，选择 “Processor->Memory Configuration->Memory RAS Configuration”，将 Patrol Scrub 设置为 “Enable”，将 Patrol Scrub Intercal 设置为 “24”。",
+      "bbox_image_px": [
+        155,
+        2100,
+        1569,
+        2187
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        155.0,
+        2100.0,
+        1569.0,
+        2187.0
+      ],
+      "bbox_normalized": [
+        0.09376891,
+        0.89781958,
+        0.9491833,
+        0.93501496
+      ]
+    },
+    {
+      "block_id": "candidate.block.p20.0012",
+      "type": "footer",
+      "text": "版权所有：深信服科技股份有限公司",
+      "bbox_image_px": [
+        36,
+        2266,
+        400,
+        2297
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        36.0,
+        2266.0,
+        400.0,
+        2297.0
+      ],
+      "bbox_normalized": [
+        0.02177858,
+        0.96879008,
+        0.24198427,
+        0.98204361
+      ]
+    },
+    {
+      "block_id": "candidate.block.p20.0013",
+      "type": "page_number",
+      "text": "第20页",
+      "bbox_image_px": [
+        1537,
+        2266,
+        1613,
+        2297
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        1537.0,
+        2266.0,
+        1613.0,
+        2297.0
+      ],
+      "bbox_normalized": [
+        0.92982456,
+        0.96879008,
+        0.97580157,
+        0.98204361
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p20.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p20.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p20.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p20.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p20.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p20.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p20.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p20.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p20.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p20.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p20.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p20.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p20.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

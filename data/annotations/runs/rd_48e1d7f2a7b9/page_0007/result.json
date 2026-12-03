@@ -1,0 +1,650 @@
+{
+  "status": "CHECK",
+  "sample_id": "rd_48e1d7f2a7b9",
+  "page": 7,
+  "task_count": 2,
+  "trace_count": 2,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_48e1d7f2a7b9",
+    "page": 7,
+    "revision": 2,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p7.0000",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          170.299,
+          1051.672,
+          283.57
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.line.p7.0000",
+          "pdf.line.p7.0001"
+        ],
+        "support_refs": [
+          "mineru.block.p7.0000",
+          "paddle.block.p7.0000"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "决；协商不成的，可向各自所在地有管辖权的人民法院提起诉讼。",
+        "bbox_pdf_pt": [
+          90.1,
+          81.7406,
+          504.4839,
+          136.1087
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.09709179,
+          0.84743916,
+          0.16167047
+        ],
+        "cross_page_text": {
+          "continues_block_id": "candidate.block.p6.0010",
+          "continued_by_block_id": null,
+          "confidence_basis": {
+            "edge_geometry": true,
+            "same_column": true,
+            "tail_open": true,
+            "head_not_new_section": true
+          },
+          "evidence_refs": [
+            "pdf.line.p6.0021",
+            "pdf.line.p7.0000",
+            "pdf.line.p7.0001"
+          ],
+          "status": "PASS",
+          "method": "model_cross_page_text_flow"
+        }
+      },
+      {
+        "block_id": "candidate.block.p7.0001",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          300.304,
+          1052.644,
+          413.575
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p7.0002",
+          "pdf.line.p7.0003"
+        ],
+        "support_refs": [
+          "mineru.block.p7.0001",
+          "paddle.block.p7.0001"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "（三）本协议一式陆份，甲乙双方各执叁份，具有同等法律效力。",
+        "bbox_pdf_pt": [
+          90.1,
+          144.1407,
+          504.9502,
+          198.5089
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.17121095,
+          0.8482224,
+          0.23578962
+        ]
+      },
+      {
+        "block_id": "candidate.block.p7.0002",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          559.834,
+          863.016,
+          602.069
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p7.0004"
+        ],
+        "support_refs": [
+          "mineru.block.p7.0002",
+          "paddle.block.p7.0002",
+          "paddle.block.p7.0004"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "甲方：德宏职业学院 乙方：宁波职业技术大学",
+        "bbox_pdf_pt": [
+          90.1,
+          268.7107,
+          413.9862,
+          288.9827
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.3191756,
+          0.69541982,
+          0.34325485
+        ]
+      },
+      {
+        "block_id": "candidate.block.p7.0004",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          618.17,
+          849.987,
+          660.404
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.line.p7.0005"
+        ],
+        "support_refs": [
+          "mineru.block.p7.0003",
+          "paddle.block.p7.0003",
+          "paddle.block.p7.0007"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "法定代表人或授权代表 法定代表人或授权代表",
+        "bbox_pdf_pt": [
+          90.1,
+          296.7109,
+          407.7362,
+          316.9825
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.35243444,
+          0.68492103,
+          0.37651311
+        ]
+      },
+      {
+        "block_id": "candidate.block.p7.0005",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          676.505,
+          714.067,
+          718.74
+        ],
+        "reading_order": 4,
+        "source_refs": [
+          "pdf.line.p7.0006"
+        ],
+        "support_refs": [
+          "mineru.block.p7.0004",
+          "paddle.block.p7.0005",
+          "paddle.block.p7.0008"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "签字（盖章）： 签字（盖章）：",
+        "bbox_pdf_pt": [
+          90.1,
+          324.7107,
+          342.5358,
+          344.9828
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.3856927,
+          0.57539645,
+          0.40977195
+        ]
+      },
+      {
+        "block_id": "candidate.block.p7.0006",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          793.176,
+          747.243,
+          835.411
+        ],
+        "reading_order": 5,
+        "source_refs": [
+          "pdf.line.p7.0007"
+        ],
+        "support_refs": [
+          "mineru.block.p7.0005",
+          "paddle.block.p7.0009",
+          "paddle.block.p7.0006"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "日期： 年 月 日 日期： 年 月 日",
+        "bbox_pdf_pt": [
+          90.1,
+          380.7108,
+          358.4502,
+          400.9829
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.45220981,
+          0.60212973,
+          0.47628905
+        ]
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p7.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p7.0000",
+              "paddle.block.p7.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p7.0000",
+            "evidence_refs": [
+              "pdf.line.p7.0000",
+              "pdf.line.p7.0001"
+            ]
+          },
+          "text": {
+            "status": "CHECK",
+            "method": "pdf_text_unusable_model_text_kept",
+            "evidence_refs": [
+              "pdf.line.p7.0000",
+              "pdf.line.p7.0001"
+            ]
+          },
+          "cross_page_text": {
+            "status": "PASS",
+            "method": "model_cross_page_text_flow",
+            "evidence_refs": [
+              "pdf.line.p6.0021",
+              "pdf.line.p7.0000",
+              "pdf.line.p7.0001"
+            ]
+          }
+        },
+        "candidate.block.p7.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p7.0001",
+              "paddle.block.p7.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p7.0001",
+            "evidence_refs": [
+              "pdf.line.p7.0002",
+              "pdf.line.p7.0003"
+            ]
+          },
+          "text": {
+            "status": "CHECK",
+            "method": "pdf_text_unusable_model_text_kept",
+            "evidence_refs": [
+              "pdf.line.p7.0002",
+              "pdf.line.p7.0003"
+            ]
+          }
+        },
+        "candidate.block.p7.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p7.0002",
+              "paddle.block.p7.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p7.0002",
+            "evidence_refs": [
+              "pdf.line.p7.0004"
+            ]
+          },
+          "text": {
+            "status": "CHECK",
+            "method": "pdf_text_unusable_model_text_kept",
+            "evidence_refs": [
+              "pdf.line.p7.0004"
+            ]
+          },
+          "unanchored_text_inside_anchored": {
+            "status": "PASS",
+            "method": "pdf_line_region_ownership",
+            "evidence_refs": [
+              "pdf.line.p7.0004"
+            ]
+          }
+        },
+        "candidate.block.p7.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p7.0003",
+              "paddle.block.p7.0003",
+              "paddle.block.p7.0007"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p7.0003",
+            "evidence_refs": [
+              "pdf.line.p7.0005"
+            ]
+          },
+          "text": {
+            "status": "CHECK",
+            "method": "pdf_text_unusable_model_text_kept",
+            "evidence_refs": [
+              "pdf.line.p7.0005"
+            ]
+          }
+        },
+        "candidate.block.p7.0005": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p7.0004",
+              "paddle.block.p7.0005",
+              "paddle.block.p7.0008"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p7.0004",
+            "evidence_refs": [
+              "pdf.line.p7.0006"
+            ]
+          },
+          "text": {
+            "status": "CHECK",
+            "method": "pdf_text_unusable_model_text_kept",
+            "evidence_refs": [
+              "pdf.line.p7.0006"
+            ]
+          }
+        },
+        "candidate.block.p7.0006": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "mineru.block.p7.0005",
+              "paddle.block.p7.0009",
+              "paddle.block.p7.0006"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p7.0005",
+            "evidence_refs": [
+              "pdf.line.p7.0007"
+            ]
+          },
+          "text": {
+            "status": "CHECK",
+            "method": "pdf_text_unusable_model_text_kept",
+            "evidence_refs": [
+              "pdf.line.p7.0007"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [
+      {
+        "task_id": "rd_48e1d7f2a7b9.p7.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p7.0006",
+            "type": "text",
+            "evidence_refs": [
+              "mineru.block.p7.0005",
+              "paddle.block.p7.0009",
+              "paddle.block.p7.0006"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [],
+    "cross_page_relations": [
+      {
+        "task_id": "rd_48e1d7f2a7b9.p7.cross_page_text.1",
+        "page": 7,
+        "tail_block_id": "candidate.block.p6.0010",
+        "head_block_id": "candidate.block.p7.0000",
+        "relation": "continuous",
+        "status": "PASS",
+        "method": "model_cross_page_text_flow",
+        "evidence_refs": [
+          "pdf.line.p6.0021",
+          "pdf.line.p7.0000",
+          "pdf.line.p7.0001"
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "status": "CHECK",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 6,
+    "unresolved_fields": [
+      {
+        "block_id": "candidate.block.p7.0000",
+        "field": "text",
+        "status": "CHECK"
+      },
+      {
+        "block_id": "candidate.block.p7.0001",
+        "field": "text",
+        "status": "CHECK"
+      },
+      {
+        "block_id": "candidate.block.p7.0002",
+        "field": "text",
+        "status": "CHECK"
+      },
+      {
+        "block_id": "candidate.block.p7.0004",
+        "field": "text",
+        "status": "CHECK"
+      },
+      {
+        "block_id": "candidate.block.p7.0005",
+        "field": "text",
+        "status": "CHECK"
+      },
+      {
+        "block_id": "candidate.block.p7.0006",
+        "field": "text",
+        "status": "CHECK"
+      }
+    ],
+    "required_evidence": 0,
+    "claimed_required_evidence": 0,
+    "errors": []
+  },
+  "input_sha256": "9db6162ca9f4538cd6391b8066ca6d173b63542766c4e858e12d2b3b7e0d04c2",
+  "first_pass_title_context": {
+    "confirmed": [],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p7.0000",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "决；协商不成的，可向各自所在地有管辖权的人民法院提起诉讼。",
+      "text_tail": "决；协商不成的，可向各自所在地有管辖权的人民法院提起诉讼。",
+      "reading_order": 0,
+      "bbox_image_px": [
+        187.827,
+        170.299,
+        1051.672,
+        283.57
+      ],
+      "source_refs": [
+        "pdf.line.p7.0000",
+        "pdf.line.p7.0001"
+      ],
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p6.0010",
+        "continued_by_block_id": null,
+        "confidence_basis": {
+          "edge_geometry": true,
+          "same_column": true,
+          "tail_open": true,
+          "head_not_new_section": true
+        },
+        "evidence_refs": [
+          "pdf.line.p6.0021",
+          "pdf.line.p7.0000",
+          "pdf.line.p7.0001"
+        ],
+        "status": "PASS",
+        "method": "model_cross_page_text_flow"
+      }
+    },
+    {
+      "block_id": "candidate.block.p7.0001",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "（三）本协议一式陆份，甲乙双方各执叁份，具有同等法律效力。",
+      "text_tail": "（三）本协议一式陆份，甲乙双方各执叁份，具有同等法律效力。",
+      "reading_order": 1,
+      "bbox_image_px": [
+        187.827,
+        300.304,
+        1052.644,
+        413.575
+      ],
+      "source_refs": [
+        "pdf.line.p7.0002",
+        "pdf.line.p7.0003"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0002",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "甲方：德宏职业学院 乙方：宁波职业技术大学",
+      "text_tail": "甲方：德宏职业学院 乙方：宁波职业技术大学",
+      "reading_order": 2,
+      "bbox_image_px": [
+        187.827,
+        559.834,
+        863.016,
+        602.069
+      ],
+      "source_refs": [
+        "pdf.line.p7.0004"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0004",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "法定代表人或授权代表 法定代表人或授权代表",
+      "text_tail": "法定代表人或授权代表 法定代表人或授权代表",
+      "reading_order": 3,
+      "bbox_image_px": [
+        187.827,
+        618.17,
+        849.987,
+        660.404
+      ],
+      "source_refs": [
+        "pdf.line.p7.0005"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0005",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "签字（盖章）： 签字（盖章）：",
+      "text_tail": "签字（盖章）： 签字（盖章）：",
+      "reading_order": 4,
+      "bbox_image_px": [
+        187.827,
+        676.505,
+        714.067,
+        718.74
+      ],
+      "source_refs": [
+        "pdf.line.p7.0006"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0006",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "日期： 年 月 日 日期： 年 月 日",
+      "text_tail": "日期： 年 月 日 日期： 年 月 日",
+      "reading_order": 5,
+      "bbox_image_px": [
+        187.827,
+        793.176,
+        747.243,
+        835.411
+      ],
+      "source_refs": [
+        "pdf.line.p7.0007"
+      ]
+    }
+  ]
+}

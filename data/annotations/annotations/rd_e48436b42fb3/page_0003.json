@@ -1,0 +1,2097 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "标注_batch2",
+  "sample_id": "rd_e48436b42fb3",
+  "page": 3,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-09-24T02:51:43+00:00",
+  "base_signature_at_write": "1c5780aa40f280e7",
+  "signature": "144673ae049f7588",
+  "chain_blocks": 30,
+  "annotated_blocks": 30,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "page",
+      "at": "2026-09-24T02:51:28+00:00",
+      "fields": [
+        "reading_order",
+        "auto_by_position"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p3.0005",
+      "at": "2026-09-24T02:51:40+00:00",
+      "fields": [
+        "order 7→4"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "move",
+      "block_id": "candidate.block.p3.0006",
+      "at": "2026-09-24T02:51:40+00:00",
+      "fields": [
+        "order 8→5"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00003",
+      "kind": "move",
+      "block_id": "candidate.block.p3.0029",
+      "at": "2026-09-24T02:51:40+00:00",
+      "fields": [
+        "order 18→6"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p3.0005",
+      "at": "2026-09-24T02:51:43+00:00",
+      "fields": [
+        "order 7→4"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "move",
+      "block_id": "candidate.block.p3.0006",
+      "at": "2026-09-24T02:51:43+00:00",
+      "fields": [
+        "order 8→5"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00003",
+      "kind": "move",
+      "block_id": "candidate.block.p3.0029",
+      "at": "2026-09-24T02:51:43+00:00",
+      "fields": [
+        "order 18→6"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00004",
+      "kind": "move",
+      "block_id": "candidate.block.p3.0026",
+      "at": "2026-09-24T02:51:43+00:00",
+      "fields": [
+        "order 29→7"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p3.0001",
+      "type": "page_number",
+      "bbox_image_px": [
+        68.394,
+        96.181,
+        93.309,
+        112.794
+      ],
+      "reading_order": 0,
+      "source_refs": [
+        "pdf.line.p3.0000"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0008",
+        "paddle.block.p3.0000"
+      ],
+      "type_candidates": [
+        "page_number"
+      ],
+      "issues": [],
+      "text": "306",
+      "bbox_pdf_pt": [
+        32.8181,
+        46.1436,
+        44.7733,
+        54.1139
+      ],
+      "bbox_normalized": [
+        0.05515645,
+        0.05811541,
+        0.07524919,
+        0.06815347
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0000",
+      "type": "header",
+      "bbox_image_px": [
+        375.039,
+        96.013,
+        845.549,
+        112.625
+      ],
+      "reading_order": 1,
+      "source_refs": [
+        "pdf.line.p3.0001"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0009",
+        "paddle.block.p3.0001"
+      ],
+      "type_candidates": [
+        "header"
+      ],
+      "issues": [],
+      "text": "S. Wang et al. / Journal of Alloys and Compounds 424 (2006) 304–306",
+      "cross_page_role_evidence": {
+        "candidate_role": "header",
+        "repeat_count": 2,
+        "document_page_count": 3,
+        "at_expected_edge": true
+      },
+      "bbox_pdf_pt": [
+        179.9582,
+        46.063,
+        405.7271,
+        54.0328
+      ],
+      "bbox_normalized": [
+        0.30245081,
+        0.0580139,
+        0.68189435,
+        0.06805136
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0028",
+      "type": "image",
+      "bbox_image_px": [
+        92.396,
+        137.93,
+        567.807,
+        480.554
+      ],
+      "reading_order": 2,
+      "source_refs": [
+        "pdf.image.p3.0000"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0000",
+        "paddle.block.p3.0002"
+      ],
+      "type_candidates": [
+        "image"
+      ],
+      "issues": [],
+      "bbox_pdf_pt": [
+        44.3352,
+        66.1731,
+        272.4558,
+        230.5498
+      ],
+      "bbox_normalized": [
+        0.0745129,
+        0.08334139,
+        0.45790887,
+        0.29036495
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0005",
+      "type": "image_caption",
+      "bbox_image_px": [
+        130.366,
+        500.894,
+        529.665,
+        517.507
+      ],
+      "reading_order": 3,
+      "source_refs": [
+        "pdf.line.p3.0006"
+      ],
+      "support_refs": [
+        "paddle.block.p3.0003"
+      ],
+      "type_candidates": [
+        "image_caption",
+        "table_caption",
+        "text",
+        "title"
+      ],
+      "issues": [],
+      "text": "Fig. 4. The band gap energy of ZnO ﬁlms vs. the grain size.",
+      "parent_id": "candidate.block.p3.0028",
+      "bbox_pdf_pt": [
+        62.5547,
+        240.3081,
+        254.1538,
+        248.2783
+      ],
+      "bbox_normalized": [
+        0.10513387,
+        0.30265498,
+        0.42714919,
+        0.31269305
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0006",
+      "type": "text",
+      "bbox_image_px": [
+        68.394,
+        548.884,
+        591.626,
+        993.277
+      ],
+      "reading_order": 4,
+      "source_refs": [
+        "pdf.line.p3.0035",
+        "pdf.line.p3.0036",
+        "pdf.line.p3.0037",
+        "pdf.line.p3.0039",
+        "pdf.line.p3.0040",
+        "pdf.line.p3.0042",
+        "pdf.line.p3.0043",
+        "pdf.line.p3.0044",
+        "pdf.line.p3.0045",
+        "pdf.line.p3.0046",
+        "pdf.line.p3.0047",
+        "pdf.line.p3.0049",
+        "pdf.line.p3.0052",
+        "pdf.line.p3.0038",
+        "pdf.line.p3.0041",
+        "pdf.line.p3.0048",
+        "pdf.line.p3.0050",
+        "pdf.line.p3.0051"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0001",
+        "paddle.block.p3.0004"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "In general, PL spectra of ZnO ﬁlms consist of two bands:\nnear band edge excitonic UV emission and defect related deep\nlevel emission in the visible range [17,18]. Fig. 5 shows the\nphotoluminescence spectra of ZnO ﬁlms annealed at 600 ◦ C. It\nshows a strong UV emission at 377 nm with a full width at half-\nmaximum (FWHM) of 16 nm. The UV emission energy of ZnO\nﬁlms can be calculated as: E = hc/ λ ≈ 3.30 eV. It is close to the\nband gap of 3.37 eV. Therefore, the UV emission is attributed to\nthe near band edge emission from the recombination of excitons.\nMoreover, the sharpness of the UV emission peaks conﬁrms that\nZnO ﬁlms have a narrow size distribution of grains as shown in\nthe XRD results. In the ZnO ﬁlms reported previously, the deep\nlevel emission is subject to interstitial zinc or oxygen vacancies.\nThese interstitial zinc or oxygen vacancies will limit the appli-\ncations of ZnO ﬁlms in optoelectronic and laser devices. In the\nPL spectra of the ﬁlms oxidized at 600 ◦ C, no deep level or trap\nstate defect emission in the green region was observed, indicat-\ning the absence of interstitial zinc or oxygen vacancies in the",
+      "bbox_pdf_pt": [
+        32.8181,
+        263.3317,
+        283.8851,
+        476.5329
+      ],
+      "bbox_normalized": [
+        0.05515645,
+        0.33165196,
+        0.47711774,
+        0.60016737
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0029",
+      "type": "image",
+      "bbox_image_px": [
+        98.324,
+        1037.312,
+        561.729,
+        1404.996
+      ],
+      "reading_order": 5,
+      "source_refs": [
+        "pdf.image.p3.0001"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0002",
+        "paddle.block.p3.0005"
+      ],
+      "type_candidates": [
+        "image"
+      ],
+      "issues": [],
+      "bbox_pdf_pt": [
+        47.1797,
+        497.6591,
+        269.5393,
+        674.0585
+      ],
+      "bbox_normalized": [
+        0.07929355,
+        0.62677462,
+        0.45300726,
+        0.84894018
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0026",
+      "type": "image_caption",
+      "bbox_image_px": [
+        68.394,
+        1422.016,
+        574.08,
+        1441.95
+      ],
+      "reading_order": 6,
+      "source_refs": [
+        "pdf.line.p3.0075"
+      ],
+      "support_refs": [
+        "paddle.block.p3.0006"
+      ],
+      "type_candidates": [
+        "image_caption",
+        "table_caption",
+        "text",
+        "title"
+      ],
+      "issues": [],
+      "text": "Fig. 5. The photoluminescence spectra of the ZnO ﬁlms oxidized at 600 ◦ C.",
+      "parent_id": "candidate.block.p3.0029",
+      "bbox_pdf_pt": [
+        32.8181,
+        682.224,
+        275.4658,
+        691.7875
+      ],
+      "bbox_normalized": [
+        0.05515645,
+        0.85922417,
+        0.46296774,
+        0.87126888
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0002",
+      "type": "text",
+      "bbox_image_px": [
+        628.981,
+        136.412,
+        1152.195,
+        207.016
+      ],
+      "reading_order": 7,
+      "source_refs": [
+        "pdf.line.p3.0002",
+        "pdf.line.p3.0003",
+        "pdf.line.p3.0004"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0003",
+        "paddle.block.p3.0007"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "ZnO ﬁlms by thermal oxidation [19]. Therefore, the ZnO ﬁlms\nprepared by thermal oxidation of ZnS ﬁlms will be a promising\ncandidate for optoelectronic devices and UV laser.",
+      "bbox_pdf_pt": [
+        301.8094,
+        65.4448,
+        552.8678,
+        99.3176
+      ],
+      "bbox_normalized": [
+        0.50724274,
+        0.08242417,
+        0.92918952,
+        0.1250852
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0003",
+      "type": "title",
+      "bbox_image_px": [
+        628.981,
+        235.878,
+        754.157,
+        256.644
+      ],
+      "reading_order": 8,
+      "source_refs": [
+        "pdf.line.p3.0005"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0004",
+        "paddle.block.p3.0008"
+      ],
+      "type_candidates": [
+        "title"
+      ],
+      "issues": [],
+      "text": "4. Conclusion",
+      "level": 2,
+      "bbox_pdf_pt": [
+        301.8094,
+        113.1644,
+        361.8737,
+        123.1271
+      ],
+      "bbox_normalized": [
+        0.50724274,
+        0.14252447,
+        0.60819113,
+        0.1550719
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0004",
+      "type": "text",
+      "bbox_image_px": [
+        628.981,
+        285.927,
+        1152.229,
+        680.481
+      ],
+      "reading_order": 9,
+      "source_refs": [
+        "pdf.line.p3.0007",
+        "pdf.line.p3.0008",
+        "pdf.line.p3.0011",
+        "pdf.line.p3.0012",
+        "pdf.line.p3.0014",
+        "pdf.line.p3.0015",
+        "pdf.line.p3.0017",
+        "pdf.line.p3.0018",
+        "pdf.line.p3.0019",
+        "pdf.line.p3.0020",
+        "pdf.line.p3.0021",
+        "pdf.line.p3.0022",
+        "pdf.line.p3.0009",
+        "pdf.line.p3.0010",
+        "pdf.line.p3.0013",
+        "pdf.line.p3.0016"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0005",
+        "paddle.block.p3.0009"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "The high-quality ZnO ﬁlms have been successfully prepared\nby the thermal oxidation of the ZnS ﬁlms. Films oxidized at\n400 ◦ C reveal a hexagonal wurtzite structure with a preferential\nc-axis (0 0 2) orientation and no ZnS phase was detected, indi-\ncating that the as-deposited ZnS ﬁlms have transformed to the\nZnO ﬁlms completely. The band gap energy shifts from 3.28 to\n3.24 eV when the ﬁlms were annealed at 400–700 ◦ C. The band\ngap energy of the ZnO ﬁlms decreases with the increase of the\ngrain size, which can be ascribed to the quantum conﬁnement\neffect in nanocrystal ZnO ﬁlms. Room temperature photolu-\nminescence spectra of the ZnO ﬁlms show a near band edge\nemission and no deep level emission in the green region due to\nthe absence of oxygen vacancy in the ZnO ﬁlms. Therefore, the\nhigh-quality ZnO ﬁlms prepared by thermal oxidation of ZnS\nﬁlms are a promising candidate for ultraviolet optoelectronic\ndevices.",
+      "bbox_pdf_pt": [
+        301.8094,
+        137.1759,
+        552.8841,
+        326.4664
+      ],
+      "bbox_normalized": [
+        0.50724274,
+        0.17276556,
+        0.92921694,
+        0.41116677
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0007",
+      "type": "title",
+      "bbox_image_px": [
+        628.983,
+        709.343,
+        725.445,
+        730.108
+      ],
+      "reading_order": 10,
+      "source_refs": [
+        "pdf.line.p3.0023"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0006",
+        "paddle.block.p3.0010"
+      ],
+      "type_candidates": [
+        "title"
+      ],
+      "issues": [],
+      "text": "References",
+      "level": 2,
+      "bbox_pdf_pt": [
+        301.8104,
+        340.3132,
+        348.0966,
+        350.2754
+      ],
+      "bbox_normalized": [
+        0.50724435,
+        0.42860604,
+        0.58503629,
+        0.44115287
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0008",
+      "type": "text",
+      "bbox_image_px": [
+        636.314,
+        758.409,
+        1127.898,
+        775.021
+      ],
+      "reading_order": 11,
+      "source_refs": [
+        "pdf.line.p3.0024"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0007.item000",
+        "paddle.block.p3.0011"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "[1] X.D. Gao, X.M. Li, W.D. Yu, Mater. Res. Bull. 40 (2005) 1104–1111.",
+      "bbox_pdf_pt": [
+        305.3281,
+        363.853,
+        541.2091,
+        371.8228
+      ],
+      "bbox_normalized": [
+        0.51315645,
+        0.45825317,
+        0.90959516,
+        0.46829063
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0009",
+      "type": "text",
+      "bbox_image_px": [
+        636.314,
+        779.174,
+        1152.205,
+        816.553
+      ],
+      "reading_order": 12,
+      "source_refs": [
+        "pdf.line.p3.0025",
+        "pdf.line.p3.0026"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0007.item001",
+        "paddle.block.p3.0012"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "[2] H.Y. Xu, Y.C. Liu, R. Mu, C.L. Shao, Y.M. Lu, D.Z. Shen, X.W. Fan, Appl.\nPhys. Lett. 86 (2005) 123107.",
+      "bbox_pdf_pt": [
+        305.3281,
+        373.8152,
+        552.8726,
+        391.7481
+      ],
+      "bbox_normalized": [
+        0.51315645,
+        0.4708,
+        0.92919758,
+        0.4933855
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0010",
+      "type": "text",
+      "bbox_image_px": [
+        636.314,
+        820.706,
+        1152.196,
+        858.085
+      ],
+      "reading_order": 13,
+      "source_refs": [
+        "pdf.line.p3.0027",
+        "pdf.line.p3.0028"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0007.item002",
+        "paddle.block.p3.0013"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "[3] J. Weng, Y. Zhang, G. Han, Y. Zhang, L. Xu, J. Xu, X. Huang, K. Chen,\nThin Solid Films 478 (2005) 25–29.",
+      "bbox_pdf_pt": [
+        305.3281,
+        393.7405,
+        552.8682,
+        411.6734
+      ],
+      "bbox_normalized": [
+        0.51315645,
+        0.49589486,
+        0.92919032,
+        0.51848036
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0011",
+      "type": "text",
+      "bbox_image_px": [
+        636.314,
+        862.238,
+        1098.639,
+        878.851
+      ],
+      "reading_order": 14,
+      "source_refs": [
+        "pdf.line.p3.0029"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0007.item003",
+        "paddle.block.p3.0014"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "[4] B.X. Lin, Z.X. Fu, Y.B. Jia, Appl. Phys. Lett. 79 (2001) 943–945.",
+      "bbox_pdf_pt": [
+        305.3281,
+        413.6658,
+        527.1695,
+        421.6361
+      ],
+      "bbox_normalized": [
+        0.51315645,
+        0.52098973,
+        0.88599919,
+        0.53102779
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0012",
+      "type": "text",
+      "bbox_image_px": [
+        636.314,
+        883.004,
+        1152.196,
+        920.383
+      ],
+      "reading_order": 15,
+      "source_refs": [
+        "pdf.line.p3.0030",
+        "pdf.line.p3.0031"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0007.item004",
+        "paddle.block.p3.0015"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "[5] J.L. Zhao, X.M. Li, J.M. Bian, W.D. Yu, X.D. Gao, J. Cryst. Growth 276\n(2005) 507–512.",
+      "bbox_pdf_pt": [
+        305.3281,
+        423.6285,
+        552.8682,
+        441.5614
+      ],
+      "bbox_normalized": [
+        0.51315645,
+        0.53353716,
+        0.92919032,
+        0.55612266
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0013",
+      "type": "text",
+      "bbox_image_px": [
+        636.314,
+        924.536,
+        1152.203,
+        961.915
+      ],
+      "reading_order": 16,
+      "source_refs": [
+        "pdf.line.p3.0032",
+        "pdf.line.p3.0033"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0007.item005",
+        "paddle.block.p3.0016"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "[6] B. Wacogne, M.P. Roe, T.J. Pattinson, C.N. Pannell, Appl. Phys. Lett. 67\n(1995) 1674–1676.",
+      "bbox_pdf_pt": [
+        305.3281,
+        443.5538,
+        552.8716,
+        461.4867
+      ],
+      "bbox_normalized": [
+        0.51315645,
+        0.55863202,
+        0.92919597,
+        0.58121752
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0014",
+      "type": "text",
+      "bbox_image_px": [
+        636.314,
+        966.068,
+        1152.211,
+        1003.446
+      ],
+      "reading_order": 17,
+      "source_refs": [
+        "pdf.line.p3.0034",
+        "pdf.line.p3.0053"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0007.item006",
+        "paddle.block.p3.0017"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "[7] H.J. Ko, Y.F. Chen, Z. Zhu, T. Yao, I. Kobayashi, H. Uchiki, Appl. Phys.\nLett. 76 (2000) 1905–1907.",
+      "bbox_pdf_pt": [
+        305.3281,
+        463.4791,
+        552.8754,
+        481.4116
+      ],
+      "bbox_normalized": [
+        0.51315645,
+        0.58372689,
+        0.92920242,
+        0.60631178
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0015",
+      "type": "text",
+      "bbox_image_px": [
+        636.314,
+        1007.599,
+        1152.189,
+        1044.978
+      ],
+      "reading_order": 18,
+      "source_refs": [
+        "pdf.line.p3.0054",
+        "pdf.line.p3.0055"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0007.item007",
+        "paddle.block.p3.0018"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "[8] F.G. Chen, Z.Z. Ye, W.Z. Xu, B.H. Zhao, L.P. Zhu, J.G. Lv, J. Cryst. Growth\n281 (2005) 458–462.",
+      "bbox_pdf_pt": [
+        305.3281,
+        483.404,
+        552.8649,
+        501.3369
+      ],
+      "bbox_normalized": [
+        0.51315645,
+        0.60882115,
+        0.92918468,
+        0.63140665
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0016",
+      "type": "text",
+      "bbox_image_px": [
+        636.314,
+        1049.131,
+        1064.162,
+        1065.744
+      ],
+      "reading_order": 19,
+      "source_refs": [
+        "pdf.line.p3.0056"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0007.item008",
+        "paddle.block.p3.0019"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "[9] P. Misra, L.M. Kukreja, Thin Solid Films 485 (2005) 42–46.",
+      "bbox_pdf_pt": [
+        305.3281,
+        503.3293,
+        510.6261,
+        511.2995
+      ],
+      "bbox_normalized": [
+        0.51315645,
+        0.63391601,
+        0.85819516,
+        0.64395408
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0017",
+      "type": "text",
+      "bbox_image_px": [
+        628.009,
+        1069.897,
+        1152.208,
+        1107.276
+      ],
+      "reading_order": 20,
+      "source_refs": [
+        "pdf.line.p3.0057",
+        "pdf.line.p3.0058"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0007.item009",
+        "paddle.block.p3.0020"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "[10] Y.G. Wang, S.P. Lau, H.W. Lee, S.F. Yu, B.K. Tay, X.H. Zhang, H.H. Hng,\nJ. Appl. Phys. 94 (2004) 354–358.",
+      "bbox_pdf_pt": [
+        301.343,
+        513.292,
+        552.874,
+        531.2249
+      ],
+      "bbox_normalized": [
+        0.50645887,
+        0.64646344,
+        0.9292,
+        0.66904894
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0018",
+      "type": "text",
+      "bbox_image_px": [
+        628.009,
+        1111.429,
+        1152.193,
+        1148.808
+      ],
+      "reading_order": 21,
+      "source_refs": [
+        "pdf.line.p3.0059",
+        "pdf.line.p3.0060"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0007.item010",
+        "paddle.block.p3.0021"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "[11] O.L. Arenas, M.T.S. Nair, P.K. Nair, Semicond. Sci. Technol. 12 (1997)\n1323–1330.",
+      "bbox_pdf_pt": [
+        301.343,
+        533.2173,
+        552.8668,
+        551.1502
+      ],
+      "bbox_normalized": [
+        0.50645887,
+        0.67155831,
+        0.9291879,
+        0.69414381
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0019",
+      "type": "text",
+      "bbox_image_px": [
+        628.009,
+        1152.961,
+        1047.052,
+        1169.574
+      ],
+      "reading_order": 22,
+      "source_refs": [
+        "pdf.line.p3.0061"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0007.item011",
+        "paddle.block.p3.0022"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "[12] A.H. Jayatissa, Semicond. Sci. Technol. 18 (2003) 27–30.",
+      "bbox_pdf_pt": [
+        301.343,
+        553.1426,
+        502.4161,
+        561.1128
+      ],
+      "bbox_normalized": [
+        0.50645887,
+        0.69665317,
+        0.84439677,
+        0.70669124
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0020",
+      "type": "text",
+      "bbox_image_px": [
+        628.009,
+        1173.727,
+        1152.219,
+        1231.871
+      ],
+      "reading_order": 23,
+      "source_refs": [
+        "pdf.line.p3.0062",
+        "pdf.line.p3.0063",
+        "pdf.line.p3.0064"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0007.item012",
+        "paddle.block.p3.0023"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "[13] Y.Z. Yoo, Y. Osaka, T. Fukumura, Z.W. Jin, M. Kawasaki, H. Koinuma,\nT. Chikyow, P. Ahmet, A. Setoguchi, S.F. Chichibu, Appl. Phys. Lett. 78\n(2001) 616–619.",
+      "bbox_pdf_pt": [
+        301.343,
+        563.1053,
+        552.8793,
+        591.0003
+      ],
+      "bbox_normalized": [
+        0.50645887,
+        0.7092006,
+        0.92920887,
+        0.74433293
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0021",
+      "type": "text",
+      "bbox_image_px": [
+        628.009,
+        1236.025,
+        1152.193,
+        1273.403
+      ],
+      "reading_order": 24,
+      "source_refs": [
+        "pdf.line.p3.0065",
+        "pdf.line.p3.0066"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0007.item013",
+        "paddle.block.p3.0024"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "[14] B.D. Cullity, S.R. Stock, Elements of X-ray diffraction, in: Addison-Wesley\nSeries in Metallurgy and Materials, 1978, p. 102.",
+      "bbox_pdf_pt": [
+        301.343,
+        592.9933,
+        552.8668,
+        610.9257
+      ],
+      "bbox_normalized": [
+        0.50645887,
+        0.7468429,
+        0.9291879,
+        0.76942779
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0022",
+      "type": "text",
+      "bbox_image_px": [
+        628.009,
+        1277.556,
+        1135.238,
+        1294.169
+      ],
+      "reading_order": 25,
+      "source_refs": [
+        "pdf.line.p3.0067"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0007.item014",
+        "paddle.block.p3.0025"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "[15] G.L. Tian, H.B. He, J.D. Shao, Chin. Phys. Lett. 22 (2005) 1787–1789.",
+      "bbox_pdf_pt": [
+        301.343,
+        612.9181,
+        544.7311,
+        620.8883
+      ],
+      "bbox_normalized": [
+        0.50645887,
+        0.77193716,
+        0.91551452,
+        0.78197523
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0023",
+      "type": "text",
+      "bbox_image_px": [
+        628.009,
+        1298.322,
+        1152.201,
+        1335.701
+      ],
+      "reading_order": 26,
+      "source_refs": [
+        "pdf.line.p3.0068",
+        "pdf.line.p3.0069"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0007.item015",
+        "paddle.block.p3.0026"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "[16] I. Kosacki, V. Petrovsky, H.U. Anderson, Appl. Phys. Lett. 74 (1999)\n341–343.",
+      "bbox_pdf_pt": [
+        301.343,
+        622.8808,
+        552.8706,
+        640.8137
+      ],
+      "bbox_normalized": [
+        0.50645887,
+        0.78448459,
+        0.92919435,
+        0.80707009
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0024",
+      "type": "text",
+      "bbox_image_px": [
+        628.009,
+        1339.854,
+        1152.199,
+        1377.233
+      ],
+      "reading_order": 27,
+      "source_refs": [
+        "pdf.line.p3.0070",
+        "pdf.line.p3.0071"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0007.item016",
+        "paddle.block.p3.0027"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "[17] S. Cho, J. Ma, Y. Kim, Y. Sun, G.K.L. Wong, J.B. Ketterson, Appl. Phys.\nLett. 75 (1999) 2761–2763.",
+      "bbox_pdf_pt": [
+        301.343,
+        642.8061,
+        552.8697,
+        660.739
+      ],
+      "bbox_normalized": [
+        0.50645887,
+        0.80957946,
+        0.92919274,
+        0.83216495
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0025",
+      "type": "text",
+      "bbox_image_px": [
+        628.009,
+        1381.386,
+        1152.193,
+        1418.765
+      ],
+      "reading_order": 28,
+      "source_refs": [
+        "pdf.line.p3.0072",
+        "pdf.line.p3.0073"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0007.item017",
+        "paddle.block.p3.0028"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "[18] D.C. Reynolds, D.C. Look, B. Jobai, C.W. Litton, T.C. Collins, W. Harsch,\nG. Cantwell, Phys. Rev. B 57 (1998) 12151.",
+      "bbox_pdf_pt": [
+        301.343,
+        662.7314,
+        552.8668,
+        680.6643
+      ],
+      "bbox_normalized": [
+        0.50645887,
+        0.83467432,
+        0.9291879,
+        0.85725982
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0027",
+      "type": "text",
+      "bbox_image_px": [
+        628.009,
+        1422.918,
+        1077.168,
+        1439.531
+      ],
+      "reading_order": 29,
+      "source_refs": [
+        "pdf.line.p3.0074"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0007.item018",
+        "paddle.block.p3.0029"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "[19] X.H. Zhong, W. Knoll, Chem. Commun. 9 (2005) 1158–1160.",
+      "bbox_pdf_pt": [
+        301.343,
+        682.6567,
+        516.8669,
+        690.627
+      ],
+      "bbox_normalized": [
+        0.50645887,
+        0.85976918,
+        0.86868387,
+        0.86980725
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p3.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p3.0008",
+            "paddle.block.p3.0000"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0008",
+          "evidence_refs": [
+            "pdf.line.p3.0000"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0000"
+          ]
+        }
+      },
+      "candidate.block.p3.0000": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_page_repeated_marginal_role",
+          "evidence_refs": [
+            "mineru.block.p3.0009",
+            "paddle.block.p3.0001"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0009",
+          "evidence_refs": [
+            "pdf.line.p3.0001"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0001"
+          ]
+        }
+      },
+      "candidate.block.p3.0028": {
+        "type": {
+          "status": "PASS",
+          "method": "pdf_image_object",
+          "evidence_refs": [
+            "pdf.image.p3.0000",
+            "mineru.block.p3.0000",
+            "paddle.block.p3.0002"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "pdf_image_object",
+          "evidence_refs": [
+            "pdf.image.p3.0000",
+            "mineru.block.p3.0000",
+            "paddle.block.p3.0002"
+          ]
+        }
+      },
+      "candidate.block.p3.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "semantic_task",
+          "evidence_refs": [
+            "pdf.line.p3.0006",
+            "paddle.block.p3.0003"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "paddle.block.p3.0003",
+          "evidence_refs": [
+            "pdf.line.p3.0006"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0006"
+          ]
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "caption_neighbour_binding",
+          "evidence_refs": [
+            "pdf.line.p3.0006",
+            "paddle.block.p3.0003"
+          ]
+        }
+      },
+      "candidate.block.p3.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p3.0001",
+            "paddle.block.p3.0004"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "pdf_inline_fragment_union",
+          "evidence_refs": [
+            "pdf.line.p3.0035",
+            "pdf.line.p3.0036",
+            "pdf.line.p3.0037",
+            "pdf.line.p3.0039",
+            "pdf.line.p3.0040",
+            "pdf.line.p3.0042",
+            "pdf.line.p3.0043",
+            "pdf.line.p3.0044",
+            "pdf.line.p3.0045",
+            "pdf.line.p3.0046",
+            "pdf.line.p3.0047",
+            "pdf.line.p3.0049",
+            "pdf.line.p3.0052",
+            "pdf.line.p3.0038",
+            "pdf.line.p3.0041",
+            "pdf.line.p3.0048",
+            "pdf.line.p3.0050",
+            "pdf.line.p3.0051"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_inline_reading_flow",
+          "evidence_refs": [
+            "pdf.line.p3.0035",
+            "pdf.line.p3.0036",
+            "pdf.line.p3.0037",
+            "pdf.line.p3.0039",
+            "pdf.line.p3.0040",
+            "pdf.line.p3.0042",
+            "pdf.line.p3.0043",
+            "pdf.line.p3.0044",
+            "pdf.line.p3.0045",
+            "pdf.line.p3.0046",
+            "pdf.line.p3.0047",
+            "pdf.line.p3.0049",
+            "pdf.line.p3.0052",
+            "pdf.line.p3.0038",
+            "pdf.line.p3.0041",
+            "pdf.line.p3.0048",
+            "pdf.line.p3.0050",
+            "pdf.line.p3.0051"
+          ]
+        }
+      },
+      "candidate.block.p3.0029": {
+        "type": {
+          "status": "PASS",
+          "method": "pdf_image_object",
+          "evidence_refs": [
+            "pdf.image.p3.0001",
+            "mineru.block.p3.0002",
+            "paddle.block.p3.0005"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "pdf_image_object",
+          "evidence_refs": [
+            "pdf.image.p3.0001",
+            "mineru.block.p3.0002",
+            "paddle.block.p3.0005"
+          ]
+        }
+      },
+      "candidate.block.p3.0026": {
+        "type": {
+          "status": "PASS",
+          "method": "semantic_task",
+          "evidence_refs": [
+            "pdf.line.p3.0075",
+            "paddle.block.p3.0006"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "paddle.block.p3.0006",
+          "evidence_refs": [
+            "pdf.line.p3.0075"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0075"
+          ]
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "caption_neighbour_binding",
+          "evidence_refs": [
+            "pdf.line.p3.0075",
+            "paddle.block.p3.0006"
+          ]
+        }
+      },
+      "candidate.block.p3.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p3.0003",
+            "paddle.block.p3.0007"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0003",
+          "evidence_refs": [
+            "pdf.line.p3.0002",
+            "pdf.line.p3.0003",
+            "pdf.line.p3.0004"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0002",
+            "pdf.line.p3.0003",
+            "pdf.line.p3.0004"
+          ]
+        }
+      },
+      "candidate.block.p3.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "semantic_task",
+          "evidence_refs": [
+            "pdf.line.p3.0005",
+            "mineru.block.p3.0004",
+            "paddle.block.p3.0008"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0004",
+          "evidence_refs": [
+            "pdf.line.p3.0005"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0005"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "document_heading_sequence",
+          "evidence_refs": [
+            "pdf.line.p3.0005",
+            "mineru.block.p3.0004",
+            "paddle.block.p3.0008"
+          ]
+        }
+      },
+      "candidate.block.p3.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p3.0005",
+            "paddle.block.p3.0009"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "pdf_inline_fragment_union",
+          "evidence_refs": [
+            "pdf.line.p3.0007",
+            "pdf.line.p3.0008",
+            "pdf.line.p3.0011",
+            "pdf.line.p3.0012",
+            "pdf.line.p3.0014",
+            "pdf.line.p3.0015",
+            "pdf.line.p3.0017",
+            "pdf.line.p3.0018",
+            "pdf.line.p3.0019",
+            "pdf.line.p3.0020",
+            "pdf.line.p3.0021",
+            "pdf.line.p3.0022",
+            "pdf.line.p3.0009",
+            "pdf.line.p3.0010",
+            "pdf.line.p3.0013",
+            "pdf.line.p3.0016"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_inline_reading_flow",
+          "evidence_refs": [
+            "pdf.line.p3.0007",
+            "pdf.line.p3.0008",
+            "pdf.line.p3.0011",
+            "pdf.line.p3.0012",
+            "pdf.line.p3.0014",
+            "pdf.line.p3.0015",
+            "pdf.line.p3.0017",
+            "pdf.line.p3.0018",
+            "pdf.line.p3.0019",
+            "pdf.line.p3.0020",
+            "pdf.line.p3.0021",
+            "pdf.line.p3.0022",
+            "pdf.line.p3.0009",
+            "pdf.line.p3.0010",
+            "pdf.line.p3.0013",
+            "pdf.line.p3.0016"
+          ]
+        }
+      },
+      "candidate.block.p3.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p3.0023",
+            "mineru.block.p3.0006",
+            "paddle.block.p3.0010"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0006",
+          "evidence_refs": [
+            "pdf.line.p3.0023"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0023"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "document_title_consistency_review",
+          "evidence_refs": [
+            "pdf.line.p3.0023",
+            "mineru.block.p3.0006",
+            "paddle.block.p3.0010"
+          ]
+        }
+      },
+      "candidate.block.p3.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p3.0007.item000",
+            "paddle.block.p3.0011"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0007.item000",
+          "evidence_refs": [
+            "pdf.line.p3.0024"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0024"
+          ]
+        }
+      },
+      "candidate.block.p3.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p3.0007.item001",
+            "paddle.block.p3.0012"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0007.item001",
+          "evidence_refs": [
+            "pdf.line.p3.0025",
+            "pdf.line.p3.0026"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0025",
+            "pdf.line.p3.0026"
+          ]
+        }
+      },
+      "candidate.block.p3.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p3.0007.item002",
+            "paddle.block.p3.0013"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0007.item002",
+          "evidence_refs": [
+            "pdf.line.p3.0027",
+            "pdf.line.p3.0028"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0027",
+            "pdf.line.p3.0028"
+          ]
+        }
+      },
+      "candidate.block.p3.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p3.0007.item003",
+            "paddle.block.p3.0014"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0007.item003",
+          "evidence_refs": [
+            "pdf.line.p3.0029"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0029"
+          ]
+        }
+      },
+      "candidate.block.p3.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p3.0007.item004",
+            "paddle.block.p3.0015"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0007.item004",
+          "evidence_refs": [
+            "pdf.line.p3.0030",
+            "pdf.line.p3.0031"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0030",
+            "pdf.line.p3.0031"
+          ]
+        }
+      },
+      "candidate.block.p3.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p3.0007.item005",
+            "paddle.block.p3.0016"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0007.item005",
+          "evidence_refs": [
+            "pdf.line.p3.0032",
+            "pdf.line.p3.0033"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0032",
+            "pdf.line.p3.0033"
+          ]
+        }
+      },
+      "candidate.block.p3.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p3.0007.item006",
+            "paddle.block.p3.0017"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0007.item006",
+          "evidence_refs": [
+            "pdf.line.p3.0034",
+            "pdf.line.p3.0053"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0034",
+            "pdf.line.p3.0053"
+          ]
+        }
+      },
+      "candidate.block.p3.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p3.0007.item007",
+            "paddle.block.p3.0018"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0007.item007",
+          "evidence_refs": [
+            "pdf.line.p3.0054",
+            "pdf.line.p3.0055"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0054",
+            "pdf.line.p3.0055"
+          ]
+        }
+      },
+      "candidate.block.p3.0016": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p3.0007.item008",
+            "paddle.block.p3.0019"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0007.item008",
+          "evidence_refs": [
+            "pdf.line.p3.0056"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0056"
+          ]
+        }
+      },
+      "candidate.block.p3.0017": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p3.0007.item009",
+            "paddle.block.p3.0020"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0007.item009",
+          "evidence_refs": [
+            "pdf.line.p3.0057",
+            "pdf.line.p3.0058"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0057",
+            "pdf.line.p3.0058"
+          ]
+        }
+      },
+      "candidate.block.p3.0018": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p3.0007.item010",
+            "paddle.block.p3.0021"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0007.item010",
+          "evidence_refs": [
+            "pdf.line.p3.0059",
+            "pdf.line.p3.0060"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0059",
+            "pdf.line.p3.0060"
+          ]
+        }
+      },
+      "candidate.block.p3.0019": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p3.0007.item011",
+            "paddle.block.p3.0022"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0007.item011",
+          "evidence_refs": [
+            "pdf.line.p3.0061"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0061"
+          ]
+        }
+      },
+      "candidate.block.p3.0020": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p3.0007.item012",
+            "paddle.block.p3.0023"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0007.item012",
+          "evidence_refs": [
+            "pdf.line.p3.0062",
+            "pdf.line.p3.0063",
+            "pdf.line.p3.0064"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0062",
+            "pdf.line.p3.0063",
+            "pdf.line.p3.0064"
+          ]
+        }
+      },
+      "candidate.block.p3.0021": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p3.0007.item013",
+            "paddle.block.p3.0024"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0007.item013",
+          "evidence_refs": [
+            "pdf.line.p3.0065",
+            "pdf.line.p3.0066"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0065",
+            "pdf.line.p3.0066"
+          ]
+        }
+      },
+      "candidate.block.p3.0022": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p3.0007.item014",
+            "paddle.block.p3.0025"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0007.item014",
+          "evidence_refs": [
+            "pdf.line.p3.0067"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0067"
+          ]
+        }
+      },
+      "candidate.block.p3.0023": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p3.0007.item015",
+            "paddle.block.p3.0026"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0007.item015",
+          "evidence_refs": [
+            "pdf.line.p3.0068",
+            "pdf.line.p3.0069"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0068",
+            "pdf.line.p3.0069"
+          ]
+        }
+      },
+      "candidate.block.p3.0024": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p3.0007.item016",
+            "paddle.block.p3.0027"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0007.item016",
+          "evidence_refs": [
+            "pdf.line.p3.0070",
+            "pdf.line.p3.0071"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0070",
+            "pdf.line.p3.0071"
+          ]
+        }
+      },
+      "candidate.block.p3.0025": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p3.0007.item017",
+            "paddle.block.p3.0028"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0007.item017",
+          "evidence_refs": [
+            "pdf.line.p3.0072",
+            "pdf.line.p3.0073"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0072",
+            "pdf.line.p3.0073"
+          ]
+        }
+      },
+      "candidate.block.p3.0027": {
+        "type": {
+          "status": "PASS",
+          "method": "grounded_text_item",
+          "evidence_refs": [
+            "mineru.block.p3.0007.item018",
+            "paddle.block.p3.0029"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0007.item018",
+          "evidence_refs": [
+            "pdf.line.p3.0074"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0074"
+          ]
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

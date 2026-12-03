@@ -1,0 +1,607 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_ce66f547",
+  "page": 10,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-26T12:18:29+00:00",
+  "base_signature_at_write": "a2b107dfe3da6028",
+  "signature": "521fb58ba49e9c15",
+  "chain_blocks": 13,
+  "annotated_blocks": 13,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p10.0007",
+      "at": "2026-10-26T12:16:49+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p10.0001",
+      "at": "2026-10-26T12:18:29+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p10.0001",
+      "type": "text",
+      "text": "参与答辩等)，并承担相应的费用（包括但不限于律师费、调查取证费、诉讼费等），同时还应支付甲方由此遭受的全部损失（包括但不限于直接经济损失和名誉损失）。",
+      "bbox_image_px": [
+        342,
+        689,
+        4737,
+        1361
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p9.0008",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        342.0,
+        689.0,
+        4737.0,
+        1361.0
+      ],
+      "bbox_normalized": [
+        0.06,
+        0.08000464,
+        0.83105263,
+        0.1580353
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0002",
+      "type": "text",
+      "text": "7.3 乙方保证本合同设备是全新的、未使用过的原厂合格品，并完全符合合同规定的质量、规格和性能的要求。乙方保证合同设备经正确安装、正常运转和保养在设备使用寿命内具有满意的性能。在合同设备最终验收后的质量保证期内，乙方对由于设计、工艺或材料的缺陷而发生的任何不足或故障负责，由此所发生的一切费用由乙方承担，由此给甲方造成的损失由乙方负责赔偿。",
+      "bbox_image_px": [
+        348,
+        1455,
+        4760,
+        2756
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        348.0,
+        1455.0,
+        4760.0,
+        2756.0
+      ],
+      "bbox_normalized": [
+        0.06105263,
+        0.1689503,
+        0.83508772,
+        0.32001858
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0003",
+      "type": "text",
+      "text": "7.4 乙方保证所交付的技术资料是真实、准确、完整、合法的。",
+      "bbox_image_px": [
+        604,
+        2756,
+        4115,
+        2997
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        604.0,
+        2756.0,
+        4115.0,
+        2997.0
+      ],
+      "bbox_normalized": [
+        0.10596491,
+        0.32001858,
+        0.72192982,
+        0.34800279
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0004",
+      "type": "text",
+      "text": "7.5 乙方保证及时派遣合格的技术人员对合同设备的安装、验收、维保等提供必要、准确和充分的技术服务和技术培训。",
+      "bbox_image_px": [
+        365,
+        3014,
+        4771,
+        3479
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        365.0,
+        3014.0,
+        4771.0,
+        3479.0
+      ],
+      "bbox_normalized": [
+        0.06403509,
+        0.34997678,
+        0.83701754,
+        0.4039712
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0005",
+      "type": "text",
+      "text": "7.6 乙方保证在履行“第二条合同标的（合同设备的名称、品牌、规格型号、数量及金额”时，必须按照指定方式提供软硬件产品的安装、调试、培训、技术支持、维保等服务，即在产品约定为原厂服务时，需派遣原厂技术人员，按照指定的标准完成相关的技术服务。",
+      "bbox_image_px": [
+        370,
+        3522,
+        4782,
+        4478
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        370.0,
+        3522.0,
+        4782.0,
+        4478.0
+      ],
+      "bbox_normalized": [
+        0.06491228,
+        0.40896424,
+        0.83894737,
+        0.51997213
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0006",
+      "type": "text",
+      "text": "7.7本合同项下的服务禁止转包或分包。违反本条规定的，甲方有权终止合同并要求乙方赔偿合同标的总额2倍的违约金。",
+      "bbox_image_px": [
+        399,
+        4564,
+        4771,
+        5004
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        399.0,
+        4564.0,
+        4771.0,
+        5004.0
+      ],
+      "bbox_normalized": [
+        0.07,
+        0.5299582,
+        0.83701754,
+        0.5810497
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0007",
+      "type": "title",
+      "text": "第八条 售后服务",
+      "bbox_image_px": [
+        644,
+        5072,
+        1653,
+        5236
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "level": 3,
+      "bbox_pdf_pt": [
+        644.0,
+        5072.0,
+        1653.0,
+        5236.0
+      ],
+      "bbox_normalized": [
+        0.11298246,
+        0.58894566,
+        0.29,
+        0.60798885
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0008",
+      "type": "text",
+      "text": "\t8.1 维保服务期限约定如下：自验收合格之日起，免费提供原厂三年维保服务 。",
+      "bbox_image_px": [
+        405,
+        5348,
+        4777,
+        5753
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        405.0,
+        5348.0,
+        4777.0,
+        5753.0
+      ],
+      "bbox_normalized": [
+        0.07105263,
+        0.62099396,
+        0.83807018,
+        0.66802137
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0009",
+      "type": "text",
+      "text": "如本合同项下软硬设备自身的免费维保期和技术支持服务期长于约定维保期和技术支持服务期，以合同项下软硬件设备自身维保期和技术支持服务期为准。",
+      "bbox_image_px": [
+        416,
+        5848,
+        4720,
+        6519
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        416.0,
+        5848.0,
+        4720.0,
+        6519.0
+      ],
+      "bbox_normalized": [
+        0.07298246,
+        0.67905248,
+        0.82807018,
+        0.75696702
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0010",
+      "type": "text",
+      "text": "8.2 服务方式包括但不限于现场人员支持、现场咨询、现场排除故障、电话咨询、远程支持等。具体服务方式以甲方的要求为准。",
+      "bbox_image_px": [
+        433,
+        6597,
+        4777,
+        7053
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        433.0,
+        6597.0,
+        4777.0,
+        7053.0
+      ],
+      "bbox_normalized": [
+        0.07596491,
+        0.76602415,
+        0.83807018,
+        0.81897353
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0011",
+      "type": "text",
+      "text": "8.3 服务内容包括但不限于提供系统运行过程中的技术咨询、故障诊断和故障排除、缺陷修复、升级服务、定期巡检、技术培训等。",
+      "bbox_image_px": [
+        439,
+        7088,
+        4777,
+        7570
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        439.0,
+        7088.0,
+        4777.0,
+        7570.0
+      ],
+      "bbox_normalized": [
+        0.07701754,
+        0.82303762,
+        0.83807018,
+        0.87900604
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0012",
+      "type": "text",
+      "text": "8.4 服务时间为自本合同生效至免费维护服务期结束。",
+      "bbox_image_px": [
+        684,
+        7596,
+        3682,
+        7828
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        684.0,
+        7596.0,
+        3682.0,
+        7828.0
+      ],
+      "bbox_normalized": [
+        0.12,
+        0.88202508,
+        0.64596491,
+        0.90896424
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0013",
+      "type": "page_number",
+      "text": "9/22",
+      "bbox_image_px": [
+        2542,
+        7906,
+        2822,
+        8044
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        2542.0,
+        7906.0,
+        2822.0,
+        8044.0
+      ],
+      "bbox_normalized": [
+        0.44596491,
+        0.91802137,
+        0.49508772,
+        0.93404552
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p10.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

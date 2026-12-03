@@ -1,0 +1,218 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_0d47b140",
+  "page": 2,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-22T15:26:27+00:00",
+  "base_signature_at_write": "404d370621a80153",
+  "signature": "a8ab50dade920712",
+  "chain_blocks": 5,
+  "annotated_blocks": 4,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p2.0001",
+      "at": "2026-10-22T15:26:22+00:00",
+      "fields": [
+        "bbox_image_px (resize)"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "delete",
+      "block_id": "candidate.block.p2.0005",
+      "at": "2026-10-22T15:26:27+00:00",
+      "fields": [
+        "deleted"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        149,
+        126,
+        1476.2222315524298,
+        919.3334322996304
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        149.0,
+        126.0,
+        1476.2222,
+        919.3334
+      ],
+      "bbox_normalized": [
+        0.09008464,
+        0.05386917,
+        0.89251646,
+        0.3930455
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "text",
+      "text": "8）转产方案：系统选择，按需维护（方案由系统返回，成品样由技术资料返回，数码稿样由任务书",
+      "bbox_image_px": [
+        190,
+        927,
+        1415,
+        966
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        190.0,
+        927.0,
+        1415.0,
+        966.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.39632322,
+        0.85550181,
+        0.41299701
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0003",
+      "type": "text",
+      "text": "9）PIE确认：此功能仅限于BOM组，其他角色没有权限；PIE需要到BPM审批",
+      "bbox_image_px": [
+        190,
+        999,
+        1179,
+        1039
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        190.0,
+        999.0,
+        1179.0,
+        1039.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.4271056,
+        0.71281741,
+        0.44420693
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0004",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        157,
+        1076,
+        1455,
+        1634
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        157.0,
+        1076.0,
+        1455.0,
+        1634.0
+      ],
+      "bbox_normalized": [
+        0.0949214,
+        0.46002565,
+        0.87968561,
+        0.69858914
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p2.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

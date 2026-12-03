@@ -1,0 +1,330 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_0d47b140",
+  "page": 12,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-10-22T15:41:20+00:00",
+  "base_signature_at_write": "5192b4723e306451",
+  "signature": "064d6894f4f676bc",
+  "chain_blocks": 8,
+  "annotated_blocks": 6,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "delete",
+      "block_id": "candidate.block.p12.0002",
+      "at": "2026-10-22T15:41:05+00:00",
+      "fields": [
+        "deleted"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "delete",
+      "block_id": "candidate.block.p12.0001",
+      "at": "2026-10-22T15:41:05+00:00",
+      "fields": [
+        "deleted"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p12.0003",
+      "at": "2026-10-22T15:41:13+00:00",
+      "fields": [
+        "bbox_image_px (resize)"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p12.0007",
+      "at": "2026-10-22T15:41:20+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p12.0003",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        188.8734255296153,
+        203.40750314733836,
+        1464,
+        884
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        188.8734,
+        203.4075,
+        1464.0,
+        884.0
+      ],
+      "bbox_normalized": [
+        0.11419191,
+        0.08696345,
+        0.88512696,
+        0.37793929
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0004",
+      "type": "text",
+      "text": "4、如需通知PIE：点击通知PIE--指定对应的PIE即可（更新节点为PIE节点）",
+      "bbox_image_px": [
+        189,
+        891,
+        1229,
+        933
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        189.0,
+        891.0,
+        1229.0,
+        933.0
+      ],
+      "bbox_normalized": [
+        0.11426844,
+        0.38093202,
+        0.74304716,
+        0.39888841
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0005",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        237,
+        940,
+        1462,
+        1862
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        237.0,
+        940.0,
+        1462.0,
+        1862.0
+      ],
+      "bbox_normalized": [
+        0.143289,
+        0.40188115,
+        0.88391778,
+        0.7960667
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0006",
+      "type": "text",
+      "text": "5、BOM完成",
+      "bbox_image_px": [
+        237,
+        1869,
+        428,
+        1909
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        237.0,
+        1869.0,
+        428.0,
+        1909.0
+      ],
+      "bbox_normalized": [
+        0.143289,
+        0.79905943,
+        0.25876663,
+        0.81616075
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0007",
+      "type": "title",
+      "text": "1.9 PIE确认",
+      "bbox_image_px": [
+        192,
+        1981,
+        437,
+        2035
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "level": 3,
+      "bbox_pdf_pt": [
+        192.0,
+        1981.0,
+        437.0,
+        2035.0
+      ],
+      "bbox_normalized": [
+        0.11608222,
+        0.84694314,
+        0.26420798,
+        0.87002993
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0008",
+      "type": "text",
+      "text": "PIE 企业微信收到提醒，双击进去点击办理（前提完成技术资料）",
+      "bbox_image_px": [
+        189,
+        2077,
+        1073,
+        2119
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        189.0,
+        2077.0,
+        1073.0,
+        2119.0
+      ],
+      "bbox_normalized": [
+        0.11426844,
+        0.88798632,
+        0.64873035,
+        0.90594271
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p12.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

@@ -1,0 +1,1668 @@
+{
+  "status": "PASS",
+  "sample_id": "rd_cc0e19ff3960",
+  "page": 1,
+  "task_count": 2,
+  "trace_count": 2,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_cc0e19ff3960",
+    "page": 1,
+    "revision": 2,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p1.0000",
+        "type": "title",
+        "bbox_image_px": [
+          150.208,
+          188.854,
+          608.542,
+          232.437
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.line.p1.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0000",
+          "paddle.block.p1.0000"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "供应商合作风险管控说明",
+        "level": 1,
+        "bbox_pdf_pt": [
+          72.0998,
+          90.6499,
+          292.1002,
+          111.5698
+        ],
+        "bbox_normalized": [
+          0.1178102,
+          0.11445697,
+          0.47728784,
+          0.14087091
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0001",
+        "type": "text",
+        "bbox_image_px": [
+          150.208,
+          255.646,
+          425.208,
+          281.796
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p1.0001"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0001",
+          "paddle.block.p1.0001"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "发布部门：采购管理中心",
+        "bbox_pdf_pt": [
+          72.0998,
+          122.7101,
+          204.0998,
+          135.2621
+        ],
+        "bbox_normalized": [
+          0.1178102,
+          0.15493697,
+          0.33349647,
+          0.17078545
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0002",
+        "type": "text",
+        "bbox_image_px": [
+          150.208,
+          283.988,
+          435.625,
+          313.063
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p1.0002"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0002",
+          "paddle.block.p1.0002"
+        ],
+        "type_candidates": [
+          "text",
+          "title"
+        ],
+        "issues": [
+          "geometric_heading_peer_review"
+        ],
+        "text": "发布日期：2025 年11 月",
+        "bbox_pdf_pt": [
+          72.0998,
+          136.3142,
+          209.1,
+          150.2702
+        ],
+        "bbox_normalized": [
+          0.1178102,
+          0.17211394,
+          0.34166667,
+          0.18973515
+        ],
+        "geometric_heading_peer_evidence": {
+          "peer_block_ids": [
+            "candidate.block.p1.0004",
+            "candidate.block.p1.0007",
+            "candidate.block.p1.0014",
+            "candidate.block.p2.0000",
+            "candidate.block.p2.0002",
+            "candidate.block.p2.0004",
+            "candidate.block.p2.0011",
+            "candidate.block.p2.0017"
+          ],
+          "following_block_id": "candidate.block.p1.0003",
+          "same_left_edge_tolerance": 15.3,
+          "peer_shape": "plain"
+        }
+      },
+      {
+        "block_id": "candidate.block.p1.0003",
+        "type": "text",
+        "bbox_image_px": [
+          150.208,
+          313.979,
+          825.208,
+          340.129
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.line.p1.0003"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0003",
+          "paddle.block.p1.0003"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "适用范围：公司各部门在引入新供应商或续签合作时参考使用",
+        "bbox_pdf_pt": [
+          72.0998,
+          150.7099,
+          396.0998,
+          163.2619
+        ],
+        "bbox_normalized": [
+          0.1178102,
+          0.1902903,
+          0.64722196,
+          0.20613879
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0004",
+        "type": "title",
+        "bbox_image_px": [
+          150.208,
+          412.146,
+          383.542,
+          447.013
+        ],
+        "reading_order": 4,
+        "source_refs": [
+          "pdf.line.p1.0004"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0004",
+          "paddle.block.p1.0004"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "一、背景与目的",
+        "level": 2,
+        "bbox_pdf_pt": [
+          72.0998,
+          197.8301,
+          184.1002,
+          214.5662
+        ],
+        "bbox_normalized": [
+          0.1178102,
+          0.24978545,
+          0.30081725,
+          0.27091697
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0005",
+        "type": "text",
+        "bbox_image_px": [
+          150.208,
+          469.5,
+          1125.208,
+          553.983
+        ],
+        "reading_order": 5,
+        "source_refs": [
+          "pdf.line.p1.0005",
+          "pdf.line.p1.0006",
+          "pdf.line.p1.0007"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0005",
+          "paddle.block.p1.0005"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "近年来公司业务规模持续扩大，外部合作方数量随之增加。为降低因供应商自身经营问题\n带来的供应链风险、法律风险和财务损失，采购管理中心结合历年合作经验，整理形成本\n说明，供相关部门在供应商评估时参考。",
+        "bbox_pdf_pt": [
+          72.0998,
+          225.36,
+          540.0998,
+          265.9118
+        ],
+        "bbox_normalized": [
+          0.1178102,
+          0.28454545,
+          0.88251608,
+          0.33574727
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0006",
+        "type": "text",
+        "bbox_image_px": [
+          150.208,
+          575.75,
+          1125.208,
+          631.067
+        ],
+        "reading_order": 6,
+        "source_refs": [
+          "pdf.line.p1.0008",
+          "pdf.line.p1.0009"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0006",
+          "paddle.block.p1.0006"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "本说明不作为严格意义上的审批流程规范，而是帮助业务人员在与供应商接触早期，形成\n基本的风险判断。",
+        "bbox_pdf_pt": [
+          72.0998,
+          276.36,
+          540.0998,
+          302.9122
+        ],
+        "bbox_normalized": [
+          0.1178102,
+          0.34893939,
+          0.88251608,
+          0.38246485
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0007",
+        "type": "title",
+        "bbox_image_px": [
+          150.208,
+          703.083,
+          416.875,
+          737.95
+        ],
+        "reading_order": 7,
+        "source_refs": [
+          "pdf.line.p1.0010"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0007",
+          "paddle.block.p1.0007"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "二、优先核查事项",
+        "level": 2,
+        "bbox_pdf_pt": [
+          72.0998,
+          337.4798,
+          200.1,
+          354.216
+        ],
+        "bbox_normalized": [
+          0.1178102,
+          0.42611091,
+          0.32696078,
+          0.44724242
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0008",
+        "type": "text",
+        "bbox_image_px": [
+          150.208,
+          760.438,
+          1125.208,
+          815.754
+        ],
+        "reading_order": 8,
+        "source_refs": [
+          "pdf.line.p1.0011",
+          "pdf.line.p1.0012"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0008",
+          "paddle.block.p1.0008"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "在开展任何深入评估之前，以下几类情况一经发现，建议直接终止合作洽谈，无需进一步\n评估：",
+        "bbox_pdf_pt": [
+          72.0998,
+          365.0102,
+          540.0998,
+          391.5619
+        ],
+        "bbox_normalized": [
+          0.1178102,
+          0.46087152,
+          0.88251608,
+          0.49439636
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0009",
+        "type": "text",
+        "bbox_image_px": [
+          225.208,
+          836.696,
+          923.125,
+          865.771
+        ],
+        "reading_order": 9,
+        "source_refs": [
+          "pdf.line.p1.0014"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0009.item000",
+          "paddle.block.p1.0009"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "企业已被列入失信被执行人名单（俗称\"老赖\"），且尚未解除；",
+        "bbox_pdf_pt": [
+          108.0998,
+          401.6141,
+          443.1,
+          415.5701
+        ],
+        "bbox_normalized": [
+          0.17663373,
+          0.50708848,
+          0.72401961,
+          0.5247097
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0010",
+        "type": "text",
+        "bbox_image_px": [
+          225.208,
+          887.521,
+          775.208,
+          913.671
+        ],
+        "reading_order": 10,
+        "source_refs": [
+          "pdf.line.p1.0016"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0009.item001",
+          "paddle.block.p1.0010"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "企业法定代表人或实际控制人本人也有失信记录；",
+        "bbox_pdf_pt": [
+          108.0998,
+          426.0101,
+          372.0998,
+          438.5621
+        ],
+        "bbox_normalized": [
+          0.17663373,
+          0.53789152,
+          0.60800627,
+          0.55374
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0011",
+        "type": "text",
+        "bbox_image_px": [
+          225.208,
+          937.521,
+          925.208,
+          963.671
+        ],
+        "reading_order": 11,
+        "source_refs": [
+          "pdf.line.p1.0018"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0009.item002",
+          "paddle.block.p1.0011"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "企业营业执照已注销、吊销，或处于经营异常超过一年的状态；",
+        "bbox_pdf_pt": [
+          108.0998,
+          450.0101,
+          444.0998,
+          462.5621
+        ],
+        "bbox_normalized": [
+          0.17663373,
+          0.56819455,
+          0.72565333,
+          0.58404303
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0012",
+        "type": "text",
+        "bbox_image_px": [
+          225.208,
+          987.521,
+          825.208,
+          1013.671
+        ],
+        "reading_order": 12,
+        "source_refs": [
+          "pdf.line.p1.0020"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0009.item003",
+          "paddle.block.p1.0012"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "企业在公司内部合作记录中已被明确标注为不可合作。",
+        "bbox_pdf_pt": [
+          108.0998,
+          474.0101,
+          396.0998,
+          486.5621
+        ],
+        "bbox_normalized": [
+          0.17663373,
+          0.59849758,
+          0.64722196,
+          0.61434606
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0013",
+        "type": "text",
+        "bbox_image_px": [
+          150.208,
+          1037.521,
+          1100.208,
+          1063.671
+        ],
+        "reading_order": 13,
+        "source_refs": [
+          "pdf.line.p1.0021"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0010",
+          "paddle.block.p1.0013"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "上述情况通过企查查或内部系统查询即可确认，耗时极短，建议作为第一步固定动作。",
+        "bbox_pdf_pt": [
+          72.0998,
+          498.0101,
+          528.0998,
+          510.5621
+        ],
+        "bbox_normalized": [
+          0.1178102,
+          0.62880061,
+          0.86290824,
+          0.64464909
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0014",
+        "type": "title",
+        "bbox_image_px": [
+          150.208,
+          1135.688,
+          583.542,
+          1170.554
+        ],
+        "reading_order": 14,
+        "source_refs": [
+          "pdf.line.p1.0022"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0011",
+          "paddle.block.p1.0014"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "三、需要重点关注的风险信号",
+        "level": 2,
+        "bbox_pdf_pt": [
+          72.0998,
+          545.1302,
+          280.1002,
+          561.8659
+        ],
+        "bbox_normalized": [
+          0.1178102,
+          0.68829576,
+          0.45768,
+          0.70942667
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0015",
+        "type": "text",
+        "bbox_image_px": [
+          150.208,
+          1193.042,
+          800.208,
+          1219.192
+        ],
+        "reading_order": 15,
+        "source_refs": [
+          "pdf.line.p1.0023"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0012",
+          "paddle.block.p1.0015"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "以下情况不一定直接否决合作，但值得进一步了解和确认：",
+        "bbox_pdf_pt": [
+          72.0998,
+          572.6602,
+          384.0998,
+          585.2122
+        ],
+        "bbox_normalized": [
+          0.1178102,
+          0.72305576,
+          0.62761412,
+          0.73890424
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0016",
+        "type": "title",
+        "bbox_image_px": [
+          150.208,
+          1240.958,
+          325.208,
+          1267.108
+        ],
+        "reading_order": 16,
+        "source_refs": [
+          "pdf.line.p1.0024"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0013",
+          "paddle.block.p1.0016"
+        ],
+        "type_candidates": [
+          "text",
+          "title"
+        ],
+        "issues": [
+          "geometric_heading_peer_review"
+        ],
+        "text": "司法与信用方面",
+        "bbox_pdf_pt": [
+          72.0998,
+          595.6598,
+          156.0998,
+          608.2118
+        ],
+        "bbox_normalized": [
+          0.1178102,
+          0.75209576,
+          0.2550651,
+          0.76794424
+        ],
+        "geometric_heading_peer_evidence": {
+          "peer_block_ids": [
+            "candidate.block.p2.0000",
+            "candidate.block.p2.0002"
+          ],
+          "following_block_id": "candidate.block.p1.0017",
+          "same_left_edge_tolerance": 15.3,
+          "peer_shape": "plain"
+        },
+        "level": 3
+      },
+      {
+        "block_id": "candidate.block.p1.0017",
+        "type": "text",
+        "bbox_image_px": [
+          150.208,
+          1269.3,
+          1125.208,
+          1354.608
+        ],
+        "reading_order": 17,
+        "source_refs": [
+          "pdf.line.p1.0025",
+          "pdf.line.p1.0026",
+          "pdf.line.p1.0027"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0014",
+          "paddle.block.p1.0017"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "企业近两年内存在较大金额的未结诉讼（如标的额超过50 万元），或有行政处罚记录，\n需了解具体原因。部分诉讼属于商业纠纷，性质和影响差异很大，不宜一刀切，但需留存\n记录。",
+        "bbox_pdf_pt": [
+          72.0998,
+          609.264,
+          540.0998,
+          650.2118
+        ],
+        "bbox_normalized": [
+          0.1178102,
+          0.76927273,
+          0.88251608,
+          0.82097455
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0018",
+        "type": "title",
+        "bbox_image_px": [
+          150.208,
+          1376.375,
+          350.208,
+          1402.525
+        ],
+        "reading_order": 18,
+        "source_refs": [
+          "pdf.line.p1.0028"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0015",
+          "paddle.block.p1.0018"
+        ],
+        "type_candidates": [
+          "text",
+          "title"
+        ],
+        "issues": [
+          "geometric_heading_peer_review"
+        ],
+        "text": "股权与管理层方面",
+        "bbox_pdf_pt": [
+          72.0998,
+          660.66,
+          168.0998,
+          673.212
+        ],
+        "bbox_normalized": [
+          0.1178102,
+          0.83416667,
+          0.27467294,
+          0.85001515
+        ],
+        "geometric_heading_peer_evidence": {
+          "peer_block_ids": [
+            "candidate.block.p2.0000",
+            "candidate.block.p2.0002"
+          ],
+          "following_block_id": "candidate.block.p1.0019",
+          "same_left_edge_tolerance": 15.3,
+          "peer_shape": "plain"
+        },
+        "level": 3
+      },
+      {
+        "block_id": "candidate.block.p1.0019",
+        "type": "text",
+        "bbox_image_px": [
+          150.208,
+          1405.542,
+          1125.208,
+          1490.025
+        ],
+        "reading_order": 19,
+        "source_refs": [
+          "pdf.line.p1.0029",
+          "pdf.line.p1.0030",
+          "pdf.line.p1.0031"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0016",
+          "paddle.block.p1.0019"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "如企业在短期内（如半年内）发生法人变更、注册资本大幅缩减、股权结构剧烈调整，通\n常意味着企业内部可能存在较大变动，需谨慎对待。成立不足一年的企业，在无特殊背景\n说明的情况下，也建议保持审慎。",
+        "bbox_pdf_pt": [
+          72.0998,
+          674.6602,
+          540.0998,
+          715.212
+        ],
+        "bbox_normalized": [
+          0.1178102,
+          0.85184364,
+          0.88251608,
+          0.90304545
+        ]
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p1.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0000",
+            "evidence_refs": [
+              "pdf.line.p1.0000"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0000"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_heading_sequence",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          }
+        },
+        "candidate.block.p1.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0001",
+              "paddle.block.p1.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0001",
+            "evidence_refs": [
+              "pdf.line.p1.0001"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0001"
+            ]
+          }
+        },
+        "candidate.block.p1.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0002",
+              "mineru.block.p1.0002",
+              "paddle.block.p1.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0002",
+            "evidence_refs": [
+              "pdf.line.p1.0002"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0002"
+            ]
+          }
+        },
+        "candidate.block.p1.0003": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0003",
+              "paddle.block.p1.0003"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0003",
+            "evidence_refs": [
+              "pdf.line.p1.0003"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0003"
+            ]
+          }
+        },
+        "candidate.block.p1.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0004",
+              "mineru.block.p1.0004",
+              "paddle.block.p1.0004"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0004",
+            "evidence_refs": [
+              "pdf.line.p1.0004"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0004"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0004",
+              "mineru.block.p1.0004",
+              "paddle.block.p1.0004"
+            ]
+          }
+        },
+        "candidate.block.p1.0005": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0005",
+              "paddle.block.p1.0005"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0005",
+            "evidence_refs": [
+              "pdf.line.p1.0005",
+              "pdf.line.p1.0006",
+              "pdf.line.p1.0007"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0005",
+              "pdf.line.p1.0006",
+              "pdf.line.p1.0007"
+            ]
+          }
+        },
+        "candidate.block.p1.0006": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0006",
+              "paddle.block.p1.0006"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0006",
+            "evidence_refs": [
+              "pdf.line.p1.0008",
+              "pdf.line.p1.0009"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0008",
+              "pdf.line.p1.0009"
+            ]
+          }
+        },
+        "candidate.block.p1.0007": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0010",
+              "mineru.block.p1.0007",
+              "paddle.block.p1.0007"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0007",
+            "evidence_refs": [
+              "pdf.line.p1.0010"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0010"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0010",
+              "mineru.block.p1.0007",
+              "paddle.block.p1.0007"
+            ]
+          }
+        },
+        "candidate.block.p1.0008": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0008",
+              "paddle.block.p1.0008"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0008",
+            "evidence_refs": [
+              "pdf.line.p1.0011",
+              "pdf.line.p1.0012"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0011",
+              "pdf.line.p1.0012"
+            ]
+          }
+        },
+        "candidate.block.p1.0009": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0009.item000",
+              "paddle.block.p1.0009"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0009.item000",
+            "evidence_refs": [
+              "pdf.line.p1.0014"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0014"
+            ]
+          }
+        },
+        "candidate.block.p1.0010": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0009.item001",
+              "paddle.block.p1.0010"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0009.item001",
+            "evidence_refs": [
+              "pdf.line.p1.0016"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0016"
+            ]
+          }
+        },
+        "candidate.block.p1.0011": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0009.item002",
+              "paddle.block.p1.0011"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0009.item002",
+            "evidence_refs": [
+              "pdf.line.p1.0018"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0018"
+            ]
+          }
+        },
+        "candidate.block.p1.0012": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0009.item003",
+              "paddle.block.p1.0012"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0009.item003",
+            "evidence_refs": [
+              "pdf.line.p1.0020"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0020"
+            ]
+          }
+        },
+        "candidate.block.p1.0013": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0010",
+              "paddle.block.p1.0013"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0010",
+            "evidence_refs": [
+              "pdf.line.p1.0021"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0021"
+            ]
+          }
+        },
+        "candidate.block.p1.0014": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0022",
+              "mineru.block.p1.0011",
+              "paddle.block.p1.0014"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0011",
+            "evidence_refs": [
+              "pdf.line.p1.0022"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0022"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0022",
+              "mineru.block.p1.0011",
+              "paddle.block.p1.0014"
+            ]
+          }
+        },
+        "candidate.block.p1.0015": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0012",
+              "paddle.block.p1.0015"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0012",
+            "evidence_refs": [
+              "pdf.line.p1.0023"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0023"
+            ]
+          }
+        },
+        "candidate.block.p1.0016": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_alignment_review",
+            "evidence_refs": [
+              "pdf.line.p1.0024",
+              "mineru.block.p1.0013",
+              "paddle.block.p1.0016"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0013",
+            "evidence_refs": [
+              "pdf.line.p1.0024"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0024"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_alignment_review",
+            "evidence_refs": [
+              "pdf.line.p1.0024",
+              "mineru.block.p1.0013",
+              "paddle.block.p1.0016"
+            ]
+          }
+        },
+        "candidate.block.p1.0017": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0014",
+              "paddle.block.p1.0017"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0014",
+            "evidence_refs": [
+              "pdf.line.p1.0025",
+              "pdf.line.p1.0026",
+              "pdf.line.p1.0027"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0025",
+              "pdf.line.p1.0026",
+              "pdf.line.p1.0027"
+            ]
+          }
+        },
+        "candidate.block.p1.0018": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_alignment_review",
+            "evidence_refs": [
+              "pdf.line.p1.0028",
+              "mineru.block.p1.0015",
+              "paddle.block.p1.0018"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0015",
+            "evidence_refs": [
+              "pdf.line.p1.0028"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0028"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_alignment_review",
+            "evidence_refs": [
+              "pdf.line.p1.0028",
+              "mineru.block.p1.0015",
+              "paddle.block.p1.0018"
+            ]
+          }
+        },
+        "candidate.block.p1.0019": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0016",
+              "paddle.block.p1.0019"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0016",
+            "evidence_refs": [
+              "pdf.line.p1.0029",
+              "pdf.line.p1.0030",
+              "pdf.line.p1.0031"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0029",
+              "pdf.line.p1.0030",
+              "pdf.line.p1.0031"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [
+      {
+        "task_id": "rd_cc0e19ff3960.p1.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p1.0000",
+            "type": "title",
+            "level": 1,
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0002",
+            "type": "text",
+            "evidence_refs": [
+              "pdf.line.p1.0002",
+              "mineru.block.p1.0002",
+              "paddle.block.p1.0002"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0004",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p1.0004",
+              "mineru.block.p1.0004",
+              "paddle.block.p1.0004"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0007",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p1.0010",
+              "mineru.block.p1.0007",
+              "paddle.block.p1.0007"
+            ]
+          }
+        ],
+        "unresolved": []
+      },
+      {
+        "task_id": "rd_cc0e19ff3960.p1.semantic.2",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p1.0014",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p1.0022",
+              "mineru.block.p1.0011",
+              "paddle.block.p1.0014"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0016",
+            "type": "title",
+            "level": 3,
+            "evidence_refs": [
+              "pdf.line.p1.0024",
+              "mineru.block.p1.0013",
+              "paddle.block.p1.0016"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0018",
+            "type": "title",
+            "level": 3,
+            "evidence_refs": [
+              "pdf.line.p1.0028",
+              "mineru.block.p1.0015",
+              "paddle.block.p1.0018"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "PASS",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 0,
+    "unresolved_fields": [],
+    "required_evidence": 28,
+    "claimed_required_evidence": 28,
+    "errors": []
+  },
+  "input_sha256": "24b4ea510c43e8622d3f7207c56b6de8b25dcb1c65379bfb253d0609d7670ca2",
+  "first_pass_title_context": {
+    "confirmed": [
+      {
+        "block_id": "candidate.block.p1.0000",
+        "page": 1,
+        "text": "供应商合作风险管控说明",
+        "level": 1,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0004",
+        "page": 1,
+        "text": "一、背景与目的",
+        "level": 2,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0007",
+        "page": 1,
+        "text": "二、优先核查事项",
+        "level": 2,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0014",
+        "page": 1,
+        "text": "三、需要重点关注的风险信号",
+        "level": 2,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0016",
+        "page": 1,
+        "text": "司法与信用方面",
+        "level": 3,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0018",
+        "page": 1,
+        "text": "股权与管理层方面",
+        "level": 3,
+        "status": "provisional_model_decision"
+      }
+    ],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p1.0012",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "企业在公司内部合作记录中已被明确标注为不可合作。",
+      "text_tail": "企业在公司内部合作记录中已被明确标注为不可合作。",
+      "reading_order": 12,
+      "bbox_image_px": [
+        225.208,
+        987.521,
+        825.208,
+        1013.671
+      ],
+      "source_refs": [
+        "pdf.line.p1.0020"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0013",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "上述情况通过企查查或内部系统查询即可确认，耗时极短，建议作为第一步固定动作。",
+      "text_tail": "上述情况通过企查查或内部系统查询即可确认，耗时极短，建议作为第一步固定动作。",
+      "reading_order": 13,
+      "bbox_image_px": [
+        150.208,
+        1037.521,
+        1100.208,
+        1063.671
+      ],
+      "source_refs": [
+        "pdf.line.p1.0021"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0014",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 2,
+      "text": "三、需要重点关注的风险信号",
+      "text_tail": "三、需要重点关注的风险信号",
+      "reading_order": 14,
+      "bbox_image_px": [
+        150.208,
+        1135.688,
+        583.542,
+        1170.554
+      ],
+      "source_refs": [
+        "pdf.line.p1.0022"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0015",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "以下情况不一定直接否决合作，但值得进一步了解和确认：",
+      "text_tail": "以下情况不一定直接否决合作，但值得进一步了解和确认：",
+      "reading_order": 15,
+      "bbox_image_px": [
+        150.208,
+        1193.042,
+        800.208,
+        1219.192
+      ],
+      "source_refs": [
+        "pdf.line.p1.0023"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0016",
+      "type": "title",
+      "type_candidates": [
+        "text",
+        "title"
+      ],
+      "level": 3,
+      "text": "司法与信用方面",
+      "text_tail": "司法与信用方面",
+      "reading_order": 16,
+      "bbox_image_px": [
+        150.208,
+        1240.958,
+        325.208,
+        1267.108
+      ],
+      "source_refs": [
+        "pdf.line.p1.0024"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0017",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "企业近两年内存在较大金额的未结诉讼（如标的额超过50 万元），或有行政处罚记录，\n需了解具体原因。部分诉讼属于商业纠纷，性质和影响差异很大，不宜一刀切，但需留存\n记录。",
+      "text_tail": "企业近两年内存在较大金额的未结诉讼（如标的额超过50 万元），或有行政处罚记录，\n需了解具体原因。部分诉讼属于商业纠纷，性质和影响差异很大，不宜一刀切，但需留存\n记录。",
+      "reading_order": 17,
+      "bbox_image_px": [
+        150.208,
+        1269.3,
+        1125.208,
+        1354.608
+      ],
+      "source_refs": [
+        "pdf.line.p1.0025",
+        "pdf.line.p1.0026",
+        "pdf.line.p1.0027"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0018",
+      "type": "title",
+      "type_candidates": [
+        "text",
+        "title"
+      ],
+      "level": 3,
+      "text": "股权与管理层方面",
+      "text_tail": "股权与管理层方面",
+      "reading_order": 18,
+      "bbox_image_px": [
+        150.208,
+        1376.375,
+        350.208,
+        1402.525
+      ],
+      "source_refs": [
+        "pdf.line.p1.0028"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0019",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "如企业在短期内（如半年内）发生法人变更、注册资本大幅缩减、股权结构剧烈调整，通\n常意味着企业内部可能存在较大变动，需谨慎对待。成立不足一年的企业，在无特殊背景\n说明的情况下，也建议保持审慎。",
+      "text_tail": "如企业在短期内（如半年内）发生法人变更、注册资本大幅缩减、股权结构剧烈调整，通\n常意味着企业内部可能存在较大变动，需谨慎对待。成立不足一年的企业，在无特殊背景\n说明的情况下，也建议保持审慎。",
+      "reading_order": 19,
+      "bbox_image_px": [
+        150.208,
+        1405.542,
+        1125.208,
+        1490.025
+      ],
+      "source_refs": [
+        "pdf.line.p1.0029",
+        "pdf.line.p1.0030",
+        "pdf.line.p1.0031"
+      ]
+    }
+  ]
+}

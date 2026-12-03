@@ -1,0 +1,392 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_a93778ad",
+  "page": 7,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-26T08:45:59+00:00",
+  "base_signature_at_write": "ae5127756c146a5a",
+  "signature": "0dc660c73e786109",
+  "chain_blocks": 8,
+  "annotated_blocks": 8,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p7.0001",
+      "at": "2026-10-26T08:45:53+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p7.0001",
+      "at": "2026-10-26T08:45:59+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p7.0001",
+      "type": "text",
+      "text": "令，鉴权请求上来后马上上传了驶离通知判断日志：",
+      "bbox_image_px": [
+        243,
+        225,
+        908,
+        264
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p6.0004",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        243.0,
+        225.0,
+        908.0,
+        264.0
+      ],
+      "bbox_normalized": [
+        0.14691657,
+        0.09619496,
+        0.54897219,
+        0.11286875
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0002",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        246,
+        292,
+        1401,
+        889
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        246.0,
+        292.0,
+        1401.0,
+        889.0
+      ],
+      "bbox_normalized": [
+        0.14873035,
+        0.12483968,
+        0.84703748,
+        0.38007696
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0003",
+      "type": "text",
+      "text": "支付完成后，没有下发开闸指令判断日志：",
+      "bbox_image_px": [
+        241,
+        919,
+        792,
+        959
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        241.0,
+        919.0,
+        792.0,
+        959.0
+      ],
+      "bbox_normalized": [
+        0.14570738,
+        0.39290295,
+        0.47883918,
+        0.41000428
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0004",
+      "type": "text",
+      "text": "车牌 and tag: path: \"/home/jht/logs/inward/inward_info.log\"",
+      "bbox_image_px": [
+        241,
+        1006,
+        1197,
+        1048
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        241.0,
+        1006.0,
+        1197.0,
+        1048.0
+      ],
+      "bbox_normalized": [
+        0.14570738,
+        0.43009833,
+        0.72370012,
+        0.44805472
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0005",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        253,
+        1067,
+        1404,
+        1586
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        253.0,
+        1067.0,
+        1404.0,
+        1586.0
+      ],
+      "bbox_normalized": [
+        0.15296252,
+        0.45617785,
+        0.84885127,
+        0.67806755
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0006",
+      "type": "text",
+      "text": "2)软件下发开闸指令，但是没开，需要看硬件日志确认",
+      "bbox_image_px": [
+        241,
+        1612,
+        954,
+        1654
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        241.0,
+        1612.0,
+        954.0,
+        1654.0
+      ],
+      "bbox_normalized": [
+        0.14570738,
+        0.68918341,
+        0.57678356,
+        0.7071398
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0007",
+      "type": "text",
+      "text": "软件下发开闸指令判断日志：",
+      "bbox_image_px": [
+        241,
+        1698,
+        617,
+        1738
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        241.0,
+        1698.0,
+        617.0,
+        1738.0
+      ],
+      "bbox_normalized": [
+        0.14570738,
+        0.72595126,
+        0.37303507,
+        0.74305259
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0008",
+      "type": "text",
+      "text": "入场：",
+      "bbox_image_px": [
+        243,
+        1785,
+        326,
+        1824
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        243.0,
+        1785.0,
+        326.0,
+        1824.0
+      ],
+      "bbox_normalized": [
+        0.14691657,
+        0.76314664,
+        0.19709794,
+        0.77982044
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p7.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

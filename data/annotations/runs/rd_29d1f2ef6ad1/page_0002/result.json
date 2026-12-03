@@ -1,0 +1,268 @@
+{
+  "status": "PASS",
+  "sample_id": "rd_29d1f2ef6ad1",
+  "page": 2,
+  "task_count": 1,
+  "trace_count": 1,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_29d1f2ef6ad1",
+    "page": 2,
+    "revision": 1,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p2.0000",
+        "type": "text",
+        "bbox_image_px": [
+          150.303,
+          151.007,
+          1103.092,
+          337.214
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.line.p2.0000",
+          "pdf.line.p2.0001",
+          "pdf.line.p2.0002",
+          "pdf.line.p2.0003",
+          "pdf.line.p2.0004"
+        ],
+        "support_refs": [
+          "mineru.block.p2.0000",
+          "paddle.block.p2.0000"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "等。大便干结多为热结或津亏；大便溏薄多为脾虚；小便短赤多为热证；小便清长多\n为寒证。 （7）问经带（妇女）：询问月经的周期、量、色、质及带下的量、色、质、\n气味等。月经提前、量多、色红，多为血热；月经延后、量少、色淡，多为血虚。带\n下色白清稀，多为脾虚湿盛；带下色黄黏稠，多为湿热下注。 （8）问小儿：询问出\n生前后情况、预防接种、喂养情况、生长发育等。",
+        "bbox_pdf_pt": [
+          72.0999,
+          72.4808,
+          529.1499,
+          161.8569
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.08609293,
+          0.88887349,
+          0.19225428
+        ],
+        "cross_page_text": {
+          "continues_block_id": "candidate.block.p1.0004",
+          "continued_by_block_id": null,
+          "confidence_basis": {
+            "edge_geometry": true,
+            "same_column": true,
+            "tail_open": true,
+            "head_not_new_section": true
+          },
+          "evidence_refs": [
+            "pdf.line.p1.0019",
+            "pdf.line.p1.0020",
+            "pdf.line.p1.0021",
+            "pdf.line.p1.0022",
+            "pdf.line.p1.0023",
+            "pdf.line.p1.0024",
+            "pdf.line.p1.0025",
+            "pdf.line.p1.0026",
+            "pdf.line.p1.0027",
+            "pdf.line.p1.0028",
+            "pdf.line.p1.0029",
+            "pdf.line.p1.0030",
+            "pdf.line.p1.0031",
+            "pdf.line.p1.0032",
+            "pdf.line.p1.0033",
+            "pdf.line.p1.0034",
+            "pdf.line.p2.0000",
+            "pdf.line.p2.0001",
+            "pdf.line.p2.0002",
+            "pdf.line.p2.0003",
+            "pdf.line.p2.0004"
+          ],
+          "status": "PASS",
+          "method": "model_cross_page_text_flow"
+        }
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p2.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p2.0000",
+              "paddle.block.p2.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p2.0000",
+            "evidence_refs": [
+              "pdf.line.p2.0000",
+              "pdf.line.p2.0001",
+              "pdf.line.p2.0002",
+              "pdf.line.p2.0003",
+              "pdf.line.p2.0004"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p2.0000",
+              "pdf.line.p2.0001",
+              "pdf.line.p2.0002",
+              "pdf.line.p2.0003",
+              "pdf.line.p2.0004"
+            ]
+          },
+          "cross_page_text": {
+            "status": "PASS",
+            "method": "model_cross_page_text_flow",
+            "evidence_refs": [
+              "pdf.line.p1.0019",
+              "pdf.line.p1.0020",
+              "pdf.line.p1.0021",
+              "pdf.line.p1.0022",
+              "pdf.line.p1.0023",
+              "pdf.line.p1.0024",
+              "pdf.line.p1.0025",
+              "pdf.line.p1.0026",
+              "pdf.line.p1.0027",
+              "pdf.line.p1.0028",
+              "pdf.line.p1.0029",
+              "pdf.line.p1.0030",
+              "pdf.line.p1.0031",
+              "pdf.line.p1.0032",
+              "pdf.line.p1.0033",
+              "pdf.line.p1.0034",
+              "pdf.line.p2.0000",
+              "pdf.line.p2.0001",
+              "pdf.line.p2.0002",
+              "pdf.line.p2.0003",
+              "pdf.line.p2.0004"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [],
+    "document_relations": [],
+    "cross_page_relations": [
+      {
+        "task_id": "rd_29d1f2ef6ad1.p2.cross_page_text.1",
+        "page": 2,
+        "tail_block_id": "candidate.block.p1.0004",
+        "head_block_id": "candidate.block.p2.0000",
+        "relation": "continuous",
+        "status": "PASS",
+        "method": "model_cross_page_text_flow",
+        "evidence_refs": [
+          "pdf.line.p1.0019",
+          "pdf.line.p1.0020",
+          "pdf.line.p1.0021",
+          "pdf.line.p1.0022",
+          "pdf.line.p1.0023",
+          "pdf.line.p1.0024",
+          "pdf.line.p1.0025",
+          "pdf.line.p1.0026",
+          "pdf.line.p1.0027",
+          "pdf.line.p1.0028",
+          "pdf.line.p1.0029",
+          "pdf.line.p1.0030",
+          "pdf.line.p1.0031",
+          "pdf.line.p1.0032",
+          "pdf.line.p1.0033",
+          "pdf.line.p1.0034",
+          "pdf.line.p2.0000",
+          "pdf.line.p2.0001",
+          "pdf.line.p2.0002",
+          "pdf.line.p2.0003",
+          "pdf.line.p2.0004"
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "status": "PASS",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 0,
+    "unresolved_fields": [],
+    "required_evidence": 5,
+    "claimed_required_evidence": 5,
+    "errors": []
+  },
+  "input_sha256": "73d9c8c86b46d0796b351b834ee4b0ee1508cbfe3edefc23246f9d3d0a9863b9",
+  "first_pass_title_context": {
+    "confirmed": [],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p2.0000",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "等。大便干结多为热结或津亏；大便溏薄多为脾虚；小便短赤多为热证；小便清长多\n为寒证。 （7）问经带（妇女）：询问月经的周期、量、色、质及带下的量、色、质、\n气味等。月经提前、量多、色红，多为血热；月经延后、量少、色淡，多为血虚。带\n下色白清稀，多为脾虚湿盛；带下色黄黏稠，多为湿热下注。 （8）问小儿：询问出\n生前后情况、预防接种、喂养情况、生长发育等。",
+      "text_tail": "等。大便干结多为热结或津亏；大便溏薄多为脾虚；小便短赤多为热证；小便清长多\n为寒证。 （7）问经带（妇女）：询问月经的周期、量、色、质及带下的量、色、质、\n气味等。月经提前、量多、色红，多为血热；月经延后、量少、色淡，多为血虚。带\n下色白清稀，多为脾虚湿盛；带下色黄黏稠，多为湿热下注。 （8）问小儿：询问出\n生前后情况、预防接种、喂养情况、生长发育等。",
+      "reading_order": 0,
+      "bbox_image_px": [
+        150.303,
+        151.007,
+        1103.092,
+        337.214
+      ],
+      "source_refs": [
+        "pdf.line.p2.0000",
+        "pdf.line.p2.0001",
+        "pdf.line.p2.0002",
+        "pdf.line.p2.0003",
+        "pdf.line.p2.0004"
+      ],
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p1.0004",
+        "continued_by_block_id": null,
+        "confidence_basis": {
+          "edge_geometry": true,
+          "same_column": true,
+          "tail_open": true,
+          "head_not_new_section": true
+        },
+        "evidence_refs": [
+          "pdf.line.p1.0019",
+          "pdf.line.p1.0020",
+          "pdf.line.p1.0021",
+          "pdf.line.p1.0022",
+          "pdf.line.p1.0023",
+          "pdf.line.p1.0024",
+          "pdf.line.p1.0025",
+          "pdf.line.p1.0026",
+          "pdf.line.p1.0027",
+          "pdf.line.p1.0028",
+          "pdf.line.p1.0029",
+          "pdf.line.p1.0030",
+          "pdf.line.p1.0031",
+          "pdf.line.p1.0032",
+          "pdf.line.p1.0033",
+          "pdf.line.p1.0034",
+          "pdf.line.p2.0000",
+          "pdf.line.p2.0001",
+          "pdf.line.p2.0002",
+          "pdf.line.p2.0003",
+          "pdf.line.p2.0004"
+        ],
+        "status": "PASS",
+        "method": "model_cross_page_text_flow"
+      }
+    }
+  ]
+}

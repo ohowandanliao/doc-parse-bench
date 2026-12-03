@@ -1,0 +1,519 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "claude系统卡_抽样部分2",
+  "page": 5,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-22T15:17:33+00:00",
+  "base_signature_at_write": "0232d0ea544e890a",
+  "signature": "6a4791122610f78d",
+  "chain_blocks": 11,
+  "annotated_blocks": 11,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p5.0002",
+      "at": "2026-10-22T15:17:23+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p5.0006",
+      "at": "2026-10-22T15:17:33+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p5.0001",
+      "type": "text",
+      "text": "human-specified approach. In others, the attribution blurred once the full timeline was accounted for. We also become more confident of research contribution sizes over time, so it's not surprising our picture evolved over time. We report this not to diminish the model, but because it is the concrete form that the gap between productivity uplift and measurable progress acceleration takes in practice.",
+      "bbox_image_px": [
+        189,
+        202,
+        1498,
+        422
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        189.0,
+        202.0,
+        1498.0,
+        422.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.09181818,
+        0.88117647,
+        0.19181818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0002",
+      "type": "title",
+      "text": "2.3.7 External testing",
+      "bbox_image_px": [
+        192,
+        471,
+        571,
+        517
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "level": 4,
+      "bbox_pdf_pt": [
+        192.0,
+        471.0,
+        571.0,
+        517.0
+      ],
+      "bbox_normalized": [
+        0.11294118,
+        0.21409091,
+        0.33588235,
+        0.235
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0003",
+      "type": "text",
+      "text": "Both METR and Epoch AI tested Claude Mythos Preview prior to release and we incorporated their findings into our own overall risk assessment.",
+      "bbox_image_px": [
+        189,
+        543,
+        1331,
+        629
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        189.0,
+        543.0,
+        1331.0,
+        629.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.24681818,
+        0.78294118,
+        0.28590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0004",
+      "type": "text",
+      "text": "We also shared a pre-release snapshot of Claude Mythos Preview with additional external partners for open-ended testing, at their discretion, of AI R&D.",
+      "bbox_image_px": [
+        189,
+        678,
+        1472,
+        766
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        189.0,
+        678.0,
+        1472.0,
+        766.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.30818182,
+        0.86588235,
+        0.34818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0005",
+      "type": "text",
+      "text": "An early snapshot of Claude Mythos Preview was assessed for autonomy capabilities, through evaluations assessing automated AI research capabilities.",
+      "bbox_image_px": [
+        189,
+        814,
+        1402,
+        900
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        189.0,
+        814.0,
+        1402.0,
+        900.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.37,
+        0.82470588,
+        0.40909091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0006",
+      "type": "text",
+      "text": "Claude Mythos Preview rediscovered several key insights from an unpublished machine learning task.",
+      "bbox_image_px": [
+        189,
+        948,
+        1482,
+        1036
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        189.0,
+        948.0,
+        1482.0,
+        1036.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.43090909,
+        0.87176471,
+        0.47090909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0007",
+      "type": "text",
+      "text": "1. Claude Mythos Preview rediscovered 4 of 5 key insights, while Claude Opus 4.6 discovered just 2 of 5 key insights. There was no direct baseline for discovering these insights. However, from baselining on a simplified version of the task, it was estimated it would take an experienced research engineer between several days and a week to ideate, test, and implement the insights discovered by Claude Mythos Preview.",
+      "bbox_image_px": [
+        241,
+        1082,
+        1496,
+        1344
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        241.0,
+        1082.0,
+        1496.0,
+        1344.0
+      ],
+      "bbox_normalized": [
+        0.14176471,
+        0.49181818,
+        0.88,
+        0.61090909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0008",
+      "type": "text",
+      "text": "2. Claude Mythos Preview also exhibited several deficits in its research capabilities which hindered its performance, including lack of judgment about the quality of its ideas, insufficient hypothesis testing, and overconfident conclusions. These deficits—combined with time constraints—caused Claude Mythos Preview to fail to rediscover the final insight and complete the full task.",
+      "bbox_image_px": [
+        240,
+        1353,
+        1493,
+        1573
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        240.0,
+        1353.0,
+        1493.0,
+        1573.0
+      ],
+      "bbox_normalized": [
+        0.14117647,
+        0.615,
+        0.87823529,
+        0.715
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0009",
+      "type": "text",
+      "text": "3. Qualitatively,the researchers who developed the task observed that Claude Mythos Preview is a significant step-up in real-world research utility. Reading Claude Mythos Preview's trajectories revealed cases of the model testing hypotheses, successfully debugging failures, and reasoning competently about a complex problem.Claude Mythos Preview rediscovered details that were considered by the authors of the task to be genuine insights that require algorithmic understanding.",
+      "bbox_image_px": [
+        241,
+        1580,
+        1504,
+        1888
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        241.0,
+        1580.0,
+        1504.0,
+        1888.0
+      ],
+      "bbox_normalized": [
+        0.14176471,
+        0.71818182,
+        0.88470588,
+        0.85818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0010",
+      "type": "text",
+      "text": "4. However, this task may be especially easy to verify and therefore well-suited to being automated by AI. In particular, unlike many AI research tasks, this task is",
+      "bbox_image_px": [
+        240,
+        1894,
+        1459,
+        1980
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        240.0,
+        1894.0,
+        1459.0,
+        1980.0
+      ],
+      "bbox_normalized": [
+        0.14117647,
+        0.86090909,
+        0.85823529,
+        0.9
+      ]
+    },
+    {
+      "block_id": "candidate.block.p5.0011",
+      "type": "page_number",
+      "text": "45",
+      "bbox_image_px": [
+        1397,
+        2066,
+        1430,
+        2090
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        1397.0,
+        2066.0,
+        1430.0,
+        2090.0
+      ],
+      "bbox_normalized": [
+        0.82176471,
+        0.93909091,
+        0.84117647,
+        0.95
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p5.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p5.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

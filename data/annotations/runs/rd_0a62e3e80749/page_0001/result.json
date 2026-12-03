@@ -1,0 +1,717 @@
+{
+  "status": "PASS",
+  "sample_id": "rd_0a62e3e80749",
+  "page": 1,
+  "task_count": 1,
+  "trace_count": 1,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_0a62e3e80749",
+    "page": 1,
+    "revision": 1,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p1.0000",
+        "type": "title",
+        "bbox_image_px": [
+          520.641,
+          149.986,
+          720.768,
+          198.255
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.line.p1.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0000",
+          "paddle.block.p1.0000"
+        ],
+        "type_candidates": [
+          "header",
+          "text",
+          "title"
+        ],
+        "issues": [],
+        "text": "中医病因学说",
+        "bbox_pdf_pt": [
+          249.7499,
+          71.9907,
+          345.7502,
+          95.159
+        ],
+        "bbox_normalized": [
+          0.41953344,
+          0.08551083,
+          0.58079613,
+          0.11303022
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "header",
+          "repeat_count": 1,
+          "document_page_count": 1,
+          "at_expected_edge": true
+        },
+        "level": 1
+      },
+      {
+        "block_id": "candidate.block.p1.0001",
+        "type": "text",
+        "bbox_image_px": [
+          150.303,
+          230.489,
+          1075.887,
+          304.192
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p1.0001",
+          "pdf.line.p1.0002"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0001",
+          "paddle.block.p1.0001"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "病因学说是研究疾病发生原因的学说。中医对病因的认识有着独特的理论体系，\n将致病因素分为外感病因、内伤病因、病理产物形成的病因以及其他病因四大类。",
+        "bbox_pdf_pt": [
+          72.0999,
+          110.6307,
+          516.0997,
+          146.0069
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.13140764,
+          0.86695165,
+          0.17342759
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0002",
+        "type": "text",
+        "bbox_image_px": [
+          150.303,
+          326.326,
+          1075.887,
+          550.034
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p1.0003",
+          "pdf.line.p1.0004",
+          "pdf.line.p1.0005",
+          "pdf.line.p1.0006",
+          "pdf.line.p1.0007",
+          "pdf.line.p1.0008"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0002",
+          "paddle.block.p1.0002"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "外感病因包括六淫和疠气。六淫即风、寒、暑、湿、燥、火六种外感病邪。风邪\n善行数变，为百病之长，易袭阳位；寒邪凝滞收引，易伤阳气；暑邪炎热升散，耗气\n伤津；湿邪重浊黏滞，易阻气机，易伤脾阳；燥邪干涩，易伤津液；火邪炎热炎上，\n耗气伤津，生风动血。六淫致病多与季节气候有关，如春多风病、夏多暑病、长夏多\n湿病、秋多燥病、冬多寒病。疠气是一类具有强烈传染性的外感病邪，其致病特点是\n发病急骤、病情较重、症状相似、传染性强。",
+        "bbox_pdf_pt": [
+          72.0999,
+          156.6309,
+          516.0997,
+          264.0068
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.18604675,
+          0.86695165,
+          0.31358837
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0003",
+        "type": "text",
+        "bbox_image_px": [
+          150.303,
+          572.168,
+          1100.903,
+          758.375
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.line.p1.0009",
+          "pdf.line.p1.0010",
+          "pdf.line.p1.0011",
+          "pdf.line.p1.0012",
+          "pdf.line.p1.0013"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0003",
+          "paddle.block.p1.0003"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "内伤病因主要包括七情内伤、饮食失宜、劳逸失度。七情即喜、怒、忧、思、悲、\n恐、惊七种情志活动。七情过度可直接伤及内脏，如过怒伤肝、过喜伤心、过思伤脾、\n过忧伤肺、过恐伤肾。七情致病还会影响气机，如怒则气上、喜则气缓、悲则气消、\n恐则气下、惊则气乱、思则气结。饮食失宜包括饮食不节、饮食不洁、饮食偏嗜三个\n方面。劳逸失度包括过劳和过逸，过劳有形体过劳、脑力过劳、房劳之分。",
+        "bbox_pdf_pt": [
+          72.0999,
+          274.6308,
+          528.0998,
+          364.0069
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.32620753,
+          0.88710959,
+          0.43236887
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0004",
+        "type": "text",
+        "bbox_image_px": [
+          150.303,
+          780.509,
+          1075.887,
+          966.715
+        ],
+        "reading_order": 4,
+        "source_refs": [
+          "pdf.line.p1.0014",
+          "pdf.line.p1.0015",
+          "pdf.line.p1.0016",
+          "pdf.line.p1.0017",
+          "pdf.line.p1.0018"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0004",
+          "paddle.block.p1.0004"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "病理产物形成的病因指在疾病过程中形成的病理产物，又成为新的致病因素，包\n括痰饮、瘀血、结石等。痰饮是水液代谢障碍形成的病理产物，可分为有形之痰和无\n形之痰，致病广泛，故有\"百病多由痰作祟\"之说。瘀血是血液运行不畅或停滞形成的\n病理产物，可致疼痛、肿块、出血等症。结石多因湿热蕴结、煎熬津液而成，常见有\n胆结石、肾结石等。",
+        "bbox_pdf_pt": [
+          72.0999,
+          374.6309,
+          516.0997,
+          464.0065
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.44498803,
+          0.86695165,
+          0.5511488
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0005",
+        "type": "text",
+        "bbox_image_px": [
+          200.335,
+          988.85,
+          925.793,
+          1025.051
+        ],
+        "reading_order": 5,
+        "source_refs": [
+          "pdf.line.p1.0019"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0005",
+          "paddle.block.p1.0005"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "其他病因包括外伤、虫兽伤、寄生虫、药邪、医过、先天因素等。",
+        "bbox_pdf_pt": [
+          96.1001,
+          474.631,
+          444.1001,
+          492.0068
+        ],
+        "bbox_normalized": [
+          0.1614303,
+          0.56376853,
+          0.74600564,
+          0.58440764
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0006",
+        "type": "text",
+        "bbox_image_px": [
+          150.303,
+          1047.185,
+          1075.887,
+          1195.89
+        ],
+        "reading_order": 6,
+        "source_refs": [
+          "pdf.line.p1.0020",
+          "pdf.line.p1.0021",
+          "pdf.line.p1.0022",
+          "pdf.line.p1.0023"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0006",
+          "paddle.block.p1.0006"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "中医病因学说强调\"正气存内，邪不可干\"，认为疾病的发生是正邪相争的结果，\n正气不足是发病的内在根据，邪气侵袭是发病的重要条件。这一观点对疾病的预防和\n治疗具有重要的指导意义。中医养生强调扶助正气，如调养脾胃以资气血生化之源，\n益肾填精以固先天之本，调畅情志以维护气机平和。",
+        "bbox_pdf_pt": [
+          72.0999,
+          502.6308,
+          516.0997,
+          574.0066
+        ],
+        "bbox_normalized": [
+          0.12111442,
+          0.5970268,
+          0.86695165,
+          0.6818073
+        ]
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p1.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0000",
+            "evidence_refs": [
+              "pdf.line.p1.0000"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0000"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_heading_sequence",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          }
+        },
+        "candidate.block.p1.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0001",
+              "paddle.block.p1.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0001",
+            "evidence_refs": [
+              "pdf.line.p1.0001",
+              "pdf.line.p1.0002"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0001",
+              "pdf.line.p1.0002"
+            ]
+          }
+        },
+        "candidate.block.p1.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0002",
+              "paddle.block.p1.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0002",
+            "evidence_refs": [
+              "pdf.line.p1.0003",
+              "pdf.line.p1.0004",
+              "pdf.line.p1.0005",
+              "pdf.line.p1.0006",
+              "pdf.line.p1.0007",
+              "pdf.line.p1.0008"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0003",
+              "pdf.line.p1.0004",
+              "pdf.line.p1.0005",
+              "pdf.line.p1.0006",
+              "pdf.line.p1.0007",
+              "pdf.line.p1.0008"
+            ]
+          }
+        },
+        "candidate.block.p1.0003": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0003",
+              "paddle.block.p1.0003"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0003",
+            "evidence_refs": [
+              "pdf.line.p1.0009",
+              "pdf.line.p1.0010",
+              "pdf.line.p1.0011",
+              "pdf.line.p1.0012",
+              "pdf.line.p1.0013"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0009",
+              "pdf.line.p1.0010",
+              "pdf.line.p1.0011",
+              "pdf.line.p1.0012",
+              "pdf.line.p1.0013"
+            ]
+          }
+        },
+        "candidate.block.p1.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0004",
+              "paddle.block.p1.0004"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0004",
+            "evidence_refs": [
+              "pdf.line.p1.0014",
+              "pdf.line.p1.0015",
+              "pdf.line.p1.0016",
+              "pdf.line.p1.0017",
+              "pdf.line.p1.0018"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0014",
+              "pdf.line.p1.0015",
+              "pdf.line.p1.0016",
+              "pdf.line.p1.0017",
+              "pdf.line.p1.0018"
+            ]
+          }
+        },
+        "candidate.block.p1.0005": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0005",
+              "paddle.block.p1.0005"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0005",
+            "evidence_refs": [
+              "pdf.line.p1.0019"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0019"
+            ]
+          }
+        },
+        "candidate.block.p1.0006": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0006",
+              "paddle.block.p1.0006"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0006",
+            "evidence_refs": [
+              "pdf.line.p1.0020",
+              "pdf.line.p1.0021",
+              "pdf.line.p1.0022",
+              "pdf.line.p1.0023"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0020",
+              "pdf.line.p1.0021",
+              "pdf.line.p1.0022",
+              "pdf.line.p1.0023"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [
+      {
+        "task_id": "rd_0a62e3e80749.p1.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p1.0000",
+            "type": "title",
+            "level": 1,
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "PASS",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 0,
+    "unresolved_fields": [],
+    "required_evidence": 24,
+    "claimed_required_evidence": 24,
+    "errors": []
+  },
+  "input_sha256": "6905abc51522c14e2c5b423fa1cc2e2aae981a112d6ff2261d8b474c9f008809",
+  "first_pass_title_context": {
+    "confirmed": [
+      {
+        "block_id": "candidate.block.p1.0000",
+        "page": 1,
+        "text": "中医病因学说",
+        "level": 1,
+        "status": "provisional_model_decision"
+      }
+    ],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p1.0000",
+      "type": "title",
+      "type_candidates": [
+        "header",
+        "text",
+        "title"
+      ],
+      "level": 1,
+      "text": "中医病因学说",
+      "text_tail": "中医病因学说",
+      "reading_order": 0,
+      "bbox_image_px": [
+        520.641,
+        149.986,
+        720.768,
+        198.255
+      ],
+      "source_refs": [
+        "pdf.line.p1.0000"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0001",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "病因学说是研究疾病发生原因的学说。中医对病因的认识有着独特的理论体系，\n将致病因素分为外感病因、内伤病因、病理产物形成的病因以及其他病因四大类。",
+      "text_tail": "病因学说是研究疾病发生原因的学说。中医对病因的认识有着独特的理论体系，\n将致病因素分为外感病因、内伤病因、病理产物形成的病因以及其他病因四大类。",
+      "reading_order": 1,
+      "bbox_image_px": [
+        150.303,
+        230.489,
+        1075.887,
+        304.192
+      ],
+      "source_refs": [
+        "pdf.line.p1.0001",
+        "pdf.line.p1.0002"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0002",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "外感病因包括六淫和疠气。六淫即风、寒、暑、湿、燥、火六种外感病邪。风邪\n善行数变，为百病之长，易袭阳位；寒邪凝滞收引，易伤阳气；暑邪炎热升散，耗气\n伤津；湿邪重浊黏滞，易阻气机，易伤脾阳；燥邪干涩，易伤津液；火邪炎热炎上，\n耗气伤津，生风动血。六淫致病多与季节气候有关，如春多风病、夏多暑病、长夏多\n湿病、秋多燥病、冬多寒病。疠气是一类具有强烈传染性的外感病邪，其致病特点是\n发病急骤、病情较重、症状相似、传染性强。",
+      "text_tail": "外感病因包括六淫和疠气。六淫即风、寒、暑、湿、燥、火六种外感病邪。风邪\n善行数变，为百病之长，易袭阳位；寒邪凝滞收引，易伤阳气；暑邪炎热升散，耗气\n伤津；湿邪重浊黏滞，易阻气机，易伤脾阳；燥邪干涩，易伤津液；火邪炎热炎上，\n耗气伤津，生风动血。六淫致病多与季节气候有关，如春多风病、夏多暑病、长夏多\n湿病、秋多燥病、冬多寒病。疠气是一类具有强烈传染性的外感病邪，其致病特点是\n发病急骤、病情较重、症状相似、传染性强。",
+      "reading_order": 2,
+      "bbox_image_px": [
+        150.303,
+        326.326,
+        1075.887,
+        550.034
+      ],
+      "source_refs": [
+        "pdf.line.p1.0003",
+        "pdf.line.p1.0004",
+        "pdf.line.p1.0005",
+        "pdf.line.p1.0006",
+        "pdf.line.p1.0007",
+        "pdf.line.p1.0008"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0003",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "内伤病因主要包括七情内伤、饮食失宜、劳逸失度。七情即喜、怒、忧、思、悲、\n恐、惊七种情志活动。七情过度可直接伤及内脏，如过怒伤肝、过喜伤心、过思伤脾、\n过忧伤肺、过恐伤肾。七情致病还会影响气机，如怒则气上、喜则气缓、悲则气消、\n恐则气下、惊则气乱、思则气结。饮食失宜包括饮食不节、饮食不洁、饮食偏嗜三个\n方面。劳逸失度包括过劳和过逸，过劳有形体过劳、脑力过劳、房劳之分。",
+      "text_tail": "内伤病因主要包括七情内伤、饮食失宜、劳逸失度。七情即喜、怒、忧、思、悲、\n恐、惊七种情志活动。七情过度可直接伤及内脏，如过怒伤肝、过喜伤心、过思伤脾、\n过忧伤肺、过恐伤肾。七情致病还会影响气机，如怒则气上、喜则气缓、悲则气消、\n恐则气下、惊则气乱、思则气结。饮食失宜包括饮食不节、饮食不洁、饮食偏嗜三个\n方面。劳逸失度包括过劳和过逸，过劳有形体过劳、脑力过劳、房劳之分。",
+      "reading_order": 3,
+      "bbox_image_px": [
+        150.303,
+        572.168,
+        1100.903,
+        758.375
+      ],
+      "source_refs": [
+        "pdf.line.p1.0009",
+        "pdf.line.p1.0010",
+        "pdf.line.p1.0011",
+        "pdf.line.p1.0012",
+        "pdf.line.p1.0013"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0004",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "病理产物形成的病因指在疾病过程中形成的病理产物，又成为新的致病因素，包\n括痰饮、瘀血、结石等。痰饮是水液代谢障碍形成的病理产物，可分为有形之痰和无\n形之痰，致病广泛，故有\"百病多由痰作祟\"之说。瘀血是血液运行不畅或停滞形成的\n病理产物，可致疼痛、肿块、出血等症。结石多因湿热蕴结、煎熬津液而成，常见有\n胆结石、肾结石等。",
+      "text_tail": "病理产物形成的病因指在疾病过程中形成的病理产物，又成为新的致病因素，包\n括痰饮、瘀血、结石等。痰饮是水液代谢障碍形成的病理产物，可分为有形之痰和无\n形之痰，致病广泛，故有\"百病多由痰作祟\"之说。瘀血是血液运行不畅或停滞形成的\n病理产物，可致疼痛、肿块、出血等症。结石多因湿热蕴结、煎熬津液而成，常见有\n胆结石、肾结石等。",
+      "reading_order": 4,
+      "bbox_image_px": [
+        150.303,
+        780.509,
+        1075.887,
+        966.715
+      ],
+      "source_refs": [
+        "pdf.line.p1.0014",
+        "pdf.line.p1.0015",
+        "pdf.line.p1.0016",
+        "pdf.line.p1.0017",
+        "pdf.line.p1.0018"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0005",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "其他病因包括外伤、虫兽伤、寄生虫、药邪、医过、先天因素等。",
+      "text_tail": "其他病因包括外伤、虫兽伤、寄生虫、药邪、医过、先天因素等。",
+      "reading_order": 5,
+      "bbox_image_px": [
+        200.335,
+        988.85,
+        925.793,
+        1025.051
+      ],
+      "source_refs": [
+        "pdf.line.p1.0019"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0006",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "中医病因学说强调\"正气存内，邪不可干\"，认为疾病的发生是正邪相争的结果，\n正气不足是发病的内在根据，邪气侵袭是发病的重要条件。这一观点对疾病的预防和\n治疗具有重要的指导意义。中医养生强调扶助正气，如调养脾胃以资气血生化之源，\n益肾填精以固先天之本，调畅情志以维护气机平和。",
+      "text_tail": "中医病因学说强调\"正气存内，邪不可干\"，认为疾病的发生是正邪相争的结果，\n正气不足是发病的内在根据，邪气侵袭是发病的重要条件。这一观点对疾病的预防和\n治疗具有重要的指导意义。中医养生强调扶助正气，如调养脾胃以资气血生化之源，\n益肾填精以固先天之本，调畅情志以维护气机平和。",
+      "reading_order": 6,
+      "bbox_image_px": [
+        150.303,
+        1047.185,
+        1075.887,
+        1195.89
+      ],
+      "source_refs": [
+        "pdf.line.p1.0020",
+        "pdf.line.p1.0021",
+        "pdf.line.p1.0022",
+        "pdf.line.p1.0023"
+      ]
+    }
+  ]
+}

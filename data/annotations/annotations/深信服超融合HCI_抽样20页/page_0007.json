@@ -1,0 +1,437 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "深信服超融合HCI_抽样20页",
+  "page": 7,
+  "annotator": "anonymous",
+  "revision": 4,
+  "updated_at": "2026-10-26T07:16:15+00:00",
+  "base_signature_at_write": "042eee621806bff0",
+  "signature": "9fc9a5a2b2dde140",
+  "chain_blocks": 8,
+  "annotated_blocks": 8,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p7.0003",
+      "at": "2026-10-26T06:17:07+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p7.0006",
+      "at": "2026-10-26T06:22:18+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p7.0003",
+      "at": "2026-10-26T06:22:23+00:00",
+      "fields": [
+        "cross_page_table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p7.0004",
+      "at": "2026-10-26T07:16:15+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p7.0001",
+      "type": "header",
+      "text": "深信服_超融合HCI_HCI 6.11.1_安装部署",
+      "bbox_image_px": [
+        36,
+        9,
+        450,
+        42
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        36.0,
+        9.0,
+        450.0,
+        42.0
+      ],
+      "bbox_normalized": [
+        0.02177858,
+        0.0038478,
+        0.2722323,
+        0.01795639
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0002",
+      "type": "header",
+      "text": "密级：公开",
+      "bbox_image_px": [
+        1494,
+        9,
+        1613,
+        40
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1494.0,
+        9.0,
+        1613.0,
+        40.0
+      ],
+      "bbox_normalized": [
+        0.90381125,
+        0.0038478,
+        0.97580157,
+        0.01710133
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0003",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>深信服虚拟网络设备模板</td><td>深信服技术支持 - 超融合 HCI - 软件 - 虚拟网络设备模板</td></tr><tr><td>操作系统镜像</td><td>自行获取</td></tr><tr><td>Chrome、UltraISO、MD5</td><td>自行获取</td></tr></table>",
+      "bbox_image_px": [
+        98,
+        94,
+        1551,
+        430
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "html": "<table border=\"1\"><tr><td>深信服虚拟网络设备模板</td><td>深信服技术支持 - 超融合 HCI - 软件 - 虚拟网络设备模板</td></tr><tr><td>操作系统镜像</td><td>自行获取</td></tr><tr><td>Chrome、UltraISO、MD5</td><td>自行获取</td></tr></table>",
+      "cross_page_table": {
+        "continues_block_id": "candidate.block.p6.0016",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        98.0,
+        94.0,
+        1551.0,
+        430.0
+      ],
+      "bbox_normalized": [
+        0.05928615,
+        0.04018811,
+        0.93829401,
+        0.18383925
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0004",
+      "type": "title",
+      "text": "超融合集群配置要求",
+      "bbox_image_px": [
+        94,
+        465,
+        410,
+        508
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "level": 4,
+      "bbox_pdf_pt": [
+        94.0,
+        465.0,
+        410.0,
+        508.0
+      ],
+      "bbox_normalized": [
+        0.0568663,
+        0.19880291,
+        0.24803388,
+        0.21718683
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0005",
+      "type": "table_caption",
+      "text": "表3 超融合硬件配置要求",
+      "bbox_image_px": [
+        162,
+        550,
+        489,
+        587
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "parent_id": "candidate.block.p7.0006",
+      "bbox_pdf_pt": [
+        162.0,
+        550.0,
+        489.0,
+        587.0
+      ],
+      "bbox_normalized": [
+        0.09800363,
+        0.23514322,
+        0.29582577,
+        0.25096195
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0006",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>名称</td><td>项目</td><td>建议值</td><td>注意事项</td></tr><tr><td rowspan=\"5\">服务器</td><td>RAID卡</td><td>1. 必须支持直通(JBOD、NON-RAID)模式。2. 缓存盘和数据盘必须配置成直通模式。3. 支持 RAID1。(第三方服务系统盘使用)4. 使用 aDeploy 工具对 RAID 卡、RAID 卡固件进行兼容性检测,不满足要求的硬件将不被允许加入到虚拟存储中。</td><td>缓存盘和数据盘禁止使用 RAID0 模式。</td></tr><tr><td>CPU</td><td>支持 X86、ARM、C86 架构,详情可查询“兼容性平台”。</td><td>-</td></tr><tr><td>内存</td><td>内存不低于 64G。</td><td>禁止内存小于 32 的主机三个全开 aSAN/aNET/aSV。</td></tr><tr><td>系统盘</td><td>1. 系统盘推荐使用企业级硬盘。2. 容量不低于 128G。3. 第三方服务使用两块盘做成 RAID1。</td><td>1. 禁止服务器系统盘部署单盘 RAID0。2. 禁止使用 SD 卡做超融合的系统盘,不能使用的原因是其可靠性、性能、稳定性方面存在问题。</td></tr><tr><td>数据盘</td><td>分布式存储使用 SSD 作为缓存盘。SATA (也可以是 SAS)作为数据盘。SSD:HDD 容量比越高,整体性能越好。使用 aDeploy 工具对 SSD 固件进行</td><td>1. 禁止使用非企业级 HDD 盘。2. 禁止使用 7200 转以下 HDD 硬盘。3. 禁止使用小于 600G 硬盘作为数据盘。(推荐 4T 以上)4. 禁止使用 4Kn 盘(低于 6.2.0 的版本或者 2 主机 vs 集群,6.2.0 开始 VS 支持 4kn 盘)。5. 禁止缓存盘 SSD/ 数据盘 HDD 容</td></tr></table>",
+      "bbox_image_px": [
+        98,
+        617,
+        1577,
+        2255
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "html": "<table border=\"1\"><tr><td>名称</td><td>项目</td><td>建议值</td><td>注意事项</td></tr><tr><td rowspan=\"5\">服务器</td><td>RAID卡</td><td>1. 必须支持直通(JBOD、NON-RAID)模式。2. 缓存盘和数据盘必须配置成直通模式。3. 支持 RAID1。(第三方服务系统盘使用)4. 使用 aDeploy 工具对 RAID 卡、RAID 卡固件进行兼容性检测,不满足要求的硬件将不被允许加入到虚拟存储中。</td><td>缓存盘和数据盘禁止使用 RAID0 模式。</td></tr><tr><td>CPU</td><td>支持 X86、ARM、C86 架构,详情可查询“兼容性平台”。</td><td>-</td></tr><tr><td>内存</td><td>内存不低于 64G。</td><td>禁止内存小于 32 的主机三个全开 aSAN/aNET/aSV。</td></tr><tr><td>系统盘</td><td>1. 系统盘推荐使用企业级硬盘。2. 容量不低于 128G。3. 第三方服务使用两块盘做成 RAID1。</td><td>1. 禁止服务器系统盘部署单盘 RAID0。2. 禁止使用 SD 卡做超融合的系统盘,不能使用的原因是其可靠性、性能、稳定性方面存在问题。</td></tr><tr><td>数据盘</td><td>分布式存储使用 SSD 作为缓存盘。SATA (也可以是 SAS)作为数据盘。SSD:HDD 容量比越高,整体性能越好。使用 aDeploy 工具对 SSD 固件进行</td><td>1. 禁止使用非企业级 HDD 盘。2. 禁止使用 7200 转以下 HDD 硬盘。3. 禁止使用小于 600G 硬盘作为数据盘。(推荐 4T 以上)4. 禁止使用 4Kn 盘(低于 6.2.0 的版本或者 2 主机 vs 集群,6.2.0 开始 VS 支持 4kn 盘)。5. 禁止缓存盘 SSD/ 数据盘 HDD 容</td></tr></table>",
+      "bbox_pdf_pt": [
+        98.0,
+        617.0,
+        1577.0,
+        2255.0
+      ],
+      "bbox_normalized": [
+        0.05928615,
+        0.26378794,
+        0.95402299,
+        0.96408722
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0007",
+      "type": "footer",
+      "text": "版权所有：深信服科技股份有限公司",
+      "bbox_image_px": [
+        38,
+        2266,
+        398,
+        2297
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        38.0,
+        2266.0,
+        398.0,
+        2297.0
+      ],
+      "bbox_normalized": [
+        0.02298851,
+        0.96879008,
+        0.24077435,
+        0.98204361
+      ]
+    },
+    {
+      "block_id": "candidate.block.p7.0008",
+      "type": "page_number",
+      "text": "第7页",
+      "bbox_image_px": [
+        1551,
+        2266,
+        1613,
+        2297
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        1551.0,
+        2266.0,
+        1613.0,
+        2297.0
+      ],
+      "bbox_normalized": [
+        0.93829401,
+        0.96879008,
+        0.97580157,
+        0.98204361
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p7.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p7.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

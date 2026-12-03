@@ -1,0 +1,868 @@
+{
+  "status": "PASS",
+  "sample_id": "rd_082c267c48af",
+  "page": 1,
+  "task_count": 2,
+  "trace_count": 2,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_082c267c48af",
+    "page": 1,
+    "revision": 2,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p1.0000",
+        "type": "title",
+        "bbox_image_px": [
+          321.236,
+          203.941,
+          947.156,
+          258.191
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.line.p1.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0000",
+          "paddle.block.p1.0000"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "张掖市大风蓝色预警提示 ",
+        "level": 1,
+        "bbox_pdf_pt": [
+          154.1001,
+          97.8917,
+          454.3601,
+          123.9317
+        ],
+        "bbox_normalized": [
+          0.25885254,
+          0.11627195,
+          0.76321998,
+          0.14720125
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0001",
+        "type": "text",
+        "bbox_image_px": [
+          865.481,
+          282.767,
+          1059.14,
+          310.442
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p1.0001"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0001",
+          "paddle.block.p1.0001"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "流水号：2026022",
+        "bbox_pdf_pt": [
+          415.1798,
+          135.7282,
+          508.08,
+          149.0122
+        ],
+        "bbox_normalized": [
+          0.69740612,
+          0.16121266,
+          0.85345689,
+          0.17699088
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0009",
+        "type": "image",
+        "bbox_image_px": [
+          331.347,
+          354.0,
+          434.0,
+          456.04
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.image.p1.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0003",
+          "paddle.block.p1.0004"
+        ],
+        "type_candidates": [
+          "image"
+        ],
+        "issues": [],
+        "bbox_pdf_pt": [
+          158.9504,
+          169.92,
+          208.1941,
+          218.8992
+        ],
+        "bbox_normalized": [
+          0.267,
+          0.2018244,
+          0.34971797,
+          0.26
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0002",
+        "type": "title",
+        "bbox_image_px": [
+          187.663,
+          430.666,
+          334.236,
+          459.916
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.line.p1.0002"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0002",
+          "paddle.block.p1.0002"
+        ],
+        "type_candidates": [
+          "text",
+          "title"
+        ],
+        "issues": [],
+        "text": "预警信号：",
+        "level": 2,
+        "bbox_pdf_pt": [
+          90.0238,
+          206.7197,
+          160.3363,
+          220.7597
+        ],
+        "bbox_normalized": [
+          0.15121918,
+          0.24553364,
+          0.26932796,
+          0.26220981
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0004",
+        "type": "text",
+        "bbox_image_px": [
+          187.663,
+          525.478,
+          1054.069,
+          749.728
+        ],
+        "reading_order": 4,
+        "source_refs": [
+          "pdf.line.p1.0003",
+          "pdf.line.p1.0004",
+          "pdf.line.p1.0005",
+          "pdf.line.p1.0006"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0004",
+          "paddle.block.p1.0003"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "张掖市气象台2026 年04 月15 日09 时27 分发布大风蓝色预警\n提示：预计今天下午至夜间，甘州、高台、临泽、山丹、民乐、肃南\n将出现5-6 级西北风，阵风可达7-8 级，并伴有沙尘天气，请注意防\n范。 ",
+        "bbox_pdf_pt": [
+          90.0238,
+          252.2294,
+          505.6474,
+          359.8694
+        ],
+        "bbox_normalized": [
+          0.15121918,
+          0.29958837,
+          0.84937067,
+          0.427439
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0006",
+        "type": "text",
+        "bbox_image_px": [
+          245.94,
+          785.478,
+          873.361,
+          814.728
+        ],
+        "reading_order": 5,
+        "source_refs": [
+          "pdf.line.p1.0007"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0005",
+          "paddle.block.p1.0005"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "具体预警请关注各县（区）气象灾害预警信号。 ",
+        "bbox_pdf_pt": [
+          117.9799,
+          377.0294,
+          418.9599,
+          391.0694
+        ],
+        "bbox_normalized": [
+          0.19817889,
+          0.44782098,
+          0.70375584,
+          0.46449715
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0007",
+        "type": "text",
+        "bbox_image_px": [
+          187.663,
+          850.52,
+          290.092,
+          879.77
+        ],
+        "reading_order": 6,
+        "source_refs": [
+          "pdf.line.p1.0008"
+        ],
+        "support_refs": [
+          "paddle.block.p1.0006"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "图片： ",
+        "bbox_pdf_pt": [
+          90.0238,
+          408.2496,
+          139.16,
+          422.2896
+        ],
+        "bbox_normalized": [
+          0.15121918,
+          0.48490308,
+          0.23375665,
+          0.50157925
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0010",
+        "type": "image",
+        "bbox_image_px": [
+          220.237,
+          897.396,
+          1099.31,
+          1515.0
+        ],
+        "reading_order": 7,
+        "source_refs": [
+          "pdf.image.p1.0001"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0006",
+          "paddle.block.p1.0007"
+        ],
+        "type_candidates": [
+          "image"
+        ],
+        "issues": [],
+        "bbox_pdf_pt": [
+          105.6499,
+          430.7501,
+          527.3499,
+          727.2
+        ],
+        "bbox_normalized": [
+          0.17746737,
+          0.51162828,
+          0.88582595,
+          0.86374002
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0008",
+        "type": "text",
+        "bbox_image_px": [
+          231.432,
+          1565.624,
+          391.966,
+          1594.874
+        ],
+        "reading_order": 8,
+        "source_refs": [
+          "pdf.line.p1.0009"
+        ],
+        "support_refs": [
+          "paddle.block.p1.0008"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "防御指南： ",
+        "bbox_pdf_pt": [
+          111.0202,
+          751.4995,
+          188.03,
+          765.5395
+        ],
+        "bbox_normalized": [
+          0.18648832,
+          0.89260205,
+          0.3158469,
+          0.90927822
+        ]
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p1.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0000",
+            "evidence_refs": [
+              "pdf.line.p1.0000"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0000"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_heading_sequence",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          }
+        },
+        "candidate.block.p1.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0001",
+              "paddle.block.p1.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0001",
+            "evidence_refs": [
+              "pdf.line.p1.0001"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0001"
+            ]
+          }
+        },
+        "candidate.block.p1.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_alignment_review",
+            "evidence_refs": [
+              "pdf.line.p1.0002",
+              "mineru.block.p1.0002",
+              "paddle.block.p1.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0002",
+            "evidence_refs": [
+              "pdf.line.p1.0002"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0002"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_alignment_review",
+            "evidence_refs": [
+              "pdf.line.p1.0002",
+              "mineru.block.p1.0002",
+              "paddle.block.p1.0002"
+            ]
+          },
+          "unanchored_text_inside_anchored": {
+            "status": "PASS",
+            "method": "pdf_line_region_ownership",
+            "evidence_refs": [
+              "pdf.line.p1.0002"
+            ]
+          }
+        },
+        "candidate.block.p1.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p1.0003",
+              "pdf.line.p1.0004",
+              "pdf.line.p1.0005",
+              "pdf.line.p1.0006",
+              "mineru.block.p1.0004"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0004",
+            "evidence_refs": [
+              "pdf.line.p1.0003",
+              "pdf.line.p1.0004",
+              "pdf.line.p1.0005",
+              "pdf.line.p1.0006"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0003",
+              "pdf.line.p1.0004",
+              "pdf.line.p1.0005",
+              "pdf.line.p1.0006"
+            ]
+          },
+          "unanchored_text_inside_anchored": {
+            "status": "PASS",
+            "method": "pdf_line_region_ownership",
+            "evidence_refs": [
+              "pdf.line.p1.0003",
+              "pdf.line.p1.0004",
+              "pdf.line.p1.0005",
+              "pdf.line.p1.0006"
+            ]
+          }
+        },
+        "candidate.block.p1.0006": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0005",
+              "paddle.block.p1.0005"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0005",
+            "evidence_refs": [
+              "pdf.line.p1.0007"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0007"
+            ]
+          }
+        },
+        "candidate.block.p1.0007": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_alignment_review",
+            "evidence_refs": [
+              "pdf.line.p1.0008",
+              "paddle.block.p1.0006"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "paddle.block.p1.0006",
+            "evidence_refs": [
+              "pdf.line.p1.0008"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0008"
+            ]
+          }
+        },
+        "candidate.block.p1.0008": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p1.0009",
+              "paddle.block.p1.0008"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "paddle.block.p1.0008",
+            "evidence_refs": [
+              "pdf.line.p1.0009"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0009"
+            ]
+          }
+        },
+        "candidate.block.p1.0009": {
+          "type": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p1.0000",
+              "mineru.block.p1.0003",
+              "paddle.block.p1.0004"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_image_object_model_consensus_trim",
+            "evidence_refs": [
+              "pdf.image.p1.0000",
+              "mineru.block.p1.0003",
+              "paddle.block.p1.0004"
+            ]
+          }
+        },
+        "candidate.block.p1.0010": {
+          "type": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p1.0001",
+              "mineru.block.p1.0006",
+              "paddle.block.p1.0007"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_image_object",
+            "evidence_refs": [
+              "pdf.image.p1.0001",
+              "mineru.block.p1.0006",
+              "paddle.block.p1.0007"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [
+      {
+        "task_id": "rd_082c267c48af.p1.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p1.0000",
+            "type": "title",
+            "level": 1,
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0002",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p1.0002",
+              "mineru.block.p1.0002"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0004",
+            "type": "text",
+            "evidence_refs": [
+              "pdf.line.p1.0003",
+              "pdf.line.p1.0004",
+              "pdf.line.p1.0005",
+              "pdf.line.p1.0006",
+              "mineru.block.p1.0004"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0007",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p1.0008",
+              "paddle.block.p1.0006"
+            ]
+          }
+        ],
+        "unresolved": []
+      },
+      {
+        "task_id": "rd_082c267c48af.p1.semantic.2",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p1.0008",
+            "type": "text",
+            "evidence_refs": [
+              "pdf.line.p1.0009",
+              "paddle.block.p1.0008"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "PASS",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 0,
+    "unresolved_fields": [],
+    "required_evidence": 12,
+    "claimed_required_evidence": 12,
+    "errors": []
+  },
+  "input_sha256": "8fe647a94d681a5d5d6e3daff85c6903ff289b6a019c9286c0ed7287b845ea01",
+  "first_pass_title_context": {
+    "confirmed": [
+      {
+        "block_id": "candidate.block.p1.0000",
+        "page": 1,
+        "text": "张掖市大风蓝色预警提示 ",
+        "level": 1,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0002",
+        "page": 1,
+        "text": "预警信号：",
+        "level": 2,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0007",
+        "page": 1,
+        "text": "图片： ",
+        "level": 2,
+        "status": "provisional_model_decision"
+      }
+    ],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p1.0001",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "流水号：2026022",
+      "text_tail": "流水号：2026022",
+      "reading_order": 1,
+      "bbox_image_px": [
+        865.481,
+        282.767,
+        1059.14,
+        310.442
+      ],
+      "source_refs": [
+        "pdf.line.p1.0001"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0009",
+      "type": "image",
+      "type_candidates": [
+        "image"
+      ],
+      "level": null,
+      "text": "",
+      "text_tail": "",
+      "reading_order": 2,
+      "bbox_image_px": [
+        331.347,
+        354.0,
+        434.0,
+        456.04
+      ],
+      "source_refs": [
+        "pdf.image.p1.0000"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0002",
+      "type": "title",
+      "type_candidates": [
+        "text",
+        "title"
+      ],
+      "level": 2,
+      "text": "预警信号：",
+      "text_tail": "预警信号：",
+      "reading_order": 3,
+      "bbox_image_px": [
+        187.663,
+        430.666,
+        334.236,
+        459.916
+      ],
+      "source_refs": [
+        "pdf.line.p1.0002"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0004",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "张掖市气象台2026 年04 月15 日09 时27 分发布大风蓝色预警\n提示：预计今天下午至夜间，甘州、高台、临泽、山丹、民乐、肃南\n将出现5-6 级西北风，阵风可达7-8 级，并伴有沙尘天气，请注意防\n范。 ",
+      "text_tail": "张掖市气象台2026 年04 月15 日09 时27 分发布大风蓝色预警\n提示：预计今天下午至夜间，甘州、高台、临泽、山丹、民乐、肃南\n将出现5-6 级西北风，阵风可达7-8 级，并伴有沙尘天气，请注意防\n范。 ",
+      "reading_order": 4,
+      "bbox_image_px": [
+        187.663,
+        525.478,
+        1054.069,
+        749.728
+      ],
+      "source_refs": [
+        "pdf.line.p1.0003",
+        "pdf.line.p1.0004",
+        "pdf.line.p1.0005",
+        "pdf.line.p1.0006"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0006",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "具体预警请关注各县（区）气象灾害预警信号。 ",
+      "text_tail": "具体预警请关注各县（区）气象灾害预警信号。 ",
+      "reading_order": 5,
+      "bbox_image_px": [
+        245.94,
+        785.478,
+        873.361,
+        814.728
+      ],
+      "source_refs": [
+        "pdf.line.p1.0007"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0007",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 2,
+      "text": "图片： ",
+      "text_tail": "图片： ",
+      "reading_order": 6,
+      "bbox_image_px": [
+        187.663,
+        850.52,
+        290.092,
+        879.77
+      ],
+      "source_refs": [
+        "pdf.line.p1.0008"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0010",
+      "type": "image",
+      "type_candidates": [
+        "image"
+      ],
+      "level": null,
+      "text": "",
+      "text_tail": "",
+      "reading_order": 7,
+      "bbox_image_px": [
+        220.237,
+        897.396,
+        1099.31,
+        1515.0
+      ],
+      "source_refs": [
+        "pdf.image.p1.0001"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0008",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "防御指南： ",
+      "text_tail": "防御指南： ",
+      "reading_order": 8,
+      "bbox_image_px": [
+        231.432,
+        1565.624,
+        391.966,
+        1594.874
+      ],
+      "source_refs": [
+        "pdf.line.p1.0009"
+      ]
+    }
+  ]
+}

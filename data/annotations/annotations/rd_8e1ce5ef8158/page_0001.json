@@ -1,0 +1,858 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "标注_batch1",
+  "sample_id": "rd_8e1ce5ef8158",
+  "page": 1,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-20T07:54:58+00:00",
+  "base_signature_at_write": "da60d68136a2eb00",
+  "signature": "da60d68136a2eb00",
+  "chain_blocks": 13,
+  "annotated_blocks": 13,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0009",
+      "at": "2026-10-20T07:54:58+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p1.0000",
+      "type": "title",
+      "bbox_image_px": [
+        187.708,
+        200.979,
+        1062.708,
+        270.446
+      ],
+      "reading_order": 0,
+      "source_refs": [
+        "pdf.line.p1.0000",
+        "pdf.line.p1.0001"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0000",
+        "paddle.block.p1.0000"
+      ],
+      "type_candidates": [
+        "title"
+      ],
+      "issues": [],
+      "text": "省财政厅关于确定光谷联交所为全省国有金融企业增资扩股产权交易\n定点机构的通知",
+      "level": 1,
+      "bbox_pdf_pt": [
+        90.0998,
+        96.4699,
+        510.0998,
+        129.8141
+      ],
+      "bbox_normalized": [
+        0.14722196,
+        0.12180545,
+        0.83349647,
+        0.16390667
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0001",
+      "type": "text",
+      "bbox_image_px": [
+        187.708,
+        329.358,
+        472.219,
+        356.01
+      ],
+      "reading_order": 1,
+      "source_refs": [
+        "pdf.line.p1.0002"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0001",
+        "paddle.block.p1.0001"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "**发布日期**: 2020-01-21",
+      "bbox_pdf_pt": [
+        90.0998,
+        158.0918,
+        226.6651,
+        170.8848
+      ],
+      "bbox_normalized": [
+        0.14722196,
+        0.19961091,
+        0.37036784,
+        0.21576364
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0002",
+      "type": "text",
+      "bbox_image_px": [
+        187.708,
+        380.817,
+        530.208,
+        407.469
+      ],
+      "reading_order": 2,
+      "source_refs": [
+        "pdf.line.p1.0003"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0002",
+        "paddle.block.p1.0002"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "我所召开2023 年度工会工作会议",
+      "bbox_pdf_pt": [
+        90.0998,
+        182.7922,
+        254.4998,
+        195.5851
+      ],
+      "bbox_normalized": [
+        0.14722196,
+        0.23079818,
+        0.41584941,
+        0.24695091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0003",
+      "type": "text",
+      "bbox_image_px": [
+        187.708,
+        432.275,
+        754.117,
+        458.927
+      ],
+      "reading_order": 3,
+      "source_refs": [
+        "pdf.line.p1.0004",
+        "pdf.line.p1.0005",
+        "pdf.line.p1.0006",
+        "pdf.line.p1.0007"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0003",
+        "paddle.block.p1.0003"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "《武汉加油！致敬最美逆行者!\n——\n》\n第一党支部辜临春",
+      "bbox_pdf_pt": [
+        90.0998,
+        207.492,
+        361.9762,
+        220.285
+      ],
+      "bbox_normalized": [
+        0.14722196,
+        0.26198485,
+        0.59146431,
+        0.27813758
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0004",
+      "type": "text",
+      "bbox_image_px": [
+        187.708,
+        484.49,
+        875.208,
+        508.46
+      ],
+      "reading_order": 4,
+      "source_refs": [
+        "pdf.line.p1.0008"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0004",
+        "paddle.block.p1.0004"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "光谷联交所党委召开深入贯彻中央八项规定精神学习教育动员部署会",
+      "bbox_pdf_pt": [
+        90.0998,
+        232.5552,
+        420.0998,
+        244.0608
+      ],
+      "bbox_normalized": [
+        0.14722196,
+        0.2936303,
+        0.68643765,
+        0.30815758
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0005",
+      "type": "text",
+      "bbox_image_px": [
+        187.708,
+        535.192,
+        463.167,
+        561.844
+      ],
+      "reading_order": 5,
+      "source_refs": [
+        "pdf.line.p1.0009",
+        "pdf.line.p1.0010",
+        "pdf.line.p1.0011"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0005",
+        "paddle.block.p1.0005"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "职工群众微心愿征集邮箱“”",
+      "bbox_pdf_pt": [
+        90.0998,
+        256.8922,
+        222.3202,
+        269.6851
+      ],
+      "bbox_normalized": [
+        0.14722196,
+        0.32435879,
+        0.36326824,
+        0.34051152
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0006",
+      "type": "text",
+      "bbox_image_px": [
+        187.708,
+        586.65,
+        309.992,
+        613.302
+      ],
+      "reading_order": 6,
+      "source_refs": [
+        "pdf.line.p1.0012"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0006",
+        "paddle.block.p1.0006"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "短信验证码:",
+      "bbox_pdf_pt": [
+        90.0998,
+        281.592,
+        148.7962,
+        294.385
+      ],
+      "bbox_normalized": [
+        0.14722196,
+        0.35554545,
+        0.24313098,
+        0.37169818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0007",
+      "type": "text",
+      "bbox_image_px": [
+        187.708,
+        638.108,
+        309.992,
+        664.76
+      ],
+      "reading_order": 7,
+      "source_refs": [
+        "pdf.line.p1.0013"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0007",
+        "paddle.block.p1.0007"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "图形验证码:",
+      "bbox_pdf_pt": [
+        90.0998,
+        306.2918,
+        148.7962,
+        319.0848
+      ],
+      "bbox_normalized": [
+        0.14722196,
+        0.38673212,
+        0.24313098,
+        0.40288485
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0008",
+      "type": "text",
+      "bbox_image_px": [
+        187.708,
+        689.567,
+        419.121,
+        716.219
+      ],
+      "reading_order": 8,
+      "source_refs": [
+        "pdf.line.p1.0014"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0008",
+        "paddle.block.p1.0008"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "发布日期:2020-01-21",
+      "bbox_pdf_pt": [
+        90.0998,
+        330.9922,
+        201.1781,
+        343.7851
+      ],
+      "bbox_normalized": [
+        0.14722196,
+        0.41791939,
+        0.32872235,
+        0.43407212
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0009",
+      "type": "text",
+      "bbox_image_px": [
+        187.708,
+        741.781,
+        1081.458,
+        796.377
+      ],
+      "reading_order": 9,
+      "source_refs": [
+        "pdf.line.p1.0015",
+        "pdf.line.p1.0016"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0009",
+        "paddle.block.p1.0009"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "上一篇：关于公示具有承办中央管理金融企业国有产权交易能力的产权交易机构名单的通\n知",
+      "cross_page_text": {
+        "status": "PASS",
+        "method": "manual_annotation_link",
+        "continues_block_id": null,
+        "continued_by_block_id": null
+      },
+      "bbox_pdf_pt": [
+        90.0998,
+        356.0549,
+        519.0998,
+        382.261
+      ],
+      "bbox_normalized": [
+        0.14722196,
+        0.44956424,
+        0.84820235,
+        0.48265273
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0010",
+      "type": "text",
+      "bbox_image_px": [
+        187.708,
+        823.865,
+        623.125,
+        847.835
+      ],
+      "reading_order": 10,
+      "source_refs": [
+        "pdf.line.p1.0017"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0010",
+        "paddle.block.p1.0010"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "下一篇：金融企业非上市国有产权交易规则",
+      "bbox_pdf_pt": [
+        90.0998,
+        395.4552,
+        299.1,
+        406.9608
+      ],
+      "bbox_normalized": [
+        0.14722196,
+        0.49931212,
+        0.48872549,
+        0.51383939
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0011",
+      "type": "text",
+      "bbox_image_px": [
+        187.708,
+        874.567,
+        470.417,
+        901.219
+      ],
+      "reading_order": 11,
+      "source_refs": [
+        "pdf.line.p1.0018"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0011",
+        "paddle.block.p1.0011"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "027-67885688（服务台）",
+      "bbox_pdf_pt": [
+        90.0998,
+        419.7922,
+        225.8002,
+        432.5851
+      ],
+      "bbox_normalized": [
+        0.14722196,
+        0.53004061,
+        0.36895451,
+        0.54619333
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0012",
+      "type": "text",
+      "bbox_image_px": [
+        187.708,
+        926.025,
+        470.417,
+        952.677
+      ],
+      "reading_order": 12,
+      "source_refs": [
+        "pdf.line.p1.0019"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0012",
+        "paddle.block.p1.0012"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "027-67885696（办公室）",
+      "bbox_pdf_pt": [
+        90.0998,
+        444.492,
+        225.8002,
+        457.285
+      ],
+      "bbox_normalized": [
+        0.14722196,
+        0.56122727,
+        0.36895451,
+        0.57738
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p1.0000": {
+        "type": {
+          "status": "PASS",
+          "method": "semantic_task",
+          "evidence_refs": [
+            "pdf.line.p1.0000",
+            "pdf.line.p1.0001",
+            "mineru.block.p1.0000",
+            "paddle.block.p1.0000"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0000",
+          "evidence_refs": [
+            "pdf.line.p1.0000",
+            "pdf.line.p1.0001"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0000",
+            "pdf.line.p1.0001"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "document_heading_sequence",
+          "evidence_refs": [
+            "pdf.line.p1.0000",
+            "pdf.line.p1.0001",
+            "mineru.block.p1.0000",
+            "paddle.block.p1.0000"
+          ]
+        }
+      },
+      "candidate.block.p1.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0001",
+            "paddle.block.p1.0001"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "paddle.block.p1.0001",
+          "evidence_refs": [
+            "pdf.line.p1.0002"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0002"
+          ]
+        }
+      },
+      "candidate.block.p1.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0002",
+            "paddle.block.p1.0002"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0002",
+          "evidence_refs": [
+            "pdf.line.p1.0003"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0003"
+          ]
+        }
+      },
+      "candidate.block.p1.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0003",
+            "paddle.block.p1.0003"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0003",
+          "evidence_refs": [
+            "pdf.line.p1.0004",
+            "pdf.line.p1.0005",
+            "pdf.line.p1.0006",
+            "pdf.line.p1.0007"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0004",
+            "pdf.line.p1.0005",
+            "pdf.line.p1.0006",
+            "pdf.line.p1.0007"
+          ]
+        }
+      },
+      "candidate.block.p1.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0004",
+            "paddle.block.p1.0004"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0004",
+          "evidence_refs": [
+            "pdf.line.p1.0008"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0008"
+          ]
+        }
+      },
+      "candidate.block.p1.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0005",
+            "paddle.block.p1.0005"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "pdf_inline_fragment_union",
+          "evidence_refs": [
+            "pdf.line.p1.0009",
+            "pdf.line.p1.0010",
+            "pdf.line.p1.0011"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_inline_reading_flow",
+          "evidence_refs": [
+            "pdf.line.p1.0009",
+            "pdf.line.p1.0010",
+            "pdf.line.p1.0011"
+          ]
+        }
+      },
+      "candidate.block.p1.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0006",
+            "paddle.block.p1.0006"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0006",
+          "evidence_refs": [
+            "pdf.line.p1.0012"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0012"
+          ]
+        }
+      },
+      "candidate.block.p1.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0007",
+            "paddle.block.p1.0007"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0007",
+          "evidence_refs": [
+            "pdf.line.p1.0013"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0013"
+          ]
+        }
+      },
+      "candidate.block.p1.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0008",
+            "paddle.block.p1.0008"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0008",
+          "evidence_refs": [
+            "pdf.line.p1.0014"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0014"
+          ]
+        }
+      },
+      "candidate.block.p1.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0009",
+            "paddle.block.p1.0009"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0009",
+          "evidence_refs": [
+            "pdf.line.p1.0015",
+            "pdf.line.p1.0016"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0015",
+            "pdf.line.p1.0016"
+          ]
+        }
+      },
+      "candidate.block.p1.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0010",
+            "paddle.block.p1.0010"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0010",
+          "evidence_refs": [
+            "pdf.line.p1.0017"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0017"
+          ]
+        }
+      },
+      "candidate.block.p1.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0011",
+            "paddle.block.p1.0011"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0011",
+          "evidence_refs": [
+            "pdf.line.p1.0018"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0018"
+          ]
+        }
+      },
+      "candidate.block.p1.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0012",
+            "paddle.block.p1.0012"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0012",
+          "evidence_refs": [
+            "pdf.line.p1.0019"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0019"
+          ]
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

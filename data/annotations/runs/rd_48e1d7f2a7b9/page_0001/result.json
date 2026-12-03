@@ -1,0 +1,935 @@
+{
+  "status": "CHECK",
+  "sample_id": "rd_48e1d7f2a7b9",
+  "page": 1,
+  "task_count": 1,
+  "trace_count": 1,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_48e1d7f2a7b9",
+    "page": 1,
+    "revision": 1,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p1.0000",
+        "type": "title",
+        "bbox_image_px": [
+          276.737,
+          158.82,
+          964.671,
+          287.691
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.line.p1.0000",
+          "pdf.line.p1.0001"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0000",
+          "paddle.block.p1.0000"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "德宏职业学院与宁波职业技术大学\n校校合作框架协议",
+        "level": 1,
+        "bbox_pdf_pt": [
+          132.7499,
+          76.2309,
+          462.7498,
+          138.0867
+        ],
+        "bbox_normalized": [
+          0.22299517,
+          0.09054732,
+          0.7773336,
+          0.16401995
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0001",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          390.099,
+          860.852,
+          438.367
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p1.0002"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0001",
+          "paddle.block.p1.0001"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "甲方：德宏职业学院 （以下简称甲方）",
+        "bbox_pdf_pt": [
+          90.1,
+          187.2408,
+          412.9481,
+          210.4086
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.22240536,
+          0.69367607,
+          0.24992417
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0002",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          448.434,
+          462.133,
+          496.703
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p1.0003"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0002",
+          "paddle.block.p1.0002"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "法定代表人：何 超",
+        "bbox_pdf_pt": [
+          90.1,
+          215.2406,
+          221.6838,
+          238.4089
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.25566363,
+          0.37238759,
+          0.28318301
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0003",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          506.77,
+          751.412,
+          555.038
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.line.p1.0004"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0003",
+          "paddle.block.p1.0003"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "地 址：云南省德宏州芒市营水路11 号",
+        "bbox_pdf_pt": [
+          90.1,
+          243.2409,
+          360.4501,
+          266.4087
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.28892246,
+          0.60548912,
+          0.31644128
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0004",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          565.105,
+          883.787,
+          613.374
+        ],
+        "reading_order": 4,
+        "source_refs": [
+          "pdf.line.p1.0005"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0004",
+          "paddle.block.p1.0004"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "乙方：宁波职业技术大学 （以下简称乙方）",
+        "bbox_pdf_pt": [
+          90.1,
+          271.2407,
+          423.95,
+          294.4089
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.32218073,
+          0.71215713,
+          0.34970011
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0005",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          623.441,
+          488.016,
+          671.709
+        ],
+        "reading_order": 5,
+        "source_refs": [
+          "pdf.line.p1.0006"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0005",
+          "paddle.block.p1.0005"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "法定代表人：吴向鹏",
+        "bbox_pdf_pt": [
+          90.1,
+          299.2409,
+          234.0998,
+          322.4087
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.35543957,
+          0.39324416,
+          0.38295838
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0006",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          681.776,
+          972.802,
+          730.045
+        ],
+        "reading_order": 6,
+        "source_refs": [
+          "pdf.line.p1.0007"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0006",
+          "paddle.block.p1.0006"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "地 址：浙江省宁波市经济技术开发区庐山东路388 号",
+        "bbox_pdf_pt": [
+          90.1,
+          327.2407,
+          466.6502,
+          350.409
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.38869783,
+          0.78388558,
+          0.41621722
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0007",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          798.447,
+          1053.536,
+          1196.728
+        ],
+        "reading_order": 7,
+        "source_refs": [
+          "pdf.line.p1.0008",
+          "pdf.line.p1.0009",
+          "pdf.line.p1.0010",
+          "pdf.line.p1.0011",
+          "pdf.line.p1.0012",
+          "pdf.line.p1.0013",
+          "pdf.line.p1.0014"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0007",
+          "paddle.block.p1.0007"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "为深入贯彻落实国家关于深化现代职业教育体系建设\n改革的部署，积极响应教育部关于东西部职业院校协作帮\n扶的号召，充分发挥东部优质职业教育资源的辐射带动作\n用，推动区域职业教育协调发展。甲乙双方本着“育人为\n本、优势互补、资源共享、东西协作、共同发展”的原\n则，经友好协商，就校校合作相关事项达成如下协议，以\n资双方信守。",
+        "bbox_pdf_pt": [
+          90.1,
+          383.2408,
+          505.378,
+          574.4088
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.45521494,
+          0.84894118,
+          0.68228506
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0008",
+        "type": "title",
+        "bbox_image_px": [
+          254.536,
+          1206.795,
+          454.662,
+          1255.063
+        ],
+        "reading_order": 8,
+        "source_refs": [
+          "pdf.line.p1.0015"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0008",
+          "paddle.block.p1.0008"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "一、合作原则",
+        "level": 2,
+        "bbox_pdf_pt": [
+          122.1002,
+          579.2408,
+          218.1,
+          602.4086
+        ],
+        "bbox_normalized": [
+          0.20510556,
+          0.68802452,
+          0.36636745,
+          0.71554333
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0009",
+        "type": "text",
+        "bbox_image_px": [
+          187.827,
+          1265.13,
+          1053.582,
+          1546.74
+        ],
+        "reading_order": 9,
+        "source_refs": [
+          "pdf.line.p1.0016",
+          "pdf.line.p1.0017",
+          "pdf.line.p1.0018",
+          "pdf.line.p1.0019",
+          "pdf.line.p1.0020"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0009",
+          "paddle.block.p1.0009"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "坚持立德树人根本任务，聚焦技术技能人才培养质量\n提升；坚持实事求是、循序渐进，基于双方办学实际开展\n精准协作；坚持突出特色、互利共赢，充分依托甲方“双\n高”建设经验与本科层次办学优势，结合乙方区域产业特\n色与国门职教定位，构建紧密型、可持续发展的战略合作",
+        "bbox_pdf_pt": [
+          90.1,
+          607.2406,
+          505.4001,
+          742.4085
+        ],
+        "bbox_normalized": [
+          0.15135133,
+          0.72128278,
+          0.84897824,
+          0.8818358
+        ],
+        "cross_page_text": {
+          "continues_block_id": null,
+          "continued_by_block_id": "candidate.block.p2.0000",
+          "status": "PASS",
+          "method": "document_cross_page_text_flow_reverse"
+        }
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p1.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "pdf.line.p1.0001",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0000",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "pdf.line.p1.0001"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "pdf.line.p1.0001"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_heading_sequence",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "pdf.line.p1.0001",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          }
+        },
+        "candidate.block.p1.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0001",
+              "paddle.block.p1.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0001",
+            "evidence_refs": [
+              "pdf.line.p1.0002"
+            ]
+          },
+          "text": {
+            "status": "CHECK",
+            "method": "pdf_text_unusable_model_text_kept",
+            "evidence_refs": [
+              "pdf.line.p1.0002"
+            ]
+          }
+        },
+        "candidate.block.p1.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0002",
+              "paddle.block.p1.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0002",
+            "evidence_refs": [
+              "pdf.line.p1.0003"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0003"
+            ]
+          }
+        },
+        "candidate.block.p1.0003": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0003",
+              "paddle.block.p1.0003"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0003",
+            "evidence_refs": [
+              "pdf.line.p1.0004"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0004"
+            ]
+          }
+        },
+        "candidate.block.p1.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0004",
+              "paddle.block.p1.0004"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0004",
+            "evidence_refs": [
+              "pdf.line.p1.0005"
+            ]
+          },
+          "text": {
+            "status": "CHECK",
+            "method": "pdf_text_unusable_model_text_kept",
+            "evidence_refs": [
+              "pdf.line.p1.0005"
+            ]
+          }
+        },
+        "candidate.block.p1.0005": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0005",
+              "paddle.block.p1.0005"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0005",
+            "evidence_refs": [
+              "pdf.line.p1.0006"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0006"
+            ]
+          }
+        },
+        "candidate.block.p1.0006": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0006",
+              "paddle.block.p1.0006"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0006",
+            "evidence_refs": [
+              "pdf.line.p1.0007"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0007"
+            ]
+          }
+        },
+        "candidate.block.p1.0007": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0007",
+              "paddle.block.p1.0007"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0007",
+            "evidence_refs": [
+              "pdf.line.p1.0008",
+              "pdf.line.p1.0009",
+              "pdf.line.p1.0010",
+              "pdf.line.p1.0011",
+              "pdf.line.p1.0012",
+              "pdf.line.p1.0013",
+              "pdf.line.p1.0014"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0008",
+              "pdf.line.p1.0009",
+              "pdf.line.p1.0010",
+              "pdf.line.p1.0011",
+              "pdf.line.p1.0012",
+              "pdf.line.p1.0013",
+              "pdf.line.p1.0014"
+            ]
+          }
+        },
+        "candidate.block.p1.0008": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0015",
+              "mineru.block.p1.0008",
+              "paddle.block.p1.0008"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0008",
+            "evidence_refs": [
+              "pdf.line.p1.0015"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0015"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0015",
+              "mineru.block.p1.0008",
+              "paddle.block.p1.0008"
+            ]
+          }
+        },
+        "candidate.block.p1.0009": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0009",
+              "paddle.block.p1.0009"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0009",
+            "evidence_refs": [
+              "pdf.line.p1.0016",
+              "pdf.line.p1.0017",
+              "pdf.line.p1.0018",
+              "pdf.line.p1.0019",
+              "pdf.line.p1.0020"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0016",
+              "pdf.line.p1.0017",
+              "pdf.line.p1.0018",
+              "pdf.line.p1.0019",
+              "pdf.line.p1.0020"
+            ]
+          },
+          "cross_page_text": {
+            "status": "PASS",
+            "method": "document_cross_page_text_flow_reverse",
+            "evidence_refs": []
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [
+      {
+        "task_id": "rd_48e1d7f2a7b9.p1.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p1.0000",
+            "type": "title",
+            "level": 1,
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "pdf.line.p1.0001",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0008",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p1.0015",
+              "mineru.block.p1.0008",
+              "paddle.block.p1.0008"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "CHECK",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 2,
+    "unresolved_fields": [
+      {
+        "block_id": "candidate.block.p1.0001",
+        "field": "text",
+        "status": "CHECK"
+      },
+      {
+        "block_id": "candidate.block.p1.0004",
+        "field": "text",
+        "status": "CHECK"
+      }
+    ],
+    "required_evidence": 19,
+    "claimed_required_evidence": 19,
+    "errors": []
+  },
+  "input_sha256": "3e0ea0d489badc4c5b2be5d61cbbd9380d5d2f7d988b4ebac54dc3b29b65409d",
+  "first_pass_title_context": {
+    "confirmed": [
+      {
+        "block_id": "candidate.block.p1.0000",
+        "page": 1,
+        "text": "德宏职业学院与宁波职业技术大学\n校校合作框架协议",
+        "level": 1,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0008",
+        "page": 1,
+        "text": "一、合作原则",
+        "level": 2,
+        "status": "provisional_model_decision"
+      }
+    ],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p1.0002",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "法定代表人：何 超",
+      "text_tail": "法定代表人：何 超",
+      "reading_order": 2,
+      "bbox_image_px": [
+        187.827,
+        448.434,
+        462.133,
+        496.703
+      ],
+      "source_refs": [
+        "pdf.line.p1.0003"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0003",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "地 址：云南省德宏州芒市营水路11 号",
+      "text_tail": "地 址：云南省德宏州芒市营水路11 号",
+      "reading_order": 3,
+      "bbox_image_px": [
+        187.827,
+        506.77,
+        751.412,
+        555.038
+      ],
+      "source_refs": [
+        "pdf.line.p1.0004"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0004",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "乙方：宁波职业技术大学 （以下简称乙方）",
+      "text_tail": "乙方：宁波职业技术大学 （以下简称乙方）",
+      "reading_order": 4,
+      "bbox_image_px": [
+        187.827,
+        565.105,
+        883.787,
+        613.374
+      ],
+      "source_refs": [
+        "pdf.line.p1.0005"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0005",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "法定代表人：吴向鹏",
+      "text_tail": "法定代表人：吴向鹏",
+      "reading_order": 5,
+      "bbox_image_px": [
+        187.827,
+        623.441,
+        488.016,
+        671.709
+      ],
+      "source_refs": [
+        "pdf.line.p1.0006"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0006",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "地 址：浙江省宁波市经济技术开发区庐山东路388 号",
+      "text_tail": "地 址：浙江省宁波市经济技术开发区庐山东路388 号",
+      "reading_order": 6,
+      "bbox_image_px": [
+        187.827,
+        681.776,
+        972.802,
+        730.045
+      ],
+      "source_refs": [
+        "pdf.line.p1.0007"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0007",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "为深入贯彻落实国家关于深化现代职业教育体系建设\n改革的部署，积极响应教育部关于东西部职业院校协作帮\n扶的号召，充分发挥东部优质职业教育资源的辐射带动作\n用，推动区域职业教育协调发展。甲乙双方本着“育人为\n本、优势互补、资源共享、东西协作、共同发展”的原\n则，经友好协商，就校校合作相关事项达成如下协议，以\n资双方信守。",
+      "text_tail": "为深入贯彻落实国家关于深化现代职业教育体系建设\n改革的部署，积极响应教育部关于东西部职业院校协作帮\n扶的号召，充分发挥东部优质职业教育资源的辐射带动作\n用，推动区域职业教育协调发展。甲乙双方本着“育人为\n本、优势互补、资源共享、东西协作、共同发展”的原\n则，经友好协商，就校校合作相关事项达成如下协议，以\n资双方信守。",
+      "reading_order": 7,
+      "bbox_image_px": [
+        187.827,
+        798.447,
+        1053.536,
+        1196.728
+      ],
+      "source_refs": [
+        "pdf.line.p1.0008",
+        "pdf.line.p1.0009",
+        "pdf.line.p1.0010",
+        "pdf.line.p1.0011",
+        "pdf.line.p1.0012",
+        "pdf.line.p1.0013",
+        "pdf.line.p1.0014"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0008",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 2,
+      "text": "一、合作原则",
+      "text_tail": "一、合作原则",
+      "reading_order": 8,
+      "bbox_image_px": [
+        254.536,
+        1206.795,
+        454.662,
+        1255.063
+      ],
+      "source_refs": [
+        "pdf.line.p1.0015"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0009",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "坚持立德树人根本任务，聚焦技术技能人才培养质量\n提升；坚持实事求是、循序渐进，基于双方办学实际开展\n精准协作；坚持突出特色、互利共赢，充分依托甲方“双\n高”建设经验与本科层次办学优势，结合乙方区域产业特\n色与国门职教定位，构建紧密型、可持续发展的战略合作",
+      "text_tail": "坚持立德树人根本任务，聚焦技术技能人才培养质量\n提升；坚持实事求是、循序渐进，基于双方办学实际开展\n精准协作；坚持突出特色、互利共赢，充分依托甲方“双\n高”建设经验与本科层次办学优势，结合乙方区域产业特\n色与国门职教定位，构建紧密型、可持续发展的战略合作",
+      "reading_order": 9,
+      "bbox_image_px": [
+        187.827,
+        1265.13,
+        1053.582,
+        1546.74
+      ],
+      "source_refs": [
+        "pdf.line.p1.0016",
+        "pdf.line.p1.0017",
+        "pdf.line.p1.0018",
+        "pdf.line.p1.0019",
+        "pdf.line.p1.0020"
+      ]
+    }
+  ]
+}

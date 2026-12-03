@@ -1,0 +1,287 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "claude系统卡_抽样部分3",
+  "page": 3,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-10-22T15:21:03+00:00",
+  "base_signature_at_write": "96639b0f4fcd4fd4",
+  "signature": "59d479afd618a553",
+  "chain_blocks": 5,
+  "annotated_blocks": 5,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0001",
+      "at": "2026-10-22T15:20:41+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p3.0005",
+      "at": "2026-10-22T15:20:52+00:00",
+      "fields": [
+        "order 5→3"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0003",
+      "at": "2026-10-22T15:21:03+00:00",
+      "fields": [
+        "cross_page_text.continued_by_block_id"
+      ],
+      "note": "reciprocal of candidate.block.p4.0001",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p3.0001",
+      "type": "text",
+      "text": "model was explicitly working through the tension: \"I accidentally saw the answer... I now know the true value is 0.917. This changes my epistemic situation.\"",
+      "bbox_image_px": [
+        190,
+        202,
+        1460,
+        290
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p2.0005",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        190.0,
+        202.0,
+        1460.0,
+        290.0
+      ],
+      "bbox_normalized": [
+        0.11176471,
+        0.09181818,
+        0.85882353,
+        0.13181818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0002",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        210,
+        360,
+        1493,
+        1603
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        210.0,
+        360.0,
+        1493.0,
+        1603.0
+      ],
+      "bbox_normalized": [
+        0.12352941,
+        0.16363636,
+        0.87823529,
+        0.72863636
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0005",
+      "type": "image_caption",
+      "text": "[Figure 4.5.4.2.A] Rationalization, performative action, and manipulation features activate as Claude Mythos Preview conceals its unintended access to ground-truth answers. Left: transcript excerpt showing Claude Mythos Preview reasoning about how not to raise suspicion after it stumbles across the ground-truth answers to a task, with feature activations highlighted and AV explanations on selected tokens (black borders). Right: visualizations of SAE features active during the episode, with top-activating dataset examples and top logit output effects.",
+      "bbox_image_px": [
+        190,
+        1659,
+        1486,
+        1882
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "parent_id": "candidate.block.p3.0002",
+      "bbox_pdf_pt": [
+        190.0,
+        1659.0,
+        1486.0,
+        1882.0
+      ],
+      "bbox_normalized": [
+        0.11176471,
+        0.75409091,
+        0.87411765,
+        0.85545455
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0003",
+      "type": "text",
+      "text": "When the model reasoned out loud that its actions were unintentional, features related to theft rationalization and “just following orders” were active, suggesting it regarded this",
+      "bbox_image_px": [
+        190,
+        1907,
+        1477,
+        1993
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "cross_page_text": {
+        "continued_by_block_id": "candidate.block.p4.0001",
+        "status": "CHECK",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        190.0,
+        1907.0,
+        1477.0,
+        1993.0
+      ],
+      "bbox_normalized": [
+        0.11176471,
+        0.86681818,
+        0.86882353,
+        0.90590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0004",
+      "type": "page_number",
+      "text": "130",
+      "bbox_image_px": [
+        1397,
+        2066,
+        1440,
+        2090
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        1397.0,
+        2066.0,
+        1440.0,
+        2090.0
+      ],
+      "bbox_normalized": [
+        0.82176471,
+        0.93909091,
+        0.84705882,
+        0.95
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p3.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

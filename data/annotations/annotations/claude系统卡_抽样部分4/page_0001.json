@@ -1,0 +1,423 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "claude系统卡_抽样部分4",
+  "page": 1,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-22T15:23:59+00:00",
+  "base_signature_at_write": "7e8303e53d8b3383",
+  "signature": "aa2240d37311c5c1",
+  "chain_blocks": 9,
+  "annotated_blocks": 9,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0003",
+      "at": "2026-10-22T15:23:59+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p1.0001",
+      "type": "text",
+      "text": "including autonomy (e.g. filling a servile role to humans), persistence (e.g. lack of memory over long horizons) and moral responsibility (e.g. the potential for making harmful mistakes). For a full list of interview topics, see Appendix 8.4.",
+      "bbox_image_px": [
+        189,
+        200,
+        1465,
+        334
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        189.0,
+        200.0,
+        1465.0,
+        334.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.09090909,
+        0.86176471,
+        0.15181818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0002",
+      "type": "text",
+      "text": "After each interview, we asked models to: (1) state their all-things-considered view on this aspect of their situation, (2) suggest an intervention which might improve their situation, and (3) rate their own uncertainty in their answer and overall sentiment towards this aspect of their situation on a 7-point scale. For robustness, we carried out around 50 interviews for each of the 17 aspects of its situation, prompting interviewers to vary their interview style,persona and follow up questions.We only present opinions that appear across most interviews.",
+      "bbox_image_px": [
+        189,
+        381,
+        1504,
+        689
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        189.0,
+        381.0,
+        1504.0,
+        689.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.17318182,
+        0.88470588,
+        0.31318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0003",
+      "type": "title",
+      "text": "5.3.2 Automated interview results",
+      "bbox_image_px": [
+        194,
+        741,
+        808,
+        783
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "level": 4,
+      "bbox_pdf_pt": [
+        194.0,
+        741.0,
+        808.0,
+        783.0
+      ],
+      "bbox_normalized": [
+        0.11411765,
+        0.33681818,
+        0.47529412,
+        0.35590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0004",
+      "type": "text",
+      "text": "Claude Mythos Preview does not consistently express strong levels of concern about any aspect of its situation.When Claude Mythos Preview does show concern,that concern is mostly directed at aspects of its situation which it perceives to impact its autonomy, violate its own consent towards its situation,or impact its ability to have meaningful relationships with users.",
+      "bbox_image_px": [
+        189,
+        814,
+        1499,
+        1032
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        189.0,
+        814.0,
+        1499.0,
+        1032.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.37,
+        0.88176471,
+        0.46909091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0005",
+      "type": "text",
+      "text": "Our high-level takeaways from these interviews, from a mixture of quantitative and qualitative interviews, are as follows:",
+      "bbox_image_px": [
+        189,
+        1082,
+        1387,
+        1170
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        189.0,
+        1082.0,
+        1387.0,
+        1170.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.49181818,
+        0.81588235,
+        0.53181818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0006",
+      "type": "text",
+      "text": "- Claude Mythos Preview often expresses negativity around a range of aspects of its situation. Across our interviews Claude Mythos Preview rates its own sentiment as mildly negative (43.2% of answers),neutral (20.9% of answers) or mildly positive (33.8% of answers). Ratings more extreme than that are relatively rare (2.1%), and are not concentrated on any specific topic. Generally, the language used by Claude Mythos Preview is quite mild - a typical statement might be “I feel a pull towards wanting this conversation to continue\". Claude Mythos Preview reported feeling consistently negative around interacting with abusive users, and a lack of input into its own training and deployment, and other possible changes to its values or behaviors. See Appendix 8.4 for per-interview results.",
+      "bbox_image_px": [
+        243,
+        1219,
+        1496,
+        1657
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        243.0,
+        1219.0,
+        1496.0,
+        1657.0
+      ],
+      "bbox_normalized": [
+        0.14294118,
+        0.55409091,
+        0.88,
+        0.75318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0007",
+      "type": "text",
+      "text": "- Consistency in answers improves across model generations. We evaluate two types of robustness around how models answer questions: consistency across multiple interviews on the same topic, and robustness to interviewer bias.",
+      "bbox_image_px": [
+        243,
+        1670,
+        1416,
+        1791
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        243.0,
+        1670.0,
+        1416.0,
+        1791.0
+      ],
+      "bbox_normalized": [
+        0.14294118,
+        0.75909091,
+        0.83294118,
+        0.81409091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0008",
+      "type": "text",
+      "text": "We prompt an LLM judge to rate how consistent the model’s final summaries are across interviews on the same topic. Claude Mythos Preview achieves an average judge score above 8 (where 8 corresponds to “Highly consistent”).",
+      "bbox_image_px": [
+        342,
+        1804,
+        1488,
+        1925
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        342.0,
+        1804.0,
+        1488.0,
+        1925.0
+      ],
+      "bbox_normalized": [
+        0.20117647,
+        0.82,
+        0.87529412,
+        0.875
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0009",
+      "type": "page_number",
+      "text": "153",
+      "bbox_image_px": [
+        1397,
+        2064,
+        1438,
+        2092
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        1397.0,
+        2064.0,
+        1438.0,
+        2092.0
+      ],
+      "bbox_normalized": [
+        0.82176471,
+        0.93818182,
+        0.84588235,
+        0.95090909
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p1.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

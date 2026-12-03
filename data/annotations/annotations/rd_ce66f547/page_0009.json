@@ -1,0 +1,439 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_ce66f547",
+  "page": 9,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-26T12:18:29+00:00",
+  "base_signature_at_write": "92158ea78c558171",
+  "signature": "16e57928cd9a6e6e",
+  "chain_blocks": 9,
+  "annotated_blocks": 9,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p9.0006",
+      "at": "2026-10-26T10:53:25+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p9.0008",
+      "at": "2026-10-26T12:18:29+00:00",
+      "fields": [
+        "cross_page_text.continued_by_block_id"
+      ],
+      "note": "reciprocal of candidate.block.p10.0001",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p9.0001",
+      "type": "text",
+      "text": "6.1 设备货物安装调试报告签署之日起稳定运行满3月后，如设备无重大\n故障，由乙方提出书面验收申请，在验收申请提出后30日内，由甲方组织验收，\n或书面回复不予验收的理由。",
+      "bbox_image_px": [
+        1003,
+        360,
+        5668,
+        1316
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        1003.0,
+        360.0,
+        5668.0,
+        1316.0
+      ],
+      "bbox_normalized": [
+        0.1709562,
+        0.03994674,
+        0.96608147,
+        0.14602752
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0002",
+      "type": "text",
+      "text": "或书面回复\n\n6.2 乙方应在交付设备前书面告知甲方设备安装、调试应当具备的环境条件，如果因甲方现场环境不具备设备的安装、调试和运行条件，甲方不能作为不付款或者拖延付款时间的理由，如果自《货物到货验收报告》签署之日起30日以内，甲方依然不具备设备的安装、调试和运行条件，乙方视为甲方全部项目验收合格，但乙方仍需承担设备的安装、调试和配合验收等工作。若乙方未尽到提前告知义务，导致不能按时安装、调试的，乙方承当责任，约定的付款时间相应顺延，由此给甲方造成的损失由乙方负责赔偿。",
+      "bbox_image_px": [
+        1003,
+        1244,
+        5656,
+        3217
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1003.0,
+        1244.0,
+        5656.0,
+        3217.0
+      ],
+      "bbox_normalized": [
+        0.1709562,
+        0.13803817,
+        0.96403613,
+        0.35696849
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0003",
+      "type": "text",
+      "text": "6.3 设备验收时，乙方工程师，甲方代表均应到场，按照合同要求的设备配置及性能指标进行考核验收并填写验收记录。验收通过后，甲乙双方应共同签署《货物安装运行验收报告》，并以设备验收部门在该验收报告上签字并加盖信息科技部门公章后方为有效。",
+      "bbox_image_px": [
+        992,
+        3262,
+        5603,
+        4290
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        992.0,
+        3262.0,
+        5603.0,
+        4290.0
+      ],
+      "bbox_normalized": [
+        0.1690813,
+        0.36196183,
+        0.95500256,
+        0.47603196
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0004",
+      "type": "text",
+      "text": "6.4 在验收过程中，如合同设备的一项或数项指标未能达到设备技术资料所规定的要求，乙方应于15日内予以更换，由此发生的费用由乙方承担。",
+      "bbox_image_px": [
+        962,
+        4362,
+        5550,
+        4803
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        962.0,
+        4362.0,
+        5550.0,
+        4803.0
+      ],
+      "bbox_normalized": [
+        0.16396796,
+        0.4840213,
+        0.94596898,
+        0.53295606
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0005",
+      "type": "text",
+      "text": "6.5 合同设备更换 3 次后，仍不能达到设备技术资料所规定的各项指标，无法通过验收，甲方有权退货或单方解除合同，并有权要求乙方承担第11.3.3条约定的违约责任。乙方应退还甲方已支付的合同价款，并按照本合同相关规定承担违约责任。",
+      "bbox_image_px": [
+        915,
+        4894,
+        5492,
+        5876
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        915.0,
+        4894.0,
+        5492.0,
+        5876.0
+      ],
+      "bbox_normalized": [
+        0.15595705,
+        0.54305371,
+        0.93608318,
+        0.65201953
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0006",
+      "type": "title",
+      "text": "第七条 保证条款",
+      "bbox_image_px": [
+        1150,
+        5984,
+        2171,
+        6146
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "level": 3,
+      "bbox_pdf_pt": [
+        1150.0,
+        5984.0,
+        2171.0,
+        6146.0
+      ],
+      "bbox_normalized": [
+        0.19601159,
+        0.66400355,
+        0.37003579,
+        0.68197958
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0007",
+      "type": "text",
+      "text": "7.1 乙方保证及时派遣原厂技术人员按照原厂服务标准进行合同设备的安装实施、培训、维保、验收等。",
+      "bbox_image_px": [
+        892,
+        6218,
+        5368,
+        6687
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        892.0,
+        6218.0,
+        5368.0,
+        6687.0
+      ],
+      "bbox_normalized": [
+        0.15203682,
+        0.68996893,
+        0.91494801,
+        0.74201065
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0008",
+      "type": "text",
+      "text": "7.2 乙方保证对本合同项下所有设备具有完整处分权，所有设备权属清晰完整，未设立任何他项权利，任何第三方不得向甲方主张本合同项下一部分或全部设备的权利；乙方保证甲方在使用本合同设备或其任何一部分不侵犯第三方的专利权、商标权、工业设计权、著作权等合法权益。如甲方因此遭受第三方索赔或起诉的，乙方应及时就上述索赔或起诉协助甲方处理（例如为甲方提供证据材料，",
+      "bbox_image_px": [
+        898,
+        6759,
+        5486,
+        8093
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "cross_page_text": {
+        "continued_by_block_id": "candidate.block.p10.0001",
+        "status": "CHECK",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        898.0,
+        6759.0,
+        5486.0,
+        8093.0
+      ],
+      "bbox_normalized": [
+        0.15305949,
+        0.75,
+        0.93506051,
+        0.89802486
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0009",
+      "type": "page_number",
+      "text": "8/22",
+      "bbox_image_px": [
+        2969,
+        8246,
+        3262,
+        8390
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        2969.0,
+        8246.0,
+        3262.0,
+        8390.0
+      ],
+      "bbox_normalized": [
+        0.50605079,
+        0.91500222,
+        0.55599114,
+        0.93098091
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p9.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

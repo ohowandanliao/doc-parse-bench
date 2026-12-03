@@ -1,0 +1,489 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "深信服超融合HCI_抽样20页",
+  "page": 15,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-26T07:40:27+00:00",
+  "base_signature_at_write": "e7d106afea39e4d6",
+  "signature": "ec89cd6f21bbab5a",
+  "chain_blocks": 10,
+  "annotated_blocks": 10,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p15.0006",
+      "at": "2026-10-26T06:59:48+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p15.0004",
+      "at": "2026-10-26T07:40:27+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p15.0001",
+      "type": "header",
+      "text": "深信服_超融合HCI_HCI 6.11.1 安装部署",
+      "bbox_image_px": [
+        36,
+        9,
+        450,
+        44
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        36.0,
+        9.0,
+        450.0,
+        44.0
+      ],
+      "bbox_normalized": [
+        0.02177858,
+        0.0038478,
+        0.2722323,
+        0.01881146
+      ]
+    },
+    {
+      "block_id": "candidate.block.p15.0002",
+      "type": "header",
+      "text": "密级：公开",
+      "bbox_image_px": [
+        1494,
+        9,
+        1613,
+        40
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1494.0,
+        9.0,
+        1613.0,
+        40.0
+      ],
+      "bbox_normalized": [
+        0.90381125,
+        0.0038478,
+        0.97580157,
+        0.01710133
+      ]
+    },
+    {
+      "block_id": "candidate.block.p15.0003",
+      "type": "text",
+      "text": "- 实施 RDMA 存储网络，交换机网卡需支持 RDMA 特性，且交换机使用 RDMA 需要配置拥塞算法，否则在业务高峰期，可能造成业务卡慢。",
+      "bbox_image_px": [
+        157,
+        133,
+        1570,
+        218
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        157.0,
+        133.0,
+        1570.0,
+        218.0
+      ],
+      "bbox_normalized": [
+        0.09497883,
+        0.05686191,
+        0.94978826,
+        0.09320222
+      ]
+    },
+    {
+      "block_id": "candidate.block.p15.0004",
+      "type": "text",
+      "text": "具体配置举例",
+      "bbox_image_px": [
+        160,
+        260,
+        344,
+        297
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        160.0,
+        260.0,
+        344.0,
+        297.0
+      ],
+      "bbox_normalized": [
+        0.09679371,
+        0.11115861,
+        0.20810647,
+        0.12697734
+      ]
+    },
+    {
+      "block_id": "candidate.block.p15.0005",
+      "type": "table_caption",
+      "text": "表6 交换机配置示例",
+      "bbox_image_px": [
+        160,
+        337,
+        430,
+        374
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "parent_id": "candidate.block.p15.0006",
+      "bbox_pdf_pt": [
+        160.0,
+        337.0,
+        430.0,
+        374.0
+      ],
+      "bbox_normalized": [
+        0.09679371,
+        0.14407867,
+        0.26013309,
+        0.15989739
+      ]
+    },
+    {
+      "block_id": "candidate.block.p15.0006",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>网络类型</td><td>接口类型</td><td>配置举例(接口视图下配置)</td><td>备注</td></tr><tr><td>管理网络</td><td>access</td><td>Interface Ethernet1/0/48 switchport access VLAN 2</td><td>-</td></tr><tr><td>存储网络</td><td>access</td><td>Interface Ethernet1/0/48 switchport access VLAN 3</td><td>-</td></tr><tr><td>隧道网络</td><td>access</td><td>Interface Ethernet1/0/48 jumboframe enable switchport access VLAN 4</td><td>隧道口需要开启巨帧</td></tr><tr><td>外部网络</td><td>trunk</td><td>Interface Ethernet1/0/48 switchport mode trunk switchport trunk allowed VLAN 10-20</td><td>-</td></tr><tr><td>终端通信网络</td><td>access</td><td>Interface Ethernet1/0/48 switchport mode trunk switchport trunk allowed VLAN 30-40</td><td></td></tr></table>",
+      "bbox_image_px": [
+        96,
+        407,
+        1577,
+        1829
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "html": "<table border=\"1\"><tr><td>网络类型</td><td>接口类型</td><td>配置举例(接口视图下配置)</td><td>备注</td></tr><tr><td>管理网络</td><td>access</td><td>Interface Ethernet1/0/48 switchport access VLAN 2</td><td>-</td></tr><tr><td>存储网络</td><td>access</td><td>Interface Ethernet1/0/48 switchport access VLAN 3</td><td>-</td></tr><tr><td>隧道网络</td><td>access</td><td>Interface Ethernet1/0/48 jumboframe enable switchport access VLAN 4</td><td>隧道口需要开启巨帧</td></tr><tr><td>外部网络</td><td>trunk</td><td>Interface Ethernet1/0/48 switchport mode trunk switchport trunk allowed VLAN 10-20</td><td>-</td></tr><tr><td>终端通信网络</td><td>access</td><td>Interface Ethernet1/0/48 switchport mode trunk switchport trunk allowed VLAN 30-40</td><td></td></tr></table>",
+      "bbox_pdf_pt": [
+        96.0,
+        407.0,
+        1577.0,
+        1829.0
+      ],
+      "bbox_normalized": [
+        0.05807623,
+        0.17400599,
+        0.95402299,
+        0.7819581
+      ]
+    },
+    {
+      "block_id": "candidate.block.p15.0007",
+      "type": "title",
+      "text": "安装流程介绍",
+      "bbox_image_px": [
+        94,
+        1871,
+        364,
+        1923
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "level": 2,
+      "bbox_pdf_pt": [
+        94.0,
+        1871.0,
+        364.0,
+        1923.0
+      ],
+      "bbox_normalized": [
+        0.0568663,
+        0.79991449,
+        0.22020569,
+        0.82214622
+      ]
+    },
+    {
+      "block_id": "candidate.block.p15.0008",
+      "type": "text",
+      "text": "超融合集群安装流程概要如图。",
+      "bbox_image_px": [
+        159,
+        1967,
+        560,
+        2005
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        159.0,
+        1967.0,
+        560.0,
+        2005.0
+      ],
+      "bbox_normalized": [
+        0.09618875,
+        0.84095767,
+        0.33877798,
+        0.85720393
+      ]
+    },
+    {
+      "block_id": "candidate.block.p15.0009",
+      "type": "footer",
+      "text": "版权所有：深信服科技股份有限公司",
+      "bbox_image_px": [
+        38,
+        2266,
+        398,
+        2297
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        38.0,
+        2266.0,
+        398.0,
+        2297.0
+      ],
+      "bbox_normalized": [
+        0.02298851,
+        0.96879008,
+        0.24077435,
+        0.98204361
+      ]
+    },
+    {
+      "block_id": "candidate.block.p15.0010",
+      "type": "page_number",
+      "text": "第15页",
+      "bbox_image_px": [
+        1537,
+        2266,
+        1613,
+        2297
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        1537.0,
+        2266.0,
+        1613.0,
+        2297.0
+      ],
+      "bbox_normalized": [
+        0.92982456,
+        0.96879008,
+        0.97580157,
+        0.98204361
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p15.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p15.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p15.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p15.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p15.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p15.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p15.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p15.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p15.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p15.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

@@ -1,0 +1,873 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_567fbc16",
+  "page": 26,
+  "annotator": "anonymous",
+  "revision": 7,
+  "updated_at": "2026-10-24T07:11:06+00:00",
+  "base_signature_at_write": "297f7e1b7c6dbfab",
+  "signature": "c3723902bf5148bb",
+  "chain_blocks": 16,
+  "annotated_blocks": 16,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p26.0003",
+      "at": "2026-10-24T07:10:08+00:00",
+      "fields": [
+        "type",
+        "table_caption→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "retype",
+      "block_id": "candidate.block.p26.0005",
+      "at": "2026-10-24T07:10:08+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00003",
+      "kind": "retype",
+      "block_id": "candidate.block.p26.0007",
+      "at": "2026-10-24T07:10:08+00:00",
+      "fields": [
+        "type",
+        "table_caption→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00004",
+      "kind": "retype",
+      "block_id": "candidate.block.p26.0009",
+      "at": "2026-10-24T07:10:08+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00005",
+      "kind": "retype",
+      "block_id": "candidate.block.p26.0011",
+      "at": "2026-10-24T07:10:08+00:00",
+      "fields": [
+        "type",
+        "table_caption→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00006",
+      "kind": "retype",
+      "block_id": "candidate.block.p26.0014",
+      "at": "2026-10-24T07:10:08+00:00",
+      "fields": [
+        "type",
+        "table_caption→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p26.0002",
+      "at": "2026-10-24T07:10:18+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p26.0002",
+      "at": "2026-10-24T07:10:23+00:00",
+      "fields": [
+        "cross_page_table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p26.0004",
+      "at": "2026-10-24T07:10:39+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p26.0008",
+      "at": "2026-10-24T07:10:48+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p26.0012",
+      "at": "2026-10-24T07:10:59+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p26.0015",
+      "at": "2026-10-24T07:11:06+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p26.0001",
+      "type": "header",
+      "text": "INNER MONGOLIA YILI INDUSTRIAL GROUP CO.,LTD.",
+      "bbox_image_px": [
+        78,
+        29,
+        794,
+        62
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        78.0,
+        29.0,
+        794.0,
+        62.0
+      ],
+      "bbox_normalized": [
+        0.04588235,
+        0.01318182,
+        0.46705882,
+        0.02818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p26.0002",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>武汉蒙特公司</td><td>670,194.98</td><td>99年1月</td><td>货款</td></tr><tr><td>矿泉饮料公司</td><td>900,000.00</td><td>98年12月</td><td>货款</td></tr></table>",
+      "bbox_image_px": [
+        76,
+        141,
+        1127,
+        224
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "html": "<table border=\"1\"><tr><td>武汉蒙特公司</td><td>670,194.98</td><td>99年1月</td><td>货款</td></tr><tr><td>矿泉饮料公司</td><td>900,000.00</td><td>98年12月</td><td>货款</td></tr></table>\n",
+      "cross_page_table": {
+        "continues_block_id": "candidate.block.p25.0020",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        76.0,
+        141.0,
+        1127.0,
+        224.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.06409091,
+        0.66294118,
+        0.10181818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p26.0003",
+      "type": "text",
+      "text": "2、长期投资",
+      "bbox_image_px": [
+        76,
+        277,
+        238,
+        312
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        76.0,
+        277.0,
+        238.0,
+        312.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.12590909,
+        0.14,
+        0.14181818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p26.0004",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td rowspan=\"2\">(1)</td><td>项目</td><td>期初数</td><td></td><td>本期增加</td><td>本期减少</td><td colspan=\"2\">期末数</td></tr><tr><td>金额</td><td>减值准备</td><td></td><td></td><td></td><td>金额</td><td>减值准备</td></tr><tr><td colspan=\"8\">长期股权</td></tr><tr><td>投</td><td>资27,478,779.20</td><td>0.00</td><td>11,852,715.35</td><td>1,267,927.42</td><td>38,063,567.13</td><td>250,000.00</td><td></td></tr><tr><td colspan=\"8\">长期债券</td></tr><tr><td>投</td><td>资0.00</td><td></td><td>10,000,000.00</td><td>0.00</td><td>10,000,000.00</td><td>0.00</td><td></td></tr><tr><td>合</td><td>计27,478,779.20</td><td>0.00</td><td>21,852,715.35</td><td>1,267,927.42</td><td>48,063,567.13</td><td>250,000.00</td><td></td></tr></table>",
+      "bbox_image_px": [
+        76,
+        319,
+        1576,
+        625
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "html": "<table border=\"1\"><tr><td>(1) 项目</td><td colspan=\"2\">期初数</td><td>本期增加</td><td>本期减少</td><td colspan=\"2\">期末数</td></tr><tr><td></td><td>金 额</td><td>减值准备</td><td></td><td></td><td>金 额</td><td>减值准备</td></tr><tr><td>长期股权投资</td><td>27,478,779.20</td><td>0.00</td><td>11,852,715.35</td><td>1,267,927.42</td><td>38,063,567.13</td><td>250,000.00</td></tr><tr><td>长期债券投资</td><td>0.00</td><td></td><td>10,000,000.00</td><td>0.00</td><td>10,000,000.00</td><td>0.00</td></tr><tr><td>合 计</td><td>27,478,779.20</td><td>0.00</td><td>21,852,715.35</td><td>1,267,927.42</td><td>48,063,567.13</td><td>250,000.00</td></tr></table>\n",
+      "bbox_pdf_pt": [
+        76.0,
+        319.0,
+        1576.0,
+        625.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.145,
+        0.92705882,
+        0.28409091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p26.0005",
+      "type": "text",
+      "text": "(2) 长期股权投资：",
+      "bbox_image_px": [
+        80,
+        634,
+        318,
+        669
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        80.0,
+        634.0,
+        318.0,
+        669.0
+      ],
+      "bbox_normalized": [
+        0.04705882,
+        0.28818182,
+        0.18705882,
+        0.30409091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p26.0006",
+      "type": "text",
+      "text": "其中：",
+      "bbox_image_px": [
+        78,
+        678,
+        151,
+        711
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        78.0,
+        678.0,
+        151.0,
+        711.0
+      ],
+      "bbox_normalized": [
+        0.04588235,
+        0.30818182,
+        0.08882353,
+        0.32318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p26.0007",
+      "type": "text",
+      "text": "其他股权投资：",
+      "bbox_image_px": [
+        78,
+        722,
+        262,
+        755
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        78.0,
+        722.0,
+        262.0,
+        755.0
+      ],
+      "bbox_normalized": [
+        0.04588235,
+        0.32818182,
+        0.15411765,
+        0.34318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p26.0008",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>被投资公司名称</td><td>投资金额</td><td>占被投资公司股权比例</td><td>减值准备</td><td>备注</td></tr><tr><td>伊利房地产开发有限责任公司</td><td>6,487,954.88</td><td>95.00%</td><td>0.00</td><td></td></tr><tr><td>青山乳业有限责任公司</td><td>15,416,525.97</td><td>61.43%</td><td>0.00</td><td></td></tr><tr><td>伊利企业发展有限责任公司</td><td>8,557,541.82</td><td>85.00%</td><td>0.00</td><td></td></tr><tr><td>上海伊利冷冻食品有限责任公司</td><td>30,485.06</td><td>89.80%</td><td>0.00</td><td></td></tr><tr><td>扎兰屯伊利乳业有限责任公司</td><td>6,239,059.40</td><td>56.34%</td><td>0.00</td><td></td></tr><tr><td>内蒙古金宇（集团）股份有限公司</td><td>500,000.00</td><td>1.11%</td><td>0.00</td><td>未流通</td></tr><tr><td>内蒙古民族商场股份有限公司</td><td>432,000.00</td><td>0.34%</td><td>0.00</td><td>未流通</td></tr><tr><td>呼市商城房地产开发公司</td><td>300,000.00</td><td>1.37%</td><td>150,000.00</td><td></td></tr><tr><td>呼市驻深圳办事处</td><td>50,000.00</td><td></td><td>50,000.00</td><td></td></tr><tr><td>呼市驻海口办事处</td><td>50,000.00</td><td></td><td>50,000.00</td><td></td></tr><tr><td>小计</td><td>38,063,567.13</td><td></td><td>250,000.00</td><td></td></tr></table>",
+      "bbox_image_px": [
+        76,
+        761,
+        1561,
+        1294
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "html": "<table border=\"1\"><tr><td>被投资公司名称</td><td>投资金额</td><td>占被投资公司股权比例</td><td>减值准备</td><td>备注</td></tr><tr><td>伊利房地产开发有限责任公司</td><td>6,487,954.88</td><td>95.00%</td><td>0.00</td><td></td></tr><tr><td>青山乳业有限责任公司</td><td>15,416,525.97</td><td>61.43%</td><td>0.00</td><td></td></tr><tr><td>伊利企业发展有限责任公司</td><td>8,557,541.82</td><td>85.00%</td><td>0.00</td><td></td></tr><tr><td>上海伊利冷冻食品有限责任公司</td><td>30,485.06</td><td>89.80%</td><td>0.00</td><td></td></tr><tr><td>扎兰屯伊利乳业有限责任公司</td><td>6,239,059.40</td><td>56.34%</td><td>0.00</td><td></td></tr><tr><td>内蒙古金宇（集团）股份有限公司</td><td>500,000.00</td><td>1.11%</td><td>0.00</td><td>未流通</td></tr><tr><td>内蒙古民族商场股份有限公司</td><td>432,000.00</td><td>0.34%</td><td>0.00</td><td>未流通</td></tr><tr><td>呼市商城房地产开发公司</td><td>300,000.00</td><td>1.37%</td><td>150,000.00</td><td></td></tr><tr><td>呼市驻深圳办事处</td><td>50,000.00</td><td></td><td>50,000.00</td><td></td></tr><tr><td>呼市驻海口办事处</td><td>50,000.00</td><td></td><td>50,000.00</td><td></td></tr><tr><td>小计</td><td>38,063,567.13</td><td></td><td>250,000.00</td><td></td></tr></table>\n",
+      "bbox_pdf_pt": [
+        76.0,
+        761.0,
+        1561.0,
+        1294.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.34590909,
+        0.91823529,
+        0.58818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p26.0009",
+      "type": "text",
+      "text": "（3）长期债权投资",
+      "bbox_image_px": [
+        85,
+        1300,
+        321,
+        1335
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        85.0,
+        1300.0,
+        321.0,
+        1335.0
+      ],
+      "bbox_normalized": [
+        0.05,
+        0.59090909,
+        0.18882353,
+        0.60681818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p26.0010",
+      "type": "text",
+      "text": "其中：",
+      "bbox_image_px": [
+        78,
+        1344,
+        160,
+        1377
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        78.0,
+        1344.0,
+        160.0,
+        1377.0
+      ],
+      "bbox_normalized": [
+        0.04588235,
+        0.61090909,
+        0.09411765,
+        0.62590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p26.0011",
+      "type": "text",
+      "text": "债券投资",
+      "bbox_image_px": [
+        78,
+        1388,
+        196,
+        1423
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        78.0,
+        1388.0,
+        196.0,
+        1423.0
+      ],
+      "bbox_normalized": [
+        0.04588235,
+        0.63090909,
+        0.11529412,
+        0.64681818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p26.0012",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>债券种类</td><td>面值</td><td>年利率</td><td>购入金额</td><td>到期日</td><td>期初应收利息</td><td>本期利息</td><td>期末应</td><td>减值准备收利息</td><td>备注</td></tr><tr><td>国债</td><td>100.00</td><td>3.3%</td><td>10,000,000.00</td><td>2009/9/23</td><td></td><td></td><td></td><td></td><td></td></tr></table>",
+      "bbox_image_px": [
+        76,
+        1430,
+        1601,
+        1555
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "html": "<table border=\"1\"><tr><td>债券种类</td><td>面值</td><td>年利率</td><td>购入金额</td><td>到期日</td><td>期初应</td><td>本期利息</td><td>期末应</td><td>减值准备</td><td>备注</td></tr><tr><td>种类</td><td></td><td></td><td></td><td></td><td>收利息</td><td></td><td>收利息</td><td></td><td></td></tr><tr><td>国债</td><td>100 .00</td><td>3.3%</td><td>10,000,000.00</td><td>2009/9/23</td><td></td><td></td><td></td><td></td><td></td></tr></table>\n",
+      "bbox_pdf_pt": [
+        76.0,
+        1430.0,
+        1601.0,
+        1555.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.65,
+        0.94176471,
+        0.70681818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p26.0013",
+      "type": "footnote",
+      "text": "较期初增长74.91%，主要原因是增加债券投资和新投资了扎兰屯乳业有限责任公司。",
+      "bbox_image_px": [
+        76,
+        1564,
+        1093,
+        1602
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        76.0,
+        1564.0,
+        1093.0,
+        1602.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.71090909,
+        0.64294118,
+        0.72818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p26.0014",
+      "type": "text",
+      "text": "3、投资收益",
+      "bbox_image_px": [
+        76,
+        1654,
+        238,
+        1690
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "bbox_pdf_pt": [
+        76.0,
+        1654.0,
+        238.0,
+        1690.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.75181818,
+        0.14,
+        0.76818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p26.0015",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>项目</td><td>去年同期数</td><td>本年数</td></tr><tr><td>股权投资收益</td><td>1,708,497.49</td><td>6,839,517.80</td></tr><tr><td>债券投资收益</td><td></td><td></td></tr><tr><td>摊销股权投资差额</td><td>-243,431.87</td><td>-224,961.87</td></tr><tr><td>长期投资减值准备</td><td>0.00</td><td>-250,000.00</td></tr></table>",
+      "bbox_image_px": [
+        116,
+        1698,
+        1032,
+        1914
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "html": "<table border=\"1\"><tr><td>项 目</td><td>去年同期数</td><td>本年数</td></tr><tr><td>股权投资收益</td><td>1,708,497.49</td><td>6,839,517.80</td></tr><tr><td>债券投资收益</td><td></td><td></td></tr><tr><td>摊销股权投资差额</td><td>-243,431.87</td><td>-224,961.87</td></tr><tr><td>长期投资减值准备</td><td>0.00</td><td>-250,000.00</td></tr></table>\n",
+      "bbox_pdf_pt": [
+        116.0,
+        1698.0,
+        1032.0,
+        1914.0
+      ],
+      "bbox_normalized": [
+        0.06823529,
+        0.77181818,
+        0.60705882,
+        0.87
+      ]
+    },
+    {
+      "block_id": "candidate.block.p26.0016",
+      "type": "page_number",
+      "text": "[26]",
+      "bbox_image_px": [
+        818,
+        2147,
+        869,
+        2180
+      ],
+      "source_refs": [],
+      "reading_order": 15,
+      "bbox_pdf_pt": [
+        818.0,
+        2147.0,
+        869.0,
+        2180.0
+      ],
+      "bbox_normalized": [
+        0.48117647,
+        0.97590909,
+        0.51117647,
+        0.99090909
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p26.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p26.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p26.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p26.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p26.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p26.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p26.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p26.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p26.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p26.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p26.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p26.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p26.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p26.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p26.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p26.0016": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

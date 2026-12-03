@@ -1,0 +1,717 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_5a681a57",
+  "page": 6,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-26T15:13:37+00:00",
+  "base_signature_at_write": "aeb4ec5c57366cfb",
+  "signature": "3a92cba9c5ac886e",
+  "chain_blocks": 15,
+  "annotated_blocks": 15,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p6.0011",
+      "at": "2026-10-26T15:13:37+00:00",
+      "fields": [
+        "order 11→10"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p6.0001",
+      "type": "header",
+      "text": "0",
+      "bbox_image_px": [
+        147,
+        70,
+        207,
+        124
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        147.0,
+        70.0,
+        207.0,
+        124.0
+      ],
+      "bbox_normalized": [
+        0.08887545,
+        0.02992732,
+        0.12515115,
+        0.05301411
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0002",
+      "type": "header",
+      "text": "Statistical Communique",
+      "bbox_image_px": [
+        243,
+        87,
+        450,
+        112
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        243.0,
+        87.0,
+        450.0,
+        112.0
+      ],
+      "bbox_normalized": [
+        0.14691657,
+        0.03719538,
+        0.27206771,
+        0.04788371
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0003",
+      "type": "table_caption",
+      "text": "表 7 2023 年全省居民人均收入、消费支出情况",
+      "bbox_image_px": [
+        185,
+        140,
+        764,
+        175
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "parent_id": "candidate.block.p6.0004",
+      "bbox_pdf_pt": [
+        185.0,
+        140.0,
+        764.0,
+        175.0
+      ],
+      "bbox_normalized": [
+        0.11185006,
+        0.05985464,
+        0.46191052,
+        0.0748183
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0004",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>指标</td><td>绝对量 (元)</td><td>比上年增长 (%)</td></tr><tr><td>一、人均可支配收入</td><td>39890</td><td>6.2</td></tr><tr><td>工资性收入</td><td>22908</td><td>6.9</td></tr><tr><td>经营净收入</td><td>8374</td><td>4.9</td></tr><tr><td>财产净收入</td><td>2676</td><td>4.5</td></tr><tr><td>转移净收入</td><td>5932</td><td>6.1</td></tr><tr><td>二、人均消费支出</td><td>24293</td><td>7.3</td></tr><tr><td>食品烟酒</td><td>6791</td><td>8.3</td></tr><tr><td>衣着</td><td>1549</td><td>4.2</td></tr><tr><td>居住</td><td>4726</td><td>-1.8</td></tr><tr><td>生活用品及服务</td><td>1762</td><td>5.6</td></tr><tr><td>交通通信</td><td>3795</td><td>13.1</td></tr><tr><td>教育文化娱乐</td><td>2915</td><td>13.6</td></tr><tr><td>医疗保健</td><td>2247</td><td>11.6</td></tr><tr><td>其他用品和服务</td><td>509</td><td>8.2</td></tr></table>",
+      "bbox_image_px": [
+        157,
+        203,
+        796,
+        812
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "html": "<table border=\"1\"><tr><td>指标</td><td>绝对量 (元)</td><td>比上年增长 (%)</td></tr><tr><td>一、人均可支配收入</td><td>39890</td><td>6.2</td></tr><tr><td>工资性收入</td><td>22908</td><td>6.9</td></tr><tr><td>经营净收入</td><td>8374</td><td>4.9</td></tr><tr><td>财产净收入</td><td>2676</td><td>4.5</td></tr><tr><td>转移净收入</td><td>5932</td><td>6.1</td></tr><tr><td>二、人均消费支出</td><td>24293</td><td>7.3</td></tr><tr><td>食品烟酒</td><td>6791</td><td>8.3</td></tr><tr><td>衣着</td><td>1549</td><td>4.2</td></tr><tr><td>居住</td><td>4726</td><td>-1.8</td></tr><tr><td>生活用品及服务</td><td>1762</td><td>5.6</td></tr><tr><td>交通通信</td><td>3795</td><td>13.1</td></tr><tr><td>教育文化娱乐</td><td>2915</td><td>13.6</td></tr><tr><td>医疗保健</td><td>2247</td><td>11.6</td></tr><tr><td>其他用品和服务</td><td>509</td><td>8.2</td></tr></table>",
+      "bbox_pdf_pt": [
+        157.0,
+        203.0,
+        796.0,
+        812.0
+      ],
+      "bbox_normalized": [
+        0.0949214,
+        0.08678923,
+        0.48125756,
+        0.3471569
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0005",
+      "type": "table_caption",
+      "text": "表 8 2023 年末每百户居民家庭主要耐用消费品拥有量",
+      "bbox_image_px": [
+        164,
+        828,
+        789,
+        865
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "parent_id": "candidate.block.p6.0006",
+      "bbox_pdf_pt": [
+        164.0,
+        828.0,
+        789.0,
+        865.0
+      ],
+      "bbox_normalized": [
+        0.09915357,
+        0.35399743,
+        0.47702539,
+        0.36981616
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0006",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>指标</td><td>单位</td><td>数量</td></tr><tr><td>家用汽车</td><td>辆</td><td>63.5</td></tr><tr><td>摩托车</td><td>辆</td><td>14.4</td></tr><tr><td>电冰箱(柜)</td><td>台</td><td>103.3</td></tr><tr><td>洗衣机</td><td>台</td><td>99.8</td></tr><tr><td>热水器</td><td>台</td><td>96.1</td></tr><tr><td>空调</td><td>台</td><td>160.2</td></tr><tr><td>彩色电视机</td><td>台</td><td>101.2</td></tr><tr><td>照相机</td><td>台</td><td>7.5</td></tr><tr><td>计算机</td><td>台</td><td>50.2</td></tr><tr><td>乐器</td><td>架</td><td>7.2</td></tr><tr><td>固定电话</td><td>部</td><td>4.4</td></tr><tr><td>移动电话</td><td>部</td><td>228.1</td></tr><tr><td>健身器材</td><td>台</td><td>5.1</td></tr><tr><td>空气净化器(含新风系统)</td><td>台</td><td>7.6</td></tr><tr><td>地面清洁电器</td><td>台</td><td>14.3</td></tr></table>",
+      "bbox_image_px": [
+        157,
+        891,
+        796,
+        1483
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "html": "<table border=\"1\"><tr><td>指标</td><td>单位</td><td>数量</td></tr><tr><td>家用汽车</td><td>辆</td><td>63.5</td></tr><tr><td>摩托车</td><td>辆</td><td>14.4</td></tr><tr><td>电冰箱(柜)</td><td>台</td><td>103.3</td></tr><tr><td>洗衣机</td><td>台</td><td>99.8</td></tr><tr><td>热水器</td><td>台</td><td>96.1</td></tr><tr><td>空调</td><td>台</td><td>160.2</td></tr><tr><td>彩色电视机</td><td>台</td><td>101.2</td></tr><tr><td>照相机</td><td>台</td><td>7.5</td></tr><tr><td>计算机</td><td>台</td><td>50.2</td></tr><tr><td>乐器</td><td>架</td><td>7.2</td></tr><tr><td>固定电话</td><td>部</td><td>4.4</td></tr><tr><td>移动电话</td><td>部</td><td>228.1</td></tr><tr><td>健身器材</td><td>台</td><td>5.1</td></tr><tr><td>空气净化器(含新风系统)</td><td>台</td><td>7.6</td></tr><tr><td>地面清洁电器</td><td>台</td><td>14.3</td></tr></table>",
+      "bbox_pdf_pt": [
+        157.0,
+        891.0,
+        796.0,
+        1483.0
+      ],
+      "bbox_normalized": [
+        0.0949214,
+        0.38093202,
+        0.48125756,
+        0.63403164
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0007",
+      "type": "text",
+      "text": "年末职工基本养老、失业、工伤保险参保人数分别为3423.9万人、1615.8万人、2045.6万人。居民基本养老保险、基本医疗保险参保人数分别为4566.3万人和9654.7万人。居民基本养老保险基础养老金最低标准提高到每人每月168元，居民医保人均财政补助标准和个人缴费最低标准分别提高到640元、380元。医保电子凭证激活人数9434.7万人。1至4级工伤职工伤残津贴平均增长 4.7% 。城市最低生活保障人数9.0万人，月人均保障标准提高至944元；农村最低生活保障人数130.7万人，月人均保障标准提高至769元。养老机构2670处，养老机构床位45.1万张，护理型床位33.6万张。建有社区老年人日间照料中心7287处、农村幸福院13514处。",
+      "bbox_image_px": [
+        141,
+        1495,
+        810,
+        2145
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        141.0,
+        1495.0,
+        810.0,
+        2145.0
+      ],
+      "bbox_normalized": [
+        0.08524788,
+        0.63916204,
+        0.48972189,
+        0.91705857
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0008",
+      "type": "title",
+      "text": "十、科学技术和教育",
+      "bbox_image_px": [
+        1047,
+        150,
+        1303,
+        185
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "level": 2,
+      "bbox_pdf_pt": [
+        1047.0,
+        150.0,
+        1303.0,
+        185.0
+      ],
+      "bbox_normalized": [
+        0.63301088,
+        0.06412997,
+        0.78778718,
+        0.07909363
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0009",
+      "type": "text",
+      "text": "全年发明专利授权 55318 件，比上年增长 13.6%；PCT 国际专利申请量 2336 件。年末有效发明专利拥有量 239558 件，比上年末增长 26.5%，每万人口有效发明专利量 23.56 件，比上年末增加 4.91 件。年末有效注册商标 264.3 万件，比上年末增长 9.9%。其中，驰名商标 806 件，地理标志商标 869 件。地理标志保护产品 83 个，中欧地理标志协定互认清单产品 17 个。45 个品牌入围 2023 年 “中国 500 最具价值品牌” 榜单。累计培育遴选 “好品山东” 品牌 328 个，山东省制造业高端品牌培育企业 1061 家、山东省服务业高端品牌培育企业 299 家。开展重点领域标准建设，累计发布现行有效地方标准 3465 项，建设和开展国家级、省级标准化试点示范项目 729 个和 1922 个。",
+      "bbox_image_px": [
+        840,
+        243,
+        1508,
+        893
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        840.0,
+        243.0,
+        1508.0,
+        893.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.10389055,
+        0.91172914,
+        0.38178709
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0011",
+      "type": "chart",
+      "text": "",
+      "bbox_image_px": [
+        908,
+        922,
+        1467,
+        1228
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        908.0,
+        922.0,
+        1467.0,
+        1228.0
+      ],
+      "bbox_normalized": [
+        0.54897219,
+        0.39418555,
+        0.88694075,
+        0.52501069
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0010",
+      "type": "image_caption",
+      "text": "图 11 2019-2023 年末有效发明专利拥有量及增长速度",
+      "bbox_image_px": [
+        855,
+        1258,
+        1494,
+        1296
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "parent_id": "candidate.block.p6.0011",
+      "bbox_pdf_pt": [
+        855.0,
+        1258.0,
+        1494.0,
+        1296.0
+      ],
+      "bbox_normalized": [
+        0.51692866,
+        0.53783668,
+        0.90326481,
+        0.55408294
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0012",
+      "type": "text",
+      "text": "关键核心技术加速突破，组织实施重大科技攻关项目110项。新获批10家全国重点实验室，总数达到21家，建设领域类国家技术创新中心3家，居全国第2位；新布局7家省级高新区，省级以上高新区达到27家；省级技术创新中心达到156家，省级新型研发机构达到442家。享受国务院政府特殊津贴专家3636人、齐鲁首席技师2102人、高技能人才402万人、“山东惠才卡”持卡人9359人。",
+      "bbox_image_px": [
+        840,
+        1324,
+        1508,
+        1717
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        840.0,
+        1324.0,
+        1508.0,
+        1717.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.56605387,
+        0.91172914,
+        0.73407439
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0013",
+      "type": "table_caption",
+      "text": "表 9 2023 年主要人才培养平台数量",
+      "bbox_image_px": [
+        948,
+        1745,
+        1401,
+        1780
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "parent_id": "candidate.block.p6.0014",
+      "bbox_pdf_pt": [
+        948.0,
+        1745.0,
+        1401.0,
+        1780.0
+      ],
+      "bbox_normalized": [
+        0.57315599,
+        0.74604532,
+        0.84703748,
+        0.76100898
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0014",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>指标</td><td>数量（个）</td></tr><tr><td>博士后科研工作站</td><td>405</td></tr><tr><td>博士后创新实践基地</td><td>477</td></tr><tr><td>国家级高技能人才培训基地</td><td>46</td></tr><tr><td>国家技能大师工作室</td><td>54</td></tr><tr><td>国家级人力资源服务产业园</td><td>3</td></tr><tr><td>省级人力资源服务产业园</td><td>24</td></tr><tr><td>齐鲁技能大师特色工作站</td><td>160</td></tr></table>",
+      "bbox_image_px": [
+        855,
+        1808,
+        1497,
+        2168
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "html": "<table border=\"1\"><tr><td>指标</td><td>数量（个）</td></tr><tr><td>博士后科研工作站</td><td>405</td></tr><tr><td>博士后创新实践基地</td><td>477</td></tr><tr><td>国家级高技能人才培训基地</td><td>46</td></tr><tr><td>国家技能大师工作室</td><td>54</td></tr><tr><td>国家级人力资源服务产业园</td><td>3</td></tr><tr><td>省级人力资源服务产业园</td><td>24</td></tr><tr><td>齐鲁技能大师特色工作站</td><td>160</td></tr></table>",
+      "bbox_pdf_pt": [
+        855.0,
+        1808.0,
+        1497.0,
+        2168.0
+      ],
+      "bbox_normalized": [
+        0.51692866,
+        0.77297991,
+        0.9050786,
+        0.92689183
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0015",
+      "type": "page_number",
+      "text": "594",
+      "bbox_image_px": [
+        227,
+        2194,
+        273,
+        2222
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "bbox_pdf_pt": [
+        227.0,
+        2194.0,
+        273.0,
+        2222.0
+      ],
+      "bbox_normalized": [
+        0.13724305,
+        0.9380077,
+        0.16505441,
+        0.94997862
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p6.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

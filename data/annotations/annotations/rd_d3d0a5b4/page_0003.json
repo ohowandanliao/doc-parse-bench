@@ -1,0 +1,694 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_d3d0a5b4",
+  "page": 3,
+  "annotator": "anonymous",
+  "revision": 5,
+  "updated_at": "2026-10-27T11:15:15+00:00",
+  "base_signature_at_write": "df4a0ae12b3332e7",
+  "signature": "34f2ac453b14f422",
+  "chain_blocks": 14,
+  "annotated_blocks": 14,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p3.0006",
+      "at": "2026-10-26T07:54:22+00:00",
+      "fields": [
+        "order 6→5"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p3.0014",
+      "at": "2026-10-26T07:54:31+00:00",
+      "fields": [
+        "order 14→7"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p3.0010",
+      "at": "2026-10-26T07:54:39+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0007",
+      "at": "2026-10-27T11:15:06+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0011",
+      "at": "2026-10-27T11:15:15+00:00",
+      "fields": [
+        "cross_page_text.continued_by_block_id"
+      ],
+      "note": "reciprocal of candidate.block.p4.0005",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p3.0001",
+      "type": "header",
+      "text": "https://doi.org/10.1038/s42004-026-02188-z",
+      "bbox_image_px": [
+        106,
+        66,
+        551,
+        94
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        106.0,
+        66.0,
+        551.0,
+        94.0
+      ],
+      "bbox_normalized": [
+        0.06408706,
+        0.03004096,
+        0.3331318,
+        0.04278562
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0002",
+      "type": "header",
+      "text": "Article",
+      "bbox_image_px": [
+        1470,
+        62,
+        1561,
+        90
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1470.0,
+        62.0,
+        1561.0,
+        90.0
+      ],
+      "bbox_normalized": [
+        0.88875453,
+        0.0282203,
+        0.94377267,
+        0.04096495
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0003",
+      "type": "chart",
+      "text": "",
+      "bbox_image_px": [
+        164,
+        136,
+        829,
+        769
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        164.0,
+        136.0,
+        829.0,
+        769.0
+      ],
+      "bbox_normalized": [
+        0.09915357,
+        0.06190259,
+        0.50120919,
+        0.35002276
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0004",
+      "type": "chart",
+      "text": "",
+      "bbox_image_px": [
+        885,
+        134,
+        1507,
+        769
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        885.0,
+        134.0,
+        1507.0,
+        769.0
+      ],
+      "bbox_normalized": [
+        0.53506651,
+        0.06099226,
+        0.91112455,
+        0.35002276
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0006",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        162,
+        795,
+        1408,
+        1479
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        162.0,
+        795.0,
+        1408.0,
+        1479.0
+      ],
+      "bbox_normalized": [
+        0.09794438,
+        0.36185708,
+        0.85126965,
+        0.67319071
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0005",
+      "type": "image_caption",
+      "text": "Fig. 1 | Results of fine-tuning with the objective of minimizing Polar Surface Area (PSA). a Distribution of PSA values across varying molecular sizes (number of atoms). Red and blue represent samples from the agent and prior models, respectively. After removing invalid structures, samples were grouped into four sets for visualization. b Temporal progress of model performance, illustrated by batch-median PSA value over training epochs. The solid line represents the average over 5",
+      "bbox_image_px": [
+        103,
+        1490,
+        825,
+        1657
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "parent_id": "candidate.block.p3.0006",
+      "bbox_pdf_pt": [
+        103.0,
+        1490.0,
+        825.0,
+        1657.0
+      ],
+      "bbox_normalized": [
+        0.06227328,
+        0.67819754,
+        0.49879081,
+        0.75421029
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0014",
+      "type": "image_caption",
+      "text": "runs, and the shaded region indicates the standard deviation. c Representative pairs of molecules generated from identical initial noise with agent (top) and prior (bottom). Three columns from left to right correspond to number of atoms: 20, 40, 60. The general molecular surfaces are rendered in white, while the polar surface areas in red. Numeric labels adjacent to each structure indicate the corresponding PSA values. The best agent from the 5 runs is used to show the results in (a) and (c).",
+      "bbox_image_px": [
+        842,
+        1490,
+        1565,
+        1657
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "parent_id": "candidate.block.p3.0004",
+      "bbox_pdf_pt": [
+        842.0,
+        1490.0,
+        1565.0,
+        1657.0
+      ],
+      "bbox_normalized": [
+        0.50906892,
+        0.67819754,
+        0.94619105,
+        0.75421029
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0007",
+      "type": "text",
+      "text": "inference, the number of atoms for the agent model is sampled from the atom number distribution learned during the RL training, while the number of atoms for the prior model is sampled uniformly between 10 and 100.",
+      "bbox_image_px": [
+        101,
+        1707,
+        820,
+        1797
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p2.0020",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        101.0,
+        1707.0,
+        820.0,
+        1797.0
+      ],
+      "bbox_normalized": [
+        0.06106409,
+        0.77696859,
+        0.49576784,
+        0.81793355
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0008",
+      "type": "text",
+      "text": "Table 1 compares the performance of the prior and agent models when optimizing PSA, in terms of PSA (in $\\mathring{\\mathrm{A}}$ ) and validity (ratio of valid molecules generated by the model), uniqueness (ratio of unique molecules generated by the model), QED (Quantitative Estimate of Druglikeness), and $E_{\\mathrm{s t r a n}}$ (strain energy per atom in kcal/mol/atom). The agent achieves a substantially lower PSA (9.00 $\\mathring{\\mathrm{A}}$ , 67.51 $\\mathring{\\mathrm{A}}$ ), and higher validity (89.8% vs. 85.8%) than the prior, while maintaining the same QED (0.54). This improvement comes at a slight cost strain energy ( $E_{\\mathrm{s t r a n}}$  of 3.85 kcal/mol/atom vs. 2.27 kcal/mol/atom), reflecting a trade-off between pose quality",
+      "bbox_image_px": [
+        101,
+        1797,
+        822,
+        2067
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        101.0,
+        1797.0,
+        822.0,
+        2067.0
+      ],
+      "bbox_normalized": [
+        0.06106409,
+        0.81793355,
+        0.49697703,
+        0.9408284
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0009",
+      "type": "text",
+      "text": "and optimized molecular properties. From a more qualitative angle, Figure 1a depicts that across all range of molecular sizes, the agent shows an enhanced ability to generate molecules with lower PSA. Structural analysis of pairs of molecules generated by two models further support this observation (see Figure 1c). Although both models yielded structurally similar compounds given the same molecular size, the agent consistently produced molecules with lower PSA.",
+      "bbox_image_px": [
+        840,
+        1707,
+        1565,
+        1916
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        840.0,
+        1707.0,
+        1565.0,
+        1916.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.77696859,
+        0.94619105,
+        0.87209832
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0010",
+      "type": "text",
+      "text": "Customized property optimization",
+      "bbox_image_px": [
+        842,
+        1944,
+        1232,
+        1975
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        842.0,
+        1944.0,
+        1232.0,
+        1975.0
+      ],
+      "bbox_normalized": [
+        0.50906892,
+        0.88484297,
+        0.74486094,
+        0.89895312
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0011",
+      "type": "text",
+      "text": "The aim of this experiment is to steer the prior towards chemical regions which increase the biological activity of compounds binding to specific receptors. Such a property is influenced by multiple factors, from shape",
+      "bbox_image_px": [
+        840,
+        1975,
+        1563,
+        2067
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "cross_page_text": {
+        "continued_by_block_id": "candidate.block.p4.0005",
+        "status": "CHECK",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        840.0,
+        1975.0,
+        1563.0,
+        2067.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.89895312,
+        0.94498186,
+        0.9408284
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0012",
+      "type": "footer",
+      "text": "Communications Chemistry | (2026)9:291",
+      "bbox_image_px": [
+        104,
+        2116,
+        521,
+        2144
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        104.0,
+        2116.0,
+        521.0,
+        2144.0
+      ],
+      "bbox_normalized": [
+        0.06287787,
+        0.96313154,
+        0.31499395,
+        0.97587619
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0013",
+      "type": "page_number",
+      "text": "3",
+      "bbox_image_px": [
+        1543,
+        2118,
+        1563,
+        2140
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "bbox_pdf_pt": [
+        1543.0,
+        2118.0,
+        1563.0,
+        2140.0
+      ],
+      "bbox_normalized": [
+        0.93288996,
+        0.96404188,
+        0.94498186,
+        0.97405553
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p3.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_81ef7180",
+  "page": 3,
+  "annotator": "anonymous",
+  "revision": 4,
+  "updated_at": "2026-10-26T14:25:45+00:00",
+  "base_signature_at_write": "94944b8006dd84cf",
+  "signature": "7c2d45cdb4860bcd",
+  "chain_blocks": 4,
+  "annotated_blocks": 4,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p3.0002",
+      "at": "2026-10-26T14:23:49+00:00",
+      "fields": [
+        "bbox_image_px"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p3.0002",
+      "at": "2026-10-26T14:25:06+00:00",
+      "fields": [
+        "type",
+        "table_caption→title"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0002",
+      "at": "2026-10-26T14:25:06+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p3.0001",
+      "at": "2026-10-26T14:25:42+00:00",
+      "fields": [
+        "type",
+        "title→header"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p3.0002",
+      "at": "2026-10-26T14:25:45+00:00",
+      "fields": [
+        "type",
+        "title→header"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p3.0001",
+      "type": "header",
+      "text": "一点课",
+      "bbox_image_px": [
+        723,
+        105,
+        932,
+        178
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        723.0,
+        105.0,
+        932.0,
+        178.0
+      ],
+      "bbox_normalized": [
+        0.43685801,
+        0.04491018,
+        0.56314199,
+        0.07613345
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0002",
+      "type": "header",
+      "text": "One Point Lesson",
+      "bbox_image_px": [
+        636.9797207645702,
+        227,
+        1010.9797207645702,
+        274
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        636.9797,
+        227.0,
+        1010.9797,
+        274.0
+      ],
+      "bbox_normalized": [
+        0.38488201,
+        0.09709153,
+        0.61086388,
+        0.11719418
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0003",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td rowspan=\"3\">培训记录Trainingrecord</td><td>日期 date</td><td></td></tr><tr><td>讲师 trainer</td><td></td></tr><tr><td>受培训者trainee</td><td></td></tr></table>",
+      "bbox_image_px": [
+        68,
+        276,
+        1584,
+        2041
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "html": "<table border=\"1\"><tr><td rowspan=\"3\">培训记录Trainingrecord</td><td>日期 date</td><td></td></tr><tr><td>讲师 trainer</td><td></td></tr><tr><td>受培训者trainee</td><td></td></tr></table>",
+      "bbox_pdf_pt": [
+        68.0,
+        276.0,
+        1584.0,
+        2041.0
+      ],
+      "bbox_normalized": [
+        0.04108761,
+        0.11804962,
+        0.9570997,
+        0.87296835
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0004",
+      "type": "page_number",
+      "text": "第3页，共3页",
+      "bbox_image_px": [
+        748,
+        2205,
+        904,
+        2237
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        748.0,
+        2205.0,
+        904.0,
+        2237.0
+      ],
+      "bbox_normalized": [
+        0.45196375,
+        0.94311377,
+        0.54622356,
+        0.95680068
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p3.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

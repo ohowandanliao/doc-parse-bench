@@ -1,0 +1,399 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "claude系统卡_抽样部分2",
+  "page": 2,
+  "annotator": "anonymous",
+  "revision": 5,
+  "updated_at": "2026-10-22T15:16:40+00:00",
+  "base_signature_at_write": "4a34d5758b2ff58f",
+  "signature": "7786cce1d4a529cf",
+  "chain_blocks": 7,
+  "annotated_blocks": 7,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p2.0004",
+      "at": "2026-10-22T15:14:56+00:00",
+      "fields": [
+        "order 4→7"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p2.0007",
+      "at": "2026-10-22T15:15:09+00:00",
+      "fields": [
+        "order 6→3"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p2.0004",
+      "at": "2026-10-22T15:15:15+00:00",
+      "fields": [
+        "order 7→4"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0005",
+      "at": "2026-10-22T15:16:22+00:00",
+      "fields": [
+        "cross_page_text.continued_by_block_id"
+      ],
+      "note": "reciprocal of candidate.block.p3.0001",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0001",
+      "at": "2026-10-22T15:16:40+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "text",
+      "text": "Rosetta Stone for AI Benchmarks. In particular, we fork from Epoch AI's implementation of this work,the Epoch Capabilities Index (ECI). ECI aggregates performance across a large basket of benchmarks into a single capability score using item response theory (IRT); the slope ratio compares the rate of ECI improvement in a recent window against an earlier baseline window. The method is reproducible from public benchmark scores, but in the internal version we include benchmarks that are not publicly available,so the numbers reported here are different from the number calculated on purely public benchmarks.",
+      "bbox_image_px": [
+        189,
+        200,
+        1486,
+        515
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p1.0010",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        189.0,
+        200.0,
+        1486.0,
+        515.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.09090909,
+        0.87411765,
+        0.23409091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "text",
+      "text": "Stitching models and benchmark scores into a continuous y-axis using IRT. Our implementation reproduces Epoch's IRT fit by joining internal and external benchmarks (including Epoch's scores for other vendor's models) into a single dataset, so that the two halves of the dataset share a common difficulty scale rather than being fit separately. We treat different model configurations (e.g. CoT VS no-CoT) as separate models. The current calibration draws on approximately 300 models, mostly from Epoch AI's public dataset, and hundreds of benchmarks, mostly internal. The IRT formulation tolerates sparsity in this matrix, so a model's score can be estimated from any subset of benchmarks, with error bars that widen accordingly. We note that the stitch between internal and external model scores is sparse (relying on a small number of overlapping evaluations and models),so our reported ECI scores are not directly comparable to public ECI scores. To avoid confusion, we refer to our fork of the ECI as the Anthropic ECI (AECI).",
+      "bbox_image_px": [
+        189,
+        561,
+        1504,
+        1098
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        189.0,
+        561.0,
+        1504.0,
+        1098.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.255,
+        0.88470588,
+        0.49909091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0007",
+      "type": "image_caption",
+      "text": "Anthropic ECI benchmark composition",
+      "bbox_image_px": [
+        615,
+        1135,
+        1086,
+        1166
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "parent_id": "candidate.block.p2.0004",
+      "bbox_pdf_pt": [
+        615.0,
+        1135.0,
+        1086.0,
+        1166.0
+      ],
+      "bbox_normalized": [
+        0.36176471,
+        0.51590909,
+        0.63882353,
+        0.53
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0004",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        209,
+        1184,
+        1499,
+        1608
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        209.0,
+        1184.0,
+        1499.0,
+        1608.0
+      ],
+      "bbox_normalized": [
+        0.12294118,
+        0.53818182,
+        0.88176471,
+        0.73090909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0003",
+      "type": "image_caption",
+      "text": "[Figure 2.3.6.A] The supply of benchmarks at the frontier is still a bottleneck. The IRT process estimates difficulty and capability levels for benchmarks and models on the same scale. We find that the majority of benchmarks land below Claude Mythos Preview-level, which results in a larger uncertainty in Claude Mythos Preview's AECI score: The IRT is only as good as the underlying dataset, and there are currently few benchmarks at Claude Mythos Preview's current capability level to tightly calibrate its AECI score.",
+      "bbox_image_px": [
+        189,
+        1626,
+        1464,
+        1808
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "parent_id": "candidate.block.p2.0004",
+      "bbox_pdf_pt": [
+        189.0,
+        1626.0,
+        1464.0,
+        1808.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.73909091,
+        0.86117647,
+        0.82181818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0005",
+      "type": "text",
+      "text": "Anticipating capability acceleration using IRT. Using our AECI measurement, we are able to track the rate of aggregate capability improvement over time for our models. To detect acceleration, we perform a simple two-piece linear fit on the AECI-over-time trend, similar",
+      "bbox_image_px": [
+        189,
+        1839,
+        1496,
+        1971
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "cross_page_text": {
+        "continued_by_block_id": "candidate.block.p3.0001",
+        "status": "CHECK",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        189.0,
+        1839.0,
+        1496.0,
+        1971.0
+      ],
+      "bbox_normalized": [
+        0.11117647,
+        0.83590909,
+        0.88,
+        0.89590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0006",
+      "type": "page_number",
+      "text": "42",
+      "bbox_image_px": [
+        1397,
+        2066,
+        1428,
+        2090
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        1397.0,
+        2066.0,
+        1428.0,
+        2090.0
+      ],
+      "bbox_normalized": [
+        0.82176471,
+        0.93909091,
+        0.84,
+        0.95
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p2.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

@@ -1,0 +1,655 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "水利混凝土配合比_抽样部分5",
+  "page": 4,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-10-27T11:44:24+00:00",
+  "base_signature_at_write": "0b0093005e55c136",
+  "signature": "90e7a87bb8edd16f",
+  "chain_blocks": 13,
+  "annotated_blocks": 13,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p4.0001",
+      "at": "2026-10-26T12:13:45+00:00",
+      "fields": [
+        "cross_page_table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p4.0012",
+      "at": "2026-10-27T11:42:52+00:00",
+      "fields": [
+        "type",
+        "text→title"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p4.0012",
+      "at": "2026-10-27T11:42:52+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p4.0012",
+      "at": "2026-10-27T11:44:24+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p4.0001",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>W-1</td><td>HF-1</td><td>1.2</td><td>0.49</td><td>20</td><td>90</td><td>28</td><td>2.4</td><td>-38</td><td>-50</td><td>32.6/231</td><td>43.1/183</td><td>55.9/163</td></tr><tr><td>W-2</td><td>GK-5A</td><td>0.7</td><td>0.49</td><td>20</td><td>88</td><td>70</td><td>3.1</td><td>+250</td><td>+159</td><td>35.4/251</td><td>46.6/198</td><td>49.6/144</td></tr><tr><td>W-3</td><td>DH3G</td><td>0.7</td><td>0.49</td><td>20</td><td>90</td><td>89</td><td>3.3</td><td>+113</td><td>+61</td><td>35.6/252</td><td>47.3/201</td><td>51.7/150</td></tr><tr><td>W-4</td><td>WG-FDN</td><td>1.0</td><td>0.49</td><td>20</td><td>87</td><td>39</td><td>2.6</td><td>+13</td><td>-45</td><td>33.1/235</td><td>47.6/203</td><td>54.9/160</td></tr><tr><td>W-5</td><td>JM-II</td><td>0.5</td><td>0.49</td><td>20</td><td>86</td><td>30</td><td>3.1</td><td>+392</td><td>+502</td><td>32.9/233</td><td>45.5/191</td><td>51.8/151</td></tr><tr><td>W-6</td><td>FSS-V</td><td>0.7</td><td>0.49</td><td>20</td><td>84</td><td>16</td><td>2.7</td><td>+110</td><td>+45</td><td>27.2/193</td><td>37.8/161</td><td>51.3/149</td></tr><tr><td>W-7</td><td>ZWL-V</td><td>1.0</td><td>0.49</td><td>19</td><td>52</td><td>42</td><td>3.1</td><td>+12</td><td>+5</td><td>27.9/211</td><td>41.8/178</td><td>55.9/163</td></tr><tr><td colspan=\"4\">DL/T5100-1999</td><td>≥15</td><td>80±10</td><td>≤95</td><td>&lt;3.0</td><td colspan=\"2\">-60~+90</td><td>≥130</td><td>≥125</td><td>≥120</td></tr></table>",
+      "bbox_image_px": [
+        177,
+        192,
+        1500,
+        543
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "html": "<table border=\"1\"><tr><td>W-1</td><td>HF-1</td><td>1.2</td><td>0.49</td><td>20</td><td>90</td><td>28</td><td>2.4</td><td>-38</td><td>-50</td><td>32.6/231</td><td>43.1/183</td><td>55.9/163</td></tr><tr><td>W-2</td><td>GK-5A</td><td>0.7</td><td>0.49</td><td>20</td><td>88</td><td>70</td><td>3.1</td><td>+250</td><td>+159</td><td>35.4/251</td><td>46.6/198</td><td>49.6/144</td></tr><tr><td>W-3</td><td>DH3G</td><td>0.7</td><td>0.49</td><td>20</td><td>90</td><td>89</td><td>3.3</td><td>+113</td><td>+61</td><td>35.6/252</td><td>47.3/201</td><td>51.7/150</td></tr><tr><td>W-4</td><td>WG-FDN</td><td>1.0</td><td>0.49</td><td>20</td><td>87</td><td>39</td><td>2.6</td><td>+13</td><td>-45</td><td>33.1/235</td><td>47.6/203</td><td>54.9/160</td></tr><tr><td>W-5</td><td>JM-II</td><td>0.5</td><td>0.49</td><td>20</td><td>86</td><td>30</td><td>3.1</td><td>+392</td><td>+502</td><td>32.9/233</td><td>45.5/191</td><td>51.8/151</td></tr><tr><td>W-6</td><td>FSS-V</td><td>0.7</td><td>0.49</td><td>20</td><td>84</td><td>16</td><td>2.7</td><td>+110</td><td>+45</td><td>27.2/193</td><td>37.8/161</td><td>51.3/149</td></tr><tr><td>W-7</td><td>ZWL-V</td><td>1.0</td><td>0.49</td><td>19</td><td>52</td><td>42</td><td>3.1</td><td>+12</td><td>+5</td><td>27.9/211</td><td>41.8/178</td><td>55.9/163</td></tr><tr><td colspan=\"4\">DL/T5100-1999</td><td>≥15</td><td>80±10</td><td>≤95</td><td>&lt;3.0</td><td colspan=\"2\">-60~+90</td><td>≥130</td><td>≥125</td><td>≥120</td></tr></table>",
+      "cross_page_table": {
+        "continues_block_id": "candidate.block.p3.0011",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        177.0,
+        192.0,
+        1500.0,
+        543.0
+      ],
+      "bbox_normalized": [
+        0.1070133,
+        0.08208636,
+        0.90689238,
+        0.23215049
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0002",
+      "type": "text",
+      "text": "试验结果表明：减水率 20% ，掺量在 1.0%以上的高效减水剂抗压强度比较高，增强效果明显，凝结时间接近基准混凝土的凝结时间，没有缓凝成分，属一个类型；掺量在 0.5～0.7%的高效减水剂抗压强度比相对低一些，凝结时间比基准混凝土的凝结时间都延长了，掺有缓凝成分，属一个类型。",
+      "bbox_image_px": [
+        185,
+        545,
+        1480,
+        779
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        185.0,
+        545.0,
+        1480.0,
+        779.0
+      ],
+      "bbox_normalized": [
+        0.11185006,
+        0.23300556,
+        0.89480048,
+        0.33304831
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0003",
+      "type": "text",
+      "text": "②掺引气剂混凝土性能比对试验",
+      "bbox_image_px": [
+        255,
+        802,
+        733,
+        844
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        255.0,
+        802.0,
+        733.0,
+        844.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.34288157,
+        0.44316808,
+        0.36083796
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0004",
+      "type": "text",
+      "text": "引气剂选用河北省石家庄市长安育才建材有限公司的 GK-9A和江苏博特新材料有限公司的 JM-2000 进行试验，GK-9A为胶状体，JM-2000为粉剂，掺引气剂混凝土性能试验结果见表 2-134 。原则上高效减水剂和引气剂使用同一厂家的产品。",
+      "bbox_image_px": [
+        187,
+        868,
+        1480,
+        1041
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        187.0,
+        868.0,
+        1480.0,
+        1041.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.37109876,
+        0.89480048,
+        0.44506199
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0005",
+      "type": "table_caption",
+      "text": "表 2-134 掺引气剂混凝土性能试验结果",
+      "bbox_image_px": [
+        538,
+        1062,
+        1136,
+        1104
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "parent_id": "candidate.block.p4.0006",
+      "bbox_pdf_pt": [
+        538.0,
+        1062.0,
+        1136.0,
+        1104.0
+      ],
+      "bbox_normalized": [
+        0.32527207,
+        0.45404019,
+        0.68681983,
+        0.47199658
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0006",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td rowspan=\"2\">试验编号</td><td rowspan=\"2\">外加剂型号</td><td rowspan=\"2\">掺量(1/万)</td><td rowspan=\"2\">水胶比</td><td rowspan=\"2\">减水率(%)</td><td rowspan=\"2\">坍落度(mm)</td><td rowspan=\"2\">泌水率比(%)</td><td rowspan=\"2\">含气量(%)</td><td colspan=\"2\">凝结时间差(min)</td><td colspan=\"3\">抗压强度(MPa)/抗压强度比(%)</td></tr><tr><td>初凝</td><td>终凝</td><td>初凝</td><td>终凝</td><td>初凝</td></tr><tr><td>W-0</td><td>基准</td><td>-</td><td>0.61</td><td>-</td><td>86</td><td>100</td><td>1.6</td><td>-</td><td>-</td><td>14.1/100</td><td>23.5/100</td><td>34.4/100</td></tr><tr><td>Y-1</td><td>JM-2000</td><td>0.7</td><td>0.57</td><td>6</td><td>90</td><td>28</td><td>4.9</td><td>+55</td><td>+80</td><td>14.2/101</td><td>22.8/97</td><td>31.0/90</td></tr><tr><td>Y-2</td><td>GK-5A</td><td>0.7</td><td>0.56</td><td>7</td><td>88</td><td>31</td><td>5.2</td><td>+30</td><td>+50</td><td>13.9/99</td><td>23.0/98</td><td>30.3/88</td></tr><tr><td colspan=\"2\">DL/T5100-1999</td><td></td><td></td><td>≥6</td><td>80±10</td><td>≤70</td><td>4.5~5.5</td><td colspan=\"2\">-90~+120</td><td>≥90</td><td>≥90</td><td>≥85</td></tr></table>",
+      "bbox_image_px": [
+        177,
+        1120,
+        1500,
+        1417
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "html": "<table border=\"1\"><tr><td rowspan=\"2\">试验编号</td><td rowspan=\"2\">外加剂型号</td><td rowspan=\"2\">掺量(1/万)</td><td rowspan=\"2\">水胶比</td><td rowspan=\"2\">减水率(%)</td><td rowspan=\"2\">坍落度(mm)</td><td rowspan=\"2\">泌水率比(%)</td><td rowspan=\"2\">含气量(%)</td><td colspan=\"2\">凝结时间差(min)</td><td colspan=\"3\">抗压强度(MPa)/抗压强度比(%)</td></tr><tr><td>初凝</td><td>终凝</td><td>初凝</td><td>终凝</td><td>初凝</td></tr><tr><td>W-0</td><td>基准</td><td>-</td><td>0.61</td><td>-</td><td>86</td><td>100</td><td>1.6</td><td>-</td><td>-</td><td>14.1/100</td><td>23.5/100</td><td>34.4/100</td></tr><tr><td>Y-1</td><td>JM-2000</td><td>0.7</td><td>0.57</td><td>6</td><td>90</td><td>28</td><td>4.9</td><td>+55</td><td>+80</td><td>14.2/101</td><td>22.8/97</td><td>31.0/90</td></tr><tr><td>Y-2</td><td>GK-5A</td><td>0.7</td><td>0.56</td><td>7</td><td>88</td><td>31</td><td>5.2</td><td>+30</td><td>+50</td><td>13.9/99</td><td>23.0/98</td><td>30.3/88</td></tr><tr><td colspan=\"2\">DL/T5100-1999</td><td></td><td></td><td>≥6</td><td>80±10</td><td>≤70</td><td>4.5~5.5</td><td colspan=\"2\">-90~+120</td><td>≥90</td><td>≥90</td><td>≥85</td></tr></table>",
+      "bbox_pdf_pt": [
+        177.0,
+        1120.0,
+        1500.0,
+        1417.0
+      ],
+      "bbox_normalized": [
+        0.1070133,
+        0.47883711,
+        0.90689238,
+        0.60581445
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0007",
+      "type": "text",
+      "text": "③外加剂匀质性试验",
+      "bbox_image_px": [
+        255,
+        1417,
+        564,
+        1457
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        255.0,
+        1417.0,
+        564.0,
+        1457.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.60581445,
+        0.34099154,
+        0.62291578
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0008",
+      "type": "text",
+      "text": "河北省石家庄市长安育才建材有限公司的GK-5A、GK-9A比江苏博特新材料有限公司的JM-II、JM-2000总碱量低，外加剂匀质性检测结果见表2-135。",
+      "bbox_image_px": [
+        189,
+        1481,
+        1480,
+        1588
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        189.0,
+        1481.0,
+        1480.0,
+        1588.0
+      ],
+      "bbox_normalized": [
+        0.11426844,
+        0.63317657,
+        0.89480048,
+        0.67892262
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0009",
+      "type": "table_caption",
+      "text": "表 2-135 外加剂匀质性检测结果",
+      "bbox_image_px": [
+        587,
+        1612,
+        1085,
+        1651
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "parent_id": "candidate.block.p4.0010",
+      "bbox_pdf_pt": [
+        587.0,
+        1612.0,
+        1085.0,
+        1651.0
+      ],
+      "bbox_normalized": [
+        0.35489722,
+        0.68918341,
+        0.65598549,
+        0.7058572
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0010",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>品种</td><td>含固量 (%)</td><td>PH值</td><td>表面张力 (mN/m)</td><td>细度 (%)</td><td>总碱量 (%)</td><td>氯离子含量(%)</td><td>水泥净浆流动度(mm)</td></tr><tr><td>GK-5A</td><td>95.5</td><td>8.5</td><td>68.5</td><td>10</td><td>6.35</td><td>0.022</td><td>250</td></tr><tr><td>GK-9A</td><td>45.5</td><td>8.0</td><td>37.5</td><td>--</td><td>3.32</td><td>0.020</td><td>--</td></tr><tr><td>JM-II</td><td>96.4</td><td>6.86</td><td>66.5</td><td>1.7</td><td>8.62</td><td>0.02</td><td>260</td></tr><tr><td>JM-2000</td><td>96.8</td><td>7.26</td><td>--</td><td>0.6</td><td>9.56</td><td>0.01</td><td>--</td></tr></table>",
+      "bbox_image_px": [
+        177,
+        1670,
+        1499,
+        1902
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "html": "<table border=\"1\"><tr><td>品种</td><td>含固量 (%)</td><td>PH值</td><td>表面张力 (mN/m)</td><td>细度 (%)</td><td>总碱量 (%)</td><td>氯离子含量(%)</td><td>水泥净浆流动度(mm)</td></tr><tr><td>GK-5A</td><td>95.5</td><td>8.5</td><td>68.5</td><td>10</td><td>6.35</td><td>0.022</td><td>250</td></tr><tr><td>GK-9A</td><td>45.5</td><td>8.0</td><td>37.5</td><td>--</td><td>3.32</td><td>0.020</td><td>--</td></tr><tr><td>JM-II</td><td>96.4</td><td>6.86</td><td>66.5</td><td>1.7</td><td>8.62</td><td>0.02</td><td>260</td></tr><tr><td>JM-2000</td><td>96.8</td><td>7.26</td><td>--</td><td>0.6</td><td>9.56</td><td>0.01</td><td>--</td></tr></table>",
+      "bbox_pdf_pt": [
+        177.0,
+        1670.0,
+        1499.0,
+        1902.0
+      ],
+      "bbox_normalized": [
+        0.1070133,
+        0.71398033,
+        0.90628779,
+        0.81316802
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0011",
+      "type": "text",
+      "text": "根据上述试验结果，高效减水剂初步选用河北省石家庄市长安育才建材有限公司的 GK-5A和江苏博特新材料有限公司的 JM-II，引气剂初步选用GK-9A和JM-2000，进行配合比试验。",
+      "bbox_image_px": [
+        185,
+        1904,
+        1469,
+        2072
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        185.0,
+        1904.0,
+        1469.0,
+        2072.0
+      ],
+      "bbox_normalized": [
+        0.11185006,
+        0.81402309,
+        0.88814994,
+        0.88584865
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0012",
+      "type": "text",
+      "text": "5）水",
+      "bbox_image_px": [
+        256,
+        2098,
+        357,
+        2136
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        256.0,
+        2098.0,
+        357.0,
+        2136.0
+      ],
+      "bbox_normalized": [
+        0.1547763,
+        0.89696451,
+        0.21584039,
+        0.91321077
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0013",
+      "type": "page_number",
+      "text": "- 115 -",
+      "bbox_image_px": [
+        802,
+        2192,
+        872,
+        2220
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        802.0,
+        2192.0,
+        872.0,
+        2220.0
+      ],
+      "bbox_normalized": [
+        0.48488513,
+        0.93715263,
+        0.52720677,
+        0.94912356
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p4.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

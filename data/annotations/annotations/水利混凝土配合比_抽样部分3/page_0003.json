@@ -1,0 +1,795 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "水利混凝土配合比_抽样部分3",
+  "page": 3,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-10-26T12:26:07+00:00",
+  "base_signature_at_write": "0cdad52c52053b7f",
+  "signature": "983f9a765a9929f7",
+  "chain_blocks": 17,
+  "annotated_blocks": 17,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p3.0007",
+      "at": "2026-10-26T12:25:59+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0006",
+      "at": "2026-10-26T12:26:03+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p3.0012",
+      "at": "2026-10-26T12:26:07+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p3.0001",
+      "type": "table_caption",
+      "text": "表 2-28    海水环境混凝土的最低水泥用量      （单位：kg/m³）",
+      "bbox_image_px": [
+        412,
+        159,
+        1264,
+        201
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "parent_id": "candidate.block.p3.0002",
+      "bbox_pdf_pt": [
+        412.0,
+        159.0,
+        1264.0,
+        201.0
+      ],
+      "bbox_normalized": [
+        0.24909311,
+        0.06797777,
+        0.76420798,
+        0.08593416
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0002",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td rowspan=\"2\" colspan=\"2\">环境条件</td><td colspan=\"2\">钢筋混凝土、预应力混凝土</td></tr><tr><td>北方</td><td>南方</td></tr><tr><td colspan=\"2\">大气区</td><td>300</td><td>360</td></tr><tr><td colspan=\"2\">浪溅区</td><td>360</td><td>400</td></tr><tr><td rowspan=\"4\">水位变动区</td><td>&gt;F300</td><td>395</td><td rowspan=\"4\">360</td></tr><tr><td>F300</td><td>360</td></tr><tr><td>F250</td><td>330</td></tr><tr><td>F200</td><td>300</td></tr><tr><td>水下区</td><td></td><td>300</td><td>300</td></tr><tr><td colspan=\"4\">注:(1)有耐久性要求的大体积混凝土,水泥用量应按混凝土的耐久性和降低水泥水化热要求综合考虑;(2)掺加掺合料时,水泥用量可相应减少,但应符合规定;(3)掺外加剂时,南方地区水泥用量可适当减少,但不得降低混凝土密实性,可采用混凝土抗渗性或渗水高度检验;(4)有抗冻要求的混凝土,浪溅区范围内下部1m应随同水位变动区按抗冻性要求确定其水泥用量;(5)抗冻试验使用的水质,应与建筑物实际接触的水质相同。</td></tr></table>",
+      "bbox_image_px": [
+        177,
+        218,
+        1517,
+        758
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "html": "<table border=\"1\"><tr><td rowspan=\"2\" colspan=\"2\">环境条件</td><td colspan=\"2\">钢筋混凝土、预应力混凝土</td></tr><tr><td>北方</td><td>南方</td></tr><tr><td colspan=\"2\">大气区</td><td>300</td><td>360</td></tr><tr><td colspan=\"2\">浪溅区</td><td>360</td><td>400</td></tr><tr><td rowspan=\"4\">水位变动区</td><td>&gt;F300</td><td>395</td><td rowspan=\"4\">360</td></tr><tr><td>F300</td><td>360</td></tr><tr><td>F250</td><td>330</td></tr><tr><td>F200</td><td>300</td></tr><tr><td>水下区</td><td></td><td>300</td><td>300</td></tr><tr><td colspan=\"4\">注:(1)有耐久性要求的大体积混凝土,水泥用量应按混凝土的耐久性和降低水泥水化热要求综合考虑;(2)掺加掺合料时,水泥用量可相应减少,但应符合规定;(3)掺外加剂时,南方地区水泥用量可适当减少,但不得降低混凝土密实性,可采用混凝土抗渗性或渗水高度检验;(4)有抗冻要求的混凝土,浪溅区范围内下部1m应随同水位变动区按抗冻性要求确定其水泥用量;(5)抗冻试验使用的水质,应与建筑物实际接触的水质相同。</td></tr></table>",
+      "bbox_pdf_pt": [
+        177.0,
+        218.0,
+        1517.0,
+        758.0
+      ],
+      "bbox_normalized": [
+        0.1070133,
+        0.09320222,
+        0.9171705,
+        0.32407012
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0003",
+      "type": "text",
+      "text": "（5）混凝土用水量,应根据骨料最大粒径、坍落度、外加剂、掺合料及适宜的砂率通过试拌确定。初选用水量可按表2-20选取。",
+      "bbox_image_px": [
+        189,
+        758,
+        1490,
+        858
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        189.0,
+        758.0,
+        1490.0,
+        858.0
+      ],
+      "bbox_normalized": [
+        0.11426844,
+        0.32407012,
+        0.90084643,
+        0.36682343
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0004",
+      "type": "text",
+      "text": "（6）确定最优砂率，按选定的水灰比、用水量和胶材用量，选取数个不同砂率，在用水量和其他条件相同的情况下，拌制混凝土拌和物，测定其坍落度，其中坍落度最大的一种拌和物所用的砂率，即为最优砂率。初选砂率时可参照表2-22选取。坍落度大于60mm时，按坍落度每增大 20mm 砂率增大 1%幅度调整。",
+      "bbox_image_px": [
+        187,
+        884,
+        1490,
+        1118
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        187.0,
+        884.0,
+        1490.0,
+        1118.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.37793929,
+        0.90084643,
+        0.47798204
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0005",
+      "type": "text",
+      "text": "（7）海水环境混凝土配合比的计算方法和步骤按2.5、2.6规定进行。",
+      "bbox_image_px": [
+        271,
+        1144,
+        1262,
+        1184
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        271.0,
+        1144.0,
+        1262.0,
+        1184.0
+      ],
+      "bbox_normalized": [
+        0.16384522,
+        0.48909791,
+        0.76299879,
+        0.50619923
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0006",
+      "type": "title",
+      "text": "2.2.11 水工砂浆配合比设计方法",
+      "bbox_image_px": [
+        255,
+        1209,
+        753,
+        1247
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "level": 1,
+      "bbox_pdf_pt": [
+        255.0,
+        1209.0,
+        753.0,
+        1247.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.51688756,
+        0.45525998,
+        0.53313382
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0007",
+      "type": "text",
+      "text": "（1）砂浆配合比设计的基本原则",
+      "bbox_image_px": [
+        273,
+        1275,
+        749,
+        1312
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        273.0,
+        1275.0,
+        749.0,
+        1312.0
+      ],
+      "bbox_normalized": [
+        0.16505441,
+        0.54510475,
+        0.4528416,
+        0.56092347
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0008",
+      "type": "text",
+      "text": "1）砂浆的技术指标要求应与其接触的混凝土的设计指标相适应。",
+      "bbox_image_px": [
+        256,
+        1338,
+        1197,
+        1380
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        256.0,
+        1338.0,
+        1197.0,
+        1380.0
+      ],
+      "bbox_normalized": [
+        0.1547763,
+        0.57203933,
+        0.72370012,
+        0.58999572
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0009",
+      "type": "text",
+      "text": "2）砂浆所使用的原材料应与其接触的混凝土所使用的原材料相同。",
+      "bbox_image_px": [
+        255,
+        1403,
+        1231,
+        1443
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        255.0,
+        1403.0,
+        1231.0,
+        1443.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.59982899,
+        0.74425635,
+        0.61693031
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0010",
+      "type": "text",
+      "text": "3）砂浆应与其接触的混凝土所使用的掺合料品种、掺量相同，减水剂的掺量为混凝土掺量的 70% 左右；当掺引气剂时，其掺量应通过试验确定，以含气量达到 7%~9% 时的掺量为宜。",
+      "bbox_image_px": [
+        189,
+        1467,
+        1490,
+        1637
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        189.0,
+        1467.0,
+        1490.0,
+        1637.0
+      ],
+      "bbox_normalized": [
+        0.11426844,
+        0.62719111,
+        0.90084643,
+        0.69987174
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0011",
+      "type": "text",
+      "text": "4）采用体积法计算每立方米砂浆各项材料用量。",
+      "bbox_image_px": [
+        253,
+        1663,
+        963,
+        1703
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        253.0,
+        1663.0,
+        963.0,
+        1703.0
+      ],
+      "bbox_normalized": [
+        0.15296252,
+        0.7109876,
+        0.58222491,
+        0.72808893
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0012",
+      "type": "text",
+      "text": "（2）砂浆配制强度的确定",
+      "bbox_image_px": [
+        273,
+        1729,
+        650,
+        1766
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        273.0,
+        1729.0,
+        650.0,
+        1766.0
+      ],
+      "bbox_normalized": [
+        0.16505441,
+        0.73920479,
+        0.3929867,
+        0.75502351
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0013",
+      "type": "text",
+      "text": "1）砂浆设计抗压强度系指按照标准方法制作和养护的边长为 70.7mm的立方体试件，在设计龄期用标准试验方法测得的具有设计保证率的抗压强度，以MPa计。",
+      "bbox_image_px": [
+        189,
+        1792,
+        1497,
+        1897
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        189.0,
+        1792.0,
+        1497.0,
+        1897.0
+      ],
+      "bbox_normalized": [
+        0.11426844,
+        0.76613938,
+        0.9050786,
+        0.81103035
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0014",
+      "type": "text",
+      "text": "2）砂浆配制抗压强度按下式计算：",
+      "bbox_image_px": [
+        255,
+        1923,
+        761,
+        1962
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "bbox_pdf_pt": [
+        255.0,
+        1923.0,
+        761.0,
+        1962.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.82214622,
+        0.46009674,
+        0.83882001
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0015",
+      "type": "formula",
+      "text": "$$f_{m,0}=f_{m,k}+t\\sigma$$",
+      "bbox_image_px": [
+        260,
+        1988,
+        455,
+        2026
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "bbox_pdf_pt": [
+        260.0,
+        1988.0,
+        455.0,
+        2026.0
+      ],
+      "bbox_normalized": [
+        0.15719468,
+        0.84993587,
+        0.27509069,
+        0.86618213
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0016",
+      "type": "text",
+      "text": "$f _ { m , 0 }$ ——砂浆配制抗压强度，MPa；",
+      "bbox_image_px": [
+        258,
+        2051,
+        756,
+        2093
+      ],
+      "source_refs": [],
+      "reading_order": 15,
+      "bbox_pdf_pt": [
+        258.0,
+        2051.0,
+        756.0,
+        2093.0
+      ],
+      "bbox_normalized": [
+        0.15598549,
+        0.87687046,
+        0.45707376,
+        0.89482685
+      ]
+    },
+    {
+      "block_id": "candidate.block.p3.0017",
+      "type": "page_number",
+      "text": "- 41 -",
+      "bbox_image_px": [
+        804,
+        2173,
+        887,
+        2199
+      ],
+      "source_refs": [],
+      "reading_order": 16,
+      "bbox_pdf_pt": [
+        804.0,
+        2173.0,
+        887.0,
+        2199.0
+      ],
+      "bbox_normalized": [
+        0.48609432,
+        0.9290295,
+        0.5362757,
+        0.94014536
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p3.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0016": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p3.0017": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

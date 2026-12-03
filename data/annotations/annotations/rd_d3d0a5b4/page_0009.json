@@ -1,0 +1,2246 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_d3d0a5b4",
+  "page": 9,
+  "annotator": "anonymous",
+  "revision": 6,
+  "updated_at": "2026-10-27T11:16:19+00:00",
+  "base_signature_at_write": "c64c08244db99678",
+  "signature": "084d41da85efd18a",
+  "chain_blocks": 51,
+  "annotated_blocks": 51,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p9.0006",
+      "at": "2026-10-26T08:33:45+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p9.0025",
+      "at": "2026-10-26T08:33:53+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p9.0042",
+      "at": "2026-10-26T08:33:59+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p9.0044",
+      "at": "2026-10-26T08:34:03+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p9.0048",
+      "at": "2026-10-26T08:34:07+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p9.0003",
+      "at": "2026-10-27T11:16:19+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p9.0001",
+      "type": "header",
+      "text": "https://doi.org/10.1038/s42004-026-02188-z",
+      "bbox_image_px": [
+        106,
+        66,
+        551,
+        94
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        106.0,
+        66.0,
+        551.0,
+        94.0
+      ],
+      "bbox_normalized": [
+        0.06408706,
+        0.03004096,
+        0.3331318,
+        0.04278562
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0002",
+      "type": "header",
+      "text": "Article",
+      "bbox_image_px": [
+        1469,
+        62,
+        1561,
+        90
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1469.0,
+        62.0,
+        1561.0,
+        90.0
+      ],
+      "bbox_normalized": [
+        0.88814994,
+        0.0282203,
+        0.94377267,
+        0.04096495
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0003",
+      "type": "text",
+      "text": "those of the prior model:",
+      "bbox_image_px": [
+        104,
+        132,
+        351,
+        160
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p8.0033",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        104.0,
+        132.0,
+        351.0,
+        160.0
+      ],
+      "bbox_normalized": [
+        0.06287787,
+        0.06008193,
+        0.21221282,
+        0.07282658
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0004",
+      "type": "formula",
+      "text": "$$\\Omega(\\theta_{\\mathrm{agent}})=\\lambda_r\\parallel\\theta_{\\mathrm{agent}}-\\theta\\parallel^2,\\tag{14}$$",
+      "bbox_image_px": [
+        314,
+        189,
+        822,
+        228
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        314.0,
+        189.0,
+        822.0,
+        228.0
+      ],
+      "bbox_normalized": [
+        0.18984281,
+        0.0860264,
+        0.49697703,
+        0.10377788
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0005",
+      "type": "text",
+      "text": "where $\\theta_{\\mathrm{a n g e t}}$ and $\\theta$ denote agent and prior parameters, respectively. $\\lambda_{r}$ is a tunable weighting coefficient, which we fixed $\\lambda_{r}=0.1$ in all our experiments. This term is added to the RL training loss function to penalize large deviations from the prior model.",
+      "bbox_image_px": [
+        103,
+        248,
+        822,
+        369
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        103.0,
+        248.0,
+        822.0,
+        369.0
+      ],
+      "bbox_normalized": [
+        0.06227328,
+        0.1128812,
+        0.49697703,
+        0.1679563
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0006",
+      "type": "text",
+      "text": "Experimental details",
+      "bbox_image_px": [
+        104,
+        398,
+        341,
+        426
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        104.0,
+        398.0,
+        341.0,
+        426.0
+      ],
+      "bbox_normalized": [
+        0.06287787,
+        0.18115612,
+        0.20616687,
+        0.19390077
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0007",
+      "type": "text",
+      "text": "Prior models. For all the unconditional RL training tasks reported in this work, we employed the same pre-trained SemlaFlow model as the prior. This model was trained on QM9 $^{56,57}$  and GEOM $^{58,59}$  datasets and contains ~40 million learnable parameters. Sampling from the prior was performed under default hyperparameters and implementation described by Irwin et al. $^{17}$ .",
+      "bbox_image_px": [
+        103,
+        428,
+        822,
+        606
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        103.0,
+        428.0,
+        822.0,
+        606.0
+      ],
+      "bbox_normalized": [
+        0.06227328,
+        0.19481111,
+        0.49697703,
+        0.27583068
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0008",
+      "type": "text",
+      "text": "Agent models. Agent model parameters were initialized from the prior. All agents are trained with Adam optimizer with a learning rate of  $1e-5$  and gradient-norm clipping at 1.0.Agents generate a single batch for each RL training epoch,with size of 64 in unconditional experiments and size of 16 in conditional experiments.",
+      "bbox_image_px": [
+        103,
+        637,
+        822,
+        784
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        103.0,
+        637.0,
+        822.0,
+        784.0
+      ],
+      "bbox_normalized": [
+        0.06227328,
+        0.28994083,
+        0.49697703,
+        0.35685025
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0009",
+      "type": "text",
+      "text": "Within each training epoch, the agent first samples a batch of molecular candidates in a forward pass without gradient tracking. The final outputs are then converted into molecular objects, which are subsequently used for score computation. Intermediate states  $z_{t}$  are obtained via interpolation between initial noise state and terminal state.  $z_{1}^{\\theta}$  is predicted from the randomly sampled timestep t and its corresponding interpolated state  $z_{t}$ . The agent model's parameters are updated by minimizing a weighted loss between  $z_{1}^{\\theta}$  and sampled  $z_{1}$ , weighted by the rewards calculated from the scores  $r(z_{1})$ . The training process is summarized in Section 4.6.4.",
+      "bbox_image_px": [
+        103,
+        787,
+        822,
+        1052
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        103.0,
+        787.0,
+        822.0,
+        1052.0
+      ],
+      "bbox_normalized": [
+        0.06227328,
+        0.35821575,
+        0.49697703,
+        0.47883477
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0010",
+      "type": "text",
+      "text": "For each score function, we run the RL training experiments for five times with different random seeds.",
+      "bbox_image_px": [
+        103,
+        1055,
+        822,
+        1112
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        103.0,
+        1055.0,
+        822.0,
+        1112.0
+      ],
+      "bbox_normalized": [
+        0.06227328,
+        0.48020027,
+        0.49697703,
+        0.50614474
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0011",
+      "type": "text",
+      "text": "Score functions. In this section we provide a full description of the score functions we have used during RL training.",
+      "bbox_image_px": [
+        103,
+        1142,
+        822,
+        1202
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        103.0,
+        1142.0,
+        822.0,
+        1202.0
+      ],
+      "bbox_normalized": [
+        0.06227328,
+        0.51979973,
+        0.49697703,
+        0.5471097
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0012",
+      "type": "text",
+      "text": "$p ( \\mathrm{a t e v i c} \\mid \\mathrm{m o l c e c l e} )$ estimates the probability that a generated molecule is active $(\\mathrm{p I C 5 0 \\geq 5})$ against the dopamine receptor type 2 (DRD2) receptor. It is predicted by a pretrained model from ref. 44, which is based on a random-forest architecture and trained on data from ExCAPE-DB $^{4 5}$ . The predictor is implemented in the same way as in ref.60. To be noted, since the predictive model accepts molecular graphs defined by atomic types and their connectivity, all generated 3D structures were first converted into SMILES strings before evaluation.",
+      "bbox_image_px": [
+        103,
+        1204,
+        822,
+        1439
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        103.0,
+        1204.0,
+        822.0,
+        1439.0
+      ],
+      "bbox_normalized": [
+        0.06227328,
+        0.54802003,
+        0.49697703,
+        0.65498407
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0013",
+      "type": "text",
+      "text": "Polar Surface Area (PSA) quantifies the contribution of polar atoms to the solvent accessible surface area (SASA) of a molecule. SASA is computed using atomic van der Waals radii from the periodic table. The subset of SASA associated with polar atoms (Nitrogen, Oxygen, Sulfur and Phosphorus) is extracted with RDKit (v2026.3.5) package rdFreeSASA, and the sum of these contributions is reported as PSA value.",
+      "bbox_image_px": [
+        103,
+        1441,
+        822,
+        1617
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        103.0,
+        1441.0,
+        822.0,
+        1617.0
+      ],
+      "bbox_normalized": [
+        0.06227328,
+        0.6558944,
+        0.49697703,
+        0.73600364
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0014",
+      "type": "text",
+      "text": "LogP represents the logarithm of the partition coefficient between octanol and water, widely used as a measurement of molecule’s lipophilicity. It’s predicted by the Crippen model $^{61}$  implemented within RDKit (v2026.3.5).",
+      "bbox_image_px": [
+        103,
+        1619,
+        822,
+        1736
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "bbox_pdf_pt": [
+        103.0,
+        1619.0,
+        822.0,
+        1736.0
+      ],
+      "bbox_normalized": [
+        0.06227328,
+        0.73691397,
+        0.49697703,
+        0.79016841
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0015",
+      "type": "text",
+      "text": "$\\Delta\\mathcal{E}_{a t o m}$ measures the per-atom interaction energy for a ligand with m atoms in pose z relative to a protein pocket P:",
+      "bbox_image_px": [
+        103,
+        1738,
+        822,
+        1799
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "bbox_pdf_pt": [
+        103.0,
+        1738.0,
+        822.0,
+        1799.0
+      ],
+      "bbox_normalized": [
+        0.06227328,
+        0.79107874,
+        0.49697703,
+        0.81884388
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0016",
+      "type": "formula",
+      "text": "$$\\frac{{\\mathcal{E}}_{\\text{bound}}\\left(z|{\\mathcal{P}}\\right)-{\\mathcal{E}}_{\\text{unbound}}\\left(z\\right)}{m},\\tag{15}$$",
+      "bbox_image_px": [
+        327,
+        1824,
+        820,
+        1885
+      ],
+      "source_refs": [],
+      "reading_order": 15,
+      "bbox_pdf_pt": [
+        327.0,
+        1824.0,
+        820.0,
+        1885.0
+      ],
+      "bbox_normalized": [
+        0.19770254,
+        0.83022303,
+        0.49576784,
+        0.85798817
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0017",
+      "type": "text",
+      "text": "where $\\mathcal{E}_{\\mathrm{bound}}(z|\\mathcal{P})$ is the ligand's potential energy evaluated in the presence of the protein pocket, including only ligand intramolecular terms plus ligand-protein nonbonded interactions (van der Vaals and electrostatics), and $\\mathcal{E}_{\\mathrm{unbound}}(z)$ is the ligand's intramolecular energy in the same pose without protein. Energies are computed using the MMFF94 $^{62}$ force field",
+      "bbox_image_px": [
+        103,
+        1914,
+        822,
+        2067
+      ],
+      "source_refs": [],
+      "reading_order": 16,
+      "bbox_pdf_pt": [
+        103.0,
+        1914.0,
+        822.0,
+        2067.0
+      ],
+      "bbox_normalized": [
+        0.06227328,
+        0.87118798,
+        0.49697703,
+        0.9408284
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0018",
+      "type": "text",
+      "text": "implemented with PyTorch. Pocket is extracted by selecting residues that have at least one atom within 3.5 Å of the native bound ligand.",
+      "bbox_image_px": [
+        840,
+        132,
+        1561,
+        189
+      ],
+      "source_refs": [],
+      "reading_order": 17,
+      "bbox_pdf_pt": [
+        840.0,
+        132.0,
+        1561.0,
+        189.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.06008193,
+        0.94377267,
+        0.0860264
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0019",
+      "type": "text",
+      "text": "Aff $_{vina}$  refers to the standard AutoDock Vina $^{63}$  scores. It's computed with the raw generated poses and the native receptor protein in GNINA (v1.3.1) $^{64}$  without re-docking. The protein is preprocessed by Schrödinger (v2025.3)'s PrepWizard for geometric correction and appropriate protonation.",
+      "bbox_image_px": [
+        840,
+        191,
+        1561,
+        336
+      ],
+      "source_refs": [],
+      "reading_order": 18,
+      "bbox_pdf_pt": [
+        840.0,
+        191.0,
+        1561.0,
+        336.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.08693673,
+        0.94377267,
+        0.15293582
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0020",
+      "type": "text",
+      "text": "Validity is the proportion of generated molecules that correspond to chemically valid single fragments, and that are successfully sanitized within RDKit (v2026.3.5).",
+      "bbox_image_px": [
+        840,
+        338,
+        1561,
+        426
+      ],
+      "source_refs": [],
+      "reading_order": 19,
+      "bbox_pdf_pt": [
+        840.0,
+        338.0,
+        1561.0,
+        426.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.15384615,
+        0.94377267,
+        0.19390077
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0021",
+      "type": "text",
+      "text": "Uniqueness measures the fraction of generated molecules that are unique in their SMILES representation within the valid generated dataset.",
+      "bbox_image_px": [
+        840,
+        428,
+        1561,
+        488
+      ],
+      "source_refs": [],
+      "reading_order": 20,
+      "bbox_pdf_pt": [
+        840.0,
+        428.0,
+        1561.0,
+        488.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.19481111,
+        0.94377267,
+        0.22212107
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0022",
+      "type": "text",
+      "text": "QED denotes the quantitative estimate of drug-likeness score implemented in RDKit (v2026.3.5).",
+      "bbox_image_px": [
+        840,
+        488,
+        1561,
+        545
+      ],
+      "source_refs": [],
+      "reading_order": 21,
+      "bbox_pdf_pt": [
+        840.0,
+        488.0,
+        1561.0,
+        545.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.22212107,
+        0.94377267,
+        0.24806554
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0023",
+      "type": "text",
+      "text": "E}_{\\mathrm{strain}} \\mathrm{~measures~the~potential~energy~difference~of~the~same~molecule~before~and~after~geometry~optimization~with~MMFF94~force~field.~Reported~value~is~normalized~by~the~number~of~atoms.~It provides a global assessment about the structural quality of the generated 3D conformations.}",
+      "bbox_image_px": [
+        840,
+        547,
+        1561,
+        668
+      ],
+      "source_refs": [],
+      "reading_order": 22,
+      "bbox_pdf_pt": [
+        840.0,
+        547.0,
+        1561.0,
+        668.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.24897588,
+        0.94377267,
+        0.30405098
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0024",
+      "type": "text",
+      "text": "Training process. In Algorithm 1, we summarized the RL training process of agent models given a prior SemlaFlow model.",
+      "bbox_image_px": [
+        840,
+        694,
+        1561,
+        758
+      ],
+      "source_refs": [],
+      "reading_order": 23,
+      "bbox_pdf_pt": [
+        840.0,
+        694.0,
+        1561.0,
+        758.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.3158853,
+        0.94377267,
+        0.34501593
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0025",
+      "type": "text",
+      "text": "Algorithm 1. Training process",
+      "bbox_image_px": [
+        844,
+        784,
+        1164,
+        815
+      ],
+      "source_refs": [],
+      "reading_order": 24,
+      "bbox_pdf_pt": [
+        844.0,
+        784.0,
+        1164.0,
+        815.0
+      ],
+      "bbox_normalized": [
+        0.51027811,
+        0.35685025,
+        0.70374849,
+        0.3709604
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0026",
+      "type": "text",
+      "text": "Input: $\\alpha_{m}=1.0$ , $\\beta_{m}=1.0$ , N, $\\lambda_{r}=0.1$ , prior SemlaFlow model $f_{\\theta}$ , $\\eta$ learning rate",
+      "bbox_image_px": [
+        840,
+        815,
+        1561,
+        872
+      ],
+      "source_refs": [],
+      "reading_order": 25,
+      "bbox_pdf_pt": [
+        840.0,
+        815.0,
+        1561.0,
+        872.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.3709604,
+        0.94377267,
+        0.39690487
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0027",
+      "type": "text",
+      "text": "1:  $f_{\\theta_{agent}} = f_{\\theta}$",
+      "bbox_image_px": [
+        895,
+        877,
+        1014,
+        910
+      ],
+      "source_refs": [],
+      "reading_order": 26,
+      "bbox_pdf_pt": [
+        895.0,
+        877.0,
+        1014.0,
+        910.0
+      ],
+      "bbox_normalized": [
+        0.54111245,
+        0.3991807,
+        0.61305925,
+        0.41420118
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0028",
+      "type": "text",
+      "text": "2: for  $n \\in \\{1, \\ldots, N\\}$ do",
+      "bbox_image_px": [
+        895,
+        910,
+        1123,
+        934
+      ],
+      "source_refs": [],
+      "reading_order": 27,
+      "bbox_pdf_pt": [
+        895.0,
+        910.0,
+        1123.0,
+        934.0
+      ],
+      "bbox_normalized": [
+        0.54111245,
+        0.41420118,
+        0.6789601,
+        0.42512517
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0029",
+      "type": "text",
+      "text": "3: \\( m = \\arg\\max_{m}(p_{m}) \\), where \\( p_{m} \\sim \\mathrm{Beta}(\\alpha_{m}, \\beta_{m}) \\)",
+      "bbox_image_px": [
+        895,
+        934,
+        1384,
+        967
+      ],
+      "source_refs": [],
+      "reading_order": 28,
+      "bbox_pdf_pt": [
+        895.0,
+        934.0,
+        1384.0,
+        967.0
+      ],
+      "bbox_normalized": [
+        0.54111245,
+        0.42512517,
+        0.83675937,
+        0.44014565
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0030",
+      "type": "text",
+      "text": "4: Sample a batch of molecules \\(z_1 \\sim f_{\\theta_{\\text{agent}}}\\)",
+      "bbox_image_px": [
+        895,
+        967,
+        1325,
+        1000
+      ],
+      "source_refs": [],
+      "reading_order": 29,
+      "bbox_pdf_pt": [
+        895.0,
+        967.0,
+        1325.0,
+        1000.0
+      ],
+      "bbox_normalized": [
+        0.54111245,
+        0.44014565,
+        0.80108827,
+        0.45516614
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0031",
+      "type": "text",
+      "text": "5: Sample time steps $t \\sim U(0, 1)$",
+      "bbox_image_px": [
+        895,
+        1000,
+        1226,
+        1024
+      ],
+      "source_refs": [],
+      "reading_order": 30,
+      "bbox_pdf_pt": [
+        895.0,
+        1000.0,
+        1226.0,
+        1024.0
+      ],
+      "bbox_normalized": [
+        0.54111245,
+        0.45516614,
+        0.74123337,
+        0.46609012
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0032",
+      "type": "text",
+      "text": "6: Interpolate $z_t$ given $t, z_1$ , and $z_0 \\sim p_0$",
+      "bbox_image_px": [
+        895,
+        1024,
+        1292,
+        1055
+      ],
+      "source_refs": [],
+      "reading_order": 31,
+      "bbox_pdf_pt": [
+        895.0,
+        1024.0,
+        1292.0,
+        1055.0
+      ],
+      "bbox_normalized": [
+        0.54111245,
+        0.46609012,
+        0.78113664,
+        0.48020027
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0033",
+      "type": "text",
+      "text": "7: $z_{1}^{\\mathrm{agent}} = f_{\\theta \\mathrm{agent}}(z_{t})$",
+      "bbox_image_px": [
+        895,
+        1055,
+        1121,
+        1088
+      ],
+      "source_refs": [],
+      "reading_order": 32,
+      "bbox_pdf_pt": [
+        895.0,
+        1055.0,
+        1121.0,
+        1088.0
+      ],
+      "bbox_normalized": [
+        0.54111245,
+        0.48020027,
+        0.67775091,
+        0.49522076
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0034",
+      "type": "text",
+      "text": "8: Compute the regularized RL objective (Eq. (10)):",
+      "bbox_image_px": [
+        895,
+        1085,
+        1413,
+        1114
+      ],
+      "source_refs": [],
+      "reading_order": 33,
+      "bbox_pdf_pt": [
+        895.0,
+        1085.0,
+        1413.0,
+        1114.0
+      ],
+      "bbox_normalized": [
+        0.54111245,
+        0.49385526,
+        0.85429262,
+        0.50705508
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0035",
+      "type": "formula",
+      "text": "$$\\mathcal{L}_{\\mathrm{RL}}(\\theta_{\\mathrm{agent}})=\\mathbb{E}_{t,z_{t},z_{1}^{\\mathrm{agent}}}\\left[r(z_{1})\\mathcal{L}(\\theta_{\\mathrm{agent}})\\right]+\\lambda_{r}\\parallel\\theta_{\\mathrm{agent}}-\\theta\\parallel^{2}$$",
+      "bbox_image_px": [
+        915,
+        1140,
+        1489,
+        1193
+      ],
+      "source_refs": [],
+      "reading_order": 34,
+      "bbox_pdf_pt": [
+        915.0,
+        1140.0,
+        1489.0,
+        1193.0
+      ],
+      "bbox_normalized": [
+        0.55320435,
+        0.51888939,
+        0.90024184,
+        0.5430132
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0036",
+      "type": "text",
+      "text": "9: Update agent model's parameters:",
+      "bbox_image_px": [
+        892,
+        1204,
+        1275,
+        1235
+      ],
+      "source_refs": [],
+      "reading_order": 35,
+      "bbox_pdf_pt": [
+        892.0,
+        1204.0,
+        1275.0,
+        1235.0
+      ],
+      "bbox_normalized": [
+        0.53929867,
+        0.54802003,
+        0.77085852,
+        0.56213018
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0037",
+      "type": "formula",
+      "text": "$$\\theta_{\\mathrm{agent}}=\\theta_{\\mathrm{agent}}-\\eta\\nabla_{\\theta}\\mathcal{L}_{\\mathrm{RL}}(\\theta_{\\mathrm{agent}})$$",
+      "bbox_image_px": [
+        1044,
+        1265,
+        1360,
+        1301
+      ],
+      "source_refs": [],
+      "reading_order": 36,
+      "bbox_pdf_pt": [
+        1044.0,
+        1265.0,
+        1360.0,
+        1301.0
+      ],
+      "bbox_normalized": [
+        0.6311971,
+        0.57578516,
+        0.82224909,
+        0.59217114
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0038",
+      "type": "text",
+      "text": "10: Update Beta distributions (Eq. (11)):",
+      "bbox_image_px": [
+        892,
+        1314,
+        1308,
+        1345
+      ],
+      "source_refs": [],
+      "reading_order": 37,
+      "bbox_pdf_pt": [
+        892.0,
+        1314.0,
+        1308.0,
+        1345.0
+      ],
+      "bbox_normalized": [
+        0.53929867,
+        0.5980883,
+        0.79081016,
+        0.61219845
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0039",
+      "type": "formula",
+      "text": "$$\\alpha_{m}=\\alpha_{m}+\\bar{r},\\quad\\beta_{m}=\\beta_{m}+1-\\bar{r}$$",
+      "bbox_image_px": [
+        1029,
+        1375,
+        1376,
+        1408
+      ],
+      "source_refs": [],
+      "reading_order": 38,
+      "bbox_pdf_pt": [
+        1029.0,
+        1375.0,
+        1376.0,
+        1408.0
+      ],
+      "bbox_normalized": [
+        0.62212817,
+        0.62585344,
+        0.83192261,
+        0.64087392
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0040",
+      "type": "text",
+      "text": "11: end for",
+      "bbox_image_px": [
+        893,
+        1421,
+        1007,
+        1446
+      ],
+      "source_refs": [],
+      "reading_order": 39,
+      "bbox_pdf_pt": [
+        893.0,
+        1421.0,
+        1007.0,
+        1446.0
+      ],
+      "bbox_normalized": [
+        0.53990326,
+        0.64679108,
+        0.60882709,
+        0.65817023
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0041",
+      "type": "text",
+      "text": "12: return Fine-tuned agent model  $f_{\\theta_{\\mathrm{agent}}}$",
+      "bbox_image_px": [
+        893,
+        1450,
+        1285,
+        1490
+      ],
+      "source_refs": [],
+      "reading_order": 40,
+      "bbox_pdf_pt": [
+        893.0,
+        1450.0,
+        1285.0,
+        1490.0
+      ],
+      "bbox_normalized": [
+        0.53990326,
+        0.6599909,
+        0.77690447,
+        0.67819754
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0042",
+      "type": "text",
+      "text": "Data availability",
+      "bbox_image_px": [
+        844,
+        1527,
+        1059,
+        1558
+      ],
+      "source_refs": [],
+      "reading_order": 41,
+      "bbox_pdf_pt": [
+        844.0,
+        1527.0,
+        1059.0,
+        1558.0
+      ],
+      "bbox_normalized": [
+        0.51027811,
+        0.69503869,
+        0.64026602,
+        0.70914884
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0043",
+      "type": "text",
+      "text": "Source data of this paper are provided in Supplementary Data.",
+      "bbox_image_px": [
+        840,
+        1560,
+        1449,
+        1591
+      ],
+      "source_refs": [],
+      "reading_order": 42,
+      "bbox_pdf_pt": [
+        840.0,
+        1560.0,
+        1449.0,
+        1591.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.71005917,
+        0.87605804,
+        0.72416932
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0044",
+      "type": "text",
+      "text": "Code availability",
+      "bbox_image_px": [
+        844,
+        1615,
+        1068,
+        1648
+      ],
+      "source_refs": [],
+      "reading_order": 43,
+      "bbox_pdf_pt": [
+        844.0,
+        1615.0,
+        1068.0,
+        1648.0
+      ],
+      "bbox_normalized": [
+        0.51027811,
+        0.73509331,
+        0.64570738,
+        0.75011379
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0045",
+      "type": "text",
+      "text": "Code of this paper is available at https://github.com/MolecularAI/flow_matching_rl $^{65}$ . FlowMol3 source code and pretrained model checkpoint are publicly available at https://github.com/Dunni3/FlowMol. The implementation of the DRD2 activity prediction model is available at https://github.com/r1cc4r2o/weiss, and the corresponding model checkpoint can be obtained from https://github.com/MolecularAI/transformer_rl.",
+      "bbox_image_px": [
+        840,
+        1648,
+        1561,
+        1828
+      ],
+      "source_refs": [],
+      "reading_order": 44,
+      "bbox_pdf_pt": [
+        840.0,
+        1648.0,
+        1561.0,
+        1828.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.75011379,
+        0.94377267,
+        0.8320437
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0046",
+      "type": "text",
+      "text": "Received: 12 January 2026; Accepted: 21 August 2026;",
+      "bbox_image_px": [
+        842,
+        1856,
+        1408,
+        1885
+      ],
+      "source_refs": [],
+      "reading_order": 45,
+      "bbox_pdf_pt": [
+        842.0,
+        1856.0,
+        1408.0,
+        1885.0
+      ],
+      "bbox_normalized": [
+        0.50906892,
+        0.84478835,
+        0.85126965,
+        0.85798817
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0047",
+      "type": "text",
+      "text": "Published online: 05 September 2026",
+      "bbox_image_px": [
+        844,
+        1887,
+        1209,
+        1918
+      ],
+      "source_refs": [],
+      "reading_order": 46,
+      "bbox_pdf_pt": [
+        844.0,
+        1887.0,
+        1209.0,
+        1918.0
+      ],
+      "bbox_normalized": [
+        0.51027811,
+        0.8588985,
+        0.73095526,
+        0.87300865
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0048",
+      "type": "text",
+      "text": "References",
+      "bbox_image_px": [
+        845,
+        1942,
+        1004,
+        1971
+      ],
+      "source_refs": [],
+      "reading_order": 47,
+      "bbox_pdf_pt": [
+        845.0,
+        1942.0,
+        1004.0,
+        1971.0
+      ],
+      "bbox_normalized": [
+        0.51088271,
+        0.88393264,
+        0.6070133,
+        0.89713245
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0049",
+      "type": "text",
+      "text": "1. Anderson, A. C. The process of structure-based drug design. Chem. Biol. 10, 787–797 https://doi.org/10.1016/j.chembiol.2003.09.002 (2003).",
+      "bbox_image_px": [
+        845,
+        1975,
+        1560,
+        2065
+      ],
+      "source_refs": [],
+      "reading_order": 48,
+      "bbox_pdf_pt": [
+        845.0,
+        1975.0,
+        1560.0,
+        2065.0
+      ],
+      "bbox_normalized": [
+        0.51088271,
+        0.89895312,
+        0.94316808,
+        0.93991807
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0050",
+      "type": "footer",
+      "text": "Communications Chemistry | (2026)9:291",
+      "bbox_image_px": [
+        104,
+        2116,
+        519,
+        2144
+      ],
+      "source_refs": [],
+      "reading_order": 49,
+      "bbox_pdf_pt": [
+        104.0,
+        2116.0,
+        519.0,
+        2144.0
+      ],
+      "bbox_normalized": [
+        0.06287787,
+        0.96313154,
+        0.31378476,
+        0.97587619
+      ]
+    },
+    {
+      "block_id": "candidate.block.p9.0051",
+      "type": "page_number",
+      "text": "9",
+      "bbox_image_px": [
+        1543,
+        2118,
+        1561,
+        2140
+      ],
+      "source_refs": [],
+      "reading_order": 50,
+      "bbox_pdf_pt": [
+        1543.0,
+        2118.0,
+        1561.0,
+        2140.0
+      ],
+      "bbox_normalized": [
+        0.93288996,
+        0.96404188,
+        0.94377267,
+        0.97405553
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p9.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0016": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0017": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0018": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0019": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0020": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0021": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0022": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0023": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0024": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0025": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0026": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0027": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0028": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0029": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0030": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0031": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0032": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0033": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0034": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0035": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0036": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0037": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0038": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0039": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0040": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0041": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0042": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0043": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0044": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0045": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0046": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0047": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0048": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0049": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0050": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p9.0051": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

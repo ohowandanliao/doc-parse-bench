@@ -1,0 +1,949 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "标注_batch2",
+  "sample_id": "rd_5662aee42d2a",
+  "page": 1,
+  "annotator": "anonymous",
+  "revision": 6,
+  "updated_at": "2026-10-20T12:12:42+00:00",
+  "base_signature_at_write": "998ce8480e7d29f9",
+  "signature": "5eced5d1ccc0ba7b",
+  "chain_blocks": 13,
+  "annotated_blocks": 13,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p1.0000",
+      "at": "2026-10-20T12:10:13+00:00",
+      "fields": [
+        "type",
+        "text→title"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0000",
+      "at": "2026-10-20T12:10:13+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p1.0009",
+      "at": "2026-10-20T12:12:18+00:00",
+      "fields": [
+        "type",
+        "text→title"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "retype",
+      "block_id": "candidate.block.p1.0010",
+      "at": "2026-10-20T12:12:18+00:00",
+      "fields": [
+        "type",
+        "text→title"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0009",
+      "at": "2026-10-20T12:12:26+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0010",
+      "at": "2026-10-20T12:12:29+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p1.0016",
+      "at": "2026-10-20T12:12:37+00:00",
+      "fields": [
+        "type",
+        "text→title"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0016",
+      "at": "2026-10-20T12:12:37+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p1.0017",
+      "at": "2026-10-20T12:12:42+00:00",
+      "fields": [
+        "type",
+        "text→title"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0017",
+      "at": "2026-10-20T12:12:42+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p1.0000",
+      "type": "title",
+      "bbox_image_px": [
+        187.827,
+        177.8,
+        463.001,
+        210.984
+      ],
+      "reading_order": 0,
+      "source_refs": [
+        "pdf.line.p1.0000"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0000",
+        "paddle.block.p1.0000"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "省人大常委会通过一批决议",
+      "level": 1,
+      "bbox_pdf_pt": [
+        90.1,
+        85.3409,
+        222.1002,
+        101.2687
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.1013683,
+        0.37308703,
+        0.12028734
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0001",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        264.365,
+        233.689,
+        297.55
+      ],
+      "reading_order": 1,
+      "source_refs": [
+        "pdf.line.p1.0001"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0001",
+        "paddle.block.p1.0001"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "其他",
+      "bbox_pdf_pt": [
+        90.1,
+        126.8906,
+        112.0999,
+        142.8189
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.15072121,
+        0.18830701,
+        0.16964082
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0002",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        350.931,
+        514,
+        384.115
+      ],
+      "reading_order": 2,
+      "source_refs": [
+        "pdf.line.p1.0002"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0002",
+        "paddle.block.p1.0002"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "云南省人民代表大会常务委员会 ",
+      "bbox_pdf_pt": [
+        90.1,
+        168.4408,
+        246.5642,
+        184.3686
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.20007469,
+        0.41418211,
+        0.21899373
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0003",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        437.497,
+        697.449,
+        470.681
+      ],
+      "reading_order": 3,
+      "source_refs": [
+        "pdf.line.p1.0003"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0003",
+        "paddle.block.p1.0003"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "关于批准《曲靖市河湖岸线保护管理条例》的决议 ",
+      "bbox_pdf_pt": [
+        90.1,
+        209.991,
+        334.5642,
+        225.9188
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.24942816,
+        0.56200564,
+        0.26834721
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0004",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        524.062,
+        1003.106,
+        557.247
+      ],
+      "reading_order": 4,
+      "source_refs": [
+        "pdf.line.p1.0004"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0004",
+        "paddle.block.p1.0004"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "(2025 年9 月24 日云南省第十四届人民代表大会常务委员会第十九次会议通过) ",
+      "bbox_pdf_pt": [
+        90.1,
+        251.5407,
+        481.1869,
+        267.469
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.29878107,
+        0.80830459,
+        0.31770068
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0005",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        610.628,
+        1036.279,
+        793.193
+      ],
+      "reading_order": 5,
+      "source_refs": [
+        "pdf.line.p1.0005",
+        "pdf.line.p1.0006",
+        "pdf.line.p1.0007"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0005",
+        "paddle.block.p1.0005",
+        "paddle.block.p1.0006",
+        "paddle.block.p1.0007"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "云南省第十四届人民代表大会常务委员会第十九次会议审查了《曲靖市河湖岸线保护\n管理条例》,同意省人民代表大会法制委员会审查结果的报告,决定予以批准,由曲靖市\n人民代表大会常务委员会公布施行。 ",
+      "bbox_pdf_pt": [
+        90.1,
+        293.0909,
+        497.0999,
+        380.719
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.34813455,
+        0.83503546,
+        0.4522195
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0009",
+      "type": "title",
+      "bbox_image_px": [
+        187.827,
+        846.574,
+        514,
+        879.758
+      ],
+      "reading_order": 6,
+      "source_refs": [
+        "pdf.line.p1.0008"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0006",
+        "paddle.block.p1.0008"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "云南省人民代表大会常务委员会 ",
+      "level": 2,
+      "bbox_pdf_pt": [
+        90.1,
+        406.3409,
+        246.5642,
+        422.2687
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.48265336,
+        0.41418211,
+        0.50157241
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0010",
+      "type": "title",
+      "bbox_image_px": [
+        187.827,
+        933.139,
+        697.449,
+        966.324
+      ],
+      "reading_order": 7,
+      "source_refs": [
+        "pdf.line.p1.0009"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0007",
+        "paddle.block.p1.0009"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "关于批准《玉溪市农村人居环境治理条例》的决议 ",
+      "level": 2,
+      "bbox_pdf_pt": [
+        90.1,
+        447.8906,
+        334.5642,
+        463.8189
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.53200627,
+        0.56200564,
+        0.55092588
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0011",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        1019.705,
+        1003.106,
+        1052.889
+      ],
+      "reading_order": 8,
+      "source_refs": [
+        "pdf.line.p1.0010"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0008",
+        "paddle.block.p1.0010"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "(2025 年9 月24 日云南省第十四届人民代表大会常务委员会第十九次会议通过) ",
+      "bbox_pdf_pt": [
+        90.1,
+        489.4408,
+        481.1869,
+        505.3686
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.58135975,
+        0.80830459,
+        0.60027879
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0012",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        1106.27,
+        1036.279,
+        1288.836
+      ],
+      "reading_order": 9,
+      "source_refs": [
+        "pdf.line.p1.0011",
+        "pdf.line.p1.0012",
+        "pdf.line.p1.0013"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0009",
+        "paddle.block.p1.0011",
+        "paddle.block.p1.0012",
+        "paddle.block.p1.0013"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "云南省第十四届人民代表大会常务委员会第十九次会议审查了《玉溪市农村人居环境\n治理条例》,同意省人民代表大会法制委员会审查结果的报告,决定予以批准,由玉溪市\n人民代表大会常务委员会公布施行。 ",
+      "bbox_pdf_pt": [
+        90.1,
+        530.9905,
+        497.0999,
+        618.6191
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.63071266,
+        0.83503546,
+        0.73479818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0016",
+      "type": "title",
+      "bbox_image_px": [
+        187.827,
+        1342.216,
+        514,
+        1375.401
+      ],
+      "reading_order": 10,
+      "source_refs": [
+        "pdf.line.p1.0014"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0010",
+        "paddle.block.p1.0014"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "云南省人民代表大会常务委员会 ",
+      "level": 2,
+      "bbox_pdf_pt": [
+        90.1,
+        644.2405,
+        246.5642,
+        660.1688
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.76523147,
+        0.41418211,
+        0.78415108
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0017",
+      "type": "title",
+      "bbox_image_px": [
+        187.827,
+        1428.782,
+        651.586,
+        1461.967
+      ],
+      "reading_order": 11,
+      "source_refs": [
+        "pdf.line.p1.0015"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0011",
+        "paddle.block.p1.0015"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "关于批准《临沧市文明行为促进条例》的决议 ",
+      "level": 2,
+      "bbox_pdf_pt": [
+        90.1,
+        685.7907,
+        312.5638,
+        701.719
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.81458495,
+        0.52504915,
+        0.83350456
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0018",
+      "type": "text",
+      "bbox_image_px": [
+        187.827,
+        1515.348,
+        1003.106,
+        1548.532
+      ],
+      "reading_order": 12,
+      "source_refs": [
+        "pdf.line.p1.0016"
+      ],
+      "support_refs": [
+        "mineru.block.p1.0012",
+        "paddle.block.p1.0016"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "(2025 年9 月24 日云南省第十四届人民代表大会常务委员会第十九次会议通过) ",
+      "bbox_pdf_pt": [
+        90.1,
+        727.3409,
+        481.1869,
+        743.2687
+      ],
+      "bbox_normalized": [
+        0.15135133,
+        0.86393843,
+        0.80830459,
+        0.88285747
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p1.0000": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p1.0000"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p1.0000"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0001",
+            "paddle.block.p1.0001"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0001",
+          "evidence_refs": [
+            "pdf.line.p1.0001"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0001"
+          ]
+        }
+      },
+      "candidate.block.p1.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p1.0002"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p1.0002"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0003",
+            "paddle.block.p1.0003"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0003",
+          "evidence_refs": [
+            "pdf.line.p1.0003"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0003"
+          ]
+        }
+      },
+      "candidate.block.p1.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0004",
+            "paddle.block.p1.0004"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0004",
+          "evidence_refs": [
+            "pdf.line.p1.0004"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0004"
+          ]
+        }
+      },
+      "candidate.block.p1.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "semantic_task",
+          "evidence_refs": [
+            "pdf.line.p1.0005",
+            "pdf.line.p1.0006",
+            "pdf.line.p1.0007",
+            "mineru.block.p1.0005"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0005",
+          "evidence_refs": [
+            "pdf.line.p1.0005",
+            "pdf.line.p1.0006",
+            "pdf.line.p1.0007"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0005",
+            "pdf.line.p1.0006",
+            "pdf.line.p1.0007"
+          ]
+        }
+      },
+      "candidate.block.p1.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p1.0008"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p1.0008"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p1.0009"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p1.0009"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0008",
+            "paddle.block.p1.0010"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0008",
+          "evidence_refs": [
+            "pdf.line.p1.0010"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0010"
+          ]
+        }
+      },
+      "candidate.block.p1.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "semantic_task",
+          "evidence_refs": [
+            "pdf.line.p1.0011",
+            "pdf.line.p1.0012",
+            "pdf.line.p1.0013",
+            "mineru.block.p1.0009"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0009",
+          "evidence_refs": [
+            "pdf.line.p1.0011",
+            "pdf.line.p1.0012",
+            "pdf.line.p1.0013"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0011",
+            "pdf.line.p1.0012",
+            "pdf.line.p1.0013"
+          ]
+        }
+      },
+      "candidate.block.p1.0016": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p1.0014"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p1.0014"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0017": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p1.0015"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": [
+            "pdf.line.p1.0015"
+          ]
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0018": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p1.0012",
+            "paddle.block.p1.0016"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p1.0012",
+          "evidence_refs": [
+            "pdf.line.p1.0016"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p1.0016"
+          ]
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

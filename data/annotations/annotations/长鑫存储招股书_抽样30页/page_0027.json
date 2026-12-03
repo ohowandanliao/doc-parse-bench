@@ -1,0 +1,506 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "长鑫存储招股书_抽样30页",
+  "page": 27,
+  "annotator": "anonymous",
+  "revision": 6,
+  "updated_at": "2026-10-26T03:06:18+00:00",
+  "base_signature_at_write": "80fb4d56c18710e8",
+  "signature": "0cd8950e7a0cce8e",
+  "chain_blocks": 8,
+  "annotated_blocks": 8,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p27.0007",
+      "at": "2026-10-26T02:29:33+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p27.0005",
+      "at": "2026-10-26T02:29:33+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00003",
+      "kind": "retype",
+      "block_id": "candidate.block.p27.0004",
+      "at": "2026-10-26T02:29:33+00:00",
+      "fields": [
+        "type",
+        "table_caption→title"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00004",
+      "kind": "update",
+      "block_id": "candidate.block.p27.0003",
+      "at": "2026-10-26T02:29:33+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p27.0004",
+      "at": "2026-10-26T02:29:41+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p27.0006",
+      "at": "2026-10-26T02:29:45+00:00",
+      "fields": [
+        "type",
+        "table_caption→title"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p27.0006",
+      "at": "2026-10-26T02:29:45+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p27.0003",
+      "at": "2026-10-26T02:29:49+00:00",
+      "fields": [
+        "cross_page_table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p27.0004",
+      "at": "2026-10-26T03:06:09+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p27.0006",
+      "at": "2026-10-26T03:06:18+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p27.0001",
+      "type": "header",
+      "text": "长鑫科技集团股份有限公司",
+      "bbox_image_px": [
+        197,
+        119,
+        549,
+        154
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        197.0,
+        119.0,
+        549.0,
+        154.0
+      ],
+      "bbox_normalized": [
+        0.1191052,
+        0.05087644,
+        0.33192261,
+        0.0658401
+      ]
+    },
+    {
+      "block_id": "candidate.block.p27.0002",
+      "type": "header",
+      "text": "招股说明书",
+      "bbox_image_px": [
+        1297,
+        119,
+        1451,
+        154
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1297.0,
+        119.0,
+        1451.0,
+        154.0
+      ],
+      "bbox_normalized": [
+        0.78415961,
+        0.05087644,
+        0.87726723,
+        0.0658401
+      ]
+    },
+    {
+      "block_id": "candidate.block.p27.0003",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td rowspan=\"3\">行业领域</td><td>□节能环保</td><td rowspan=\"3\">之“1.2 电子核心产业”之“1.2.4 集成电路制造”。根据《上海证券交易所科创板企业发行上市申报及推荐暂行规定》(2024年4月修订),公司属于“新一代信息技术领域”中的“半导体和集成电路”领域</td></tr><tr><td>□生物医药</td></tr><tr><td>□符合科创板定位的其他领域</td></tr></table>",
+      "bbox_image_px": [
+        194,
+        199,
+        1462,
+        400
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "html": "<table border=\"1\"><tr><td rowspan=\"3\">行业领域</td><td>□节能环保</td><td rowspan=\"3\">之“1.2 电子核心产业”之“1.2.4 集成电路制造”。根据《上海证券交易所科创板企业发行上市申报及推荐暂行规定》(2024年4月修订),公司属于“新一代信息技术领域”中的“半导体和集成电路”领域</td></tr><tr><td>□生物医药</td></tr><tr><td>□符合科创板定位的其他领域</td></tr></table>",
+      "cross_page_table": {
+        "continues_block_id": "candidate.block.p26.0012",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        194.0,
+        199.0,
+        1462.0,
+        400.0
+      ],
+      "bbox_normalized": [
+        0.11729141,
+        0.08507909,
+        0.88391778,
+        0.17101325
+      ]
+    },
+    {
+      "block_id": "candidate.block.p27.0004",
+      "type": "text",
+      "text": "（二）发行人符合科创属性相关指标要求",
+      "bbox_image_px": [
+        212,
+        414,
+        802,
+        456
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        212.0,
+        414.0,
+        802.0,
+        456.0
+      ],
+      "bbox_normalized": [
+        0.12817412,
+        0.17699872,
+        0.48488513,
+        0.19495511
+      ]
+    },
+    {
+      "block_id": "candidate.block.p27.0005",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>科创属性评价指标</td><td>是否符合</td><td>指标情况</td></tr><tr><td>最近三年研发投入占营业收入比例5%以上,或最近三年研发投入金额累计在8,000万元以上</td><td>是 □否</td><td>2022年至2024年,公司研发投入分别为419,499.22万元、467,047.07万元、634,129.13万元,合计研发投入金额1,520,675.43万元,超过8,000万元;发行人最近3年累计研发投入占最近三年累计营业收入的比例为36.60%,超过5%</td></tr><tr><td>研发人员占当年员工总数的比例不低于10%</td><td>是 □否</td><td>截至2024年12月31日,公司研发人员为4,143人,员工总数为13,858人,公司研发人员占比达到29.90%,研发人员占当年员工总数的比例不低于10%</td></tr><tr><td>应用于公司主营业务并能够产业化的发明专利7项以上</td><td>是 □否</td><td>截至2025年6月30日,公司共拥有境内专利3,116件(其中发明专利2,348件)、境外专利2,473件,并广泛应用于公司主营业务,应用于公司主营业务并能够产业化的发明专利超过7项</td></tr><tr><td>最近三年营业收入复合增长率达到25%,或最近一年营业收入金额达到3亿元</td><td>是 □否</td><td>2022年至2024年,公司营业收入复合增长率为70.81%,超过25%;公司2024年度营业收入为241.78亿元,超过3亿元</td></tr></table>",
+      "bbox_image_px": [
+        192,
+        475,
+        1462,
+        1118
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "html": "<table border=\"1\"><tr><td>科创属性评价指标</td><td>是否符合</td><td>指标情况</td></tr><tr><td>最近三年研发投入占营业收入比例5%以上,或最近三年研发投入金额累计在8,000万元以上</td><td>是 □否</td><td>2022年至2024年,公司研发投入分别为419,499.22万元、467,047.07万元、634,129.13万元,合计研发投入金额1,520,675.43万元,超过8,000万元;发行人最近3年累计研发投入占最近三年累计营业收入的比例为36.60%,超过5%</td></tr><tr><td>研发人员占当年员工总数的比例不低于10%</td><td>是 □否</td><td>截至2024年12月31日,公司研发人员为4,143人,员工总数为13,858人,公司研发人员占比达到29.90%,研发人员占当年员工总数的比例不低于10%</td></tr><tr><td>应用于公司主营业务并能够产业化的发明专利7项以上</td><td>是 □否</td><td>截至2025年6月30日,公司共拥有境内专利3,116件(其中发明专利2,348件)、境外专利2,473件,并广泛应用于公司主营业务,应用于公司主营业务并能够产业化的发明专利超过7项</td></tr><tr><td>最近三年营业收入复合增长率达到25%,或最近一年营业收入金额达到3亿元</td><td>是 □否</td><td>2022年至2024年,公司营业收入复合增长率为70.81%,超过25%;公司2024年度营业收入为241.78亿元,超过3亿元</td></tr></table>",
+      "bbox_pdf_pt": [
+        192.0,
+        475.0,
+        1462.0,
+        1118.0
+      ],
+      "bbox_normalized": [
+        0.11608222,
+        0.20307824,
+        0.88391778,
+        0.47798204
+      ]
+    },
+    {
+      "block_id": "candidate.block.p27.0006",
+      "type": "title",
+      "text": "六、发行人主要财务数据及财务指标",
+      "bbox_image_px": [
+        194,
+        1134,
+        827,
+        1179
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "level": 3,
+      "bbox_pdf_pt": [
+        194.0,
+        1134.0,
+        827.0,
+        1179.0
+      ],
+      "bbox_normalized": [
+        0.11729141,
+        0.48482257,
+        0.5,
+        0.50406156
+      ]
+    },
+    {
+      "block_id": "candidate.block.p27.0007",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>项目</td><td>2025 年 6 月 30 日/2025 年 1-6 月</td><td>2024 年 12 月 31 日/2024 年度</td><td>2023 年 12 月 31 日/2023 年度</td><td>2022 年 12 月 31 日/2022 年度</td></tr><tr><td>资产总额(万元)</td><td>28,990,247.02</td><td>27,159,883.10</td><td>19,275,633.28</td><td>14,769,393.92</td></tr><tr><td>归属于母公司所有者权益(万元)</td><td>4,655,221.65</td><td>4,141,966.16</td><td>3,559,534.99</td><td>4,967,167.60</td></tr><tr><td>资产负债率(合并)</td><td>57.65%</td><td>61.61%</td><td>66.22%</td><td>56.52%</td></tr><tr><td>资产负债率(母公司)</td><td>13.35%</td><td>10.26%</td><td>8.69%</td><td>4.78%</td></tr><tr><td>营业收入(万元)</td><td>1,543,792.46</td><td>2,417,824.87</td><td>908,714.72</td><td>828,654.47</td></tr><tr><td>净利润(万元)</td><td>-408,751.86</td><td>-905,100.04</td><td>-1,922,488.63</td><td>-917,108.58</td></tr><tr><td>归属于母公司所有者的净利润(万元)</td><td>-233,205.82</td><td>-714,488.72</td><td>-1,633,977.72</td><td>-832,800.39</td></tr><tr><td>扣除非经常性损益后归属于母公司所有者的净利润(万元)</td><td>-238,653.84</td><td>-787,003.23</td><td>-1,675,200.38</td><td>-862,586.00</td></tr><tr><td>基本每股收益(元)</td><td>-0.04</td><td>-0.13</td><td>-0.30</td><td>-0.16</td></tr><tr><td>稀释每股收益(元)</td><td>-0.04</td><td>-0.13</td><td>-0.30</td><td>-0.16</td></tr><tr><td>加权平均净资产收益率</td><td>-5.75%</td><td>-17.54%</td><td>-38.28%</td><td>-15.79%</td></tr><tr><td>经营活动产生的现金流量净额(万元)</td><td>425,051.90</td><td>689,745.85</td><td>-727,162.07</td><td>-195,716.65</td></tr><tr><td>现金分红(万元)</td><td>-</td><td>-</td><td>-</td><td>-</td></tr></table>",
+      "bbox_image_px": [
+        63,
+        1205,
+        1591,
+        2112
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "html": "<table border=\"1\"><tr><td>项目</td><td>2025 年 6 月 30 日/2025 年 1-6 月</td><td>2024 年 12 月 31 日/2024 年度</td><td>2023 年 12 月 31 日/2023 年度</td><td>2022 年 12 月 31 日/2022 年度</td></tr><tr><td>资产总额(万元)</td><td>28,990,247.02</td><td>27,159,883.10</td><td>19,275,633.28</td><td>14,769,393.92</td></tr><tr><td>归属于母公司所有者权益(万元)</td><td>4,655,221.65</td><td>4,141,966.16</td><td>3,559,534.99</td><td>4,967,167.60</td></tr><tr><td>资产负债率(合并)</td><td>57.65%</td><td>61.61%</td><td>66.22%</td><td>56.52%</td></tr><tr><td>资产负债率(母公司)</td><td>13.35%</td><td>10.26%</td><td>8.69%</td><td>4.78%</td></tr><tr><td>营业收入(万元)</td><td>1,543,792.46</td><td>2,417,824.87</td><td>908,714.72</td><td>828,654.47</td></tr><tr><td>净利润(万元)</td><td>-408,751.86</td><td>-905,100.04</td><td>-1,922,488.63</td><td>-917,108.58</td></tr><tr><td>归属于母公司所有者的净利润(万元)</td><td>-233,205.82</td><td>-714,488.72</td><td>-1,633,977.72</td><td>-832,800.39</td></tr><tr><td>扣除非经常性损益后归属于母公司所有者的净利润(万元)</td><td>-238,653.84</td><td>-787,003.23</td><td>-1,675,200.38</td><td>-862,586.00</td></tr><tr><td>基本每股收益(元)</td><td>-0.04</td><td>-0.13</td><td>-0.30</td><td>-0.16</td></tr><tr><td>稀释每股收益(元)</td><td>-0.04</td><td>-0.13</td><td>-0.30</td><td>-0.16</td></tr><tr><td>加权平均净资产收益率</td><td>-5.75%</td><td>-17.54%</td><td>-38.28%</td><td>-15.79%</td></tr><tr><td>经营活动产生的现金流量净额(万元)</td><td>425,051.90</td><td>689,745.85</td><td>-727,162.07</td><td>-195,716.65</td></tr><tr><td>现金分红(万元)</td><td>-</td><td>-</td><td>-</td><td>-</td></tr></table>",
+      "bbox_pdf_pt": [
+        63.0,
+        1205.0,
+        1591.0,
+        2112.0
+      ],
+      "bbox_normalized": [
+        0.03808948,
+        0.51517743,
+        0.96191052,
+        0.90294998
+      ]
+    },
+    {
+      "block_id": "candidate.block.p27.0008",
+      "type": "page_number",
+      "text": "1-1-26",
+      "bbox_image_px": [
+        792,
+        2173,
+        863,
+        2199
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        792.0,
+        2173.0,
+        863.0,
+        2199.0
+      ],
+      "bbox_normalized": [
+        0.47883918,
+        0.9290295,
+        0.52176542,
+        0.94014536
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p27.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p27.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p27.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p27.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p27.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p27.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p27.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p27.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

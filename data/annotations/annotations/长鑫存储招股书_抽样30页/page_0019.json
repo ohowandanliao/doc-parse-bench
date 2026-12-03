@@ -1,0 +1,559 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "长鑫存储招股书_抽样30页",
+  "page": 19,
+  "annotator": "anonymous",
+  "revision": 6,
+  "updated_at": "2026-10-26T02:18:37+00:00",
+  "base_signature_at_write": "aa5e5d5a2850bdba",
+  "signature": "6ea878f8a8e1ba78",
+  "chain_blocks": 11,
+  "annotated_blocks": 11,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p19.0003",
+      "at": "2026-10-26T01:51:02+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p19.0007",
+      "at": "2026-10-26T01:51:05+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p19.0009",
+      "at": "2026-10-26T01:51:07+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p19.0007",
+      "at": "2026-10-26T02:18:26+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p19.0003",
+      "at": "2026-10-26T02:18:30+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p19.0009",
+      "at": "2026-10-26T02:18:37+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p19.0001",
+      "type": "header",
+      "text": "长鑫科技集团股份有限公司",
+      "bbox_image_px": [
+        197,
+        119,
+        549,
+        154
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        197.0,
+        119.0,
+        549.0,
+        154.0
+      ],
+      "bbox_normalized": [
+        0.1191052,
+        0.05087644,
+        0.33192261,
+        0.0658401
+      ]
+    },
+    {
+      "block_id": "candidate.block.p19.0002",
+      "type": "header",
+      "text": "招股说明书",
+      "bbox_image_px": [
+        1297,
+        119,
+        1449,
+        152
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1297.0,
+        119.0,
+        1449.0,
+        152.0
+      ],
+      "bbox_normalized": [
+        0.78415961,
+        0.05087644,
+        0.87605804,
+        0.06498504
+      ]
+    },
+    {
+      "block_id": "candidate.block.p19.0003",
+      "type": "text",
+      "text": "2、宏观经济波动和行业周期性导致公司产品销售价格及经营业绩波动的风险",
+      "bbox_image_px": [
+        258,
+        201,
+        1389,
+        241
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        258.0,
+        201.0,
+        1389.0,
+        241.0
+      ],
+      "bbox_normalized": [
+        0.15598549,
+        0.08593416,
+        0.83978235,
+        0.10303549
+      ]
+    },
+    {
+      "block_id": "candidate.block.p19.0004",
+      "type": "text",
+      "text": "DRAM 行业受市场供需波动的影响较大，具有周期性特征，同时，宏观经济波动、高行业集中度下主要厂商的产能调控策略等因素进一步加剧了行业周期性波动。2022年至 2023 年期间，受上游 DRAM 产品库存水平较高、下游市场需求低迷的影响，DRAM 行业经历了深度下行周期，DRAM 产品的销售价格大幅下滑，直到 2023 年下半年市场开始逐步回暖，产品价格逐步企稳回升，该轮行业周期内，行业内企业出现普遍性亏损情况。",
+      "bbox_image_px": [
+        190,
+        283,
+        1460,
+        646
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        190.0,
+        283.0,
+        1460.0,
+        646.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.12099188,
+        0.88270859,
+        0.2761864
+      ]
+    },
+    {
+      "block_id": "candidate.block.p19.0005",
+      "type": "text",
+      "text": "报告期内，一方面，公司主要的 DRAM 产品销售单价波动较大，行业周期的影响较大，2023 年和 2024 年，公司主要 DRAM 产品销售单价的同比变动幅度分别为 -43.54% 和 55.08%，其中 2023 年虽然公司产销量实现大幅增长，但产品单价的下滑使得公司收入增速受到较大影响；另一方面，单价下滑导致公司存货减值损失计提增加，并对公司利润产生冲击，2023 年度，存货减值损失的增加成为公司亏损同比扩大的最主要原因。",
+      "bbox_image_px": [
+        190,
+        688,
+        1464,
+        989
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        190.0,
+        688.0,
+        1464.0,
+        989.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.2941428,
+        0.88512696,
+        0.42283027
+      ]
+    },
+    {
+      "block_id": "candidate.block.p19.0006",
+      "type": "text",
+      "text": "未来，如果宏观经济发生不利变化，DRAM行业下游市场需求疲软，出现DRAM产品供应远大于需求的情况，公司的产品销售价格和经营业绩将面临不利影响。",
+      "bbox_image_px": [
+        192,
+        1029,
+        1462,
+        1137
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        192.0,
+        1029.0,
+        1462.0,
+        1137.0
+      ],
+      "bbox_normalized": [
+        0.11608222,
+        0.43993159,
+        0.88391778,
+        0.48610517
+      ]
+    },
+    {
+      "block_id": "candidate.block.p19.0007",
+      "type": "text",
+      "text": "3、固定资产建设投资及折旧金额较大的风险",
+      "bbox_image_px": [
+        258,
+        1174,
+        925,
+        1216
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        258.0,
+        1174.0,
+        925.0,
+        1216.0
+      ],
+      "bbox_normalized": [
+        0.15598549,
+        0.5019239,
+        0.5592503,
+        0.51988029
+      ]
+    },
+    {
+      "block_id": "candidate.block.p19.0008",
+      "type": "text",
+      "text": "报告期各期末，公司固定资产账面价值分别为6,801,560.57万元、8,445,207.29万元、15,313,201.60万元和17,159,334.23万元，占期末资产总额的比例分别为 46.05%、 43.81%、 56.38%和59.19% ，占比较高且金额持续增加。报告期内各期计提固定资产折旧额分别为524,271.33万元、1,055,525.26万元、1,487,543.58万元、1,134,948.86万元 ，呈现上升趋势。公司还在进行持续产能建设，固定资产账面价值预计将进一步增加，其产生的大额折旧将在折旧期限内对公司业绩带来一定影响。同时，公司固定资产可能由于发生毁损、技术升级迭代或路线变化等原因，出现固定资产减值的风险，并对公司的经营业绩产生不利影响。",
+      "bbox_image_px": [
+        190,
+        1258,
+        1462,
+        1754
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        190.0,
+        1258.0,
+        1462.0,
+        1754.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.53783668,
+        0.88391778,
+        0.74989312
+      ]
+    },
+    {
+      "block_id": "candidate.block.p19.0009",
+      "type": "text",
+      "text": "4、存货跌价风险",
+      "bbox_image_px": [
+        258,
+        1792,
+        524,
+        1834
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        258.0,
+        1792.0,
+        524.0,
+        1834.0
+      ],
+      "bbox_normalized": [
+        0.15598549,
+        0.76613938,
+        0.31680774,
+        0.78409577
+      ]
+    },
+    {
+      "block_id": "candidate.block.p19.0010",
+      "type": "text",
+      "text": "报告期内，随着销售规模的稳步增长，公司各期末原材料、在产品及产成品的存货余额亦呈增长趋势，各期末存货余额分别为943,376.92万元、1,418,047.50万元、 2,121,450.87万元和2,807,258.87万元，各期末计提的存货跌价准备分别为251,703.31万元、344,429.77万元、266,497.91万元和198,617.02万元。集成电路行业存在周期特",
+      "bbox_image_px": [
+        190,
+        1874,
+        1459,
+        2112
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        190.0,
+        1874.0,
+        1459.0,
+        2112.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.80119709,
+        0.88210399,
+        0.90294998
+      ]
+    },
+    {
+      "block_id": "candidate.block.p19.0011",
+      "type": "page_number",
+      "text": "1-1-18",
+      "bbox_image_px": [
+        792,
+        2173,
+        862,
+        2199
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        792.0,
+        2173.0,
+        862.0,
+        2199.0
+      ],
+      "bbox_normalized": [
+        0.47883918,
+        0.9290295,
+        0.52116082,
+        0.94014536
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p19.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p19.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p19.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p19.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p19.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p19.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p19.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p19.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p19.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p19.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p19.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

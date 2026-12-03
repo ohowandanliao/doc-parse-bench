@@ -1,0 +1,1212 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_4d1cec1e",
+  "page": 4,
+  "annotator": "anonymous",
+  "revision": 9,
+  "updated_at": "2026-10-27T11:35:01+00:00",
+  "base_signature_at_write": "63d648b59e0fa9b3",
+  "signature": "4538bb59810e0caa",
+  "chain_blocks": 25,
+  "annotated_blocks": 24,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "delete",
+      "block_id": "candidate.block.p4.0025",
+      "at": "2026-10-26T09:36:36+00:00",
+      "fields": [
+        "deleted"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p4.0003",
+      "at": "2026-10-27T09:56:54+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p4.0005",
+      "at": "2026-10-27T11:13:02+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p4.0007",
+      "at": "2026-10-27T11:13:08+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p4.0015",
+      "at": "2026-10-27T11:13:11+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p4.0020",
+      "at": "2026-10-27T11:34:33+00:00",
+      "fields": [
+        "order 20→17"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p4.0020",
+      "at": "2026-10-27T11:34:51+00:00",
+      "fields": [
+        "order 17→20"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p4.0017",
+      "at": "2026-10-27T11:34:56+00:00",
+      "fields": [
+        "order 17→20"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p4.0018",
+      "at": "2026-10-27T11:35:01+00:00",
+      "fields": [
+        "order 17→20"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p4.0001",
+      "type": "page_number",
+      "text": "·884·",
+      "bbox_image_px": [
+        228,
+        208,
+        284,
+        231
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        228.0,
+        208.0,
+        284.0,
+        231.0
+      ],
+      "bbox_normalized": [
+        0.12694878,
+        0.08717519,
+        0.15812918,
+        0.09681475
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0002",
+      "type": "header",
+      "text": "中华血液学杂志2025年10月第46卷第10期 Chin J Hematol, October 2025, Vol. 46, No. 10",
+      "bbox_image_px": [
+        677,
+        205,
+        1561,
+        236
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        677.0,
+        205.0,
+        1561.0,
+        236.0
+      ],
+      "bbox_normalized": [
+        0.37694878,
+        0.08591785,
+        0.86915367,
+        0.09891031
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0003",
+      "type": "text",
+      "text": "化风险升高相关，并显著影响 PFS $^{[23-24]}$ ，预后分期系统汇总比较详见表4。",
+      "bbox_image_px": [
+        221,
+        270,
+        873,
+        351
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p3.0004",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        221.0,
+        270.0,
+        873.0,
+        351.0
+      ],
+      "bbox_normalized": [
+        0.12305122,
+        0.1131601,
+        0.48608018,
+        0.14710813
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0004",
+      "type": "title",
+      "text": "四、治疗前评估",
+      "bbox_image_px": [
+        280,
+        358,
+        483,
+        394
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "level": 2,
+      "bbox_pdf_pt": [
+        280.0,
+        358.0,
+        483.0,
+        394.0
+      ],
+      "bbox_normalized": [
+        0.155902,
+        0.15004191,
+        0.26893096,
+        0.16512992
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0005",
+      "type": "title",
+      "text": "(一)必需检查项目",
+      "bbox_image_px": [
+        280,
+        403,
+        521,
+        437
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "level": 3,
+      "bbox_pdf_pt": [
+        280.0,
+        403.0,
+        521.0,
+        437.0
+      ],
+      "bbox_normalized": [
+        0.155902,
+        0.16890193,
+        0.29008909,
+        0.18315172
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0006",
+      "type": "text",
+      "text": "1. 病史和体格检查：特别是自身免疫性疾病史和感染病史，着重注意淋巴结肿大，眼、耳、鼻咽、肝、脾等部位与脏器相关症状和体征。",
+      "bbox_image_px": [
+        221,
+        446,
+        869,
+        570
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        221.0,
+        446.0,
+        869.0,
+        570.0
+      ],
+      "bbox_normalized": [
+        0.12305122,
+        0.18692372,
+        0.48385301,
+        0.23889355
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0007",
+      "type": "text",
+      "text": "2. 血液检查",
+      "bbox_image_px": [
+        280,
+        580,
+        435,
+        613
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        280.0,
+        580.0,
+        435.0,
+        613.0
+      ],
+      "bbox_normalized": [
+        0.155902,
+        0.24308466,
+        0.2422049,
+        0.25691534
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0008",
+      "type": "text",
+      "text": "(1)血常规和分类；",
+      "bbox_image_px": [
+        280,
+        623,
+        521,
+        656
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        280.0,
+        623.0,
+        521.0,
+        656.0
+      ],
+      "bbox_normalized": [
+        0.155902,
+        0.26110645,
+        0.29008909,
+        0.27493713
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0009",
+      "type": "text",
+      "text": "(2)外周血流式细胞术免疫分型（EMZL可不做）；",
+      "bbox_image_px": [
+        221,
+        666,
+        869,
+        744
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        221.0,
+        666.0,
+        869.0,
+        744.0
+      ],
+      "bbox_normalized": [
+        0.12305122,
+        0.27912825,
+        0.48385301,
+        0.31181894
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0010",
+      "type": "text",
+      "text": "(3)血生化、LDH和 $\\beta_{2}$ 微球蛋白；",
+      "bbox_image_px": [
+        280,
+        754,
+        684,
+        790
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        280.0,
+        754.0,
+        684.0,
+        790.0
+      ],
+      "bbox_normalized": [
+        0.155902,
+        0.31601006,
+        0.38084633,
+        0.33109807
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0011",
+      "type": "text",
+      "text": "(4)免疫球蛋白定量、血清蛋白电泳和免疫固定电泳；",
+      "bbox_image_px": [
+        221,
+        797,
+        869,
+        876
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        221.0,
+        797.0,
+        869.0,
+        876.0
+      ],
+      "bbox_normalized": [
+        0.12305122,
+        0.33403185,
+        0.48385301,
+        0.36714166
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0012",
+      "type": "text",
+      "text": "(5)HBV、HCV、人类免疫缺陷病毒(HIV)等感",
+      "bbox_image_px": [
+        280,
+        885,
+        869,
+        921
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        280.0,
+        885.0,
+        869.0,
+        921.0
+      ],
+      "bbox_normalized": [
+        0.155902,
+        0.37091366,
+        0.48385301,
+        0.38600168
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0013",
+      "type": "text",
+      "text": "染标志物。",
+      "bbox_image_px": [
+        921,
+        270,
+        1058,
+        305
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        921.0,
+        270.0,
+        1058.0,
+        305.0
+      ],
+      "bbox_normalized": [
+        0.51280624,
+        0.1131601,
+        0.58908686,
+        0.127829
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0014",
+      "type": "text",
+      "text": "3. 影像学检查：颈、胸、腹和盆腔增强 CT。",
+      "bbox_image_px": [
+        979,
+        315,
+        1492,
+        351
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "bbox_pdf_pt": [
+        979.0,
+        315.0,
+        1492.0,
+        351.0
+      ],
+      "bbox_normalized": [
+        0.54510022,
+        0.13202012,
+        0.83073497,
+        0.14710813
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0015",
+      "type": "text",
+      "text": "4. 组织活检",
+      "bbox_image_px": [
+        979,
+        360,
+        1135,
+        394
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "bbox_pdf_pt": [
+        979.0,
+        360.0,
+        1135.0,
+        394.0
+      ],
+      "bbox_normalized": [
+        0.54510022,
+        0.15088013,
+        0.63195991,
+        0.16512992
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0016",
+      "type": "text",
+      "text": "(1)建议淋巴结切除活检，结外组织建议内镜下活检，不推荐行针吸活检。",
+      "bbox_image_px": [
+        921,
+        403,
+        1570,
+        482
+      ],
+      "source_refs": [],
+      "reading_order": 15,
+      "bbox_pdf_pt": [
+        921.0,
+        403.0,
+        1570.0,
+        482.0
+      ],
+      "bbox_normalized": [
+        0.51280624,
+        0.16890193,
+        0.87416481,
+        0.20201174
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0019",
+      "type": "table_caption",
+      "text": "表2 Lugano改良的分期标准 $^{[14]}$",
+      "bbox_image_px": [
+        718,
+        966,
+        1070,
+        1002
+      ],
+      "source_refs": [],
+      "reading_order": 16,
+      "parent_id": "candidate.block.p4.0020",
+      "bbox_pdf_pt": [
+        718.0,
+        966.0,
+        1070.0,
+        1002.0
+      ],
+      "bbox_normalized": [
+        0.39977728,
+        0.40486169,
+        0.59576837,
+        0.41994971
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0020",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>分期</td><td>累及区域</td></tr><tr><td colspan=\"2\">局限期</td></tr><tr><td>I期</td><td>病变累及单一淋巴结引流区(I期),或仅局灶累及单一淋巴结外器官或部位(IE期)</td></tr><tr><td>II期</td><td>病变累及横膈同侧的2个或以上的淋巴结引流区(II期),或在横膈同侧同时累及1个淋巴结外器官或部位和1个或以上的淋巴结区(II$_{E}$期)</td></tr><tr><td>II期伴大包块</td><td>霍奇金淋巴瘤:≥10 cm或大于1/3纵隔;非霍奇金淋巴瘤不同亚型定义不同,6~10 cm均存在,可详细记录最大肿物具体数值</td></tr><tr><td colspan=\"2\">进展期</td></tr><tr><td>III期</td><td>病变累及横膈两侧2个或以上的淋巴结引流区(III期),或有脾的累及(III$_{S}$期)</td></tr><tr><td>IV期</td><td>一个或多个淋巴结外器官或组织的广泛、弥漫性或非连续累及,可伴或不伴有相关淋巴结的累及。骨髓或肝的累及通常认为是IV期病变</td></tr><tr><td>结外(E)</td><td>局限的结外侵犯</td></tr></table>",
+      "bbox_image_px": [
+        223,
+        1007,
+        1572,
+        1441
+      ],
+      "source_refs": [],
+      "reading_order": 17,
+      "html": "<table><tr><td></td></tr></table>",
+      "bbox_pdf_pt": [
+        223.0,
+        1007.0,
+        1572.0,
+        1441.0
+      ],
+      "bbox_normalized": [
+        0.12416481,
+        0.42204526,
+        0.8752784,
+        0.60393965
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0017",
+      "type": "table_caption",
+      "text": "表3 胃肠道黏膜相关淋巴组织淋巴瘤 Lugano分期系统 $^{[14-15]}$",
+      "bbox_image_px": [
+        925,
+        532,
+        1564,
+        565
+      ],
+      "source_refs": [],
+      "reading_order": 18,
+      "parent_id": "candidate.block.p4.0018",
+      "bbox_pdf_pt": [
+        925.0,
+        532.0,
+        1564.0,
+        565.0
+      ],
+      "bbox_normalized": [
+        0.51503341,
+        0.22296731,
+        0.87082405,
+        0.23679799
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0018",
+      "type": "table",
+      "text": "<table border=1><tr><td colspan=\"2\">Lugano分期</td><td>Lugano改良版Ann Arbor分期系统</td></tr><tr><td rowspan=\"2\">I期</td><td>局限于胃肠道(单个或多个非连续性病灶)</td><td>I E</td></tr><tr><td>侵犯到腹腔</td><td>II E</td></tr><tr><td rowspan=\"2\">II期</td><td>II 1:局部淋巴结侵犯</td><td>II E</td></tr><tr><td>II 2:远处淋巴结侵犯</td><td>II E</td></tr><tr><td>II E期</td><td>穿透浆膜层侵犯周围脏器或组织</td><td>II E</td></tr><tr><td>IV期</td><td>播散性结外侵犯或同时侵犯横膈上淋巴结</td><td>IV</td></tr></table>",
+      "bbox_image_px": [
+        923,
+        573,
+        1572,
+        897
+      ],
+      "source_refs": [],
+      "reading_order": 19,
+      "html": "<table><tr><td></td></tr></table>",
+      "bbox_pdf_pt": [
+        923.0,
+        573.0,
+        1572.0,
+        897.0
+      ],
+      "bbox_normalized": [
+        0.51391982,
+        0.24015088,
+        0.8752784,
+        0.375943
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0021",
+      "type": "table_caption",
+      "text": "表4 边缘区淋巴瘤预后分期系统汇总",
+      "bbox_image_px": [
+        684,
+        1486,
+        1106,
+        1520
+      ],
+      "source_refs": [],
+      "reading_order": 20,
+      "parent_id": "candidate.block.p4.0022",
+      "bbox_pdf_pt": [
+        684.0,
+        1486.0,
+        1106.0,
+        1520.0
+      ],
+      "bbox_normalized": [
+        0.38084633,
+        0.62279966,
+        0.61581292,
+        0.63704946
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0022",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>分期内容</td><td>MALT-IMI[25]</td><td>MZL-IMI[21]</td><td>IIL积分[26]</td><td>简化HPLL积分[27]</td></tr><tr><td>亚型</td><td>EMZL</td><td>MZL</td><td>SMZL</td><td>SMZL</td></tr><tr><td>因素</td><td>年龄&gt;70岁;分期III/IV;LDH&gt;正常上限</td><td>LDH&gt;正常上限;ALC&lt;1×10^9/L;HGB&lt;120 g/L;PLT&lt;100×10^9/L;NMZL或播散型MZL</td><td>HGB&lt;120 g/L;LDH&gt;正常上限;白蛋白&lt;35 g/L</td><td>HGB&lt;95 g/L;PLT&lt;80×10^9/L;LDH&gt;正常上限;脾门外淋巴结肿大</td></tr><tr><td>分层</td><td>低危(0个因素);中危(1个因素);高危(2~3个因素)</td><td>低危(0个因素);中危(1~2个因素);高危(3~5个因素)</td><td>低危(0个因素);中危(1个因素);高危(2~3个因素)</td><td>A组(0个因素);B组(1~2个因素);C组(3~4个因素)</td></tr><tr><td>生存</td><td>5年EFS率:70%;5年EFS率:56%;5年EFS率:29%</td><td>5年PFS率:85%;5年PFS率:66%;5年PFS率:37%</td><td>5年CSS率:88%;5年CSS率:73%;5年CSS率:50%</td><td>5年LSS率:95%;5年LSS率:87%;5年LSS率:68%</td></tr></table>",
+      "bbox_image_px": [
+        223,
+        1525,
+        1572,
+        2040
+      ],
+      "source_refs": [],
+      "reading_order": 21,
+      "html": "<table><tr><td></td></tr></table>",
+      "bbox_pdf_pt": [
+        223.0,
+        1525.0,
+        1572.0,
+        2040.0
+      ],
+      "bbox_normalized": [
+        0.12416481,
+        0.63914501,
+        0.8752784,
+        0.85498743
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0023",
+      "type": "footnote",
+      "text": "注 MALT-IPI：黏膜相关淋巴组织结外边缘区淋巴瘤国际预后指数；MZL-IPI：边缘区淋巴瘤国际预后指数；IIL：意大利淋巴瘤协作组； HPLL：血红蛋白、血小板、乳酸脱氢酶水平升高，脾门外淋巴结肿大；EMZL：黏膜相关淋巴组织结外边缘区淋巴瘤；MZL：边缘区淋巴瘤； SMZL：脾边缘区淋巴瘤；LDH：乳酸脱氢酶；ALC：淋巴细胞绝对计数；HGB：血红蛋白；PLT：血小板计数；NMZL：淋巴结边缘区淋巴瘤；EFS：无事件生存；PFS：无进展生存；CSS：肿瘤特异性生存；LSS：淋巴瘤特异性生存",
+      "bbox_image_px": [
+        217,
+        2047,
+        1570,
+        2188
+      ],
+      "source_refs": [],
+      "reading_order": 22,
+      "bbox_pdf_pt": [
+        217.0,
+        2047.0,
+        1570.0,
+        2188.0
+      ],
+      "bbox_normalized": [
+        0.12082405,
+        0.85792121,
+        0.87416481,
+        0.91701593
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0024",
+      "type": "footer",
+      "text": "中梁器零令杂志社\nChinese Medical Association Publishing House",
+      "bbox_image_px": [
+        199,
+        2205,
+        472,
+        2274
+      ],
+      "source_refs": [],
+      "reading_order": 23,
+      "bbox_pdf_pt": [
+        199.0,
+        2205.0,
+        472.0,
+        2274.0
+      ],
+      "bbox_normalized": [
+        0.11080178,
+        0.92414082,
+        0.26280624,
+        0.95305951
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p4.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0016": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0019": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0020": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0017": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0018": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0021": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0022": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0023": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0024": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 3,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": [
+      {
+        "code": "empty_table_html",
+        "message": "table html has 1 cell(s) but no text content",
+        "block_ids": [
+          "candidate.block.p4.0020"
+        ]
+      },
+      {
+        "code": "empty_table_html",
+        "message": "table html has 1 cell(s) but no text content",
+        "block_ids": [
+          "candidate.block.p4.0018"
+        ]
+      },
+      {
+        "code": "empty_table_html",
+        "message": "table html has 1 cell(s) but no text content",
+        "block_ids": [
+          "candidate.block.p4.0022"
+        ]
+      }
+    ]
+  }
+}

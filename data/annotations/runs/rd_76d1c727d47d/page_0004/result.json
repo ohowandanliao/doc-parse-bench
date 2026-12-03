@@ -1,0 +1,274 @@
+{
+  "status": "PASS",
+  "sample_id": "rd_76d1c727d47d",
+  "page": 4,
+  "task_count": 1,
+  "trace_count": 0,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_76d1c727d47d",
+    "page": 4,
+    "revision": 1,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p4.0004",
+        "type": "chart",
+        "bbox_image_px": [
+          0.0,
+          0.0,
+          2000.0,
+          1125.0
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.drawing.p4.0000",
+          "pdf.drawing.p4.0004",
+          "pdf.drawing.p4.0009",
+          "pdf.drawing.p4.0010",
+          "pdf.drawing.p4.0011",
+          "pdf.drawing.p4.0012",
+          "pdf.drawing.p4.0013",
+          "pdf.drawing.p4.0014",
+          "pdf.drawing.p4.0015",
+          "pdf.drawing.p4.0016",
+          "pdf.drawing.p4.0017",
+          "pdf.drawing.p4.0018",
+          "pdf.image.p4.0000",
+          "pdf.image.p4.0001"
+        ],
+        "support_refs": [
+          "mineru.block.p4.0002",
+          "paddle.block.p4.0005"
+        ],
+        "type_candidates": [
+          "chart"
+        ],
+        "issues": [],
+        "bbox_pdf_pt": [
+          0.0,
+          0.0,
+          960.0,
+          540.0
+        ],
+        "bbox_normalized": [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "block_id": "candidate.block.p4.0005",
+        "type": "footer",
+        "bbox_image_px": [
+          353.042,
+          1077.778,
+          1203.774,
+          1099.738
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p4.0029"
+        ],
+        "support_refs": [
+          "mineru.block.p4.0007",
+          "paddle.block.p4.0007"
+        ],
+        "type_candidates": [
+          "footer"
+        ],
+        "issues": [],
+        "text": "本报告非期货交易咨询业务项下服务，其中的观点和信息仅供参考，不构成任何投资建议，期市有风险，投资需谨慎",
+        "bbox_pdf_pt": [
+          169.4602,
+          517.3334,
+          577.8115,
+          527.8742
+        ],
+        "bbox_normalized": [
+          0.176521,
+          0.95802489,
+          0.601887,
+          0.97754489
+        ],
+        "cross_page_role_evidence": {
+          "candidate_role": "footer",
+          "repeat_count": 38,
+          "document_page_count": 38,
+          "at_expected_edge": true
+        }
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p4.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p4.0002",
+              "paddle.block.p4.0005"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "pdf_graphic_region_bbox",
+            "evidence_refs": [
+              "pdf.drawing.p4.0000",
+              "pdf.drawing.p4.0004",
+              "pdf.drawing.p4.0009",
+              "pdf.drawing.p4.0010",
+              "pdf.drawing.p4.0011",
+              "pdf.drawing.p4.0012",
+              "pdf.drawing.p4.0013",
+              "pdf.drawing.p4.0014",
+              "pdf.drawing.p4.0015",
+              "pdf.drawing.p4.0016",
+              "pdf.drawing.p4.0017",
+              "pdf.drawing.p4.0018"
+            ]
+          },
+          "nested_native_text": {
+            "status": "PASS",
+            "method": "diagram_labels_belong_to_image",
+            "evidence_refs": [
+              "pdf.line.p4.0000",
+              "pdf.image.p4.0000",
+              "pdf.line.p4.0001",
+              "pdf.line.p4.0002",
+              "pdf.line.p4.0003",
+              "pdf.line.p4.0004",
+              "pdf.line.p4.0005",
+              "pdf.line.p4.0006",
+              "pdf.line.p4.0007",
+              "pdf.line.p4.0008",
+              "pdf.line.p4.0009",
+              "pdf.line.p4.0010",
+              "pdf.line.p4.0011",
+              "pdf.line.p4.0012",
+              "pdf.line.p4.0013",
+              "pdf.line.p4.0014",
+              "pdf.line.p4.0015",
+              "pdf.line.p4.0016",
+              "pdf.line.p4.0017",
+              "pdf.line.p4.0018",
+              "pdf.line.p4.0019",
+              "pdf.line.p4.0020",
+              "pdf.line.p4.0021",
+              "pdf.line.p4.0022"
+            ]
+          }
+        },
+        "candidate.block.p4.0005": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_page_repeated_marginal_role",
+            "evidence_refs": [
+              "mineru.block.p4.0007",
+              "paddle.block.p4.0007"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p4.0007",
+            "evidence_refs": [
+              "pdf.line.p4.0029"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p4.0029"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [
+      {
+        "field": "document_relation",
+        "issue": "document_relation returned no valid decision after 3 attempts: document relation response has invalid boundary_before [json:invalid_content:None:387chars; plain:invalid_content:None:616chars; plain_compact_no_reasoning:invalid_content:None:331chars]",
+        "target": null,
+        "task_id": "rd_76d1c727d47d.p4.document_relation.1",
+        "evidence_refs": []
+      }
+    ],
+    "operation_log": [],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "PASS",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 1,
+    "unresolved_field_count": 0,
+    "unresolved_fields": [],
+    "required_evidence": 3,
+    "claimed_required_evidence": 3,
+    "errors": []
+  },
+  "input_sha256": "f2ce2ed186db7d211a68b6e3aced7dbc4b3338d73b5c854dff1f4d1f9bb7d01e",
+  "first_pass_title_context": {
+    "confirmed": [],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p4.0004",
+      "type": "chart",
+      "type_candidates": [
+        "chart"
+      ],
+      "level": null,
+      "text": "",
+      "text_tail": "",
+      "reading_order": 0,
+      "bbox_image_px": [
+        0.0,
+        0.0,
+        2000.0,
+        1125.0
+      ],
+      "source_refs": [
+        "pdf.drawing.p4.0000",
+        "pdf.drawing.p4.0004",
+        "pdf.drawing.p4.0009",
+        "pdf.drawing.p4.0010",
+        "pdf.drawing.p4.0011",
+        "pdf.drawing.p4.0012",
+        "pdf.drawing.p4.0013",
+        "pdf.drawing.p4.0014",
+        "pdf.drawing.p4.0015",
+        "pdf.drawing.p4.0016",
+        "pdf.drawing.p4.0017",
+        "pdf.drawing.p4.0018",
+        "pdf.image.p4.0000",
+        "pdf.image.p4.0001"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0005",
+      "type": "footer",
+      "type_candidates": [
+        "footer"
+      ],
+      "level": null,
+      "text": "本报告非期货交易咨询业务项下服务，其中的观点和信息仅供参考，不构成任何投资建议，期市有风险，投资需谨慎",
+      "text_tail": "本报告非期货交易咨询业务项下服务，其中的观点和信息仅供参考，不构成任何投资建议，期市有风险，投资需谨慎",
+      "reading_order": 1,
+      "bbox_image_px": [
+        353.042,
+        1077.778,
+        1203.774,
+        1099.738
+      ],
+      "source_refs": [
+        "pdf.line.p4.0029"
+      ]
+    }
+  ]
+}

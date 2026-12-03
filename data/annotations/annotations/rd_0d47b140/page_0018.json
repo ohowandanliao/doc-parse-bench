@@ -1,0 +1,94 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_0d47b140",
+  "page": 18,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-22T15:45:10+00:00",
+  "base_signature_at_write": "bad8e01068393972",
+  "signature": "023511f195351eab",
+  "chain_blocks": 7,
+  "annotated_blocks": 1,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "merge",
+      "block_id": "candidate.block.p18.0001",
+      "at": "2026-10-22T15:45:10+00:00",
+      "fields": [
+        "merged 7 blocks",
+        "candidate.block.p18.0002",
+        "candidate.block.p18.0003",
+        "candidate.block.p18.0004",
+        "candidate.block.p18.0005",
+        "candidate.block.p18.0006",
+        "candidate.block.p18.0007"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "retype",
+      "block_id": "candidate.block.p18.0001",
+      "at": "2026-10-22T15:45:10+00:00",
+      "fields": [
+        "type",
+        "table→image"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p18.0001",
+      "type": "image",
+      "bbox_image_px": [
+        197,
+        199,
+        1411,
+        2002
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "support_refs": [],
+      "bbox_pdf_pt": [
+        197.0,
+        199.0,
+        1411.0,
+        2002.0
+      ],
+      "bbox_normalized": [
+        0.1191052,
+        0.08507909,
+        0.85308343,
+        0.85592133
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p18.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

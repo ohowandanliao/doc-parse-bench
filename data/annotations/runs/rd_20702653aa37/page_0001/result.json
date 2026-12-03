@@ -1,0 +1,1579 @@
+{
+  "status": "PASS",
+  "sample_id": "rd_20702653aa37",
+  "page": 1,
+  "task_count": 2,
+  "trace_count": 2,
+  "revision": {
+    "schema_version": "ocr-agent-revision.v4",
+    "sample_id": "rd_20702653aa37",
+    "page": 1,
+    "revision": 2,
+    "blocks": [
+      {
+        "block_id": "candidate.block.p1.0000",
+        "type": "title",
+        "bbox_image_px": [
+          352.306,
+          83.025,
+          889.165,
+          143.361
+        ],
+        "reading_order": 0,
+        "source_refs": [
+          "pdf.line.p1.0000"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0000",
+          "paddle.block.p1.0000"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "ZStack 超融合 市场竞争策略",
+        "level": 1,
+        "bbox_pdf_pt": [
+          169.0001,
+          39.8506,
+          426.5298,
+          68.8108
+        ],
+        "bbox_normalized": [
+          0.2838888,
+          0.04733466,
+          0.71649073,
+          0.08173375
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0001",
+        "type": "text",
+        "bbox_image_px": [
+          528.98,
+          148.361,
+          712.533,
+          175.512
+        ],
+        "reading_order": 1,
+        "source_refs": [
+          "pdf.line.p1.0001"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0001",
+          "paddle.block.p1.0001"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "（2024 年9 月更新）",
+        "bbox_pdf_pt": [
+          253.7501,
+          71.2107,
+          341.7999,
+          84.2427
+        ],
+        "bbox_normalized": [
+          0.42625302,
+          0.08458438,
+          0.57416035,
+          0.10006385
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0002",
+        "type": "title",
+        "bbox_image_px": [
+          75.256,
+          222.114,
+          367.107,
+          264.349
+        ],
+        "reading_order": 2,
+        "source_refs": [
+          "pdf.line.p1.0002"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0002",
+          "paddle.block.p1.0002"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "一、最关键的竞争总结",
+        "level": 2,
+        "bbox_pdf_pt": [
+          36.1001,
+          106.6109,
+          176.1001,
+          126.883
+        ],
+        "bbox_normalized": [
+          0.06064142,
+          0.12663284,
+          0.29581547,
+          0.15071209
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0003",
+        "type": "text",
+        "bbox_image_px": [
+          119.033,
+          276.199,
+          1162.505,
+          437.88
+        ],
+        "reading_order": 3,
+        "source_refs": [
+          "pdf.line.p1.0004",
+          "pdf.line.p1.0005",
+          "pdf.line.p1.0006",
+          "pdf.line.p1.0007",
+          "pdf.line.p1.0008"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0003.item000",
+          "paddle.block.p1.0003"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "ZStack 早期定位在云管平台，在投资方阿里云发布同类云管平台后，近几年正向超融合、边缘节点转型。当\n前而言，其超融合市场与研发规模较小。深信服是专业的超融合软件厂商，经过近12 年的产品打磨，超融合\n客户数量累计已超过16000 家，市场认可度极高。总研发人员过4000 人，云与存储的研发人员已超过\n1500 人，IDC 2023 年国内超融合市场占有率第一，ZStack 超融合未在任何权威榜单上榜，不算HCI 的主\n流产品。",
+        "bbox_pdf_pt": [
+          57.0998,
+          132.5708,
+          557.6501,
+          210.1749
+        ],
+        "bbox_normalized": [
+          0.095917,
+          0.15746807,
+          0.93674859,
+          0.24964652
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0004",
+        "type": "text",
+        "bbox_image_px": [
+          119.033,
+          438.705,
+          1162.088,
+          535.383
+        ],
+        "reading_order": 4,
+        "source_refs": [
+          "pdf.line.p1.0010",
+          "pdf.line.p1.0011",
+          "pdf.line.p1.0012"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0003.item001",
+          "paddle.block.p1.0004"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "深信服超融合的功能成熟度、可靠性上全面优于ZStack。深信服具备丰富的可靠性保障手段，比如卡慢盘检\n测、ECC 内存检测等，减少服务器故障率、热升级、热迁移、热补丁能力、HA 能力远远高于Zstack。相反\n看ZStack 可靠性欠佳，如HA 存在BUG，会导致主机故障业务无法自动恢复。",
+        "bbox_pdf_pt": [
+          57.0998,
+          210.5708,
+          557.4501,
+          256.9746
+        ],
+        "bbox_normalized": [
+          0.095917,
+          0.25011688,
+          0.93641257,
+          0.30523546
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0005",
+        "type": "text",
+        "bbox_image_px": [
+          119.033,
+          536.208,
+          1157.397,
+          600.386
+        ],
+        "reading_order": 5,
+        "source_refs": [
+          "pdf.line.p1.0014",
+          "pdf.line.p1.0015"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0003.item002",
+          "paddle.block.p1.0005"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "深信服三节点即百万IOPS 性能，ZStack 超融合的分布式存储OEM 了XSKY 的X-EBS 存储，无自研能力，\n无兜底能力，版本上割裂，存储的能力提升依赖第三方版本进度，适配度与性能均不佳。",
+        "bbox_pdf_pt": [
+          57.0998,
+          257.3706,
+          555.1998,
+          288.1749
+        ],
+        "bbox_normalized": [
+          0.095917,
+          0.30570582,
+          0.93263255,
+          0.34229532
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0006",
+        "type": "text",
+        "bbox_image_px": [
+          119.033,
+          601.211,
+          1159.586,
+          697.889
+        ],
+        "reading_order": 6,
+        "source_refs": [
+          "pdf.line.p1.0017",
+          "pdf.line.p1.0018",
+          "pdf.line.p1.0019"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0003.item003",
+          "paddle.block.p1.0006"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "深信服在安全性方面全面领先Zstack。深信服通过首创的云内建安全能力，实现了在虚拟化的内核提供安全\n能力，提供了分布式7 层防火墙，在实现云内业务流量可视化，并且能够自动推荐安全策略，可以实现7 层\n流量安全防护，并且提供了云主机安全，实现了防病毒、虚拟机补丁的能力；",
+        "bbox_pdf_pt": [
+          57.0998,
+          288.5709,
+          556.2499,
+          334.9747
+        ],
+        "bbox_normalized": [
+          0.095917,
+          0.34276568,
+          0.93439645,
+          0.39788426
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0007",
+        "type": "text",
+        "bbox_image_px": [
+          119.033,
+          698.714,
+          1161.15,
+          827.894
+        ],
+        "reading_order": 7,
+        "source_refs": [
+          "pdf.line.p1.0021",
+          "pdf.line.p1.0022",
+          "pdf.line.p1.0023",
+          "pdf.line.p1.0024"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0003.item004",
+          "paddle.block.p1.0007"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "深信服SDDC 提供了线上线下一朵云的能力，通过线上云端智能大脑向线下超融合提供智能运维服务，充分\n提高客户运维效率，保障产品用得好，业务有保障。通过线上的AIOPS 平台，相当于在线上有一个基于大模\n型的运维机器人，7*24 小时帮助客户实现：风险主动排除，主动预警快速响应，保障风险高效闭环，运维效\n率提升，释放运维压力；",
+        "bbox_pdf_pt": [
+          57.0998,
+          335.3707,
+          557.0002,
+          397.3749
+        ],
+        "bbox_normalized": [
+          0.095917,
+          0.39835462,
+          0.93565673,
+          0.47200342
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0008",
+        "type": "title",
+        "bbox_image_px": [
+          75.256,
+          872.137,
+          250.366,
+          914.372
+        ],
+        "reading_order": 8,
+        "source_refs": [
+          "pdf.line.p1.0025"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0004",
+          "paddle.block.p1.0008"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "二、售前引导",
+        "level": 2,
+        "bbox_pdf_pt": [
+          36.1001,
+          418.6107,
+          120.0998,
+          438.8828
+        ],
+        "bbox_normalized": [
+          0.06064142,
+          0.49722748,
+          0.20174537,
+          0.52130673
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0009",
+        "type": "title",
+        "bbox_image_px": [
+          75.256,
+          926.222,
+          205.963,
+          957.898
+        ],
+        "reading_order": 9,
+        "source_refs": [
+          "pdf.line.p1.0026"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0005",
+          "paddle.block.p1.0009"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "2.1 售前话术",
+        "level": 3,
+        "bbox_pdf_pt": [
+          36.1001,
+          444.5706,
+          98.7998,
+          459.7745
+        ],
+        "bbox_normalized": [
+          0.06064142,
+          0.52806271,
+          0.16596535,
+          0.54612201
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0010",
+        "type": "text",
+        "bbox_image_px": [
+          119.033,
+          958.724,
+          1160.524,
+          1087.903
+        ],
+        "reading_order": 10,
+        "source_refs": [
+          "pdf.line.p1.0028",
+          "pdf.line.p1.0029",
+          "pdf.line.p1.0030",
+          "pdf.line.p1.0031"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0006.item000",
+          "paddle.block.p1.0010"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "ZStack 超融合不支持ECC 内存检测、卡慢盘检测、热迁移等可靠性保障手段（现有材料未查询到相关信\n息），深信服超融合平台自身稳定性高，三热能力（热迁移、热升级、热补丁）国内领先，并且深信服通过\n软件定义可靠性帮助客户屏蔽了大量硬件故障风险，承载超过11000 家客户业务，保障早期客户的业务稳定\n运行超过40000 小时。",
+        "bbox_pdf_pt": [
+          57.0998,
+          460.171,
+          556.6999,
+          522.1747
+        ],
+        "bbox_normalized": [
+          0.095917,
+          0.54659293,
+          0.9351523,
+          0.62024116
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0011",
+        "type": "text",
+        "bbox_image_px": [
+          119.033,
+          1088.728,
+          1164.694,
+          1152.905
+        ],
+        "reading_order": 11,
+        "source_refs": [
+          "pdf.line.p1.0033",
+          "pdf.line.p1.0034"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0006.item001",
+          "paddle.block.p1.0011"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "ZStack 存储和云平台使用不同管理系统，存在双点管理问题，管理难度大，且存在单点故障风险。深信服超\n融合是真正的超融合，计算、存储、网络、安全融合一体化，发生故障均支持冗余。",
+        "bbox_pdf_pt": [
+          57.0998,
+          522.5707,
+          558.7002,
+          553.3745
+        ],
+        "bbox_normalized": [
+          0.095917,
+          0.62071152,
+          0.93851249,
+          0.65730046
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0012",
+        "type": "text",
+        "bbox_image_px": [
+          119.033,
+          1153.731,
+          1186.165,
+          1185.407
+        ],
+        "reading_order": 12,
+        "source_refs": [
+          "pdf.line.p1.0036"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0006.item002",
+          "paddle.block.p1.0012"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "ZStack 仅支持挂载一个Ceph 数据存储池，无法实现存储分卷，全闪存配置与混合配置环境需要分集群管理。",
+        "bbox_pdf_pt": [
+          57.0998,
+          553.771,
+          568.9998,
+          568.9749
+        ],
+        "bbox_normalized": [
+          0.095917,
+          0.65777138,
+          0.95581386,
+          0.67583067
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0013",
+        "type": "text",
+        "bbox_image_px": [
+          119.033,
+          1186.232,
+          1185.123,
+          1282.91
+        ],
+        "reading_order": 13,
+        "source_refs": [
+          "pdf.line.p1.0038",
+          "pdf.line.p1.0039",
+          "pdf.line.p1.0040"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0006.item003",
+          "paddle.block.p1.0013"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "ZStack 操作易用性差，WEB 管理界面仅提供简单配置，复杂一点的高级配置、排障运维等都要进系统后台\n改配置文件或命令行处理，无法WEB 页面图形化操作，用户体验不佳。深信服可提供全量的图形化管理界面，\n做到开箱即用，对于有高级运维需求的客户也提供对标VMware 的CLI 命令行工具。",
+        "bbox_pdf_pt": [
+          57.0998,
+          569.3709,
+          568.4999,
+          615.7747
+        ],
+        "bbox_normalized": [
+          0.095917,
+          0.67630103,
+          0.95497421,
+          0.73141961
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0014",
+        "type": "text",
+        "bbox_image_px": [
+          119.033,
+          1283.735,
+          1150.309,
+          1347.913
+        ],
+        "reading_order": 14,
+        "source_refs": [
+          "pdf.line.p1.0042",
+          "pdf.line.p1.0043"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0006.item004",
+          "paddle.block.p1.0014"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "ZStack 采用开源的Ceph 架构，架构本身有缺陷，其IO 路径长，模块设计复杂，块存储性能比较差。在同\n配置服务器下，深信服超融合存储性能超过ZStack 61%。",
+        "bbox_pdf_pt": [
+          57.0998,
+          616.1707,
+          551.7998,
+          646.975
+        ],
+        "bbox_normalized": [
+          0.095917,
+          0.73188997,
+          0.92692103,
+          0.76847948
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0015",
+        "type": "text",
+        "bbox_image_px": [
+          119.033,
+          1348.738,
+          1169.697,
+          1445.416
+        ],
+        "reading_order": 15,
+        "source_refs": [
+          "pdf.line.p1.0045",
+          "pdf.line.p1.0046",
+          "pdf.line.p1.0047"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0006.item005",
+          "paddle.block.p1.0015"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "深信服通过自研存储引擎不但提供了3 节点100W IOPS 的存储能力，还可以在数据库承载场景提供匹配高\n端存储的性能，业内领先。而且在信创架构下，深信服同样保持的性能领先，目前海光环境下性能国内第一，\nARM 架构性能也在持续提升。",
+        "bbox_pdf_pt": [
+          57.0998,
+          647.371,
+          561.1001,
+          693.7748
+        ],
+        "bbox_normalized": [
+          0.095917,
+          0.76894983,
+          0.94254392,
+          0.82406842
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0016",
+        "type": "text",
+        "bbox_image_px": [
+          119.033,
+          1446.241,
+          1153.228,
+          1575.421
+        ],
+        "reading_order": 16,
+        "source_refs": [
+          "pdf.line.p1.0049",
+          "pdf.line.p1.0050",
+          "pdf.line.p1.0051",
+          "pdf.line.p1.0052"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0006.item006",
+          "paddle.block.p1.0016"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "深信服超融合提供独有的NFV 安全组件+内建安全能力双保险。私有云内建安全能力为业界首发，目前也是\n全国超融合产品独有的安全能力。通过内建安全可以实现业务上线即安全，避免的复杂的安全管理，避免的\n失误导致的安全风险。而且内建安全具备“上帝视角”，可以清晰的感知流量走向和业务间安全关系，安全\n效果更好。ZStack 超融合无相关安全能力。",
+        "bbox_pdf_pt": [
+          57.0998,
+          694.1708,
+          553.2,
+          756.1749
+        ],
+        "bbox_normalized": [
+          0.095917,
+          0.82453877,
+          0.92927317,
+          0.89818757
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0017",
+        "type": "title",
+        "bbox_image_px": [
+          75.256,
+          1576.246,
+          271.63,
+          1607.922
+        ],
+        "reading_order": 17,
+        "source_refs": [
+          "pdf.line.p1.0053"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0007",
+          "paddle.block.p1.0017"
+        ],
+        "type_candidates": [
+          "title"
+        ],
+        "issues": [],
+        "text": "2.2 优势功能项引导",
+        "level": 3,
+        "bbox_pdf_pt": [
+          36.1001,
+          756.5709,
+          130.3001,
+          771.7748
+        ],
+        "bbox_normalized": [
+          0.06064142,
+          0.89865792,
+          0.21887994,
+          0.91671722
+        ]
+      },
+      {
+        "block_id": "candidate.block.p1.0018",
+        "type": "text",
+        "bbox_image_px": [
+          119.033,
+          1608.747,
+          803.741,
+          1640.423
+        ],
+        "reading_order": 18,
+        "source_refs": [
+          "pdf.line.p1.0054"
+        ],
+        "support_refs": [
+          "mineru.block.p1.0008",
+          "paddle.block.p1.0018"
+        ],
+        "type_candidates": [
+          "text"
+        ],
+        "issues": [],
+        "text": "POC 测试推荐IO 性能测试、Oracle RAC 数据库测试，HA、存储双活 ",
+        "bbox_pdf_pt": [
+          57.0998,
+          772.1708,
+          385.5521,
+          787.3748
+        ],
+        "bbox_normalized": [
+          0.095917,
+          0.91718757,
+          0.64765592,
+          0.93524686
+        ]
+      }
+    ],
+    "field_reviews": {
+      "schema_version": "ocr-agent-field-review.v2",
+      "blocks": {
+        "candidate.block.p1.0000": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0000",
+            "evidence_refs": [
+              "pdf.line.p1.0000"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0000"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_heading_sequence",
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          }
+        },
+        "candidate.block.p1.0001": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0001",
+              "paddle.block.p1.0001"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0001",
+            "evidence_refs": [
+              "pdf.line.p1.0001"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0001"
+            ]
+          }
+        },
+        "candidate.block.p1.0002": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0002",
+              "mineru.block.p1.0002",
+              "paddle.block.p1.0002"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0002",
+            "evidence_refs": [
+              "pdf.line.p1.0002"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0002"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0002",
+              "mineru.block.p1.0002",
+              "paddle.block.p1.0002"
+            ]
+          }
+        },
+        "candidate.block.p1.0003": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0003.item000",
+              "paddle.block.p1.0003"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0003.item000",
+            "evidence_refs": [
+              "pdf.line.p1.0004",
+              "pdf.line.p1.0005",
+              "pdf.line.p1.0006",
+              "pdf.line.p1.0007",
+              "pdf.line.p1.0008"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0004",
+              "pdf.line.p1.0005",
+              "pdf.line.p1.0006",
+              "pdf.line.p1.0007",
+              "pdf.line.p1.0008"
+            ]
+          }
+        },
+        "candidate.block.p1.0004": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0003.item001",
+              "paddle.block.p1.0004"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0003.item001",
+            "evidence_refs": [
+              "pdf.line.p1.0010",
+              "pdf.line.p1.0011",
+              "pdf.line.p1.0012"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0010",
+              "pdf.line.p1.0011",
+              "pdf.line.p1.0012"
+            ]
+          }
+        },
+        "candidate.block.p1.0005": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0003.item002",
+              "paddle.block.p1.0005"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0003.item002",
+            "evidence_refs": [
+              "pdf.line.p1.0014",
+              "pdf.line.p1.0015"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0014",
+              "pdf.line.p1.0015"
+            ]
+          }
+        },
+        "candidate.block.p1.0006": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0003.item003",
+              "paddle.block.p1.0006"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0003.item003",
+            "evidence_refs": [
+              "pdf.line.p1.0017",
+              "pdf.line.p1.0018",
+              "pdf.line.p1.0019"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0017",
+              "pdf.line.p1.0018",
+              "pdf.line.p1.0019"
+            ]
+          }
+        },
+        "candidate.block.p1.0007": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0003.item004",
+              "paddle.block.p1.0007"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0003.item004",
+            "evidence_refs": [
+              "pdf.line.p1.0021",
+              "pdf.line.p1.0022",
+              "pdf.line.p1.0023",
+              "pdf.line.p1.0024"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0021",
+              "pdf.line.p1.0022",
+              "pdf.line.p1.0023",
+              "pdf.line.p1.0024"
+            ]
+          }
+        },
+        "candidate.block.p1.0008": {
+          "type": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0025",
+              "mineru.block.p1.0004",
+              "paddle.block.p1.0008"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0004",
+            "evidence_refs": [
+              "pdf.line.p1.0025"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0025"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_title_consistency_review",
+            "evidence_refs": [
+              "pdf.line.p1.0025",
+              "mineru.block.p1.0004",
+              "paddle.block.p1.0008"
+            ]
+          }
+        },
+        "candidate.block.p1.0009": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p1.0026",
+              "mineru.block.p1.0005",
+              "paddle.block.p1.0009"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0005",
+            "evidence_refs": [
+              "pdf.line.p1.0026"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0026"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_heading_sequence",
+            "evidence_refs": [
+              "pdf.line.p1.0026",
+              "mineru.block.p1.0005",
+              "paddle.block.p1.0009"
+            ]
+          }
+        },
+        "candidate.block.p1.0010": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0006.item000",
+              "paddle.block.p1.0010"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0006.item000",
+            "evidence_refs": [
+              "pdf.line.p1.0028",
+              "pdf.line.p1.0029",
+              "pdf.line.p1.0030",
+              "pdf.line.p1.0031"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0028",
+              "pdf.line.p1.0029",
+              "pdf.line.p1.0030",
+              "pdf.line.p1.0031"
+            ]
+          }
+        },
+        "candidate.block.p1.0011": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0006.item001",
+              "paddle.block.p1.0011"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0006.item001",
+            "evidence_refs": [
+              "pdf.line.p1.0033",
+              "pdf.line.p1.0034"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0033",
+              "pdf.line.p1.0034"
+            ]
+          }
+        },
+        "candidate.block.p1.0012": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0006.item002",
+              "paddle.block.p1.0012"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0006.item002",
+            "evidence_refs": [
+              "pdf.line.p1.0036"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0036"
+            ]
+          }
+        },
+        "candidate.block.p1.0013": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0006.item003",
+              "paddle.block.p1.0013"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0006.item003",
+            "evidence_refs": [
+              "pdf.line.p1.0038",
+              "pdf.line.p1.0039",
+              "pdf.line.p1.0040"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0038",
+              "pdf.line.p1.0039",
+              "pdf.line.p1.0040"
+            ]
+          }
+        },
+        "candidate.block.p1.0014": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0006.item004",
+              "paddle.block.p1.0014"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0006.item004",
+            "evidence_refs": [
+              "pdf.line.p1.0042",
+              "pdf.line.p1.0043"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0042",
+              "pdf.line.p1.0043"
+            ]
+          }
+        },
+        "candidate.block.p1.0015": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0006.item005",
+              "paddle.block.p1.0015"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0006.item005",
+            "evidence_refs": [
+              "pdf.line.p1.0045",
+              "pdf.line.p1.0046",
+              "pdf.line.p1.0047"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0045",
+              "pdf.line.p1.0046",
+              "pdf.line.p1.0047"
+            ]
+          }
+        },
+        "candidate.block.p1.0016": {
+          "type": {
+            "status": "PASS",
+            "method": "grounded_text_item",
+            "evidence_refs": [
+              "mineru.block.p1.0006.item006",
+              "paddle.block.p1.0016"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0006.item006",
+            "evidence_refs": [
+              "pdf.line.p1.0049",
+              "pdf.line.p1.0050",
+              "pdf.line.p1.0051",
+              "pdf.line.p1.0052"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0049",
+              "pdf.line.p1.0050",
+              "pdf.line.p1.0051",
+              "pdf.line.p1.0052"
+            ]
+          }
+        },
+        "candidate.block.p1.0017": {
+          "type": {
+            "status": "PASS",
+            "method": "semantic_task",
+            "evidence_refs": [
+              "pdf.line.p1.0053",
+              "mineru.block.p1.0007",
+              "paddle.block.p1.0017"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0007",
+            "evidence_refs": [
+              "pdf.line.p1.0053"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0053"
+            ]
+          },
+          "level": {
+            "status": "PASS",
+            "method": "document_heading_sequence",
+            "evidence_refs": [
+              "pdf.line.p1.0053",
+              "mineru.block.p1.0007",
+              "paddle.block.p1.0017"
+            ]
+          }
+        },
+        "candidate.block.p1.0018": {
+          "type": {
+            "status": "PASS",
+            "method": "cross_model_type_agreement",
+            "evidence_refs": [
+              "mineru.block.p1.0008",
+              "paddle.block.p1.0018"
+            ]
+          },
+          "bbox": {
+            "status": "PASS",
+            "method": "model_block_pdf_snap",
+            "base_bbox_ref": "mineru.block.p1.0008",
+            "evidence_refs": [
+              "pdf.line.p1.0054"
+            ]
+          },
+          "text": {
+            "status": "PASS",
+            "method": "pdf_text_exact",
+            "evidence_refs": [
+              "pdf.line.p1.0054"
+            ]
+          }
+        }
+      }
+    },
+    "review_items": [],
+    "operation_log": [
+      {
+        "task_id": "rd_20702653aa37.p1.semantic.1",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p1.0000",
+            "type": "title",
+            "level": 1,
+            "evidence_refs": [
+              "pdf.line.p1.0000",
+              "mineru.block.p1.0000",
+              "paddle.block.p1.0000"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0002",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p1.0002",
+              "mineru.block.p1.0002",
+              "paddle.block.p1.0002"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0008",
+            "type": "title",
+            "level": 2,
+            "evidence_refs": [
+              "pdf.line.p1.0025",
+              "mineru.block.p1.0004",
+              "paddle.block.p1.0008"
+            ]
+          },
+          {
+            "block_id": "candidate.block.p1.0009",
+            "type": "title",
+            "level": 3,
+            "evidence_refs": [
+              "pdf.line.p1.0026",
+              "mineru.block.p1.0005",
+              "paddle.block.p1.0009"
+            ]
+          }
+        ],
+        "unresolved": []
+      },
+      {
+        "task_id": "rd_20702653aa37.p1.semantic.2",
+        "kind": "semantic_decisions",
+        "decisions": [
+          {
+            "block_id": "candidate.block.p1.0017",
+            "type": "title",
+            "level": 3,
+            "evidence_refs": [
+              "pdf.line.p1.0053",
+              "mineru.block.p1.0007",
+              "paddle.block.p1.0017"
+            ]
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "document_relations": [],
+    "cross_page_relations": []
+  },
+  "validation": {
+    "status": "PASS",
+    "error_count": 0,
+    "review_count": 0,
+    "resolved_review_count": 0,
+    "unresolved_field_count": 0,
+    "unresolved_fields": [],
+    "required_evidence": 43,
+    "claimed_required_evidence": 43,
+    "errors": []
+  },
+  "input_sha256": "903621d2550fe69fd6b8bcd4aad13bf9de16601d0b18ff2de46af790945391a6",
+  "first_pass_title_context": {
+    "confirmed": [
+      {
+        "block_id": "candidate.block.p1.0000",
+        "page": 1,
+        "text": "ZStack 超融合 市场竞争策略",
+        "level": 1,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0002",
+        "page": 1,
+        "text": "一、最关键的竞争总结",
+        "level": 2,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0008",
+        "page": 1,
+        "text": "二、售前引导",
+        "level": 2,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0009",
+        "page": 1,
+        "text": "2.1 售前话术",
+        "level": 3,
+        "status": "provisional_model_decision"
+      },
+      {
+        "block_id": "candidate.block.p1.0017",
+        "page": 1,
+        "text": "2.2 优势功能项引导",
+        "level": 3,
+        "status": "provisional_model_decision"
+      }
+    ],
+    "candidates": []
+  },
+  "first_pass_page_tail": [
+    {
+      "block_id": "candidate.block.p1.0011",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "ZStack 存储和云平台使用不同管理系统，存在双点管理问题，管理难度大，且存在单点故障风险。深信服超\n融合是真正的超融合，计算、存储、网络、安全融合一体化，发生故障均支持冗余。",
+      "text_tail": "ZStack 存储和云平台使用不同管理系统，存在双点管理问题，管理难度大，且存在单点故障风险。深信服超\n融合是真正的超融合，计算、存储、网络、安全融合一体化，发生故障均支持冗余。",
+      "reading_order": 11,
+      "bbox_image_px": [
+        119.033,
+        1088.728,
+        1164.694,
+        1152.905
+      ],
+      "source_refs": [
+        "pdf.line.p1.0033",
+        "pdf.line.p1.0034"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0012",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "ZStack 仅支持挂载一个Ceph 数据存储池，无法实现存储分卷，全闪存配置与混合配置环境需要分集群管理。",
+      "text_tail": "ZStack 仅支持挂载一个Ceph 数据存储池，无法实现存储分卷，全闪存配置与混合配置环境需要分集群管理。",
+      "reading_order": 12,
+      "bbox_image_px": [
+        119.033,
+        1153.731,
+        1186.165,
+        1185.407
+      ],
+      "source_refs": [
+        "pdf.line.p1.0036"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0013",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "ZStack 操作易用性差，WEB 管理界面仅提供简单配置，复杂一点的高级配置、排障运维等都要进系统后台\n改配置文件或命令行处理，无法WEB 页面图形化操作，用户体验不佳。深信服可提供全量的图形化管理界面，\n做到开箱即用，对于有高级运维需求的客户也提供对标VMware 的CLI 命令行工具。",
+      "text_tail": "ZStack 操作易用性差，WEB 管理界面仅提供简单配置，复杂一点的高级配置、排障运维等都要进系统后台\n改配置文件或命令行处理，无法WEB 页面图形化操作，用户体验不佳。深信服可提供全量的图形化管理界面，\n做到开箱即用，对于有高级运维需求的客户也提供对标VMware 的CLI 命令行工具。",
+      "reading_order": 13,
+      "bbox_image_px": [
+        119.033,
+        1186.232,
+        1185.123,
+        1282.91
+      ],
+      "source_refs": [
+        "pdf.line.p1.0038",
+        "pdf.line.p1.0039",
+        "pdf.line.p1.0040"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0014",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "ZStack 采用开源的Ceph 架构，架构本身有缺陷，其IO 路径长，模块设计复杂，块存储性能比较差。在同\n配置服务器下，深信服超融合存储性能超过ZStack 61%。",
+      "text_tail": "ZStack 采用开源的Ceph 架构，架构本身有缺陷，其IO 路径长，模块设计复杂，块存储性能比较差。在同\n配置服务器下，深信服超融合存储性能超过ZStack 61%。",
+      "reading_order": 14,
+      "bbox_image_px": [
+        119.033,
+        1283.735,
+        1150.309,
+        1347.913
+      ],
+      "source_refs": [
+        "pdf.line.p1.0042",
+        "pdf.line.p1.0043"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0015",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "深信服通过自研存储引擎不但提供了3 节点100W IOPS 的存储能力，还可以在数据库承载场景提供匹配高\n端存储的性能，业内领先。而且在信创架构下，深信服同样保持的性能领先，目前海光环境下性能国内第一，\nARM 架构性能也在持续提升。",
+      "text_tail": "深信服通过自研存储引擎不但提供了3 节点100W IOPS 的存储能力，还可以在数据库承载场景提供匹配高\n端存储的性能，业内领先。而且在信创架构下，深信服同样保持的性能领先，目前海光环境下性能国内第一，\nARM 架构性能也在持续提升。",
+      "reading_order": 15,
+      "bbox_image_px": [
+        119.033,
+        1348.738,
+        1169.697,
+        1445.416
+      ],
+      "source_refs": [
+        "pdf.line.p1.0045",
+        "pdf.line.p1.0046",
+        "pdf.line.p1.0047"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0016",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "深信服超融合提供独有的NFV 安全组件+内建安全能力双保险。私有云内建安全能力为业界首发，目前也是\n全国超融合产品独有的安全能力。通过内建安全可以实现业务上线即安全，避免的复杂的安全管理，避免的\n失误导致的安全风险。而且内建安全具备“上帝视角”，可以清晰的感知流量走向和业务间安全关系，安全\n效果更好。ZStack 超融合无相关安全能力。",
+      "text_tail": "深信服超融合提供独有的NFV 安全组件+内建安全能力双保险。私有云内建安全能力为业界首发，目前也是\n全国超融合产品独有的安全能力。通过内建安全可以实现业务上线即安全，避免的复杂的安全管理，避免的\n失误导致的安全风险。而且内建安全具备“上帝视角”，可以清晰的感知流量走向和业务间安全关系，安全\n效果更好。ZStack 超融合无相关安全能力。",
+      "reading_order": 16,
+      "bbox_image_px": [
+        119.033,
+        1446.241,
+        1153.228,
+        1575.421
+      ],
+      "source_refs": [
+        "pdf.line.p1.0049",
+        "pdf.line.p1.0050",
+        "pdf.line.p1.0051",
+        "pdf.line.p1.0052"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0017",
+      "type": "title",
+      "type_candidates": [
+        "title"
+      ],
+      "level": 3,
+      "text": "2.2 优势功能项引导",
+      "text_tail": "2.2 优势功能项引导",
+      "reading_order": 17,
+      "bbox_image_px": [
+        75.256,
+        1576.246,
+        271.63,
+        1607.922
+      ],
+      "source_refs": [
+        "pdf.line.p1.0053"
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0018",
+      "type": "text",
+      "type_candidates": [
+        "text"
+      ],
+      "level": null,
+      "text": "POC 测试推荐IO 性能测试、Oracle RAC 数据库测试，HA、存储双活 ",
+      "text_tail": "POC 测试推荐IO 性能测试、Oracle RAC 数据库测试，HA、存储双活 ",
+      "reading_order": 18,
+      "bbox_image_px": [
+        119.033,
+        1608.747,
+        803.741,
+        1640.423
+      ],
+      "source_refs": [
+        "pdf.line.p1.0054"
+      ]
+    }
+  ]
+}

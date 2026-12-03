@@ -1,0 +1,350 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "AQ1121煤矿安全评价_抽样部分1",
+  "page": 13,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-23T03:46:56+00:00",
+  "base_signature_at_write": "9d16b1f66f29b17b",
+  "signature": "94695560addbe21e",
+  "chain_blocks": 8,
+  "annotated_blocks": 7,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "delete",
+      "block_id": "candidate.block.p13.0007",
+      "at": "2026-10-22T14:20:16+00:00",
+      "fields": [
+        "deleted"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p13.0004",
+      "at": "2026-10-23T03:46:56+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p13.0001",
+      "type": "header",
+      "text": "AQ/T 1121—2023",
+      "bbox_image_px": [
+        1242,
+        196,
+        1482,
+        232
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        1242.0,
+        196.0,
+        1482.0,
+        232.0
+      ],
+      "bbox_normalized": [
+        0.75090689,
+        0.08379649,
+        0.89600967,
+        0.09918769
+      ]
+    },
+    {
+      "block_id": "candidate.block.p13.0002",
+      "type": "text",
+      "text": "5.4 现状评价的数据、资料、现场勘查记录、检查结果记录和影像资料等可编入附录。",
+      "bbox_image_px": [
+        187,
+        274,
+        1259,
+        309
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        187.0,
+        274.0,
+        1259.0,
+        309.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.11714408,
+        0.76118501,
+        0.13210774
+      ]
+    },
+    {
+      "block_id": "candidate.block.p13.0003",
+      "type": "text",
+      "text": "5.5 煤矿安全现状评价报告的编制提纲符合附录 H。",
+      "bbox_image_px": [
+        189,
+        316,
+        873,
+        351
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        189.0,
+        316.0,
+        873.0,
+        351.0
+      ],
+      "bbox_normalized": [
+        0.11426844,
+        0.13510047,
+        0.52781137,
+        0.15006413
+      ]
+    },
+    {
+      "block_id": "candidate.block.p13.0004",
+      "type": "title",
+      "text": "6 安全现状评价报告格式和载体",
+      "bbox_image_px": [
+        189,
+        405,
+        622,
+        440
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "level": 3,
+      "bbox_pdf_pt": [
+        189.0,
+        405.0,
+        622.0,
+        440.0
+      ],
+      "bbox_normalized": [
+        0.11426844,
+        0.17315092,
+        0.37605804,
+        0.18811458
+      ]
+    },
+    {
+      "block_id": "candidate.block.p13.0005",
+      "type": "text",
+      "text": "6.1 格式内容包括封面(符合附录I)、著录项(符合附录J)、前言、目录、正文、附件、附录。",
+      "bbox_image_px": [
+        187,
+        491,
+        1313,
+        524
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        187.0,
+        491.0,
+        1313.0,
+        524.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.20991877,
+        0.79383313,
+        0.22402736
+      ]
+    },
+    {
+      "block_id": "candidate.block.p13.0006",
+      "type": "text",
+      "text": "6.2 安全评价报告一般采用纸质载体。为适应信息处理需要，安全评价报告可辅助采用电子载体形式。",
+      "bbox_image_px": [
+        187,
+        533,
+        1484,
+        613
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        187.0,
+        533.0,
+        1484.0,
+        613.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.22787516,
+        0.89721886,
+        0.26207781
+      ]
+    },
+    {
+      "block_id": "candidate.block.p13.0008",
+      "type": "page_number",
+      "text": "9",
+      "bbox_image_px": [
+        1444,
+        2154,
+        1460,
+        2178
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        1444.0,
+        2154.0,
+        1460.0,
+        2178.0
+      ],
+      "bbox_normalized": [
+        0.87303507,
+        0.92090637,
+        0.88270859,
+        0.93116717
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p13.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p13.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p13.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p13.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p13.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p13.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p13.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

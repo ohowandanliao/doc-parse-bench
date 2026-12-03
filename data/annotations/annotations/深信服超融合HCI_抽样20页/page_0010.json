@@ -1,0 +1,483 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "深信服超融合HCI_抽样20页",
+  "page": 10,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-26T06:52:12+00:00",
+  "base_signature_at_write": "ad087730125b3d73",
+  "signature": "d4aeedbbb4e6802c",
+  "chain_blocks": 10,
+  "annotated_blocks": 10,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p10.0005",
+      "at": "2026-10-26T06:50:21+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p10.0008",
+      "at": "2026-10-26T06:52:12+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p10.0001",
+      "type": "header",
+      "text": "深信服_超融合HCI_HCI 6.11.1 安装部署",
+      "bbox_image_px": [
+        36,
+        9,
+        450,
+        44
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        36.0,
+        9.0,
+        450.0,
+        44.0
+      ],
+      "bbox_normalized": [
+        0.02177858,
+        0.0038478,
+        0.2722323,
+        0.01881146
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0002",
+      "type": "header",
+      "text": "密级：公开",
+      "bbox_image_px": [
+        1494,
+        9,
+        1613,
+        40
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1494.0,
+        9.0,
+        1613.0,
+        40.0
+      ],
+      "bbox_normalized": [
+        0.90381125,
+        0.0038478,
+        0.97580157,
+        0.01710133
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0003",
+      "type": "text",
+      "text": "部署防脑裂节点的时候需要部署仲裁节点，仲裁节点既可以部署于仲裁盒子上（仅 X86 ）、物理服务器上、也可以部署在其他仲裁节点的虚拟化环境上（操作参考“仲裁节点系统安装（可选）”）。",
+      "bbox_image_px": [
+        157,
+        133,
+        1537,
+        218
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        157.0,
+        133.0,
+        1537.0,
+        218.0
+      ],
+      "bbox_normalized": [
+        0.09497883,
+        0.05686191,
+        0.92982456,
+        0.09320222
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0004",
+      "type": "text",
+      "text": "仲裁盒子为固定配置。",
+      "bbox_image_px": [
+        160,
+        257,
+        445,
+        295
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        160.0,
+        257.0,
+        445.0,
+        295.0
+      ],
+      "bbox_normalized": [
+        0.09679371,
+        0.10987602,
+        0.2692075,
+        0.12612227
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0005",
+      "type": "text",
+      "text": "注意",
+      "bbox_image_px": [
+        160,
+        332,
+        329,
+        388
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        160.0,
+        332.0,
+        329.0,
+        388.0
+      ],
+      "bbox_normalized": [
+        0.09679371,
+        0.141941,
+        0.19903206,
+        0.16588286
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0006",
+      "type": "text",
+      "text": "仲裁盒子的硬盘是板载闪存颗粒，不支持替换仲裁盘。若硬盘损坏，直接替换仲裁盒子。",
+      "bbox_image_px": [
+        159,
+        430,
+        1291,
+        468
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        159.0,
+        430.0,
+        1291.0,
+        468.0
+      ],
+      "bbox_normalized": [
+        0.09618875,
+        0.18383925,
+        0.78100423,
+        0.20008551
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0007",
+      "type": "table_caption",
+      "text": "表5 仲裁盒子参数表",
+      "bbox_image_px": [
+        160,
+        510,
+        433,
+        547
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "parent_id": "candidate.block.p10.0008",
+      "bbox_pdf_pt": [
+        160.0,
+        510.0,
+        433.0,
+        547.0
+      ],
+      "bbox_normalized": [
+        0.09679371,
+        0.2180419,
+        0.26194797,
+        0.23386062
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0008",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td colspan=\"2\">产品型号</td><td>aServer-J-100Z</td></tr><tr><td rowspan=\"6\">硬件配置</td><td>CPU 型号</td><td>N5105 2.0GHz</td></tr><tr><td>CPU 个数</td><td>1</td></tr><tr><td>每个 CPU 核数</td><td>2</td></tr><tr><td>每个 CPU 线程数</td><td>2</td></tr><tr><td>内存</td><td>16G (板载)</td></tr><tr><td>硬盘容量</td><td>64G (板载)</td></tr><tr><td rowspan=\"3\">技术规范</td><td>最大尺寸(长 x 宽 x 高(mm))</td><td>178*110*28</td></tr><tr><td>规格</td><td>-</td></tr><tr><td>净重</td><td>0.93KG</td></tr><tr><td rowspan=\"2\">工作环境</td><td>工作温度</td><td>0~40°C</td></tr><tr><td>工作湿度</td><td>5~95%RH (非凝结)</td></tr><tr><td rowspan=\"3\">电源</td><td>电源</td><td>适配器</td></tr><tr><td>实际功率</td><td>17W</td></tr><tr><td>最大功率</td><td>60W</td></tr></table>",
+      "bbox_image_px": [
+        96,
+        575,
+        1564,
+        2217
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "html": "<table border=\"1\"><tr><td colspan=\"2\">产品型号</td><td>aServer-J-100Z</td></tr><tr><td rowspan=\"6\">硬件配置</td><td>CPU 型号</td><td>N5105 2.0GHz</td></tr><tr><td>CPU 个数</td><td>1</td></tr><tr><td>每个 CPU 核数</td><td>2</td></tr><tr><td>每个 CPU 线程数</td><td>2</td></tr><tr><td>内存</td><td>16G (板载)</td></tr><tr><td>硬盘容量</td><td>64G (板载)</td></tr><tr><td rowspan=\"3\">技术规范</td><td>最大尺寸(长 x 宽 x 高(mm))</td><td>178*110*28</td></tr><tr><td>规格</td><td>-</td></tr><tr><td>净重</td><td>0.93KG</td></tr><tr><td rowspan=\"2\">工作环境</td><td>工作温度</td><td>0~40°C</td></tr><tr><td>工作湿度</td><td>5~95%RH (非凝结)</td></tr><tr><td rowspan=\"3\">电源</td><td>电源</td><td>适配器</td></tr><tr><td>实际功率</td><td>17W</td></tr><tr><td>最大功率</td><td>60W</td></tr></table>",
+      "bbox_pdf_pt": [
+        96.0,
+        575.0,
+        1564.0,
+        2217.0
+      ],
+      "bbox_normalized": [
+        0.05807623,
+        0.24583155,
+        0.9461585,
+        0.94784096
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0009",
+      "type": "footer",
+      "text": "版权所有：深信服科技股份有限公司",
+      "bbox_image_px": [
+        38,
+        2266,
+        398,
+        2297
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        38.0,
+        2266.0,
+        398.0,
+        2297.0
+      ],
+      "bbox_normalized": [
+        0.02298851,
+        0.96879008,
+        0.24077435,
+        0.98204361
+      ]
+    },
+    {
+      "block_id": "candidate.block.p10.0010",
+      "type": "page_number",
+      "text": "第10页",
+      "bbox_image_px": [
+        1537,
+        2266,
+        1613,
+        2297
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        1537.0,
+        2266.0,
+        1613.0,
+        2297.0
+      ],
+      "bbox_normalized": [
+        0.92982456,
+        0.96879008,
+        0.97580157,
+        0.98204361
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p10.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p10.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

@@ -1,0 +1,734 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "水利混凝土配合比_抽样部分5",
+  "page": 6,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-10-26T12:14:59+00:00",
+  "base_signature_at_write": "4fc94e729106dc64",
+  "signature": "61acd29307e0d103",
+  "chain_blocks": 15,
+  "annotated_blocks": 15,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p6.0001",
+      "at": "2026-10-26T12:14:42+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p6.0004",
+      "at": "2026-10-26T12:14:55+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p6.0010",
+      "at": "2026-10-26T12:14:59+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p6.0001",
+      "type": "text",
+      "text": "除桩基混凝土采用河北太行水泥股份有限公司生产的 P·O 32.5R 水泥外，其他混凝土采用河北太行水泥股份有限公司生产的 P·O 42.5R。混凝土配合比设计参数见表 2-139。",
+      "bbox_image_px": [
+        187,
+        199,
+        1460,
+        306
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p5.0018",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        187.0,
+        199.0,
+        1460.0,
+        306.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.08507909,
+        0.88270859,
+        0.13082514
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0002",
+      "type": "table_caption",
+      "text": "表 2-139 混凝土配合比设计参数",
+      "bbox_image_px": [
+        586,
+        327,
+        1088,
+        367
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "parent_id": "candidate.block.p6.0003",
+      "bbox_pdf_pt": [
+        586.0,
+        327.0,
+        1088.0,
+        367.0
+      ],
+      "bbox_normalized": [
+        0.35429262,
+        0.13980333,
+        0.65779927,
+        0.15690466
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0003",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td rowspan=\"2\">序号</td><td rowspan=\"2\">混凝土等级</td><td rowspan=\"2\">级配</td><td rowspan=\"2\">水灰比</td><td>坍落度</td><td>砂率</td><td>粉煤灰掺量</td><td>减水剂掺量</td><td>引气剂掺量</td><td>含气量</td><td>用水量</td><td>密度</td></tr><tr><td>cm</td><td>%</td><td>%</td><td>%</td><td>%</td><td>%</td><td>kg/m³</td><td>kg/m³</td></tr><tr><td>1</td><td>C35W6F200</td><td>二</td><td>0.38</td><td>6~8</td><td>33</td><td>20</td><td>0.7</td><td>0.006</td><td>5</td><td>122</td><td>2420</td></tr><tr><td>2</td><td>C25F150</td><td>三</td><td>0.45</td><td>4~6</td><td>30</td><td>25</td><td>0.7</td><td>0.005</td><td>4.5</td><td>108</td><td>2460</td></tr><tr><td>3</td><td>C25F150</td><td>二</td><td>0.45</td><td>12~18</td><td>40</td><td>30</td><td>0.7</td><td>0.005</td><td>4.5</td><td>140</td><td>2380</td></tr><tr><td>4</td><td>C25F50</td><td>二</td><td>0.42</td><td>12~18</td><td>41</td><td>30</td><td>0.7</td><td>0.003</td><td></td><td>150</td><td>2380</td></tr><tr><td>5</td><td>C25W4F150</td><td>二</td><td>0.45</td><td>6~8</td><td>34</td><td>25</td><td>0.7</td><td>0.005</td><td>4.5</td><td>122</td><td>2420</td></tr><tr><td>6</td><td>C20W4F150</td><td>二</td><td>0.52</td><td>6~8</td><td>35</td><td>30</td><td>0.7</td><td>0.005</td><td>4.5</td><td>122</td><td>2420</td></tr><tr><td>7</td><td>C30F150</td><td>二</td><td>0.42</td><td>6~8</td><td>33</td><td>20</td><td>0.7</td><td>0.005</td><td>4.5</td><td>122</td><td>2420</td></tr><tr><td>8</td><td>C10</td><td>二</td><td>0.65</td><td>6~8</td><td>35</td><td>35</td><td>0.7</td><td></td><td></td><td>128</td><td>2420</td></tr></table>",
+      "bbox_image_px": [
+        177,
+        386,
+        1500,
+        828
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "html": "<table border=\"1\"><tr><td rowspan=\"2\">序号</td><td rowspan=\"2\">混凝土等级</td><td rowspan=\"2\">级配</td><td rowspan=\"2\">水灰比</td><td>坍落度</td><td>砂率</td><td>粉煤灰掺量</td><td>减水剂掺量</td><td>引气剂掺量</td><td>含气量</td><td>用水量</td><td>密度</td></tr><tr><td>cm</td><td>%</td><td>%</td><td>%</td><td>%</td><td>%</td><td>kg/m³</td><td>kg/m³</td></tr><tr><td>1</td><td>C35W6F200</td><td>二</td><td>0.38</td><td>6~8</td><td>33</td><td>20</td><td>0.7</td><td>0.006</td><td>5</td><td>122</td><td>2420</td></tr><tr><td>2</td><td>C25F150</td><td>三</td><td>0.45</td><td>4~6</td><td>30</td><td>25</td><td>0.7</td><td>0.005</td><td>4.5</td><td>108</td><td>2460</td></tr><tr><td>3</td><td>C25F150</td><td>二</td><td>0.45</td><td>12~18</td><td>40</td><td>30</td><td>0.7</td><td>0.005</td><td>4.5</td><td>140</td><td>2380</td></tr><tr><td>4</td><td>C25F50</td><td>二</td><td>0.42</td><td>12~18</td><td>41</td><td>30</td><td>0.7</td><td>0.003</td><td></td><td>150</td><td>2380</td></tr><tr><td>5</td><td>C25W4F150</td><td>二</td><td>0.45</td><td>6~8</td><td>34</td><td>25</td><td>0.7</td><td>0.005</td><td>4.5</td><td>122</td><td>2420</td></tr><tr><td>6</td><td>C20W4F150</td><td>二</td><td>0.52</td><td>6~8</td><td>35</td><td>30</td><td>0.7</td><td>0.005</td><td>4.5</td><td>122</td><td>2420</td></tr><tr><td>7</td><td>C30F150</td><td>二</td><td>0.42</td><td>6~8</td><td>33</td><td>20</td><td>0.7</td><td>0.005</td><td>4.5</td><td>122</td><td>2420</td></tr><tr><td>8</td><td>C10</td><td>二</td><td>0.65</td><td>6~8</td><td>35</td><td>35</td><td>0.7</td><td></td><td></td><td>128</td><td>2420</td></tr></table>",
+      "bbox_pdf_pt": [
+        177.0,
+        386.0,
+        1500.0,
+        828.0
+      ],
+      "bbox_normalized": [
+        0.1070133,
+        0.16502779,
+        0.90689238,
+        0.35399743
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0004",
+      "type": "text",
+      "text": "3）水胶比与强度关系",
+      "bbox_image_px": [
+        255,
+        828,
+        590,
+        868
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        255.0,
+        828.0,
+        590.0,
+        868.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.35399743,
+        0.356711,
+        0.37109876
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0005",
+      "type": "text",
+      "text": "混凝土强度与水胶比的倒数成直线关系，试验选用二级配，用水量 125kg ，粉煤灰掺量 25% ，高效减水剂 GK-5A掺量 0.8% ，水胶比选用 0.40、0.45、0.50三种，水胶比与混凝土抗压强度试验配合比参数、水胶比与混凝土抗压强度试验结果见表 2-140~141。",
+      "bbox_image_px": [
+        187,
+        891,
+        1470,
+        1067
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        187.0,
+        891.0,
+        1470.0,
+        1067.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.38093202,
+        0.88875453,
+        0.45617785
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0006",
+      "type": "table_caption",
+      "text": "表 2-140 水胶比与混凝土抗压强度试验配合比参数表",
+      "bbox_image_px": [
+        437,
+        1085,
+        1237,
+        1127
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "parent_id": "candidate.block.p6.0007",
+      "bbox_pdf_pt": [
+        437.0,
+        1085.0,
+        1237.0,
+        1127.0
+      ],
+      "bbox_normalized": [
+        0.26420798,
+        0.46387345,
+        0.74788392,
+        0.48182984
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0007",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td rowspan=\"2\">编号</td><td rowspan=\"2\">级配</td><td rowspan=\"2\">水胶比</td><td rowspan=\"2\">用水量(kg)</td><td rowspan=\"2\">P·O 42.5R水泥掺量(%)</td><td rowspan=\"2\">I级粉煤灰掺量(%)</td><td rowspan=\"2\">砂率(%)</td><td colspan=\"2\">外加剂掺量(%)</td><td rowspan=\"2\">容重(kg/m3)</td></tr><tr><td>GK-5A</td><td>GK-9A</td></tr><tr><td>SK-1</td><td rowspan=\"3\">二</td><td>0.40</td><td>125</td><td>75</td><td>25</td><td>34</td><td>0.8</td><td>0.005</td><td>2420</td></tr><tr><td>SK-2</td><td>0.45</td><td>125</td><td>75</td><td>25</td><td>35</td><td>0.8</td><td>0.005</td><td>2420</td></tr><tr><td>SK-3</td><td>0.50</td><td>125</td><td>75</td><td>25</td><td>36</td><td>0.8</td><td>0.005</td><td>2420</td></tr></table>",
+      "bbox_image_px": [
+        177,
+        1144,
+        1500,
+        1359
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "html": "<table border=\"1\"><tr><td rowspan=\"2\">编号</td><td rowspan=\"2\">级配</td><td rowspan=\"2\">水胶比</td><td rowspan=\"2\">用水量(kg)</td><td rowspan=\"2\">P·O 42.5R水泥掺量(%)</td><td rowspan=\"2\">I级粉煤灰掺量(%)</td><td rowspan=\"2\">砂率(%)</td><td colspan=\"2\">外加剂掺量(%)</td><td rowspan=\"2\">容重(kg/m3)</td></tr><tr><td>GK-5A</td><td>GK-9A</td></tr><tr><td>SK-1</td><td rowspan=\"3\">二</td><td>0.40</td><td>125</td><td>75</td><td>25</td><td>34</td><td>0.8</td><td>0.005</td><td>2420</td></tr><tr><td>SK-2</td><td>0.45</td><td>125</td><td>75</td><td>25</td><td>35</td><td>0.8</td><td>0.005</td><td>2420</td></tr><tr><td>SK-3</td><td>0.50</td><td>125</td><td>75</td><td>25</td><td>36</td><td>0.8</td><td>0.005</td><td>2420</td></tr></table>",
+      "bbox_pdf_pt": [
+        177.0,
+        1144.0,
+        1500.0,
+        1359.0
+      ],
+      "bbox_normalized": [
+        0.1070133,
+        0.48909791,
+        0.90689238,
+        0.58101753
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0008",
+      "type": "table_caption",
+      "text": "表 2-141 水胶比与混凝土抗压强度试验结果",
+      "bbox_image_px": [
+        504,
+        1389,
+        1169,
+        1429
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "parent_id": "candidate.block.p6.0009",
+      "bbox_pdf_pt": [
+        504.0,
+        1389.0,
+        1169.0,
+        1429.0
+      ],
+      "bbox_normalized": [
+        0.30471584,
+        0.59384352,
+        0.70677146,
+        0.61094485
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0009",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td rowspan=\"2\">编号</td><td colspan=\"2\">坍落度(cm)</td><td rowspan=\"2\">含气量 (%)</td><td colspan=\"4\">和易性</td><td colspan=\"3\">抗压强度(MPa)</td></tr><tr><td>要求</td><td>实测</td><td>粘聚性</td><td>棍度</td><td>含砂</td><td>析水</td><td>7d</td><td>14d</td><td>28d</td></tr><tr><td>SK-1</td><td>6~8</td><td>9.5</td><td>4.7</td><td>好</td><td>上</td><td>中</td><td>无</td><td>26.2</td><td>34.1</td><td>39.6</td></tr><tr><td>SK-2</td><td>6~8</td><td>9.1</td><td>4.9</td><td>好</td><td>上</td><td>中</td><td>无</td><td>22.4</td><td>29.4</td><td>33.9</td></tr><tr><td>SK-3</td><td>6~8</td><td>9.2</td><td>4.9</td><td>好</td><td>上</td><td>中</td><td>无</td><td>17.8</td><td>23.7</td><td>28.7</td></tr></table>",
+      "bbox_image_px": [
+        177,
+        1448,
+        1499,
+        1658
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "html": "<table border=\"1\"><tr><td rowspan=\"2\">编号</td><td colspan=\"2\">坍落度(cm)</td><td rowspan=\"2\">含气量 (%)</td><td colspan=\"4\">和易性</td><td colspan=\"3\">抗压强度(MPa)</td></tr><tr><td>要求</td><td>实测</td><td>粘聚性</td><td>棍度</td><td>含砂</td><td>析水</td><td>7d</td><td>14d</td><td>28d</td></tr><tr><td>SK-1</td><td>6~8</td><td>9.5</td><td>4.7</td><td>好</td><td>上</td><td>中</td><td>无</td><td>26.2</td><td>34.1</td><td>39.6</td></tr><tr><td>SK-2</td><td>6~8</td><td>9.1</td><td>4.9</td><td>好</td><td>上</td><td>中</td><td>无</td><td>22.4</td><td>29.4</td><td>33.9</td></tr><tr><td>SK-3</td><td>6~8</td><td>9.2</td><td>4.9</td><td>好</td><td>上</td><td>中</td><td>无</td><td>17.8</td><td>23.7</td><td>28.7</td></tr></table>",
+      "bbox_pdf_pt": [
+        177.0,
+        1448.0,
+        1499.0,
+        1658.0
+      ],
+      "bbox_normalized": [
+        0.1070133,
+        0.61906798,
+        0.90628779,
+        0.70884994
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0010",
+      "type": "text",
+      "text": "4）胶水比与抗压强度一元线性回归方程式",
+      "bbox_image_px": [
+        253,
+        1661,
+        883,
+        1700
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        253.0,
+        1661.0,
+        883.0,
+        1700.0
+      ],
+      "bbox_normalized": [
+        0.15296252,
+        0.71013254,
+        0.53385732,
+        0.72680633
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0011",
+      "type": "text",
+      "text": "回归分析是处理数据的一种常用方法，胶水比与混凝土抗压强度的一元线形回归方程公式为：",
+      "bbox_image_px": [
+        187,
+        1724,
+        1465,
+        1829
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        187.0,
+        1724.0,
+        1465.0,
+        1829.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.73706712,
+        0.88573156,
+        0.7819581
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0012",
+      "type": "formula",
+      "text": "$$R_{推}=A\\times\\frac{C+F}{W}+B$$",
+      "bbox_image_px": [
+        695,
+        1852,
+        1004,
+        1934
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        695.0,
+        1852.0,
+        1004.0,
+        1934.0
+      ],
+      "bbox_normalized": [
+        0.42019347,
+        0.79179136,
+        0.6070133,
+        0.82684908
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0013",
+      "type": "text",
+      "text": "其中：R 推为不同胶水比混凝土强度推算值；",
+      "bbox_image_px": [
+        255,
+        1958,
+        941,
+        1998
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        255.0,
+        1958.0,
+        941.0,
+        1998.0
+      ],
+      "bbox_normalized": [
+        0.1541717,
+        0.83710988,
+        0.56892382,
+        0.8542112
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0014",
+      "type": "text",
+      "text": "A 和 B 为回归系数",
+      "bbox_image_px": [
+        256,
+        2023,
+        533,
+        2061
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "bbox_pdf_pt": [
+        256.0,
+        2023.0,
+        533.0,
+        2061.0
+      ],
+      "bbox_normalized": [
+        0.1547763,
+        0.86489953,
+        0.32224909,
+        0.88114579
+      ]
+    },
+    {
+      "block_id": "candidate.block.p6.0015",
+      "type": "page_number",
+      "text": "-117-",
+      "bbox_image_px": [
+        802,
+        2192,
+        873,
+        2220
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "bbox_pdf_pt": [
+        802.0,
+        2192.0,
+        873.0,
+        2220.0
+      ],
+      "bbox_normalized": [
+        0.48488513,
+        0.93715263,
+        0.52781137,
+        0.94912356
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p6.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p6.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

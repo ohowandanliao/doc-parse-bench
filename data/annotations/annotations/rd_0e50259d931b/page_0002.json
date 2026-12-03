@@ -1,0 +1,763 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "标注_batch1",
+  "sample_id": "rd_0e50259d931b",
+  "page": 2,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-19T02:52:49+00:00",
+  "base_signature_at_write": "457bf487d9933da7",
+  "signature": "457bf487d9933da7",
+  "chain_blocks": 2,
+  "annotated_blocks": 2,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0000",
+      "at": "2026-10-19T02:52:49+00:00",
+      "fields": [
+        "cross_page_table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p2.0000",
+      "type": "table",
+      "bbox_image_px": [
+        187.663,
+        150.5,
+        1053.345,
+        251.291
+      ],
+      "reading_order": 0,
+      "source_refs": [
+        "pdf.line.p2.0000",
+        "pdf.line.p2.0001",
+        "pdf.line.p2.0002",
+        "pdf.line.p2.0003",
+        "pdf.line.p2.0004",
+        "pdf.line.p2.0005",
+        "pdf.line.p2.0006",
+        "pdf.line.p2.0007",
+        "pdf.line.p2.0008",
+        "pdf.line.p2.0009",
+        "pdf.line.p2.0010",
+        "pdf.line.p2.0011",
+        "pdf.line.p2.0012",
+        "pdf.line.p2.0013",
+        "pdf.line.p2.0014",
+        "pdf.line.p2.0015",
+        "pdf.line.p2.0016",
+        "pdf.line.p2.0017",
+        "pdf.line.p2.0018",
+        "pdf.line.p2.0019",
+        "pdf.line.p2.0020",
+        "pdf.line.p2.0021"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0000",
+        "paddle.block.p2.0000"
+      ],
+      "type_candidates": [
+        "table"
+      ],
+      "issues": [],
+      "html": "<table><tr><td rowspan=\"3\">时</td><td>扎麻什乡</td><td>晴</td><td>0</td><td>4</td><td>-12</td><td>西南偏西</td><td>2</td></tr><tr><td>八宝镇</td><td>晴</td><td>0</td><td>1</td><td>-14</td><td>西南偏南</td><td>2</td></tr><tr><td>祁连</td><td>晴</td><td>0</td><td>1</td><td>-14</td><td>西南偏南</td><td>2</td></tr></table>",
+      "text": "时 \n扎麻什乡 \n晴 \n0 \n4 \n-12 \n西南偏西 \n2 \n八宝镇 \n晴 \n0 \n1 \n-14 \n西南偏南 \n2 \n祁连 \n晴 \n0 \n1 \n-14 \n西南偏南 \n2 ",
+      "table_cell_geometry": [
+        {
+          "row": 0,
+          "col": 0,
+          "rowspan": 3,
+          "colspan": 1,
+          "bbox_image_px": [
+            187.6635,
+            150.5,
+            295.9705,
+            251.29149999999998
+          ],
+          "text": ""
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            295.9705,
+            150.5,
+            404.0985,
+            184.04149999999998
+          ],
+          "text": ""
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            404.0985,
+            150.5,
+            512.4135,
+            184.04149999999998
+          ],
+          "text": ""
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            512.4135,
+            150.5,
+            620.4795,
+            184.04149999999998
+          ],
+          "text": ""
+        },
+        {
+          "row": 0,
+          "col": 4,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            620.4795,
+            150.5,
+            728.8365,
+            184.04149999999998
+          ],
+          "text": ""
+        },
+        {
+          "row": 0,
+          "col": 5,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            728.8365,
+            150.5,
+            836.9014999999999,
+            184.04149999999998
+          ],
+          "text": ""
+        },
+        {
+          "row": 0,
+          "col": 6,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            836.9014999999999,
+            150.5,
+            945.2795,
+            184.04149999999998
+          ],
+          "text": ""
+        },
+        {
+          "row": 0,
+          "col": 7,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            945.2795,
+            150.5,
+            1053.3449999999998,
+            184.04149999999998
+          ],
+          "text": ""
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            295.9705,
+            184.04149999999998,
+            404.0985,
+            217.54149999999998
+          ],
+          "text": ""
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            404.0985,
+            184.04149999999998,
+            512.4135,
+            217.54149999999998
+          ],
+          "text": ""
+        },
+        {
+          "row": 1,
+          "col": 3,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            512.4135,
+            184.04149999999998,
+            620.4795,
+            217.54149999999998
+          ],
+          "text": ""
+        },
+        {
+          "row": 1,
+          "col": 4,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            620.4795,
+            184.04149999999998,
+            728.8365,
+            217.54149999999998
+          ],
+          "text": ""
+        },
+        {
+          "row": 1,
+          "col": 5,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            728.8365,
+            184.04149999999998,
+            836.9014999999999,
+            217.54149999999998
+          ],
+          "text": ""
+        },
+        {
+          "row": 1,
+          "col": 6,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            836.9014999999999,
+            184.04149999999998,
+            945.2795,
+            217.54149999999998
+          ],
+          "text": ""
+        },
+        {
+          "row": 1,
+          "col": 7,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            945.2795,
+            184.04149999999998,
+            1053.3449999999998,
+            217.54149999999998
+          ],
+          "text": ""
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            295.9705,
+            217.54149999999998,
+            404.0985,
+            251.29149999999998
+          ],
+          "text": ""
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            404.0985,
+            217.54149999999998,
+            512.4135,
+            251.29149999999998
+          ],
+          "text": ""
+        },
+        {
+          "row": 2,
+          "col": 3,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            512.4135,
+            217.54149999999998,
+            620.4795,
+            251.29149999999998
+          ],
+          "text": ""
+        },
+        {
+          "row": 2,
+          "col": 4,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            620.4795,
+            217.54149999999998,
+            728.8365,
+            251.29149999999998
+          ],
+          "text": ""
+        },
+        {
+          "row": 2,
+          "col": 5,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            728.8365,
+            217.54149999999998,
+            836.9014999999999,
+            251.29149999999998
+          ],
+          "text": ""
+        },
+        {
+          "row": 2,
+          "col": 6,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            836.9014999999999,
+            217.54149999999998,
+            945.2795,
+            251.29149999999998
+          ],
+          "text": ""
+        },
+        {
+          "row": 2,
+          "col": 7,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox_image_px": [
+            945.2795,
+            217.54149999999998,
+            1053.3449999999998,
+            251.29149999999998
+          ],
+          "text": ""
+        }
+      ],
+      "table_grid_evidence": {
+        "rows": 3,
+        "cols": 8,
+        "physical_cells": 22,
+        "method": "pdf_ruled_line_segments"
+      },
+      "document_table_identity": "rd_0e50259d931b.table.candidate.block.p1.0005",
+      "cross_page_table": {
+        "document_table_identity": "rd_0e50259d931b.table.candidate.block.p1.0005",
+        "continues_block_id": "candidate.block.p1.0005",
+        "continued_by_block_id": null,
+        "truncated_at_page_end": false,
+        "truncated_at_page_start": true,
+        "repeated_header": null,
+        "has_closing_rule": false,
+        "status": "PASS",
+        "method": "manual_annotation_link",
+        "evidence_refs": [
+          "pdf.drawing.p2.0000",
+          "pdf.drawing.p2.0001",
+          "pdf.drawing.p2.0002",
+          "pdf.drawing.p2.0003",
+          "pdf.drawing.p2.0004",
+          "pdf.drawing.p2.0005",
+          "pdf.drawing.p2.0006",
+          "pdf.drawing.p2.0007",
+          "pdf.drawing.p2.0008",
+          "pdf.drawing.p2.0009",
+          "pdf.drawing.p2.0010",
+          "pdf.drawing.p2.0011"
+        ],
+        "part_index": 2,
+        "part_count": 2
+      },
+      "bbox_pdf_pt": [
+        90.0238,
+        72.24,
+        505.3,
+        120.6197
+      ],
+      "bbox_normalized": [
+        0.15121918,
+        0.08580388,
+        0.84878727,
+        0.14326739
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "text",
+      "bbox_image_px": [
+        681.308,
+        302.166,
+        1068.229,
+        331.416
+      ],
+      "reading_order": 1,
+      "source_refs": [
+        "pdf.line.p2.0022"
+      ],
+      "support_refs": [
+        "mineru.block.p2.0001",
+        "paddle.block.p2.0001"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "2026 年01 月13 日16 时发布 ",
+      "bbox_pdf_pt": [
+        326.8302,
+        145.0397,
+        512.44,
+        159.0797
+      ],
+      "bbox_normalized": [
+        0.54899919,
+        0.17227252,
+        0.86078082,
+        0.18894869
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p2.0000": {
+        "type": {
+          "status": "PASS",
+          "method": "model_table_pdf_ruled_cell_matrix",
+          "evidence_refs": [
+            "mineru.block.p2.0000",
+            "paddle.block.p2.0000",
+            "pdf.line.p2.0000",
+            "pdf.line.p2.0001",
+            "pdf.line.p2.0002",
+            "pdf.line.p2.0003",
+            "pdf.line.p2.0004",
+            "pdf.line.p2.0005",
+            "pdf.line.p2.0006",
+            "pdf.line.p2.0007",
+            "pdf.line.p2.0008",
+            "pdf.line.p2.0009",
+            "pdf.line.p2.0010",
+            "pdf.line.p2.0011",
+            "pdf.line.p2.0012",
+            "pdf.line.p2.0013",
+            "pdf.line.p2.0014",
+            "pdf.line.p2.0015",
+            "pdf.line.p2.0016",
+            "pdf.line.p2.0017",
+            "pdf.line.p2.0018",
+            "pdf.line.p2.0019",
+            "pdf.line.p2.0020",
+            "pdf.line.p2.0021",
+            "pdf.drawing.p2.0018",
+            "pdf.drawing.p2.0020",
+            "pdf.drawing.p2.0022",
+            "pdf.drawing.p2.0024",
+            "pdf.drawing.p2.0026",
+            "pdf.drawing.p2.0028",
+            "pdf.drawing.p2.0030",
+            "pdf.drawing.p2.0032",
+            "pdf.drawing.p2.0060",
+            "pdf.drawing.p2.0062",
+            "pdf.drawing.p2.0064",
+            "pdf.drawing.p2.0066",
+            "pdf.drawing.p2.0068",
+            "pdf.drawing.p2.0070",
+            "pdf.drawing.p2.0072",
+            "pdf.drawing.p2.0099",
+            "pdf.drawing.p2.0101",
+            "pdf.drawing.p2.0103",
+            "pdf.drawing.p2.0105",
+            "pdf.drawing.p2.0107",
+            "pdf.drawing.p2.0109",
+            "pdf.drawing.p2.0111",
+            "pdf.drawing.p2.0116",
+            "pdf.drawing.p2.0119",
+            "pdf.drawing.p2.0122",
+            "pdf.drawing.p2.0125",
+            "pdf.drawing.p2.0128",
+            "pdf.drawing.p2.0131",
+            "pdf.drawing.p2.0134",
+            "pdf.drawing.p2.0137",
+            "pdf.drawing.p2.0035",
+            "pdf.drawing.p2.0036",
+            "pdf.drawing.p2.0037",
+            "pdf.drawing.p2.0038",
+            "pdf.drawing.p2.0039",
+            "pdf.drawing.p2.0040",
+            "pdf.drawing.p2.0041",
+            "pdf.drawing.p2.0042",
+            "pdf.drawing.p2.0043",
+            "pdf.drawing.p2.0074",
+            "pdf.drawing.p2.0075",
+            "pdf.drawing.p2.0076",
+            "pdf.drawing.p2.0077",
+            "pdf.drawing.p2.0078",
+            "pdf.drawing.p2.0079",
+            "pdf.drawing.p2.0080",
+            "pdf.drawing.p2.0081",
+            "pdf.drawing.p2.0082",
+            "pdf.drawing.p2.0113",
+            "pdf.drawing.p2.0117",
+            "pdf.drawing.p2.0120",
+            "pdf.drawing.p2.0123",
+            "pdf.drawing.p2.0126",
+            "pdf.drawing.p2.0129",
+            "pdf.drawing.p2.0132",
+            "pdf.drawing.p2.0135",
+            "pdf.drawing.p2.0138"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "pdf_ruled_line_segments_union",
+          "evidence_refs": [
+            "pdf.drawing.p2.0018",
+            "pdf.drawing.p2.0020",
+            "pdf.drawing.p2.0022",
+            "pdf.drawing.p2.0024",
+            "pdf.drawing.p2.0026",
+            "pdf.drawing.p2.0028",
+            "pdf.drawing.p2.0030",
+            "pdf.drawing.p2.0032",
+            "pdf.drawing.p2.0060",
+            "pdf.drawing.p2.0062",
+            "pdf.drawing.p2.0064",
+            "pdf.drawing.p2.0066",
+            "pdf.drawing.p2.0068",
+            "pdf.drawing.p2.0070",
+            "pdf.drawing.p2.0072",
+            "pdf.drawing.p2.0099",
+            "pdf.drawing.p2.0101",
+            "pdf.drawing.p2.0103",
+            "pdf.drawing.p2.0105",
+            "pdf.drawing.p2.0107",
+            "pdf.drawing.p2.0109",
+            "pdf.drawing.p2.0111",
+            "pdf.drawing.p2.0116",
+            "pdf.drawing.p2.0119",
+            "pdf.drawing.p2.0122",
+            "pdf.drawing.p2.0125",
+            "pdf.drawing.p2.0128",
+            "pdf.drawing.p2.0131",
+            "pdf.drawing.p2.0134",
+            "pdf.drawing.p2.0137",
+            "pdf.drawing.p2.0035",
+            "pdf.drawing.p2.0036",
+            "pdf.drawing.p2.0037",
+            "pdf.drawing.p2.0038",
+            "pdf.drawing.p2.0039",
+            "pdf.drawing.p2.0040",
+            "pdf.drawing.p2.0041",
+            "pdf.drawing.p2.0042",
+            "pdf.drawing.p2.0043",
+            "pdf.drawing.p2.0074",
+            "pdf.drawing.p2.0075",
+            "pdf.drawing.p2.0076",
+            "pdf.drawing.p2.0077",
+            "pdf.drawing.p2.0078",
+            "pdf.drawing.p2.0079",
+            "pdf.drawing.p2.0080",
+            "pdf.drawing.p2.0081",
+            "pdf.drawing.p2.0082",
+            "pdf.drawing.p2.0113",
+            "pdf.drawing.p2.0117",
+            "pdf.drawing.p2.0120",
+            "pdf.drawing.p2.0123",
+            "pdf.drawing.p2.0126",
+            "pdf.drawing.p2.0129",
+            "pdf.drawing.p2.0132",
+            "pdf.drawing.p2.0135",
+            "pdf.drawing.p2.0138"
+          ]
+        },
+        "html": {
+          "status": "PASS",
+          "method": "model_html_pdf_ruled_cell_matrix_exact",
+          "evidence_refs": [
+            "mineru.block.p2.0000",
+            "paddle.block.p2.0000",
+            "pdf.line.p2.0000",
+            "pdf.line.p2.0001",
+            "pdf.line.p2.0002",
+            "pdf.line.p2.0003",
+            "pdf.line.p2.0004",
+            "pdf.line.p2.0005",
+            "pdf.line.p2.0006",
+            "pdf.line.p2.0007",
+            "pdf.line.p2.0008",
+            "pdf.line.p2.0009",
+            "pdf.line.p2.0010",
+            "pdf.line.p2.0011",
+            "pdf.line.p2.0012",
+            "pdf.line.p2.0013",
+            "pdf.line.p2.0014",
+            "pdf.line.p2.0015",
+            "pdf.line.p2.0016",
+            "pdf.line.p2.0017",
+            "pdf.line.p2.0018",
+            "pdf.line.p2.0019",
+            "pdf.line.p2.0020",
+            "pdf.line.p2.0021",
+            "pdf.drawing.p2.0018",
+            "pdf.drawing.p2.0020",
+            "pdf.drawing.p2.0022",
+            "pdf.drawing.p2.0024",
+            "pdf.drawing.p2.0026",
+            "pdf.drawing.p2.0028",
+            "pdf.drawing.p2.0030",
+            "pdf.drawing.p2.0032",
+            "pdf.drawing.p2.0060",
+            "pdf.drawing.p2.0062",
+            "pdf.drawing.p2.0064",
+            "pdf.drawing.p2.0066",
+            "pdf.drawing.p2.0068",
+            "pdf.drawing.p2.0070",
+            "pdf.drawing.p2.0072",
+            "pdf.drawing.p2.0099",
+            "pdf.drawing.p2.0101",
+            "pdf.drawing.p2.0103",
+            "pdf.drawing.p2.0105",
+            "pdf.drawing.p2.0107",
+            "pdf.drawing.p2.0109",
+            "pdf.drawing.p2.0111",
+            "pdf.drawing.p2.0116",
+            "pdf.drawing.p2.0119",
+            "pdf.drawing.p2.0122",
+            "pdf.drawing.p2.0125",
+            "pdf.drawing.p2.0128",
+            "pdf.drawing.p2.0131",
+            "pdf.drawing.p2.0134",
+            "pdf.drawing.p2.0137",
+            "pdf.drawing.p2.0035",
+            "pdf.drawing.p2.0036",
+            "pdf.drawing.p2.0037",
+            "pdf.drawing.p2.0038",
+            "pdf.drawing.p2.0039",
+            "pdf.drawing.p2.0040",
+            "pdf.drawing.p2.0041",
+            "pdf.drawing.p2.0042",
+            "pdf.drawing.p2.0043",
+            "pdf.drawing.p2.0074",
+            "pdf.drawing.p2.0075",
+            "pdf.drawing.p2.0076",
+            "pdf.drawing.p2.0077",
+            "pdf.drawing.p2.0078",
+            "pdf.drawing.p2.0079",
+            "pdf.drawing.p2.0080",
+            "pdf.drawing.p2.0081",
+            "pdf.drawing.p2.0082",
+            "pdf.drawing.p2.0113",
+            "pdf.drawing.p2.0117",
+            "pdf.drawing.p2.0120",
+            "pdf.drawing.p2.0123",
+            "pdf.drawing.p2.0126",
+            "pdf.drawing.p2.0129",
+            "pdf.drawing.p2.0132",
+            "pdf.drawing.p2.0135",
+            "pdf.drawing.p2.0138"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0000",
+            "pdf.line.p2.0001",
+            "pdf.line.p2.0002",
+            "pdf.line.p2.0003",
+            "pdf.line.p2.0004",
+            "pdf.line.p2.0005",
+            "pdf.line.p2.0006",
+            "pdf.line.p2.0007",
+            "pdf.line.p2.0008",
+            "pdf.line.p2.0009",
+            "pdf.line.p2.0010",
+            "pdf.line.p2.0011",
+            "pdf.line.p2.0012",
+            "pdf.line.p2.0013",
+            "pdf.line.p2.0014",
+            "pdf.line.p2.0015",
+            "pdf.line.p2.0016",
+            "pdf.line.p2.0017",
+            "pdf.line.p2.0018",
+            "pdf.line.p2.0019",
+            "pdf.line.p2.0020",
+            "pdf.line.p2.0021"
+          ]
+        },
+        "cross_page_table": {
+          "status": "PASS",
+          "method": "pdf_ruled_grid_cross_page_continuation_quote_verified",
+          "evidence_refs": [
+            "pdf.drawing.p2.0000",
+            "pdf.drawing.p2.0001",
+            "pdf.drawing.p2.0002",
+            "pdf.drawing.p2.0003",
+            "pdf.drawing.p2.0004",
+            "pdf.drawing.p2.0005",
+            "pdf.drawing.p2.0006",
+            "pdf.drawing.p2.0007",
+            "pdf.drawing.p2.0008",
+            "pdf.drawing.p2.0009",
+            "pdf.drawing.p2.0010",
+            "pdf.drawing.p2.0011"
+          ]
+        }
+      },
+      "candidate.block.p2.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p2.0001",
+            "paddle.block.p2.0001"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p2.0001",
+          "evidence_refs": [
+            "pdf.line.p2.0022"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p2.0022"
+          ]
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

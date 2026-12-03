@@ -1,0 +1,182 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "标注_batch3",
+  "sample_id": "rd_09e9574a2415",
+  "page": 3,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-21T08:07:55+00:00",
+  "base_signature_at_write": "ac4eaa886880aa87",
+  "signature": "ac4eaa886880aa87",
+  "chain_blocks": 1,
+  "annotated_blocks": 1,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0000",
+      "at": "2026-10-21T08:07:55+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p3.0000",
+      "type": "text",
+      "bbox_image_px": [
+        150.303,
+        151.007,
+        1089.283,
+        524.72
+      ],
+      "reading_order": 0,
+      "source_refs": [
+        "pdf.line.p3.0000",
+        "pdf.line.p3.0001",
+        "pdf.line.p3.0002",
+        "pdf.line.p3.0003",
+        "pdf.line.p3.0004",
+        "pdf.line.p3.0005",
+        "pdf.line.p3.0006",
+        "pdf.line.p3.0007",
+        "pdf.line.p3.0008",
+        "pdf.line.p3.0009"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0000",
+        "paddle.block.p3.0000"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "则瘰疬瘿瘤。 （二）瘀血 瘀血是指血液运行不畅，或离经之血未能及时消散，停滞\n于体内所形成的病理产物。 瘀血的形成原因：气虚推动无力、气滞血行不畅、血寒凝\n滞、血热妄行离经、外伤出血等。 瘀血的致病特点： （1）疼痛：疼痛如针刺刀割，\n痛处固定不移，拒按，夜间加重。 （2）肿块：瘀血积于局部，形成肿块，在体表者\n色呈青紫，在腹内者坚硬如石。 （3）出血：瘀血阻滞脉道，血不循经，出现出血，\n血色紫暗或夹有血块。 （4）发绀：面色黧黑，唇甲青紫，舌质紫暗或有瘀点瘀斑。 \n（三）结石 结石是指体内某些部位形成砂石样病理产物，如胆结石、肾结石、膀胱结\n石等。 结石的形成原因：湿热蕴结、煎熬津液而成；或情志不畅、气机郁滞、胆汁淤\n积而成；或饮食不当、代谢紊乱而成。 结石的致病特点：阻滞气机，影响气血运行；\n损伤脉络，引起出血；引起剧烈疼痛；导致脏腑功能失常。",
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p2.0004",
+        "continued_by_block_id": null,
+        "confidence_basis": {
+          "edge_geometry": true,
+          "same_column": true,
+          "tail_open": true,
+          "head_not_new_section": true
+        },
+        "evidence_refs": [
+          "pdf.line.p2.0027",
+          "pdf.line.p2.0028",
+          "pdf.line.p2.0029",
+          "pdf.line.p2.0030",
+          "pdf.line.p2.0031",
+          "pdf.line.p2.0032",
+          "pdf.line.p2.0033",
+          "pdf.line.p2.0034",
+          "pdf.line.p3.0000",
+          "pdf.line.p3.0001",
+          "pdf.line.p3.0002",
+          "pdf.line.p3.0003",
+          "pdf.line.p3.0004",
+          "pdf.line.p3.0005",
+          "pdf.line.p3.0006",
+          "pdf.line.p3.0007",
+          "pdf.line.p3.0008",
+          "pdf.line.p3.0009"
+        ],
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        72.0999,
+        72.4808,
+        522.5258,
+        251.8566
+      ],
+      "bbox_normalized": [
+        0.12111442,
+        0.08609293,
+        0.87774617,
+        0.29915621
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p3.0000": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p3.0000",
+            "paddle.block.p3.0000"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0000",
+          "evidence_refs": [
+            "pdf.line.p3.0000",
+            "pdf.line.p3.0001",
+            "pdf.line.p3.0002",
+            "pdf.line.p3.0003",
+            "pdf.line.p3.0004",
+            "pdf.line.p3.0005",
+            "pdf.line.p3.0006",
+            "pdf.line.p3.0007",
+            "pdf.line.p3.0008",
+            "pdf.line.p3.0009"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0000",
+            "pdf.line.p3.0001",
+            "pdf.line.p3.0002",
+            "pdf.line.p3.0003",
+            "pdf.line.p3.0004",
+            "pdf.line.p3.0005",
+            "pdf.line.p3.0006",
+            "pdf.line.p3.0007",
+            "pdf.line.p3.0008",
+            "pdf.line.p3.0009"
+          ]
+        },
+        "cross_page_text": {
+          "status": "PASS",
+          "method": "model_cross_page_text_flow",
+          "evidence_refs": [
+            "pdf.line.p2.0027",
+            "pdf.line.p2.0028",
+            "pdf.line.p2.0029",
+            "pdf.line.p2.0030",
+            "pdf.line.p2.0031",
+            "pdf.line.p2.0032",
+            "pdf.line.p2.0033",
+            "pdf.line.p2.0034",
+            "pdf.line.p3.0000",
+            "pdf.line.p3.0001",
+            "pdf.line.p3.0002",
+            "pdf.line.p3.0003",
+            "pdf.line.p3.0004",
+            "pdf.line.p3.0005",
+            "pdf.line.p3.0006",
+            "pdf.line.p3.0007",
+            "pdf.line.p3.0008",
+            "pdf.line.p3.0009"
+          ]
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

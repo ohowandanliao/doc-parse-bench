@@ -1,0 +1,997 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_5a681a57",
+  "page": 1,
+  "annotator": "anonymous",
+  "revision": 4,
+  "updated_at": "2026-10-26T15:09:21+00:00",
+  "base_signature_at_write": "5ff1230d514cd862",
+  "signature": "41b4999b68504491",
+  "chain_blocks": 21,
+  "annotated_blocks": 21,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0003",
+      "at": "2026-10-26T15:08:38+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p1.0004",
+      "at": "2026-10-26T15:08:41+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p1.0013",
+      "at": "2026-10-26T15:09:15+00:00",
+      "fields": [
+        "type",
+        "footnote→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p1.0012",
+      "at": "2026-10-26T15:09:21+00:00",
+      "fields": [
+        "order 12→11"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p1.0001",
+      "type": "header",
+      "text": "统计公报",
+      "bbox_image_px": [
+        1323,
+        84,
+        1414,
+        115
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        1323.0,
+        84.0,
+        1414.0,
+        115.0
+      ],
+      "bbox_normalized": [
+        0.79987908,
+        0.03591278,
+        0.85489722,
+        0.04916631
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0002",
+      "type": "header",
+      "text": "CD",
+      "bbox_image_px": [
+        1441,
+        68,
+        1505,
+        126
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1441.0,
+        68.0,
+        1505.0,
+        126.0
+      ],
+      "bbox_normalized": [
+        0.87122128,
+        0.02907225,
+        0.90991536,
+        0.05386917
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0003",
+      "type": "title",
+      "text": "2023 年山东省",
+      "bbox_image_px": [
+        638,
+        278,
+        1012,
+        344
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "level": 1,
+      "bbox_pdf_pt": [
+        638.0,
+        278.0,
+        1012.0,
+        344.0
+      ],
+      "bbox_normalized": [
+        0.38573156,
+        0.11885421,
+        0.61185006,
+        0.1470714
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0004",
+      "type": "title",
+      "text": "国民经济和社会发展统计公报",
+      "bbox_image_px": [
+        443,
+        370,
+        1207,
+        437
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "level": 1,
+      "bbox_pdf_pt": [
+        443.0,
+        370.0,
+        1207.0,
+        437.0
+      ],
+      "bbox_normalized": [
+        0.26783555,
+        0.15818726,
+        0.72974607,
+        0.18683198
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0005",
+      "type": "text",
+      "text": "山东省统计局",
+      "bbox_image_px": [
+        660,
+        470,
+        991,
+        508
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        660.0,
+        470.0,
+        991.0,
+        508.0
+      ],
+      "bbox_normalized": [
+        0.39903265,
+        0.20094057,
+        0.59915357,
+        0.21718683
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0006",
+      "type": "text",
+      "text": "国家统计局山东调查总队",
+      "bbox_image_px": [
+        662,
+        522,
+        989,
+        557
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        662.0,
+        522.0,
+        989.0,
+        557.0
+      ],
+      "bbox_normalized": [
+        0.40024184,
+        0.2231723,
+        0.59794438,
+        0.23813596
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0007",
+      "type": "text",
+      "text": "2024年3月3日",
+      "bbox_image_px": [
+        715,
+        571,
+        930,
+        606
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        715.0,
+        571.0,
+        930.0,
+        606.0
+      ],
+      "bbox_normalized": [
+        0.43228537,
+        0.24412142,
+        0.56227328,
+        0.25908508
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0008",
+      "type": "text",
+      "text": "2023 年是全面贯彻落实党的二十大精神的开局之年，是实施 “十四五” 规划承前启后的关键一年，也是绿色低碳高质量发展先行区建设起步之年。全省上下坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻落实党的二十大精神和习近平总书记对山东工作的重要指示要求，扎实开展学习贯彻习近平新时代中国特色社会主义思想主题教育，以建设绿色低碳高质量发展先行区为总抓手，锚定 “走在前、开新局”，稳扎稳打、踏踏实实，突出做好稳增长、稳就业、稳物价工作，全力促进经济回升向好，实现经济质的有效提升和量的合理增长，新时代社会主义现代化强省建设迈出坚实步伐。",
+      "bbox_image_px": [
+        141,
+        690,
+        809,
+        1298
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        141.0,
+        690.0,
+        809.0,
+        1298.0
+      ],
+      "bbox_normalized": [
+        0.08524788,
+        0.29499786,
+        0.48911729,
+        0.55493801
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0009",
+      "type": "title",
+      "text": "一、综合",
+      "bbox_image_px": [
+        400,
+        1359,
+        551,
+        1392
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "level": 2,
+      "bbox_pdf_pt": [
+        400.0,
+        1359.0,
+        551.0,
+        1392.0
+      ],
+      "bbox_normalized": [
+        0.24183797,
+        0.58101753,
+        0.3331318,
+        0.59512612
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0010",
+      "type": "text",
+      "text": "初步核算，全年实现地区生产总值92068.7亿元，比上年增长 6.0% 。其中，第一产业增加值6506.2亿元，增长 4.5% ；第二产业增加值35987.9亿元，增长 6.5% ；第三产业增加值49574.6亿元，增长 5.8% 。三次产业结构为7.1 : 39.1 : 53.8。",
+      "bbox_image_px": [
+        141,
+        1453,
+        805,
+        1691
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        141.0,
+        1453.0,
+        805.0,
+        1691.0
+      ],
+      "bbox_normalized": [
+        0.08524788,
+        0.62120564,
+        0.48669891,
+        0.72295853
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0012",
+      "type": "chart",
+      "text": "",
+      "bbox_image_px": [
+        146,
+        1700,
+        776,
+        2044
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        146.0,
+        1700.0,
+        776.0,
+        2044.0
+      ],
+      "bbox_normalized": [
+        0.08827086,
+        0.72680633,
+        0.46916566,
+        0.87387773
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0011",
+      "type": "image_caption",
+      "text": "图 1 2019-2023 年地区生产总值及其增长速度",
+      "bbox_image_px": [
+        192,
+        2061,
+        758,
+        2096
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "parent_id": "candidate.block.p1.0012",
+      "bbox_pdf_pt": [
+        192.0,
+        2061.0,
+        758.0,
+        2096.0
+      ],
+      "bbox_normalized": [
+        0.11608222,
+        0.88114579,
+        0.45828295,
+        0.89610945
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0013",
+      "type": "text",
+      "text": "年末常住人口10122.97万人。其中，0-15岁人口",
+      "bbox_image_px": [
+        197,
+        2112,
+        804,
+        2147
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        197.0,
+        2112.0,
+        804.0,
+        2147.0
+      ],
+      "bbox_normalized": [
+        0.1191052,
+        0.90294998,
+        0.48609432,
+        0.91791364
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0014",
+      "type": "text",
+      "text": "占总人口的 18.52% ，16-59 岁人口占 57.86% ，60 岁及以上人口占 23.62% 。常住人口城镇化率为 65.53% ，比上年末提高 0.99 个百分点。全年出生人口 61.0 万人，出生率 6.01% ；死亡人口 83.1 万人，死亡率 8.19% ；人口自然增长率 -2.18%。",
+      "bbox_image_px": [
+        840,
+        690,
+        1507,
+        933
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "bbox_pdf_pt": [
+        840.0,
+        690.0,
+        1507.0,
+        933.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.29499786,
+        0.91112455,
+        0.39888841
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0015",
+      "type": "text",
+      "text": "全年城镇新增就业 124.5 万人，完成全年目标的 113.2% 。失业人员实现再就业 51.9 万人，就业困难人员实现就业 9.2 万人，分别完成全年目标的 162.3%、 135.3%。",
+      "bbox_image_px": [
+        840,
+        950,
+        1507,
+        1141
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "bbox_pdf_pt": [
+        840.0,
+        950.0,
+        1507.0,
+        1141.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.40615648,
+        0.91112455,
+        0.48781531
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0016",
+      "type": "image_caption",
+      "text": "图 2 2019–2023 年城镇新增就业人数",
+      "bbox_image_px": [
+        946,
+        1518,
+        1403,
+        1553
+      ],
+      "source_refs": [],
+      "reading_order": 15,
+      "parent_id": "candidate.block.p1.0017",
+      "bbox_pdf_pt": [
+        946.0,
+        1518.0,
+        1403.0,
+        1553.0
+      ],
+      "bbox_normalized": [
+        0.5719468,
+        0.6489953,
+        0.84824667,
+        0.66395896
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0017",
+      "type": "chart",
+      "text": "",
+      "bbox_image_px": [
+        862,
+        1160,
+        1480,
+        1485
+      ],
+      "source_refs": [],
+      "reading_order": 16,
+      "bbox_pdf_pt": [
+        862.0,
+        1160.0,
+        1480.0,
+        1485.0
+      ],
+      "bbox_normalized": [
+        0.52116082,
+        0.49593844,
+        0.89480048,
+        0.6348867
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0018",
+      "type": "text",
+      "text": "全年居民消费价格比上年上涨 0.1% 。其中，消费品价格下降 0.3% ，服务价格上涨 0.9% ；食品价格下降 0.4% ，非食品价格上涨 0.2% 。农产品生产者价格上涨 1.0% 。工业生产者出厂价格下降 3.5% 。工业生产者购进价格下降 3.0% 。",
+      "bbox_image_px": [
+        840,
+        1569,
+        1507,
+        1810
+      ],
+      "source_refs": [],
+      "reading_order": 17,
+      "bbox_pdf_pt": [
+        840.0,
+        1569.0,
+        1507.0,
+        1810.0
+      ],
+      "bbox_normalized": [
+        0.50785973,
+        0.67079949,
+        0.91112455,
+        0.77383497
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0019",
+      "type": "table_caption",
+      "text": "表 1 2023 年居民消费价格指数（以上年为 100）",
+      "bbox_image_px": [
+        873,
+        1838,
+        1459,
+        1874
+      ],
+      "source_refs": [],
+      "reading_order": 18,
+      "parent_id": "candidate.block.p1.0020",
+      "bbox_pdf_pt": [
+        873.0,
+        1838.0,
+        1459.0,
+        1874.0
+      ],
+      "bbox_normalized": [
+        0.52781137,
+        0.7858059,
+        0.88210399,
+        0.80119709
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0020",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>指标</td><td>全省</td><td>城市</td><td>农村</td></tr><tr><td>居民消费价格指数</td><td>100.1</td><td>100.2</td><td>99.8</td></tr><tr><td>食品烟酒</td><td>100.3</td><td>100.4</td><td>99.8</td></tr><tr><td>粮食</td><td>101.7</td><td>101.8</td><td>101.4</td></tr><tr><td>鲜菜</td><td>96.8</td><td>97.1</td><td>96.0</td></tr></table>",
+      "bbox_image_px": [
+        855,
+        1902,
+        1497,
+        2150
+      ],
+      "source_refs": [],
+      "reading_order": 19,
+      "html": "<table border=\"1\"><tr><td>指标</td><td>全省</td><td>城市</td><td>农村</td></tr><tr><td>居民消费价格指数</td><td>100.1</td><td>100.2</td><td>99.8</td></tr><tr><td>食品烟酒</td><td>100.3</td><td>100.4</td><td>99.8</td></tr><tr><td>粮食</td><td>101.7</td><td>101.8</td><td>101.4</td></tr><tr><td>鲜菜</td><td>96.8</td><td>97.1</td><td>96.0</td></tr></table>",
+      "bbox_pdf_pt": [
+        855.0,
+        1902.0,
+        1497.0,
+        2150.0
+      ],
+      "bbox_normalized": [
+        0.51692866,
+        0.81316802,
+        0.9050786,
+        0.91919624
+      ]
+    },
+    {
+      "block_id": "candidate.block.p1.0021",
+      "type": "page_number",
+      "text": "589",
+      "bbox_image_px": [
+        1373,
+        2196,
+        1417,
+        2224
+      ],
+      "source_refs": [],
+      "reading_order": 20,
+      "bbox_pdf_pt": [
+        1373.0,
+        2196.0,
+        1417.0,
+        2224.0
+      ],
+      "bbox_normalized": [
+        0.83010883,
+        0.93886276,
+        0.856711,
+        0.95083369
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p1.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0016": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0017": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0018": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0019": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0020": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p1.0021": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "标注_batch5",
+  "sample_id": "rd_cc0e19ff3960",
+  "page": 3,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-23T13:14:40+00:00",
+  "base_signature_at_write": "c6e2696acecd7354",
+  "signature": "c6e2696acecd7354",
+  "chain_blocks": 1,
+  "annotated_blocks": 1,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p3.0000",
+      "at": "2026-10-23T13:14:40+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p3.0000",
+      "type": "text",
+      "bbox_image_px": [
+        148.901,
+        200.854,
+        557.956,
+        227.004
+      ],
+      "reading_order": 0,
+      "source_refs": [
+        "pdf.line.p3.0000"
+      ],
+      "support_refs": [
+        "mineru.block.p3.0000",
+        "paddle.block.p3.0000"
+      ],
+      "type_candidates": [
+        "text"
+      ],
+      "issues": [],
+      "text": "本文件为公司内部文件，请勿外传。",
+      "cross_page_text": {
+        "status": "PASS",
+        "method": "manual_annotation_link",
+        "continues_block_id": null,
+        "continued_by_block_id": null
+      },
+      "bbox_pdf_pt": [
+        71.4725,
+        96.4099,
+        267.8189,
+        108.9619
+      ],
+      "bbox_normalized": [
+        0.1167851,
+        0.1217297,
+        0.43761255,
+        0.13757818
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p3.0000": {
+        "type": {
+          "status": "PASS",
+          "method": "cross_model_type_agreement",
+          "evidence_refs": [
+            "mineru.block.p3.0000",
+            "paddle.block.p3.0000"
+          ]
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "model_block_pdf_snap",
+          "base_bbox_ref": "mineru.block.p3.0000",
+          "evidence_refs": [
+            "pdf.line.p3.0000"
+          ]
+        },
+        "text": {
+          "status": "PASS",
+          "method": "pdf_text_exact",
+          "evidence_refs": [
+            "pdf.line.p3.0000"
+          ]
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

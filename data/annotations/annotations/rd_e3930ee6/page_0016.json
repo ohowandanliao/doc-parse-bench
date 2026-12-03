@@ -1,0 +1,486 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_e3930ee6",
+  "page": 16,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-27T06:12:02+00:00",
+  "base_signature_at_write": "f33bba68a591e5ff",
+  "signature": "f33bba68a591e5ff",
+  "chain_blocks": 10,
+  "annotated_blocks": 10,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p16.0001",
+      "at": "2026-10-27T06:11:51+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p16.0009",
+      "at": "2026-10-27T06:12:02+00:00",
+      "fields": [
+        "cross_page_text.continued_by_block_id"
+      ],
+      "note": "reciprocal of candidate.block.p17.0001",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p16.0001",
+      "type": "text",
+      "text": "取消其二年至五年内参加依法必须进行招标的项目的投标资格并予以公告，直至由工商行政管理机关吊销营业执照。",
+      "bbox_image_px": [
+        197,
+        304,
+        1437,
+        437
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p15.0006",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        197.0,
+        304.0,
+        1437.0,
+        437.0
+      ],
+      "bbox_normalized": [
+        0.1191052,
+        0.12997007,
+        0.8688029,
+        0.18683198
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0002",
+      "type": "text",
+      "text": "因不可抗力不能履行合同的，不适用前两款规定。",
+      "bbox_image_px": [
+        284,
+        465,
+        1236,
+        519
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        284.0,
+        465.0,
+        1236.0,
+        519.0
+      ],
+      "bbox_normalized": [
+        0.17170496,
+        0.19880291,
+        0.74727932,
+        0.2218897
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0003",
+      "type": "text",
+      "text": "第六十一条 本章规定的行政处罚，由国务院规定的有关行政监督部门决定。本法已对实施行政处罚的机关作出规定的除外。",
+      "bbox_image_px": [
+        197,
+        545,
+        1436,
+        681
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        197.0,
+        545.0,
+        1436.0,
+        681.0
+      ],
+      "bbox_normalized": [
+        0.1191052,
+        0.23300556,
+        0.86819831,
+        0.29115006
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0004",
+      "type": "text",
+      "text": "第六十二条  任何单位违反本法规定，限制或者排斥本地区、本系统以外的法人或者其他组织参加投标的，为招标人指定招标代理机构的，强制招标人委托招标代理机构办理招标事宜的，或者以其他方式干涉招标投标活动的，责令改正；对单位直接负责的主管人员和其他直接责任人员依法给予警告、记过、记大过的处分，情节较重的，依法给予降级、撤职、开除的处分。",
+      "bbox_image_px": [
+        197,
+        706,
+        1454,
+        1165
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        197.0,
+        706.0,
+        1454.0,
+        1165.0
+      ],
+      "bbox_normalized": [
+        0.1191052,
+        0.30183839,
+        0.87908102,
+        0.4980761
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0005",
+      "type": "text",
+      "text": "个人利用职权进行前款违法行为的，依照前款规定追究责任。",
+      "bbox_image_px": [
+        283,
+        1188,
+        1454,
+        1242
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        283.0,
+        1188.0,
+        1454.0,
+        1242.0
+      ],
+      "bbox_normalized": [
+        0.17110036,
+        0.50790936,
+        0.87908102,
+        0.53099615
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0006",
+      "type": "text",
+      "text": "\t第六十三条  对招标投标活动依法负有行政监督职责的国家机关工作人员徇私舞弊、滥用职权或者玩忽职守，构成犯罪的，依法追究刑事责任；不构成犯罪的，依法给予行政处分。",
+      "bbox_image_px": [
+        197,
+        1270,
+        1436,
+        1483
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        197.0,
+        1270.0,
+        1436.0,
+        1483.0
+      ],
+      "bbox_normalized": [
+        0.1191052,
+        0.54296708,
+        0.86819831,
+        0.63403164
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0007",
+      "type": "text",
+      "text": "\t第六十四条 依法必须进行招标的项目违反本法规定，中标无效的，应当依照本法规定的中标条件从其余投标人中重新确定中标人或者依照本法重新进行招标。",
+      "bbox_image_px": [
+        198,
+        1511,
+        1436,
+        1726
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        198.0,
+        1511.0,
+        1436.0,
+        1726.0
+      ],
+      "bbox_normalized": [
+        0.11970979,
+        0.64600257,
+        0.86819831,
+        0.73792219
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0008",
+      "type": "title",
+      "text": "第六章 附 则",
+      "bbox_image_px": [
+        635,
+        1834,
+        997,
+        1888
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "level": 2,
+      "bbox_pdf_pt": [
+        635.0,
+        1834.0,
+        997.0,
+        1888.0
+      ],
+      "bbox_normalized": [
+        0.38391778,
+        0.78409577,
+        0.60278114,
+        0.80718256
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0009",
+      "type": "text",
+      "text": "第六十五条 投标人和其他利害关系人认为招标投标活动",
+      "bbox_image_px": [
+        284,
+        1993,
+        1436,
+        2047
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "cross_page_text": {
+        "continued_by_block_id": "candidate.block.p17.0001",
+        "status": "CHECK",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        284.0,
+        1993.0,
+        1436.0,
+        2047.0
+      ],
+      "bbox_normalized": [
+        0.17170496,
+        0.85207354,
+        0.86819831,
+        0.87516032
+      ]
+    },
+    {
+      "block_id": "candidate.block.p16.0010",
+      "type": "page_number",
+      "text": "-16-",
+      "bbox_image_px": [
+        243,
+        2089,
+        357,
+        2126
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        243.0,
+        2089.0,
+        357.0,
+        2126.0
+      ],
+      "bbox_normalized": [
+        0.14691657,
+        0.89311672,
+        0.21584039,
+        0.90893544
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p16.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p16.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

@@ -1,0 +1,514 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "深信服超融合HCI_抽样20页",
+  "page": 18,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-26T07:41:28+00:00",
+  "base_signature_at_write": "62b65faa99388e9e",
+  "signature": "3e96a26ecf072379",
+  "chain_blocks": 11,
+  "annotated_blocks": 11,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p18.0005",
+      "at": "2026-10-26T07:41:26+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p18.0008",
+      "at": "2026-10-26T07:41:28+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p18.0001",
+      "type": "header",
+      "text": "深信服_超融合HCI_HCI 6.11.1_安装部署",
+      "bbox_image_px": [
+        36,
+        9,
+        450,
+        42
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        36.0,
+        9.0,
+        450.0,
+        42.0
+      ],
+      "bbox_normalized": [
+        0.02177858,
+        0.0038478,
+        0.2722323,
+        0.01795639
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0002",
+      "type": "header",
+      "text": "密级：公开",
+      "bbox_image_px": [
+        1494,
+        9,
+        1613,
+        40
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1494.0,
+        9.0,
+        1613.0,
+        40.0
+      ],
+      "bbox_normalized": [
+        0.90381125,
+        0.0038478,
+        0.97580157,
+        0.01710133
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0003",
+      "type": "text",
+      "text": "超融合平台安装时会读取服务器的 BIOS 时间作为系统时间，如果系统时间不准确，可能影响部分服务正常运行。因此首先需要修改 BIOS 时间为当前时间。",
+      "bbox_image_px": [
+        155,
+        133,
+        1572,
+        218
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        155.0,
+        133.0,
+        1572.0,
+        218.0
+      ],
+      "bbox_normalized": [
+        0.09376891,
+        0.05686191,
+        0.95099819,
+        0.09320222
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0004",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        164,
+        250,
+        1230,
+        1050
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        164.0,
+        250.0,
+        1230.0,
+        1050.0
+      ],
+      "bbox_normalized": [
+        0.09921355,
+        0.10688328,
+        0.74410163,
+        0.44890979
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0005",
+      "type": "text",
+      "text": "2. 启用 VT-x",
+      "bbox_image_px": [
+        132,
+        1088,
+        317,
+        1123
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        132.0,
+        1088.0,
+        317.0,
+        1123.0
+      ],
+      "bbox_normalized": [
+        0.07985481,
+        0.46515605,
+        0.19177253,
+        0.48011971
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0006",
+      "type": "text",
+      "text": "超融合平台运行虚拟机时，要求主机支持 Intel VT-x 的硬件辅助虚拟化技术。因此除了需要 CPU 支持 VT-x 技术外，还需要在 BIOS 中启用该功能。如果 CPU 不支持 VT-x ，或者 BIOS 中未启用 VT-x ，则无法成功安装超融合平台。",
+      "bbox_image_px": [
+        155,
+        1158,
+        1572,
+        1293
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        155.0,
+        1158.0,
+        1572.0,
+        1293.0
+      ],
+      "bbox_normalized": [
+        0.09376891,
+        0.49508337,
+        0.95099819,
+        0.55280034
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0007",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        162,
+        1324,
+        1230,
+        1998
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        162.0,
+        1324.0,
+        1230.0,
+        1998.0
+      ],
+      "bbox_normalized": [
+        0.09800363,
+        0.56605387,
+        0.74410163,
+        0.8542112
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0008",
+      "type": "text",
+      "text": "3. 关闭节能模式",
+      "bbox_image_px": [
+        132,
+        2037,
+        360,
+        2075
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        132.0,
+        2037.0,
+        360.0,
+        2075.0
+      ],
+      "bbox_normalized": [
+        0.07985481,
+        0.87088499,
+        0.21778584,
+        0.88713125
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0009",
+      "type": "text",
+      "text": "关闭 CPU 节能模式（EIST 和 C States 等选项设置均为 Disabled），根据实际硬件可能名称不同（如 Power Performance 等）。",
+      "bbox_image_px": [
+        155,
+        2110,
+        1496,
+        2194
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        155.0,
+        2110.0,
+        1496.0,
+        2194.0
+      ],
+      "bbox_normalized": [
+        0.09376891,
+        0.90209491,
+        0.90502117,
+        0.9380077
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0010",
+      "type": "footer",
+      "text": "版权所有：深信服科技股份有限公司",
+      "bbox_image_px": [
+        36,
+        2266,
+        398,
+        2297
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        36.0,
+        2266.0,
+        398.0,
+        2297.0
+      ],
+      "bbox_normalized": [
+        0.02177858,
+        0.96879008,
+        0.24077435,
+        0.98204361
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0011",
+      "type": "page_number",
+      "text": "第18页",
+      "bbox_image_px": [
+        1537,
+        2266,
+        1613,
+        2297
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        1537.0,
+        2266.0,
+        1613.0,
+        2297.0
+      ],
+      "bbox_normalized": [
+        0.92982456,
+        0.96879008,
+        0.97580157,
+        0.98204361
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p18.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p18.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p18.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p18.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p18.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p18.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p18.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p18.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p18.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p18.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p18.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

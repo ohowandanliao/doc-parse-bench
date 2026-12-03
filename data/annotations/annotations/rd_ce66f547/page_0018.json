@@ -1,0 +1,740 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_ce66f547",
+  "page": 18,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-26T12:29:10+00:00",
+  "base_signature_at_write": "e36c475f5eaf7b57",
+  "signature": "11265b58b83b5ecd",
+  "chain_blocks": 16,
+  "annotated_blocks": 16,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p18.0006",
+      "at": "2026-10-26T12:24:22+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "retype",
+      "block_id": "candidate.block.p18.0008",
+      "at": "2026-10-26T12:24:22+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p18.0015",
+      "at": "2026-10-26T12:29:10+00:00",
+      "fields": [
+        "cross_page_text.continued_by_block_id"
+      ],
+      "note": "reciprocal of candidate.block.p19.0001",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p18.0001",
+      "type": "text",
+      "text": "附件一: 安全与保密协议",
+      "bbox_image_px": [
+        122,
+        399,
+        1531,
+        725
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        122.0,
+        399.0,
+        1531.0,
+        725.0
+      ],
+      "bbox_normalized": [
+        0.02103448,
+        0.04400574,
+        0.26396552,
+        0.0799603
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0002",
+      "type": "text",
+      "text": "安全与保密协议",
+      "bbox_image_px": [
+        122,
+        707,
+        945,
+        997
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        122.0,
+        707.0,
+        945.0,
+        997.0
+      ],
+      "bbox_normalized": [
+        0.02103448,
+        0.07797507,
+        0.16293103,
+        0.10995919
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0003",
+      "type": "text",
+      "text": "本协议由以下双方签订:",
+      "bbox_image_px": [
+        122,
+        988,
+        1427,
+        1251
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        122.0,
+        988.0,
+        1427.0,
+        1251.0
+      ],
+      "bbox_normalized": [
+        0.02103448,
+        0.10896658,
+        0.24603448,
+        0.13797287
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0004",
+      "type": "text",
+      "text": "甲方：贵州省农村信用社联合社",
+      "bbox_image_px": [
+        122,
+        1278,
+        1972,
+        1532
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        122.0,
+        1278.0,
+        1972.0,
+        1532.0
+      ],
+      "bbox_normalized": [
+        0.02103448,
+        0.1409507,
+        0.34,
+        0.16896438
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0005",
+      "type": "text",
+      "text": "乙方：中铁信弘远（北京）软件科技有限责任公司",
+      "bbox_image_px": [
+        122,
+        1578,
+        3097,
+        1904
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        122.0,
+        1578.0,
+        3097.0,
+        1904.0
+      ],
+      "bbox_normalized": [
+        0.02103448,
+        0.17403772,
+        0.53396552,
+        0.20999228
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0006",
+      "type": "text",
+      "text": "1、 总则",
+      "bbox_image_px": [
+        122,
+        1895,
+        476,
+        2085
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        122.0,
+        1895.0,
+        476.0,
+        2085.0
+      ],
+      "bbox_normalized": [
+        0.02103448,
+        0.20899967,
+        0.08206897,
+        0.22995478
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0007",
+      "type": "text",
+      "text": "通过本协议，预防乙方在贵州农信科技大楼2-9无线wifi接入网络项目实施过程中提供的服务和人员的行为给甲方带来的信息安全潜在风险。",
+      "bbox_image_px": [
+        122,
+        2158,
+        4756,
+        2802
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        122.0,
+        2158.0,
+        4756.0,
+        2802.0
+      ],
+      "bbox_normalized": [
+        0.02103448,
+        0.23800596,
+        0.82,
+        0.30903276
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0008",
+      "type": "text",
+      "text": "2、 协议条款",
+      "bbox_image_px": [
+        122,
+        2738,
+        754,
+        2929
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        122.0,
+        2738.0,
+        754.0,
+        2929.0
+      ],
+      "bbox_normalized": [
+        0.02103448,
+        0.30197419,
+        0.13,
+        0.32303959
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0009",
+      "type": "text",
+      "text": "2.1甲乙双方必须遵守国际标准、国家标准，主要包括但不限于中国人民银行、中国银行业监督管理委员会颁布的有关安全生产的技术规范、制度和规定。乙方在为甲方提供服务时还应遵循甲方制定的相关标准。",
+      "bbox_image_px": [
+        122,
+        3037,
+        4773,
+        3872
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        122.0,
+        3037.0,
+        4773.0,
+        3872.0
+      ],
+      "bbox_normalized": [
+        0.02103448,
+        0.33495092,
+        0.82293103,
+        0.42704312
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0010",
+      "type": "text",
+      "text": "2.2甲乙双方都应有安全管理组织体制，有专职和兼职的负责人，乙方项目组成员在为甲方提供服务或产品期间必须严格执行和遵守甲方的安全生产、防火管理的各项规定，严格遵守甲方的安全操作规程。",
+      "bbox_image_px": [
+        122,
+        3899,
+        4779,
+        4688
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        122.0,
+        3899.0,
+        4779.0,
+        4688.0
+      ],
+      "bbox_normalized": [
+        0.02103448,
+        0.43002096,
+        0.82396552,
+        0.51703981
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0011",
+      "type": "text",
+      "text": "2.3 乙方人员在为甲方提供服务或产品期间必须遵守甲方对第三方人员制定的相关管理办法。",
+      "bbox_image_px": [
+        133,
+        4760,
+        4779,
+        5223
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        133.0,
+        4760.0,
+        4779.0,
+        5223.0
+      ],
+      "bbox_normalized": [
+        0.02293103,
+        0.5249807,
+        0.82396552,
+        0.576045
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0012",
+      "type": "text",
+      "text": "2.4 乙方应严守所掌握的甲方有关保密信息，并主动采取多种措施对所掌握的甲方有关保密信息进行保护，防止不承担同等保密义务的任何第三方知悉及使用。",
+      "bbox_image_px": [
+        133,
+        5331,
+        4779,
+        5993
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        133.0,
+        5331.0,
+        4779.0,
+        5993.0
+      ],
+      "bbox_normalized": [
+        0.02293103,
+        0.58795633,
+        0.82396552,
+        0.66096835
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0013",
+      "type": "text",
+      "text": "2.5 乙方不得刺探或者以其他不正当手段（包括利用计算机进行检索、浏览、复制或在甲方系统安装后门程序等）获取甲方该项目之外的其他保密信息。",
+      "bbox_image_px": [
+        139,
+        6156,
+        4779,
+        6655
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        139.0,
+        6156.0,
+        4779.0,
+        6655.0
+      ],
+      "bbox_normalized": [
+        0.02396552,
+        0.67894563,
+        0.82396552,
+        0.73398037
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0014",
+      "type": "text",
+      "text": "2.6 乙方可以将甲方有关保密信息透露给内部有必要了解保密信息的雇员或甲方事先书面同意的任何其他个人或单位，但须保证这些个人或单位将始终保持甲方保密信息的机密性。在向上述个人或单位透露之前，乙方应与其签订书面协议，要求其按本协议的规定对透露的保密信息保密，并将书面协议交甲方保存备案。",
+      "bbox_image_px": [
+        139,
+        6701,
+        4779,
+        7952
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "bbox_pdf_pt": [
+        139.0,
+        6701.0,
+        4779.0,
+        7952.0
+      ],
+      "bbox_normalized": [
+        0.02396552,
+        0.73905371,
+        0.82396552,
+        0.87702658
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0015",
+      "type": "text",
+      "text": "2.7 乙方保证乙方及其所属保密信息接受人仅为甲方透露保密信息的目的",
+      "bbox_image_px": [
+        342,
+        8024,
+        4779,
+        8342
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "cross_page_text": {
+        "continued_by_block_id": "candidate.block.p19.0001",
+        "status": "CHECK",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        342.0,
+        8024.0,
+        4779.0,
+        8342.0
+      ],
+      "bbox_normalized": [
+        0.05896552,
+        0.88496746,
+        0.82396552,
+        0.9200397
+      ]
+    },
+    {
+      "block_id": "candidate.block.p18.0016",
+      "type": "page_number",
+      "text": "17/22",
+      "bbox_image_px": [
+        2320,
+        8450,
+        2668,
+        8596
+      ],
+      "source_refs": [],
+      "reading_order": 15,
+      "bbox_pdf_pt": [
+        2320.0,
+        8450.0,
+        2668.0,
+        8596.0
+      ],
+      "bbox_normalized": [
+        0.4,
+        0.93195103,
+        0.46,
+        0.94805338
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p18.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p18.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p18.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p18.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p18.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p18.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p18.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p18.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p18.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p18.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p18.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p18.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p18.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p18.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p18.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p18.0016": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

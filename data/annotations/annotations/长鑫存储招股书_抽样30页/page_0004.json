@@ -1,0 +1,563 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "长鑫存储招股书_抽样30页",
+  "page": 4,
+  "annotator": "anonymous",
+  "revision": 5,
+  "updated_at": "2026-10-27T11:18:05+00:00",
+  "base_signature_at_write": "22ca7f1fbcea3943",
+  "signature": "675ba33d7304fd30",
+  "chain_blocks": 11,
+  "annotated_blocks": 11,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p4.0005",
+      "at": "2026-10-23T09:18:50+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p4.0007",
+      "at": "2026-10-23T09:19:51+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p4.0009",
+      "at": "2026-10-23T09:19:54+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p4.0005",
+      "at": "2026-10-26T02:58:37+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p4.0003",
+      "at": "2026-10-27T11:18:05+00:00",
+      "fields": [
+        "cross_page_text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p4.0001",
+      "type": "header",
+      "text": "长鑫科技集团股份有限公司",
+      "bbox_image_px": [
+        197,
+        119,
+        549,
+        154
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        197.0,
+        119.0,
+        549.0,
+        154.0
+      ],
+      "bbox_normalized": [
+        0.1191052,
+        0.05087644,
+        0.33192261,
+        0.0658401
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0002",
+      "type": "header",
+      "text": "招股说明书",
+      "bbox_image_px": [
+        1297,
+        119,
+        1451,
+        154
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1297.0,
+        119.0,
+        1451.0,
+        154.0
+      ],
+      "bbox_normalized": [
+        0.78415961,
+        0.05087644,
+        0.87726723,
+        0.0658401
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0003",
+      "type": "text",
+      "text": "力发展，为保障国家信息及产业安全和构建国家现代化产业体系贡献力量。",
+      "bbox_image_px": [
+        192,
+        201,
+        1282,
+        241
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "cross_page_text": {
+        "continues_block_id": "candidate.block.p3.0011",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        192.0,
+        201.0,
+        1282.0,
+        241.0
+      ],
+      "bbox_normalized": [
+        0.11608222,
+        0.08593416,
+        0.77509069,
+        0.10303549
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0004",
+      "type": "text",
+      "text": "作为我国 DRAM 产业龙头，本次发行上市不仅能够促进公司自身高质量发展，也能够有效带动“存储芯片设计企业、EDA厂商、半导体材料厂商、半导体设备及零部件厂商、模组厂商及下游终端应用厂商”等产业链核心环节的相关企业协同发展，进一步提升我国集成电路产业链综合实力，推动我国集成电路产业朝着更高水平迈进。",
+      "bbox_image_px": [
+        190,
+        283,
+        1460,
+        519
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        190.0,
+        283.0,
+        1460.0,
+        519.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.12099188,
+        0.88270859,
+        0.2218897
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0005",
+      "type": "text",
+      "text": "（四）完善公司治理并持续提升核心竞争力，持续为股东创造长期价值",
+      "bbox_image_px": [
+        208,
+        559,
+        1239,
+        601
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        208.0,
+        559.0,
+        1239.0,
+        601.0
+      ],
+      "bbox_normalized": [
+        0.12575574,
+        0.23899102,
+        0.74909311,
+        0.25694741
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0006",
+      "type": "text",
+      "text": "报告期内，公司凭借不断优化的产品结构、持续迭代的工艺水平、日臻成熟的运营能力以及广泛的市场认可，实现了营业收入的持续增长、净亏损幅度的快速收窄。本次发行上市完成后，公司将借助上市平台和更完善的治理结构，进一步发挥公司技术、产品、市场和组织管理优势，持续提升核心竞争力，为公司股东创造长期价值回报。",
+      "bbox_image_px": [
+        192,
+        648,
+        1464,
+        886
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        192.0,
+        648.0,
+        1464.0,
+        886.0
+      ],
+      "bbox_normalized": [
+        0.11608222,
+        0.27704147,
+        0.88512696,
+        0.37879436
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0007",
+      "type": "title",
+      "text": "二、发行人现代企业制度的建立健全情况",
+      "bbox_image_px": [
+        192,
+        926,
+        905,
+        973
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "level": 3,
+      "bbox_pdf_pt": [
+        192.0,
+        926.0,
+        905.0,
+        973.0
+      ],
+      "bbox_normalized": [
+        0.11608222,
+        0.39589568,
+        0.5471584,
+        0.41598974
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0008",
+      "type": "text",
+      "text": "自成立以来，公司始终致力于建立健全现代企业制度。自整体变更为股份公司以来，公司已建立了由股东会、董事会（包括独立董事）、各专门委员会和经营管理层组成的治理结构，并分别制定了相关议事规则，规定了独立董事及董事会秘书的职责和权限，形成了满足《公司法》《证券法》《上市规则》等法律法规、规范性文件要求的现代企业制度。同时，公司立足长期可持续发展，制定了明确的利润分配计划和股东回报规划，切实采取相关措施保障公司及中小股东的利益。",
+      "bbox_image_px": [
+        190,
+        1017,
+        1462,
+        1385
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        190.0,
+        1017.0,
+        1462.0,
+        1385.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.4348012,
+        0.88391778,
+        0.59213339
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0009",
+      "type": "title",
+      "text": "三、发行人本次融资的必要性及募集资金使用规划",
+      "bbox_image_px": [
+        192,
+        1424,
+        1059,
+        1471
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "level": 3,
+      "bbox_pdf_pt": [
+        192.0,
+        1424.0,
+        1059.0,
+        1471.0
+      ],
+      "bbox_normalized": [
+        0.11608222,
+        0.60880718,
+        0.64026602,
+        0.62890124
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0010",
+      "type": "text",
+      "text": "本次发行的募集资金使用将围绕公司主营业务展开，主要用于存储器晶圆制造量产线技术升级改造项目、DRAM存储器技术升级项目、动态随机存取存储器前瞻技术研究与开发项目，系基于业务发展阶段特点和技术研发创新要求对公司现有业务进行的扩充和延伸，是公司进一步提高技术与研发实力的必然要求，也是公司持续深化工艺技术开发与积累、不断开拓前沿技术、提升核心竞争力的重要举措。",
+      "bbox_image_px": [
+        190,
+        1516,
+        1462,
+        1817
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        190.0,
+        1516.0,
+        1462.0,
+        1817.0
+      ],
+      "bbox_normalized": [
+        0.11487304,
+        0.64814023,
+        0.88391778,
+        0.7768277
+      ]
+    },
+    {
+      "block_id": "candidate.block.p4.0011",
+      "type": "page_number",
+      "text": "1-1-3",
+      "bbox_image_px": [
+        797,
+        2173,
+        857,
+        2199
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        797.0,
+        2173.0,
+        857.0,
+        2199.0
+      ],
+      "bbox_normalized": [
+        0.48186215,
+        0.9290295,
+        0.51813785,
+        0.94014536
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p4.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p4.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

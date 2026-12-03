@@ -1,0 +1,488 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_a93778ad",
+  "page": 2,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-26T08:43:46+00:00",
+  "base_signature_at_write": "3837051a87963ec1",
+  "signature": "84f5ade90aeed013",
+  "chain_blocks": 10,
+  "annotated_blocks": 10,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0007",
+      "at": "2026-10-26T08:43:43+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p2.0009",
+      "at": "2026-10-26T08:43:46+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p2.0001",
+      "type": "text",
+      "text": "606000f9f61d991800157451_std_20250708080844.log",
+      "bbox_image_px": [
+        331,
+        236,
+        1017,
+        276
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        331.0,
+        236.0,
+        1017.0,
+        276.0
+      ],
+      "bbox_normalized": [
+        0.20012092,
+        0.10089782,
+        0.61487304,
+        0.11799914
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0002",
+      "type": "text",
+      "text": "606000f9f61d991800157451_park_20250708080850.log",
+      "bbox_image_px": [
+        331,
+        297,
+        1027,
+        337
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        331.0,
+        297.0,
+        1027.0,
+        337.0
+      ],
+      "bbox_normalized": [
+        0.20012092,
+        0.12697734,
+        0.62091898,
+        0.14407867
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0003",
+      "type": "text",
+      "text": "park 下位机日志：可直接清晰查看鉴权结果和开闸情况，但看不出详细的业务鉴权过程。",
+      "bbox_image_px": [
+        241,
+        398,
+        1396,
+        524
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        241.0,
+        398.0,
+        1396.0,
+        524.0
+      ],
+      "bbox_normalized": [
+        0.14570738,
+        0.17015819,
+        0.84401451,
+        0.22402736
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0004",
+      "type": "text",
+      "text": "std 通道引擎日志：从车牌识别开始整个鉴权流程详细且清晰，一般主要查看 std 日志分析问题，park 用于辅助分析。",
+      "bbox_image_px": [
+        241,
+        571,
+        1401,
+        699
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        241.0,
+        571.0,
+        1401.0,
+        699.0
+      ],
+      "bbox_normalized": [
+        0.14570738,
+        0.24412142,
+        0.84703748,
+        0.29884566
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0005",
+      "type": "text",
+      "text": "下位机日志标准分析流程：车牌识别→上传鉴权请求→上位机鉴权结果下发→开闸→上传驶离通知",
+      "bbox_image_px": [
+        243,
+        744,
+        1384,
+        870
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        243.0,
+        744.0,
+        1384.0,
+        870.0
+      ],
+      "bbox_normalized": [
+        0.14691657,
+        0.31808465,
+        0.83675937,
+        0.37195383
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0006",
+      "type": "title",
+      "text": "std 日志分析:",
+      "bbox_image_px": [
+        243,
+        1003,
+        457,
+        1046
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "level": 2,
+      "bbox_pdf_pt": [
+        243.0,
+        1003.0,
+        457.0,
+        1046.0
+      ],
+      "bbox_normalized": [
+        0.14691657,
+        0.42881573,
+        0.27629988,
+        0.44719966
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0007",
+      "type": "title",
+      "text": "1、识别车牌、下位机上传鉴权请求",
+      "bbox_image_px": [
+        245,
+        1092,
+        710,
+        1130
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "level": 3,
+      "bbox_pdf_pt": [
+        245.0,
+        1092.0,
+        710.0,
+        1130.0
+      ],
+      "bbox_normalized": [
+        0.14812576,
+        0.46686618,
+        0.42926239,
+        0.48311244
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0008",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        245,
+        1209,
+        1513,
+        1787
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        245.0,
+        1209.0,
+        1513.0,
+        1787.0
+      ],
+      "bbox_normalized": [
+        0.14812576,
+        0.51688756,
+        0.91475212,
+        0.76400171
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0009",
+      "type": "title",
+      "text": "2、上位机鉴权结果下发",
+      "bbox_image_px": [
+        241,
+        1829,
+        564,
+        1867
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "level": 3,
+      "bbox_pdf_pt": [
+        241.0,
+        1829.0,
+        564.0,
+        1867.0
+      ],
+      "bbox_normalized": [
+        0.14570738,
+        0.7819581,
+        0.34099154,
+        0.79820436
+      ]
+    },
+    {
+      "block_id": "candidate.block.p2.0010",
+      "type": "text",
+      "text": "authState = 2 鉴权通过；1 代表 等待；0 代表 待鉴权；3 代表 拒绝；4 代表 取消人工放行；",
+      "bbox_image_px": [
+        241,
+        1916,
+        1401,
+        2042
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        241.0,
+        1916.0,
+        1401.0,
+        2042.0
+      ],
+      "bbox_normalized": [
+        0.14570738,
+        0.81915348,
+        0.84703748,
+        0.87302266
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p2.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p2.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

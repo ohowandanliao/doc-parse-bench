@@ -1,0 +1,896 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_567fbc16",
+  "page": 28,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-10-24T07:15:51+00:00",
+  "base_signature_at_write": "552316188111ff09",
+  "signature": "6c4280ce3f9f260c",
+  "chain_blocks": 19,
+  "annotated_blocks": 19,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p28.0002",
+      "at": "2026-10-24T07:12:29+00:00",
+      "fields": [
+        "type",
+        "title→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p28.0003",
+      "at": "2026-10-24T07:13:11+00:00",
+      "fields": [
+        "type",
+        "text→table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00002",
+      "kind": "update",
+      "block_id": "candidate.block.p28.0003",
+      "at": "2026-10-24T07:13:11+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p28.0003",
+      "at": "2026-10-24T07:15:51+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p28.0001",
+      "type": "header",
+      "text": "INNER MONGOLIA YILI INDUSTRIAL GROUP CO.,LTD.",
+      "bbox_image_px": [
+        76,
+        29,
+        794,
+        62
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        76.0,
+        29.0,
+        794.0,
+        62.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.01318182,
+        0.46705882,
+        0.02818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p28.0002",
+      "type": "text",
+      "text": "上海伊利爱贝",
+      "bbox_image_px": [
+        78,
+        143,
+        253,
+        178
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        78.0,
+        143.0,
+        253.0,
+        178.0
+      ],
+      "bbox_normalized": [
+        0.04588235,
+        0.065,
+        0.14882353,
+        0.08090909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p28.0003",
+      "type": "table",
+      "bbox_image_px": [
+        76,
+        189,
+        1306,
+        224
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "html": "\n<table border=\"1\">\n  <tr>\n    <td>食品有限公司</td>\n    <td>上海</td>\n    <td>杨桂琴</td>\n    <td>冷饮产销</td>\n    <td>750万港元（收购前公司的注册资金）</td>\n  </tr>\n</table>\n",
+      "bbox_pdf_pt": [
+        76.0,
+        189.0,
+        1306.0,
+        224.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.08590909,
+        0.76823529,
+        0.10181818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p28.0004",
+      "type": "text",
+      "text": "无合营企业",
+      "bbox_image_px": [
+        76,
+        233,
+        226,
+        266
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        76.0,
+        233.0,
+        226.0,
+        266.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.10590909,
+        0.13294118,
+        0.12090909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p28.0005",
+      "type": "text",
+      "text": "(1)以上关联单位中上海伊利爱贝食品有限公司是子公司企业发展公司的子公司，其余均为本公司的子公司。",
+      "bbox_image_px": [
+        76,
+        277,
+        1387,
+        312
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        76.0,
+        277.0,
+        1387.0,
+        312.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.12590909,
+        0.81588235,
+        0.14181818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p28.0006",
+      "type": "text",
+      "text": "(2) 存在控制关系关联方本年注册资金无变化。",
+      "bbox_image_px": [
+        78,
+        321,
+        638,
+        356
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        78.0,
+        321.0,
+        638.0,
+        356.0
+      ],
+      "bbox_normalized": [
+        0.04588235,
+        0.14590909,
+        0.37529412,
+        0.16181818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p28.0007",
+      "type": "text",
+      "text": "(3) 无非控制关系关联方。",
+      "bbox_image_px": [
+        78,
+        365,
+        388,
+        400
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        78.0,
+        365.0,
+        388.0,
+        400.0
+      ],
+      "bbox_normalized": [
+        0.04588235,
+        0.16590909,
+        0.22823529,
+        0.18181818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p28.0008",
+      "type": "text",
+      "text": "(4)上海伊利爱贝食品有限公司的注册资金为收购前企业的注册资金额，目前正在减资过程中。",
+      "bbox_image_px": [
+        76,
+        411,
+        1219,
+        447
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        76.0,
+        411.0,
+        1219.0,
+        447.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.18681818,
+        0.71705882,
+        0.20318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p28.0009",
+      "type": "text",
+      "text": "无关联方交易。",
+      "bbox_image_px": [
+        76,
+        453,
+        262,
+        488
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        76.0,
+        453.0,
+        262.0,
+        488.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.20590909,
+        0.15411765,
+        0.22181818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p28.0010",
+      "type": "title",
+      "text": "九、 承诺事项",
+      "bbox_image_px": [
+        76,
+        543,
+        253,
+        579
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "level": 2,
+      "bbox_pdf_pt": [
+        76.0,
+        543.0,
+        253.0,
+        579.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.24681818,
+        0.14882353,
+        0.26318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p28.0011",
+      "type": "text",
+      "text": "无承诺事项",
+      "bbox_image_px": [
+        76,
+        590,
+        226,
+        623
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        76.0,
+        590.0,
+        226.0,
+        623.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.26818182,
+        0.13294118,
+        0.28318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p28.0012",
+      "type": "title",
+      "text": "十、 或有事项",
+      "bbox_image_px": [
+        76,
+        678,
+        253,
+        711
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "level": 2,
+      "bbox_pdf_pt": [
+        76.0,
+        678.0,
+        253.0,
+        711.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.30818182,
+        0.14882353,
+        0.32318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p28.0013",
+      "type": "text",
+      "text": "无或有事项",
+      "bbox_image_px": [
+        76,
+        722,
+        226,
+        755
+      ],
+      "source_refs": [],
+      "reading_order": 12,
+      "bbox_pdf_pt": [
+        76.0,
+        722.0,
+        226.0,
+        755.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.32818182,
+        0.13294118,
+        0.34318182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p28.0014",
+      "type": "title",
+      "text": "十一、 资产负债表日后事项中的非调整事项",
+      "bbox_image_px": [
+        76,
+        810,
+        614,
+        845
+      ],
+      "source_refs": [],
+      "reading_order": 13,
+      "level": 2,
+      "bbox_pdf_pt": [
+        76.0,
+        810.0,
+        614.0,
+        845.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.36818182,
+        0.36117647,
+        0.38409091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p28.0015",
+      "type": "text",
+      "text": "无需要披露的资产负债表日后事项中的非调整事项。",
+      "bbox_image_px": [
+        76,
+        854,
+        706,
+        889
+      ],
+      "source_refs": [],
+      "reading_order": 14,
+      "bbox_pdf_pt": [
+        76.0,
+        854.0,
+        706.0,
+        889.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.38818182,
+        0.41529412,
+        0.40409091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p28.0016",
+      "type": "title",
+      "text": "十二、 其他需要说明的事项",
+      "bbox_image_px": [
+        76,
+        944,
+        420,
+        977
+      ],
+      "source_refs": [],
+      "reading_order": 15,
+      "level": 2,
+      "bbox_pdf_pt": [
+        76.0,
+        944.0,
+        420.0,
+        977.0
+      ],
+      "bbox_normalized": [
+        0.04470588,
+        0.42909091,
+        0.24705882,
+        0.44409091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p28.0017",
+      "type": "text",
+      "text": "1、列入合并范围的伊利矿泉饮料有限责任公司本期通过技术改造、开发新产品，去年形成的-795,102.93元的所有者权益已弥补702,475.04元。并将待弥补部分92,627.89元并入了长期投资。",
+      "bbox_image_px": [
+        75,
+        988,
+        1625,
+        1067
+      ],
+      "source_refs": [],
+      "reading_order": 16,
+      "bbox_pdf_pt": [
+        75.0,
+        988.0,
+        1625.0,
+        1067.0
+      ],
+      "bbox_normalized": [
+        0.04411765,
+        0.44909091,
+        0.95588235,
+        0.485
+      ]
+    },
+    {
+      "block_id": "candidate.block.p28.0018",
+      "type": "text",
+      "text": "2、本期因上海伊利冷冻食品有限责任公司已独立经营，所以按规定列入了合并报表范围；太原伊利冷冻食品有限责任公司已破产，所以不再合并报表；子公司伊利企业发展有限责任公司的控股子公司上海伊利爱贝食品有限公司现正在做减资工作，而且各项经营指标也未超过可不合并报表的规定范围，所以本期未予合并报表。",
+      "bbox_image_px": [
+        73,
+        1076,
+        1615,
+        1203
+      ],
+      "source_refs": [],
+      "reading_order": 17,
+      "bbox_pdf_pt": [
+        73.0,
+        1076.0,
+        1615.0,
+        1203.0
+      ],
+      "bbox_normalized": [
+        0.04294118,
+        0.48909091,
+        0.95,
+        0.54681818
+      ]
+    },
+    {
+      "block_id": "candidate.block.p28.0019",
+      "type": "page_number",
+      "text": "[28]",
+      "bbox_image_px": [
+        818,
+        2147,
+        869,
+        2178
+      ],
+      "source_refs": [],
+      "reading_order": 18,
+      "bbox_pdf_pt": [
+        818.0,
+        2147.0,
+        869.0,
+        2178.0
+      ],
+      "bbox_normalized": [
+        0.48117647,
+        0.97590909,
+        0.51117647,
+        0.99
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p28.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p28.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p28.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p28.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p28.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p28.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p28.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p28.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p28.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p28.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p28.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p28.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p28.0013": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p28.0014": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p28.0015": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p28.0016": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p28.0017": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p28.0018": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p28.0019": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}
