@@ -132,6 +132,11 @@ def build_parser() -> argparse.ArgumentParser:
     legacy129.add_argument("--gt", type=Path, help="四功能专项 GT，默认使用冻结的 Legacy 129 GT")
     legacy129.add_argument("--sources", type=Path, help="对应 PDF 来源清单，默认使用 Legacy 129 清单")
     legacy129.add_argument("--output", type=Path, required=True)
+    delivery = sub.add_parser("evaluate-feature-delivery", help="按新版口径评测四专项最终成品")
+    delivery.add_argument("--gt", type=Path, required=True, help="新版专项冻结样本清单")
+    delivery.add_argument("--zip", type=Path, required=True, help="含 P2T 最终成品的 ZIP")
+    delivery.add_argument("--model", required=True, help="成品 ZIP 中的模型目录名")
+    delivery.add_argument("--output", type=Path, required=True)
     pred = sub.add_parser("import-pred", help="模型输出转统一结构")
     pred.add_argument("source", type=Path)
     pred.add_argument("output", type=Path)
@@ -194,6 +199,7 @@ def build_parser() -> argparse.ArgumentParser:
     run.add_argument("--cdm", action="store_true")
     run.add_argument("--figure", action="store_true", help="启用 MPDocBench FigureF1")
     run.add_argument("--relations", action="store_true", help="启用 MPDocBench 跨页关系 F1")
+    run.add_argument("--exact-teds", action="store_true", help="启用大表格精确计算加速")
     prepare = sub.add_parser("prepare", help="按配置准备完整数据集和多模型输入")
     prepare.add_argument("config", type=Path)
     batch = sub.add_parser("benchmark", help="批量评测准备目录内的模型并生成对比表")
@@ -322,6 +328,10 @@ def main(argv=None):
                 )
             except (AssertionError, BadZipFile) as error:
                 raise ValueError(f"Legacy 129 成品或证据校验失败 {error}") from error
+        elif args.command == "evaluate-feature-delivery":
+            from .feature_evaluation.delivery import evaluate_feature_delivery
+
+            result = evaluate_feature_delivery(args.gt, args.zip, args.model, args.output)
         elif args.command == "import-pred":
             result = import_predictions(args.source, args.output, args.model, args.document_map)
             result = {k: v for k, v in result.items() if k != "sources"}
@@ -362,6 +372,7 @@ def main(argv=None):
                 args.cdm,
                 args.figure,
                 args.relations,
+                exact_teds=args.exact_teds,
             )
         elif args.command == "benchmark":
             result = benchmark(

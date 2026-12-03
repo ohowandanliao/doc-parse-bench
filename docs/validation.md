@@ -1,79 +1,68 @@
-# 验收记录
+# 验证结论与证据
 
-## 数据转换
+本页保留 2026-11 月初旧 GT 实验的验证结论、证据位置和解释边界，不作为逐次运行日志。
+当时完整测试 **54 项通过**；2026-11-16 代码整理后为 **79 项通过**，详见 [项目代码整理](code-organization.md)，未重新推理或评分。
+文档中的数据覆盖与数值对账不等于对所有预测做过人工正确性验真。
 
-- 新 GT 全量：81 份文档，597 页，8355 个终态块；551 页完整人工快照覆盖，46 页使用链路 revision；与交接记录一致。
-- 跨页关系：147 条有效去重链接；包含人工图注到正文的续接。
-- MinerU、NaviDC、OvisOCR2：各 81 份、597 页，已生成两套输入。
-- Unlimited OCR2：81 份、540 页；两份因 60,000 completion token 上限被截断，共缺 57 页；未填造内容。
-- Unlimited OCR2 的原生解析与官方 `_parse_blocks` 全量对账：9961 块，块数、类别、content、level、页码全部一致；保留空页。
-- 可选 conservative 上下文合并也对 NaviDC、OvisOCR2 全量运行，事件保存在各自 manifest；baseline 仍使用 native。
+## 数据与适配
 
-## 旧版基线
+- 当时 GT 为 81 篇／597 页、8355 个终态块；551 页来自完整人工快照，46 页使用链路 revision，保留来源审计。活动 GT 已于 2026-11-11 切换，见 [GT 切换记录](GT切换与跨页转换_20261111.md)。
+- 已导出页面与文档两套原生输入，跨页关系含 147 条有效去重链接；预测不继承 GT 的连接。
+- Unlimited OCR 2 的原生解析曾与官方转换器对账 9961 块，类别、正文、层级、页码一致，并保留空页。
+- Unlimited OCR 2 只有 540/597 页，两份截断导致缺 57 页，按空预测／残缺全文计分，未补造内容。
+- 新 MinerU 3.1 有 83 个空表正文块，部分表格已提前跨页合并；缺少的逐页结构不可恢复。
+- 旧 MinerU／NaviDC 缺标题层级，部分模型有重复输出，Logics 缺图像坐标；限制与证据见 [模型适配](model-adapters.md)。
 
-对历史第 13 行 `p2t1.5.0_mineru3.1.14_fix` 的 129 篇预测完整重跑。原 fix 清洗改动 0 篇。
+## 原生评分与性能适配
 
-| 指标 | 本次 | 原指南参考 |
-| --- | --- | --- |
-| 文本准确度 | 0.940261 | ≈0.9403 |
-| 表格准确度 | 0.918596 | ≈0.9186 |
-| TEDS | 0.940198 | ≈0.9402 |
-| TEDS-S | 0.956429 | 原始 xlsx 保留 |
-| 阅读顺序准确度 | 0.952100 | ≈0.9521 |
-| title | 0.7133 | 0.7133 |
-| 公式编辑距离 | 0.568989 | 与 FormulaCDM 独立 |
+OmniDocBench、MPDocBench 均使用真实样本与全量预测运行过；保留配置、逐样本分数、日志及输入哈希。
+原生匹配与指标定义未被历史实现覆盖。FormulaCDM 未计算时保留空值，不用公式编辑距离或历史 Excel 分数补官方 Overall。
+精确 TEDS 加速与上游共用解析、树结构和代价定义；1590 项真实表格与 160 项随机对照一致，容差为 `1e-10`。
+该验证覆盖合并单元格、空单元格及嵌套文本，不使用近似距离或超时零分替代精确结果。
+公式转换缓存只复用相同输入与超时配置的成功结果，失败／超时继续执行原处理；真实样本的匹配元素、分项和汇总分数对照一致。
 
-本次没有安装 TeX 并重算 FormulaCDM，也没有把 xlsx 的历史公式分数直接灌入当前结果；因此官方 Overall 留空。原 FormulaCDM 工具和历史文件完整保留。
+| 证据 | 位置 |
+| --- | --- |
+| TEDS 精确求解器对账 | `artifacts/quality/teds_solver_validation.json` |
+| 公式成功缓存等价验证 | `artifacts/smoke/latex-success-cache/verification.json` |
+| 新结果包输入、配置和来源核对 | `artifacts/runs/results-only-20261103/execution-verification.json` |
+| 新结果包完成状态与同输入分数一致性 | `artifacts/runs/results-only-20261103/verification.json` |
 
-title 兼容测试覆盖历史输出包中全部可与 129 篇 GT 对齐的 Markdown，逐份比较原 `s5_benchmark.py` 和新函数，结果相同。
+## 三个独立榜
 
-第 14 行 B9 标题规则版也完整重跑 129 篇，与 xlsx 直接逐列对账：8 项一致、0 项不一致、FormulaCDM 未计算，title=0.7951。
+AgentBuilder 只使用 OmniDocBench 页面分项与页面 title，权重和既有 title 算法保持不变。
+OmniDocBench 与 MPDocBench 各自展示原生指标；旧 MPDocBench／历史 JSON 的同名加权分不进入 AgentBuilder 榜。
+汇总入口为各目录的 `summary.md`，三个榜在 `leaderboards/<榜名>/summary.{md,csv,json}`。
+129 篇 `legacy_compat` 的历史分项和加权分另列，不进入三个正式榜。
+榜单来源与旧分隔离的核对见 `artifacts/runs/results-only-20261103/combined/three-leaderboards-verification.json`。
 
-第 1 行开源 MinerU 输出分别按原始 raw 和 fix 清洗后重跑，均只有 TEDS-S 与表中精度一致，其他七项非 CDM 指标存在差异。raw 文本准确度为 0.843862（xlsx 为 0.847271），fix 后为 0.943049；title 为 0.7015（xlsx 为 0.6999）。原因尚未完全定位，可能涉及当时 GT、预测或匹配版本，不能仅归因于清洗，也不能宣称整张表所有行已经复现。两种重跑结果及逐列差异都保留。
+已完成结果另用 `experiments/20261103/summarize_results.py` 核对并整理到 [统一入口](../artifacts/results/README.md)：66 份来源的分数／provenance 哈希与既有清单一致，同数据同后端的 GT 一致，规范化分数与原总账逐项一致。主榜采用 30 份报告：9 个原始配置＋6 个 MinerU 派生配置，各运行两个原生评测器，统一关闭 legacy；三个榜均展示这 15 个配置，并注明处理方案。余下 36 份作历史／清洗对照。20 个旧汇总 Markdown 已删除，原文与哈希归入 `artifacts/results/history/retired-summaries.json`；原始报告未移动。整理过程未推理或重新评分，核对记录在 `artifacts/results/verification.json`。
 
-## 运行验证
+## 129 篇历史复现
 
-两个官方后端均已用 `rd_150f1dd707e9` 的真实双页结果完成冒烟评分。额外测试覆盖空快照整页替换、多标注员冲突、GT 全量导出、长链阅读顺序、Unlimited OCR 2 空页／层级／续接、OvisOCR2 坐标、表头去重、显式原文页码缺口、GT／预测关系隔离、缺失预测和图表人工确认。
+历史第 13 行 `p2t1.5.0_mineru3.1.14_fix`、第 14 行 B9 标题规则版均完整复跑 129 篇，八项非 CDM 指标与参考对账一致。
+既有 title 实现曾对 1677 份可对齐历史 Markdown 逐份比较，保持原算法结果。
+第 1 行开源 MinerU 的 raw／fix 结果仍有多项差异，原因未完全定位；不能只归因于清洗，也不能宣称整张历史表已复现。
+旧总体分在加入 title 前聚合、逐文档分包含 title 的差别单独保留，不把两者混成一个指标。
+历史集把部分统计图写成数据表，且缺少与新集同等级别的页／关系标注，不能与新集直接排名。
 
-完整评分与各次运行日志保存在 `artifacts/`。上游的匹配、TEDS、HeadTEDS 等算法保持原实现；长表的 TEDS 运算可能需要较长时间。
+| 证据 | 位置 |
+| --- | --- |
+| 第 13、14 行逐列对账 | `artifacts/runs/legacy/comparison/P2T-1.5/`、`P2T-1.5-TitleRules/` |
+| 第 1 行未完全复现记录 | `artifacts/validation/legacy-opensource/` |
+| 历史参考与公式证据 | `data/legacy/results/`、`data/legacy/formula_cdm/` |
 
-四组模型的页面级和文档级全量评分全部完成（8/8）。对应文档级结果如下（81 份）：
+## 前处理与组合处理
 
-| 模型 | 文本准确度 | TEDS | title | HeadTEDS | 合并表格 TEDS | FigureF1 |
-| --- | --- | --- | --- | --- | --- | --- |
-| MinerU | 0.969858 | 0.699015 | 0.5371 | 0.508762 | 0.480031 | 0.693195 |
-| NaviDC | 0.970888 | 0.689199 | 0.5201 | 0.486543 | 0.472046 | 0.844703 |
-| OvisOCR2 | 0.958403 | 0.689525 | 0.5241 | 0.522089 | 0.496448 | 0.664623 |
-| Unlimited OCR 2 | 0.958249 | 0.540505 | 0.5994 | 0.581957 | 0.661205 | 0.742909 |
+历史两步清洗已与原函数对照 1677 份历史 Markdown，默认输出逐字符串一致；两个开关可独立使用，源文件保留。
+这证明历史兼容，不证明清洗适用于新 native 任务；日常不要求 standard／legacy 双跑，旧对照在 `artifacts/reports/standard-vs-legacy/` 留存。
+MinerU 结构组合已完成 243 份来源审计和 24 份新增原生评分报告：238 次成功图文请求，5 份无候选保留规则结果。
+规则／VLM 的来源片段、阅读顺序、图表 details 和图注保留已独立核对；语义误合并仍可能发生，部分原生续接也未沿用。
+组合证据在 `artifacts/runs/compose-20261103/final-verification.json` 与 `audit-subagent/`，不把来源守恒当作分数提升证明。
 
-这些是新 GT、native 图表模式、原生上下文策略，不能和旧版 chart-table 的 129 篇分数直接横比。MinerU 和 NaviDC 的已有输出都没有标题 level，适配时记录为缺失原生层级的默认一级；title／HeadTEDS 受此影响。
+## 尚未完成的专项
 
-此前已验证两类数据工作流：新标注用真实双页样本跑完两个官方后端；旧 Markdown 对第 13、14 行各 129 篇重跑（现显式命名 legacy_compat，与 legacy 前处理开关独立）。吸收进工程的历史实现与原实现的已验证指标一致；1677 份历史 title 得分作为回归参考保留。关闭图片替换同时保留 details 清洗的独立开关已测试。
-
-MPDocBench 的一张完整续表在预测中有 5731 个单元格，官方 Python APTED 路径运行半小时以上。新增的精确求解器与官方解析／代价定义共用，1590 项真实表格分数及 160 项随机比较全部一致；真实分数对账耗时约 6.7 秒，容差 1e-10。测试另覆盖 rowspan、colspan、空单元格和嵌套单元格文本。未用超时零分或近似距离代替精确结果。
-
-正式结果统一在 `artifacts/benchmark/baseline/`，包含四模型各自的 OmniDocBench／MPDocBench 报告与汇总 CSV／JSON／Markdown。Unlimited OCR 2 的页面覆盖率为 540/597，缺失 57 页明确作为空预测；文档级保留原始截断内容。FormulaCDM 本次均未计算，官方 Overall 留空。被精确求解器替代的长时间运行任务已停止，不作为失败分数混入正式汇总。
-
-## 前处理与评测器解耦验证
-
-2026-11-03：standard／legacy 预设调整为只在 base64 图片替换和图表 details 展开两项上不同；
-数据格式与评测器由配置显式选择，所有后端统一附加既有 AgentBuilder 分项。
-33 项测试通过。真实小样本分别用 standard、legacy 前处理跑完两个官方后端（4 项），
-GT 哈希和原生评测配置一致；该样本未触发前处理内容变更，两组得分也一致。
-历史 legacy_compat 评测器另用一份旧 Markdown 实际跑通。
-验证记录与报告在 `artifacts/smoke/decoupled-preprocessing/`，其中 `verification.json`
-记录配置、GT 和分数的逐后端核对；没有重跑全量，也没有补入历史 Excel 分数。
-
-## 已有全量结果的前处理对照
-
-已有四模型的 standard／legacy 对照补充到 `artifacts/reports/standard-vs-legacy/`：
-`summary.md` 展示 16 组完整分项，`comparison.md` 和 `comparison.json` 展示差异。
-对应运行目录为 `artifacts/runs/standard/` 与 `artifacts/runs/legacy-preprocessing/`。
-standard 的 8 组经 GT、title GT、预测文件集合和哈希核对，与原 baseline 输入一致，复用已有分数。
-legacy 前处理改变 MinerU 的 33 个页面输入、对应 6 个文档输入，两个后端重新全量评分；
-另外三个模型的 6 组输入完全一致，保留原指标开关并复用，来源写入各自 provenance 的 `score_reuse`。
-
-本批变化全部由 base64 图片引用替换触发，未触发 details 展开；
-未重新调用 OCR，也没有核实原推理是否启用 chart_analysis，不能把这次对照视为 chart_analysis 的开关实验。
-原始 baseline、预测文件及 UOCR2 缺失 57 页的计分语义保留。
-逐项输入差异见 legacy 运行目录的 `input-comparison.json`，完成状态见两份运行目录的 `completion.json`。
+当前 native GT 区分 table／chart，但没有完整的人工审核图表数据表；各模型保存的图表内容与坐标也不齐全。
+JSON 图表内容仍可能经 `visual_details` 进入 standard 输出，严格附加内容隔离尚未实现、也未验证。
+完整图表专项需同时满足 GT 与预测支持范围，未来只作为三个榜的附加项，不改基础分。
+上述 54 项测试、来源审计与评分对账均不能替代这项尚未完成的工作。

@@ -6,8 +6,9 @@
 | --- | --- |
 | 从标注 Agent v2 给新文档补图表、图片和印章 GT | [补标流程](annotation.md) |
 | 查评分公式、清单格式和命令 | [评分口径](scoring.md) |
+| 用独立样本清单评测四项成品交付 | [新版专项评测](delivery.md) |
 | 给新模型采集推理与过滤证据 | [评测输入与推理配置](inputs.md) |
 | 复核 11 月 25 日 FT 与 Origin 的正式评测 | [Legacy 129 实测和复算](legacy129.md) |
 | 重建既有 129 结构视图或回放旧开关矩阵 | [GT 版本登记](legacy129-gt-versions.md) · [结构回放](legacy129-structure.md) |
 
-核心源码位于 [`src/doc_parse_bench/feature_evaluation/`](../../src/doc_parse_bench/feature_evaluation/)，正式计分入口为 `docbench evaluate-feature-rubric`。固定批次的复算和补标脚本在源码的 `legacy129/` 子目录，该批 GT 与证据保存在 `artifacts/`。
+核心源码位于 [`src/doc_parse_bench/feature_evaluation/`](../../src/doc_parse_bench/feature_evaluation/)。新版入口为 `docbench evaluate-feature-delivery`。冻结的 Legacy 129 评分入口为 `docbench evaluate-feature-rubric`。固定批次的复算和补标脚本在源码的 `legacy129/` 子目录，该批 GT 与证据保存在 `artifacts/`。

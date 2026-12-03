@@ -49,7 +49,7 @@ final_blocks = patch["blocks"] if patch_exists else run["revision"]["blocks"]
 
 ## 两套 GT
 
-OmniDocBench 每页一个 sample；文件名 `<doc>__p0001.md`。`layout_dets` 包含类别、polygon、块 ID、顺序及 text/html/latex，页面信息在 `page_info`，页内关系在 `extra.relation`。
+OmniDocBench GT 为 JSON，每页一个 sample；预测是每页一个 `<doc>__p0001.md`。GT 的 `layout_dets` 包含类别、polygon、块 ID、顺序及 text/html/latex，页面信息在 `page_info`，页内关系在 `extra.relation`。
 
 MPDocBench 每份 PDF 一个 sample，预测 `<doc>.md`；`page_info.width/height` 为页尺寸数组，块带 `page_id`，`order` 是文档内全局顺序：
 
@@ -77,6 +77,6 @@ MPDocBench 的评测单位是文档，但并不要求每份输入都是原书全
 
 ## 覆盖率
 
-OmniDocBench 比较页面文件集合，MPDocBench 比较文档文件集合。默认缺失即报错；`--allow-missing` 将缺失文件写为空内容交给评测器，阻止上游静默跳过缺失结果。
+OmniDocBench 比较页面文件集合，MPDocBench 比较文档文件集合。`run` 当前预设默认允许缺失并按空预测处理；分步 `evaluate` 默认缺失即报错，显式 `--allow-missing` 后才将缺失文件写为空内容交给评测器，阻止上游静默跳过缺失结果。
 
 部分文档输出有文件但页数不足时，`incomplete_documents` 记录预期页数、返回页数和 `finish`。文档级比较对完整 GT 使用其已返回的内容。OmniDocBench 明确计缺失页为空预测，不复制邻页填充。

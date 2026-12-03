@@ -1,6 +1,8 @@
 # MPDocBench 使用说明
 
-默认 standard／legacy 两份配置都会运行 OmniDocBench 和 MPDocBench；本页说明 MPDocBench 的文档输入、跨页指标和报告。数据版本流程见 [新增标注与版本管理](annotation-workflow.md)。
+日常用一次 standard 运行一起产出三个榜；legacy 组合保留给历史复现或专门清洗对照。本页说明 MPDocBench 的文档输入、跨页指标和报告。数据版本流程见 [新增标注与版本管理](annotation-workflow.md)。
+
+MPDocBench 是独立原生榜，报告路径为每个汇总目录下的 `leaderboards/MPDocBench/summary.{md,csv,json}`。同次实验生成的 AgentBuilder 榜只使用 OmniDocBench 页面分项与页面 title，不以本页的文档分项计算另一套 AgentBuilder 分。
 
 ## 输入单位与 GT
 
@@ -62,7 +64,7 @@ docbench evaluate --backend MPDocBench \
   --figure --relations --allow-missing
 ```
 
-输出目录需要为空。分步 evaluate 默认使用上游 APTED；standard 模式默认启用已经对账的大表格精确加速。`--cdm` 需要另外安装公式渲染环境；本次已有正式结果未计算 CDM。
+输出目录需要为空。分步 evaluate 默认使用上游 APTED；standard 模式默认启用已经对账的大表格精确加速。`--cdm` 需要另外安装公式渲染环境。`experiments/20261103/complete_official_scores.py` 仅用于 2026-11-03 旧 GT 批次的已保存公式匹配补评。
 
 ## 指标与结果
 
@@ -73,9 +75,13 @@ docbench evaluate --backend MPDocBench \
 | HeadTEDS | 标题文字、顺序和父子树结构 |
 | FigureF1 | 图像的页码与位置匹配 |
 | text_relation／table_relation F1 | 预测合并是否符合 GT，另列同页和跨页分项 |
-| title | 本项目保留的历史标题扩展分，与 HeadTEDS 分别报告 |
+| title | 旧报告中的自定义文档标题诊断分；不属于原生指标，也不进入正式 AgentBuilder 榜 |
 
-每个后端报告包含 `metrics.json`、`per_doc_scores.json`、`provenance.json`、`evaluation.log`；官方原始产物在 `runtime/result/eval/`。已有四模型文档级正式结果位于 `artifacts/benchmark/baseline/<model>/MPDocBench/`，汇总在 `artifacts/benchmark/baseline/summary.md`。数据和这些产物未随源码上传，数值与验证范围可看 [验收记录](validation.md)。
+每个后端报告包含 `metrics.json`、`per_doc_scores.json`、`provenance.json`、`evaluation.log`；官方原始产物在 `runtime/result/eval/`。当前 [MPDocBench 榜](../artifacts/results/current/MPDocBench.md) 将 81 篇的其他模型与 MinerU 各版本及规则／VLM 处理放在一起，共 15 个配置，统一关闭 legacy。最早的旧 MinerU 已排除；129 篇历史对照在 [结果入口](../artifacts/results/README.md) 另列。`artifacts/benchmark/baseline/` 仅保留早期验收快照；数据和产物未随源码上传。覆盖与限制见 [验收记录](validation.md)。
+
+汇总目录的 `summary.md` 仅作为 AgentBuilder、OmniDocBench、MPDocBench 三个榜的入口。MPDocBench 官方 Overall 为文本、合并文本、公式 CDM、表格 TEDS、合并表格 TEDS、FigureF1、阅读顺序与 HeadTEDS 八项相似度的等权平均，编辑距离先转换为准确率；缺一项则留空。关系 F1 单列。旧报告中的 `agentbuilder_overall` 不作为该官方总分，也不进入新的 AgentBuilder 榜。
+
+129 篇 `legacy_compat` 采用独立历史匹配逻辑，只保留为历史兼容分项与加权分，不进入 MPDocBench 或其他两个正式榜。`standard`／`legacy` 前处理开关不改变这些归属。
 
 ## 当前结果的限制
 
