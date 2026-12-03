@@ -76,6 +76,42 @@ def test_appendix_retention_and_cutoff_are_independent(document, page):
     assert json.loads(json.dumps(row)) == row
 
 
+@pytest.mark.parametrize("in_merged_table", [True, False])
+def test_appendix_continued_table_requires_delivery_in_the_linked_table(in_merged_table):
+    case = _case("appendix", anchors=["identityId"])
+
+    def table(content):
+        return {
+            "type": "table",
+            "index": 0,
+            "bbox": [100, 100, 300, 500],
+            "blocks": [
+                {
+                    "type": "table_body",
+                    "lines": [{"spans": [{"type": "table", "html": content}]}],
+                }
+            ],
+        }
+
+    merged = "<table><tr><td>字段</td></tr>"
+    if in_merged_table:
+        merged += "<tr><td>identityId</td></tr>"
+    merged += "</table>"
+    placeholder = table("")
+    placeholder["blocks"][0].update(lines=[], lines_deleted=True)
+    on = _variant(case, "both_off", merged + "\n\nidentityId", [placeholder])
+    on["raw_pages"][15]["preproc_blocks"] = [table("<table><tr><td>identityId</td></tr></table>")]
+    for number, blocks in ((13, [table(merged)]), (14, [placeholder])):
+        earlier = _variant(case | {"page": number}, "both_off", "", blocks)
+        on["raw_pages"].update(earlier["raw_pages"])
+        on["pages"].update(earlier["pages"])
+    cut = _variant(case, "appendix_off", "正文")
+
+    row = observe_switch(case, {"both_off": on, "appendix_off": cut})
+
+    assert row["on"]["retained"] is in_merged_table
+
+
 def test_retained_appendix_page_requires_delivered_content_to_count_as_residual():
     case = _case("appendix", anchors=["附录 A", "功能点计数模板"])
     on = _variant(case, "both_off", "# 附录 A", [_block("附录 A 功能点计数模板")])

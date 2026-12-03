@@ -11,7 +11,7 @@ from pathlib import PurePosixPath
 
 from bs4 import BeautifulSoup
 
-from ..mineru_middle import _bbox
+from ..mineru_middle import _bbox, pdf_info_to_document
 from ..schema import Block, Page
 from .feature_eval import _iou
 from .feature_rubric import EDGE_TYPES, _coverage, _edge_value, _measure, _protection, _text
@@ -90,6 +90,51 @@ def _delivered_image(block: Block, variant: dict) -> bool:
     )
 
 
+def _table_continuation(block: dict) -> bool:
+    return block["type"] == "table" and any(
+        child["type"] == "table_body" and child.get("lines_deleted")
+        for child in block.get("blocks", [])
+    )
+
+
+def _continued_table_hits(case: dict, page: Page, variant: dict, visible: str) -> set[str]:
+    raw_pages = variant["raw_pages"]
+    raw_page = raw_pages[page.number]
+    blocks = raw_page.get("para_blocks", [])
+    if not blocks or not _table_continuation(blocks[0]) or page.blocks[0] not in _blocks(page, case):
+        return set()
+    placeholder = blocks[0]
+    sources = [
+        source
+        for source in raw_page.get("preproc_blocks", [])
+        if source["type"] == "table"
+        and source.get("index") == placeholder.get("index")
+        and source.get("bbox") == placeholder.get("bbox")
+    ]
+    if len(sources) != 1:
+        return set()
+    source_page = pdf_info_to_document(
+        [{**raw_page, "para_blocks": sources}], document_id=case["document_id"]
+    ).pages[0]
+    source_text = _payload_text(source_page.blocks[0])
+    for number in range(page.number - 1, 0, -1):
+        previous = raw_pages.get(number, {}).get("para_blocks", [])
+        if not previous or previous[-1]["type"] != "table":
+            break
+        if _table_continuation(previous[-1]):
+            if len(previous) == 1:
+                continue
+            break
+        merged_text = _payload_text(variant["pages"][number].blocks[-1])
+        if merged_text and merged_text in visible:
+            return {
+                anchor for anchor in case["anchors"]
+                if _text(anchor) in source_text and _text(anchor) in merged_text
+            }
+        break
+    return set()
+
+
 def _anchors(case: dict, page: Page | None, variant: dict) -> list[str]:
     payloads = [_payload_text(block) for block in _blocks(page, case)]
     if page is not None and case.get("bbox"):
@@ -101,11 +146,14 @@ def _anchors(case: dict, page: Page | None, variant: dict) -> list[str]:
         )
     page_text = "".join(payloads)
     visible, _, _ = _rendered(variant["markdown"])
-    return [
+    hits = {
         anchor
         for anchor in case["anchors"]
         if _text(anchor) in page_text and _text(anchor) in visible
-    ]
+    }
+    if case["feature"] == "appendix" and page is not None and len(hits) < len(case["anchors"]):
+        hits.update(_continued_table_hits(case, page, variant, visible))
+    return [anchor for anchor in case["anchors"] if anchor in hits]
 
 
 def _appendix_off(case: dict, page: Page | None, variant: dict) -> dict:
