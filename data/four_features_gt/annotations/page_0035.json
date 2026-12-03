@@ -1,0 +1,573 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_545b7a21",
+  "page": 35,
+  "annotator": "anonymous",
+  "revision": 1,
+  "updated_at": "2026-10-26T11:56:40+00:00",
+  "base_signature_at_write": "b6f24ac5011f5597",
+  "signature": "ad8a1f0c1e55ea53",
+  "chain_blocks": 12,
+  "annotated_blocks": 12,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p35.0004",
+      "at": "2026-10-26T11:56:40+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p35.0001",
+      "type": "header",
+      "text": "PDF-XChange Viewer\n\nClick to buy NOW\n\nwww.docu-track.com",
+      "bbox_image_px": [
+        0,
+        0,
+        203,
+        203
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        0.0,
+        0.0,
+        203.0,
+        203.0
+      ],
+      "bbox_normalized": [
+        0.0,
+        0.0,
+        0.12273277,
+        0.08682635
+      ]
+    },
+    {
+      "block_id": "candidate.block.p35.0002",
+      "type": "header",
+      "text": "PDF-XChange Viewer\n\nClick to buy NOW!\n\nwww.docu-track.com",
+      "bbox_image_px": [
+        1447,
+        2,
+        1652,
+        201
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1447.0,
+        2.0,
+        1652.0,
+        201.0
+      ],
+      "bbox_normalized": [
+        0.87484885,
+        0.00085543,
+        0.99879081,
+        0.08597092
+      ]
+    },
+    {
+      "block_id": "candidate.block.p35.0003",
+      "type": "header",
+      "text": "AQ 1017—2005",
+      "bbox_image_px": [
+        1269,
+        199,
+        1474,
+        231
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        1269.0,
+        199.0,
+        1474.0,
+        231.0
+      ],
+      "bbox_normalized": [
+        0.76723096,
+        0.08511548,
+        0.89117291,
+        0.0988024
+      ]
+    },
+    {
+      "block_id": "candidate.block.p35.0004",
+      "type": "title",
+      "text": "A.3 逆向反射系数",
+      "bbox_image_px": [
+        189,
+        295,
+        442,
+        330
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "level": 4,
+      "bbox_pdf_pt": [
+        189.0,
+        295.0,
+        442.0,
+        330.0
+      ],
+      "bbox_normalized": [
+        0.11426844,
+        0.12617622,
+        0.26723096,
+        0.14114628
+      ]
+    },
+    {
+      "block_id": "candidate.block.p35.0005",
+      "type": "text",
+      "text": "逆向反射系数（在平面反光材料的表面上）：该系数是在观察方向上，一种材料的反光强度（I）对垂直入射光照度（ $E_{1}$ ）和该反射面积（A）乘积之比。用符号 $R^{\\prime}$ 表示。",
+      "bbox_image_px": [
+        187,
+        337,
+        1477,
+        414
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        187.0,
+        337.0,
+        1477.0,
+        414.0
+      ],
+      "bbox_normalized": [
+        0.11305925,
+        0.14414029,
+        0.8929867,
+        0.17707442
+      ]
+    },
+    {
+      "block_id": "candidate.block.p35.0006",
+      "type": "formula",
+      "text": "$$R^{\\prime}=\\frac{I}{E_{1}\\times A}\\cdots\\tag{A.1}$$",
+      "bbox_image_px": [
+        695,
+        435,
+        1451,
+        498
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        695.0,
+        435.0,
+        1451.0,
+        498.0
+      ],
+      "bbox_normalized": [
+        0.42019347,
+        0.18605646,
+        0.87726723,
+        0.21300257
+      ]
+    },
+    {
+      "block_id": "candidate.block.p35.0007",
+      "type": "text",
+      "text": "逆向反射系数值是逆向反射材料的重要光学特性，其逆向反射系数最低值应符合表A.3（一级品）、表 A.4（二级品）的规定。",
+      "bbox_image_px": [
+        189,
+        519,
+        1477,
+        599
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        189.0,
+        519.0,
+        1477.0,
+        599.0
+      ],
+      "bbox_normalized": [
+        0.11426844,
+        0.2219846,
+        0.8929867,
+        0.25620188
+      ]
+    },
+    {
+      "block_id": "candidate.block.p35.0008",
+      "type": "table_caption",
+      "text": "表 A.3 逆向反射系数最低值（一级品）",
+      "bbox_image_px": [
+        587,
+        643,
+        1082,
+        680
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "parent_id": "candidate.block.p35.0009",
+      "bbox_pdf_pt": [
+        587.0,
+        643.0,
+        1082.0,
+        680.0
+      ],
+      "bbox_normalized": [
+        0.35489722,
+        0.27502139,
+        0.6541717,
+        0.29084688
+      ]
+    },
+    {
+      "block_id": "candidate.block.p35.0009",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>观察角</td><td>入射角</td><td>白</td><td>黄</td><td>红</td><td>绿</td><td>蓝</td></tr><tr><td rowspan=\"3\">12&#x27;</td><td>5°</td><td>250</td><td>170</td><td>35</td><td>20</td><td>20</td></tr><tr><td>30°</td><td>200</td><td>120</td><td>30</td><td>15</td><td>15</td></tr><tr><td>40°</td><td>110</td><td>70</td><td>15</td><td>6</td><td>8</td></tr><tr><td rowspan=\"3\">20&#x27;</td><td>5°</td><td>180</td><td>122</td><td>25</td><td>21</td><td>14</td></tr><tr><td>30°</td><td>100</td><td>67</td><td>14</td><td>11</td><td>7</td></tr><tr><td>40°</td><td>95</td><td>64</td><td>13</td><td>11</td><td>7</td></tr><tr><td rowspan=\"3\">2°</td><td>5°</td><td>5</td><td>3</td><td>0.8</td><td>0.6</td><td>0.2</td></tr><tr><td>30°</td><td>2.5</td><td>1.5</td><td>0.4</td><td>0.3</td><td>0.1</td></tr><tr><td>40°</td><td>1.5</td><td>1.0</td><td>0.3</td><td>0.2</td><td>0.06</td></tr></table>",
+      "bbox_image_px": [
+        194,
+        699,
+        1479,
+        1206
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "html": "<table border=\"1\"><tr><td>观察角</td><td>入射角</td><td>白</td><td>黄</td><td>红</td><td>绿</td><td>蓝</td></tr><tr><td rowspan=\"3\">12&#x27;</td><td>5°</td><td>250</td><td>170</td><td>35</td><td>20</td><td>20</td></tr><tr><td>30°</td><td>200</td><td>120</td><td>30</td><td>15</td><td>15</td></tr><tr><td>40°</td><td>110</td><td>70</td><td>15</td><td>6</td><td>8</td></tr><tr><td rowspan=\"3\">20&#x27;</td><td>5°</td><td>180</td><td>122</td><td>25</td><td>21</td><td>14</td></tr><tr><td>30°</td><td>100</td><td>67</td><td>14</td><td>11</td><td>7</td></tr><tr><td>40°</td><td>95</td><td>64</td><td>13</td><td>11</td><td>7</td></tr><tr><td rowspan=\"3\">2°</td><td>5°</td><td>5</td><td>3</td><td>0.8</td><td>0.6</td><td>0.2</td></tr><tr><td>30°</td><td>2.5</td><td>1.5</td><td>0.4</td><td>0.3</td><td>0.1</td></tr><tr><td>40°</td><td>1.5</td><td>1.0</td><td>0.3</td><td>0.2</td><td>0.06</td></tr></table>",
+      "bbox_pdf_pt": [
+        194.0,
+        699.0,
+        1479.0,
+        1206.0
+      ],
+      "bbox_normalized": [
+        0.11729141,
+        0.29897348,
+        0.89419589,
+        0.51582549
+      ]
+    },
+    {
+      "block_id": "candidate.block.p35.0010",
+      "type": "table_caption",
+      "text": "表 A.4 逆向反射系数最低值（二级品）",
+      "bbox_image_px": [
+        589,
+        1274,
+        1082,
+        1309
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "parent_id": "candidate.block.p35.0011",
+      "bbox_pdf_pt": [
+        589.0,
+        1274.0,
+        1082.0,
+        1309.0
+      ],
+      "bbox_normalized": [
+        0.35610641,
+        0.54491018,
+        0.6541717,
+        0.55988024
+      ]
+    },
+    {
+      "block_id": "candidate.block.p35.0011",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>观察角</td><td>入射角</td><td>白</td><td>黄</td><td>红</td><td>绿</td><td>蓝</td></tr><tr><td rowspan=\"3\">12&#x27;</td><td>5°</td><td>70</td><td>50</td><td>12</td><td>5.0</td><td>4.0</td></tr><tr><td>30°</td><td>50</td><td>35</td><td>10</td><td>3.0</td><td>3.0</td></tr><tr><td>40°</td><td>15</td><td>8.0</td><td>3.0</td><td>1.0</td><td>1.0</td></tr><tr><td rowspan=\"3\">20&#x27;</td><td>5°</td><td>50</td><td>35</td><td>10</td><td>7.0</td><td>2.0</td></tr><tr><td>30°</td><td>24</td><td>16</td><td>4.0</td><td>3.0</td><td>1.0</td></tr><tr><td>40°</td><td>9.0</td><td>6.0</td><td>1.8</td><td>1.2</td><td>0.4</td></tr><tr><td rowspan=\"3\">2°</td><td>5°</td><td>5.0</td><td>3.0</td><td>0.8</td><td>0.6</td><td>0.2</td></tr><tr><td>30°</td><td>2.5</td><td>1.5</td><td>0.4</td><td>0.3</td><td>0.1</td></tr><tr><td>40°</td><td>1.5</td><td>1.0</td><td>0.3</td><td>0.2</td><td>0.06</td></tr></table>",
+      "bbox_image_px": [
+        195,
+        1326,
+        1479,
+        1831
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "html": "<table border=\"1\"><tr><td>观察角</td><td>入射角</td><td>白</td><td>黄</td><td>红</td><td>绿</td><td>蓝</td></tr><tr><td rowspan=\"3\">12&#x27;</td><td>5°</td><td>70</td><td>50</td><td>12</td><td>5.0</td><td>4.0</td></tr><tr><td>30°</td><td>50</td><td>35</td><td>10</td><td>3.0</td><td>3.0</td></tr><tr><td>40°</td><td>15</td><td>8.0</td><td>3.0</td><td>1.0</td><td>1.0</td></tr><tr><td rowspan=\"3\">20&#x27;</td><td>5°</td><td>50</td><td>35</td><td>10</td><td>7.0</td><td>2.0</td></tr><tr><td>30°</td><td>24</td><td>16</td><td>4.0</td><td>3.0</td><td>1.0</td></tr><tr><td>40°</td><td>9.0</td><td>6.0</td><td>1.8</td><td>1.2</td><td>0.4</td></tr><tr><td rowspan=\"3\">2°</td><td>5°</td><td>5.0</td><td>3.0</td><td>0.8</td><td>0.6</td><td>0.2</td></tr><tr><td>30°</td><td>2.5</td><td>1.5</td><td>0.4</td><td>0.3</td><td>0.1</td></tr><tr><td>40°</td><td>1.5</td><td>1.0</td><td>0.3</td><td>0.2</td><td>0.06</td></tr></table>",
+      "bbox_pdf_pt": [
+        195.0,
+        1326.0,
+        1479.0,
+        1831.0
+      ],
+      "bbox_normalized": [
+        0.11789601,
+        0.56715141,
+        0.89419589,
+        0.78314799
+      ]
+    },
+    {
+      "block_id": "candidate.block.p35.0012",
+      "type": "page_number",
+      "text": "147",
+      "bbox_image_px": [
+        1416,
+        2167,
+        1459,
+        2195
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        1416.0,
+        2167.0,
+        1459.0,
+        2195.0
+      ],
+      "bbox_normalized": [
+        0.85610641,
+        0.92686056,
+        0.88210399,
+        0.93883661
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p35.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p35.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p35.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p35.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p35.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p35.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p35.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p35.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p35.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p35.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p35.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p35.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

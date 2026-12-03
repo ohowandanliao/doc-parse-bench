@@ -1,0 +1,578 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_545b7a21",
+  "page": 12,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-26T09:11:57+00:00",
+  "base_signature_at_write": "b1dd849932d3acf0",
+  "signature": "76c5892f50669224",
+  "chain_blocks": 12,
+  "annotated_blocks": 12,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p12.0006",
+      "at": "2026-10-26T09:11:38+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p12.0010",
+      "at": "2026-10-26T09:11:57+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p12.0001",
+      "type": "header",
+      "text": "PDF-XChange Viewer\n\nClick to buy NOW\n\nwww.docu-track.com",
+      "bbox_image_px": [
+        0,
+        0,
+        203,
+        203
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        0.0,
+        0.0,
+        203.0,
+        203.0
+      ],
+      "bbox_normalized": [
+        0.0,
+        0.0,
+        0.12273277,
+        0.08682635
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0002",
+      "type": "header",
+      "text": "AQ 1017—2005",
+      "bbox_image_px": [
+        154,
+        196,
+        364,
+        231
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        154.0,
+        196.0,
+        364.0,
+        231.0
+      ],
+      "bbox_normalized": [
+        0.09310762,
+        0.08383234,
+        0.22007255,
+        0.0988024
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0003",
+      "type": "header",
+      "text": "PDF-XChange Viewer\n\nClick to buy NOW!\n\nwww.docu-track.com",
+      "bbox_image_px": [
+        1447,
+        0,
+        1652,
+        203
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        1447.0,
+        0.0,
+        1652.0,
+        203.0
+      ],
+      "bbox_normalized": [
+        0.87484885,
+        0.0,
+        0.99879081,
+        0.08682635
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0004",
+      "type": "text",
+      "text": "5.3 警告标志的基本尺寸应根据最大观察距离确定，按表 3 选取。",
+      "bbox_image_px": [
+        154,
+        288,
+        968,
+        327
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        154.0,
+        288.0,
+        968.0,
+        327.0
+      ],
+      "bbox_normalized": [
+        0.09310762,
+        0.12318221,
+        0.58524788,
+        0.13986313
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0005",
+      "type": "table_caption",
+      "text": "表 3 警告标志尺寸与最大观察距离的关系",
+      "bbox_image_px": [
+        534,
+        390,
+        1062,
+        428
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "parent_id": "candidate.block.p12.0006",
+      "bbox_pdf_pt": [
+        534.0,
+        390.0,
+        1062.0,
+        428.0
+      ],
+      "bbox_normalized": [
+        0.32285369,
+        0.16680924,
+        0.64207981,
+        0.18306245
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0006",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>种类</td><td colspan=\"2\">逆向反射标志</td></tr><tr><td>最大观察距离/m</td><td>10</td><td>15</td></tr><tr><td>三角形边长a/mm</td><td>340</td><td>510</td></tr><tr><td>黑边宽度b/mm</td><td>30</td><td>30</td></tr><tr><td>黑边圆角半径R/mm</td><td>17</td><td>26</td></tr><tr><td>黄边宽度e/mm</td><td>5</td><td>7</td></tr></table>",
+      "bbox_image_px": [
+        157,
+        442,
+        1437,
+        956
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "html": "<table border=\"1\"><tr><td>种类</td><td colspan=\"2\">逆向反射标志</td></tr><tr><td>最大观察距离/m</td><td>10</td><td>15</td></tr><tr><td>三角形边长a/mm</td><td>340</td><td>510</td></tr><tr><td>黑边宽度b/mm</td><td>30</td><td>30</td></tr><tr><td>黑边圆角半径R/mm</td><td>17</td><td>26</td></tr><tr><td>黄边宽度e/mm</td><td>5</td><td>7</td></tr></table>",
+      "bbox_pdf_pt": [
+        157.0,
+        442.0,
+        1437.0,
+        956.0
+      ],
+      "bbox_normalized": [
+        0.0949214,
+        0.18905047,
+        0.8688029,
+        0.40889649
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0007",
+      "type": "text",
+      "text": "5.4 警告标志的种类及设置地点。",
+      "bbox_image_px": [
+        155,
+        1024,
+        584,
+        1059
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        155.0,
+        1024.0,
+        584.0,
+        1059.0
+      ],
+      "bbox_normalized": [
+        0.09371221,
+        0.43798118,
+        0.35308343,
+        0.45295124
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0008",
+      "type": "text",
+      "text": "警告标志的种类、名称、设置地点见表4。",
+      "bbox_image_px": [
+        212,
+        1066,
+        751,
+        1104
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        212.0,
+        1066.0,
+        751.0,
+        1104.0
+      ],
+      "bbox_normalized": [
+        0.12817412,
+        0.45594525,
+        0.45405079,
+        0.47219846
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0009",
+      "type": "table_caption",
+      "text": "表 4 警告标志的种类、名称及设置地点",
+      "bbox_image_px": [
+        549,
+        1176,
+        1047,
+        1213
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "parent_id": "candidate.block.p12.0010",
+      "bbox_pdf_pt": [
+        549.0,
+        1176.0,
+        1047.0,
+        1213.0
+      ],
+      "bbox_normalized": [
+        0.33192261,
+        0.50299401,
+        0.63301088,
+        0.5188195
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0010",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>编号</td><td>符号</td><td>名称</td><td>设置地点</td><td>说明</td></tr><tr><td>4-1</td><td></td><td>注意安全</td><td>提醒人们注意安全的场所及设备安置的地方</td><td>引用GB 2894</td></tr></table>",
+      "bbox_image_px": [
+        162,
+        1225,
+        1439,
+        1882
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "html": "<table border=\"1\"><tr><td>编号</td><td>符号</td><td>名称</td><td>设置地点</td><td>说明</td></tr><tr><td>4-1</td><td></td><td>注意安全</td><td>提醒人们注意安全的场所及设备安置的地方</td><td>引用GB 2894</td></tr></table>",
+      "bbox_pdf_pt": [
+        162.0,
+        1225.0,
+        1439.0,
+        1882.0
+      ],
+      "bbox_normalized": [
+        0.09794438,
+        0.5239521,
+        0.87001209,
+        0.80496151
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0011",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        380,
+        1422,
+        777,
+        1777
+      ],
+      "source_refs": [],
+      "reading_order": 10,
+      "bbox_pdf_pt": [
+        380.0,
+        1422.0,
+        777.0,
+        1777.0
+      ],
+      "bbox_normalized": [
+        0.22974607,
+        0.60821215,
+        0.46977025,
+        0.76005133
+      ]
+    },
+    {
+      "block_id": "candidate.block.p12.0012",
+      "type": "page_number",
+      "text": "124",
+      "bbox_image_px": [
+        179,
+        2167,
+        220,
+        2193
+      ],
+      "source_refs": [],
+      "reading_order": 11,
+      "bbox_pdf_pt": [
+        179.0,
+        2167.0,
+        220.0,
+        2193.0
+      ],
+      "bbox_normalized": [
+        0.10822249,
+        0.92686056,
+        0.13301088,
+        0.93798118
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p12.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0011": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p12.0012": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

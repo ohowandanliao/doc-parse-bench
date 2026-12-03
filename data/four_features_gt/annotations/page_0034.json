@@ -1,0 +1,494 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_545b7a21",
+  "page": 34,
+  "annotator": "anonymous",
+  "revision": 2,
+  "updated_at": "2026-10-27T11:20:15+00:00",
+  "base_signature_at_write": "772dc2a9a8b7ea1b",
+  "signature": "1a1734c531ea0b3d",
+  "chain_blocks": 10,
+  "annotated_blocks": 10,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p34.0006",
+      "at": "2026-10-26T11:56:33+00:00",
+      "fields": [
+        "level"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p34.0004",
+      "at": "2026-10-27T11:20:15+00:00",
+      "fields": [
+        "order 4→5"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p34.0001",
+      "type": "header",
+      "text": "PDF-XChange Viewer\n\nClick to buy NOW\n\nwww.docu-track.com",
+      "bbox_image_px": [
+        0,
+        0,
+        203,
+        203
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        0.0,
+        0.0,
+        203.0,
+        203.0
+      ],
+      "bbox_normalized": [
+        0.0,
+        0.0,
+        0.12273277,
+        0.08682635
+      ]
+    },
+    {
+      "block_id": "candidate.block.p34.0002",
+      "type": "header",
+      "text": "PDF-XChange Viewer\n\nClick to buy NOW!\n\nwww.docu-track.com",
+      "bbox_image_px": [
+        1447,
+        2,
+        1652,
+        203
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1447.0,
+        2.0,
+        1652.0,
+        203.0
+      ],
+      "bbox_normalized": [
+        0.87484885,
+        0.00085543,
+        0.99879081,
+        0.08682635
+      ]
+    },
+    {
+      "block_id": "candidate.block.p34.0003",
+      "type": "header",
+      "text": "AQ 1017—2005",
+      "bbox_image_px": [
+        159,
+        201,
+        366,
+        234
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        159.0,
+        201.0,
+        366.0,
+        234.0
+      ],
+      "bbox_normalized": [
+        0.09613059,
+        0.08597092,
+        0.22128174,
+        0.10008554
+      ]
+    },
+    {
+      "block_id": "candidate.block.p34.0005",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        228,
+        260,
+        1343,
+        1499
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "bbox_pdf_pt": [
+        228.0,
+        260.0,
+        1343.0,
+        1499.0
+      ],
+      "bbox_normalized": [
+        0.13784764,
+        0.11120616,
+        0.81197098,
+        0.64114628
+      ]
+    },
+    {
+      "block_id": "candidate.block.p34.0004",
+      "type": "image_caption",
+      "text": "图 A.1 色品图",
+      "bbox_image_px": [
+        698,
+        1510,
+        893,
+        1545
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "parent_id": "candidate.block.p34.0005",
+      "bbox_pdf_pt": [
+        698.0,
+        1510.0,
+        893.0,
+        1545.0
+      ],
+      "bbox_normalized": [
+        0.42200726,
+        0.64585115,
+        0.53990326,
+        0.66082121
+      ]
+    },
+    {
+      "block_id": "candidate.block.p34.0006",
+      "type": "title",
+      "text": "A.2 光反射比",
+      "bbox_image_px": [
+        152,
+        1573,
+        347,
+        1609
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "level": 4,
+      "bbox_pdf_pt": [
+        152.0,
+        1573.0,
+        347.0,
+        1609.0
+      ],
+      "bbox_normalized": [
+        0.09189843,
+        0.67279726,
+        0.20979444,
+        0.68819504
+      ]
+    },
+    {
+      "block_id": "candidate.block.p34.0007",
+      "type": "text",
+      "text": "安全标志逆向反射物各种颜色的光反射比范围应符合表 A.2 的规定。",
+      "bbox_image_px": [
+        207,
+        1618,
+        1034,
+        1658
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        207.0,
+        1618.0,
+        1034.0,
+        1658.0
+      ],
+      "bbox_normalized": [
+        0.12515115,
+        0.69204448,
+        0.62515115,
+        0.70915312
+      ]
+    },
+    {
+      "block_id": "candidate.block.p34.0008",
+      "type": "table_caption",
+      "text": "表 A.2 光反射比",
+      "bbox_image_px": [
+        685,
+        1679,
+        911,
+        1714
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "parent_id": "candidate.block.p34.0009",
+      "bbox_pdf_pt": [
+        685.0,
+        1679.0,
+        911.0,
+        1714.0
+      ],
+      "bbox_normalized": [
+        0.41414752,
+        0.71813516,
+        0.55078597,
+        0.73310522
+      ]
+    },
+    {
+      "block_id": "candidate.block.p34.0009",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>颜色</td><td>逆向反射物的光反射比/%</td></tr><tr><td>红</td><td>&gt;5</td></tr><tr><td>黄</td><td>&gt;27</td></tr><tr><td>绿</td><td>&gt;4</td></tr><tr><td>蓝</td><td>&gt;1</td></tr><tr><td>白</td><td>&gt;35</td></tr><tr><td>黑</td><td></td></tr></table>",
+      "bbox_image_px": [
+        155,
+        1730,
+        1431,
+        2088
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "html": "<table border=\"1\"><tr><td>颜色</td><td>逆向反射物的光反射比/%</td></tr><tr><td>红</td><td>&gt;5</td></tr><tr><td>黄</td><td>&gt;27</td></tr><tr><td>绿</td><td>&gt;4</td></tr><tr><td>蓝</td><td>&gt;1</td></tr><tr><td>白</td><td>&gt;35</td></tr><tr><td>黑</td><td></td></tr></table>",
+      "bbox_pdf_pt": [
+        155.0,
+        1730.0,
+        1431.0,
+        2088.0
+      ],
+      "bbox_normalized": [
+        0.09371221,
+        0.73994867,
+        0.86517533,
+        0.893071
+      ]
+    },
+    {
+      "block_id": "candidate.block.p34.0010",
+      "type": "page_number",
+      "text": "146",
+      "bbox_image_px": [
+        172,
+        2172,
+        212,
+        2195
+      ],
+      "source_refs": [],
+      "reading_order": 9,
+      "bbox_pdf_pt": [
+        172.0,
+        2172.0,
+        212.0,
+        2195.0
+      ],
+      "bbox_normalized": [
+        0.10399033,
+        0.92899914,
+        0.12817412,
+        0.93883661
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p34.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p34.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p34.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p34.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p34.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p34.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "level": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p34.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p34.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p34.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p34.0010": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

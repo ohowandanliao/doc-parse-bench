@@ -1,0 +1,456 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_545b7a21",
+  "page": 13,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-10-26T09:12:28+00:00",
+  "base_signature_at_write": "88a535cb40eead89",
+  "signature": "08d38529489504b5",
+  "chain_blocks": 9,
+  "annotated_blocks": 9,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p13.0005",
+      "at": "2026-10-26T09:12:20+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p13.0005",
+      "at": "2026-10-26T09:12:20+00:00",
+      "fields": [
+        "cross_page_table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p13.0005",
+      "at": "2026-10-26T09:12:28+00:00",
+      "fields": [
+        "cross_page_table"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p13.0001",
+      "type": "header",
+      "text": "PDF-XChange Viewer\n\nClick to buy NOW!\n\nwww.docu-track.com",
+      "bbox_image_px": [
+        0,
+        0,
+        203,
+        203
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        0.0,
+        0.0,
+        203.0,
+        203.0
+      ],
+      "bbox_normalized": [
+        0.0,
+        0.0,
+        0.12273277,
+        0.08682635
+      ]
+    },
+    {
+      "block_id": "candidate.block.p13.0002",
+      "type": "header",
+      "text": "PDF-XChange Viewer\n\nClick to buy NOW!\n\nwww.docu-track.com",
+      "bbox_image_px": [
+        1447,
+        2,
+        1652,
+        201
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "bbox_pdf_pt": [
+        1447.0,
+        2.0,
+        1652.0,
+        201.0
+      ],
+      "bbox_normalized": [
+        0.87484885,
+        0.00085543,
+        0.99879081,
+        0.08597092
+      ]
+    },
+    {
+      "block_id": "candidate.block.p13.0003",
+      "type": "header",
+      "text": "AQ 1017—2005",
+      "bbox_image_px": [
+        1295,
+        196,
+        1502,
+        231
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        1295.0,
+        196.0,
+        1502.0,
+        231.0
+      ],
+      "bbox_normalized": [
+        0.78295042,
+        0.08383234,
+        0.90810157,
+        0.0988024
+      ]
+    },
+    {
+      "block_id": "candidate.block.p13.0004",
+      "type": "table_caption",
+      "text": "表 4 (续)",
+      "bbox_image_px": [
+        796,
+        292,
+        918,
+        330
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "parent_id": "candidate.block.p13.0005",
+      "bbox_pdf_pt": [
+        796.0,
+        292.0,
+        918.0,
+        330.0
+      ],
+      "bbox_normalized": [
+        0.48125756,
+        0.12489307,
+        0.55501814,
+        0.14114628
+      ]
+    },
+    {
+      "block_id": "candidate.block.p13.0005",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>编号</td><td>符号</td><td>名称</td><td>设置地点</td><td>说明</td></tr><tr><td>4-2</td><td></td><td>当心瓦斯</td><td>井下瓦斯集聚地段、官巷口、瓦斯抽放地点、巷道冒高处</td><td>引用GB 2894</td></tr><tr><td>4-3</td><td></td><td>当心冒顶</td><td>井下冒顶危险区、巷道维修地段</td><td>引用GB 2894</td></tr><tr><td>4-4</td><td></td><td>当心火灾</td><td>井下仓库、爆炸材料库、油库、带式输送机、充电室和有发火预兆的地点</td><td>引用GB 2894</td></tr></table>",
+      "bbox_image_px": [
+        217,
+        344,
+        1505,
+        2083
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "html": "<table border=\"1\"><tr><td>编号</td><td>符号</td><td>名称</td><td>设置地点</td><td>说明</td></tr><tr><td>4-2</td><td></td><td>当心瓦斯</td><td>井下瓦斯集聚地段、官巷口、瓦斯抽放地点、巷道冒高处</td><td>引用GB 2894</td></tr><tr><td>4-3</td><td></td><td>当心冒顶</td><td>井下冒顶危险区、巷道维修地段</td><td>引用GB 2894</td></tr><tr><td>4-4</td><td></td><td>当心火灾</td><td>井下仓库、爆炸材料库、油库、带式输送机、充电室和有发火预兆的地点</td><td>引用GB 2894</td></tr></table>",
+      "cross_page_table": {
+        "continues_block_id": "candidate.block.p12.0010",
+        "status": "PASS",
+        "method": "manual_annotation_link"
+      },
+      "bbox_pdf_pt": [
+        217.0,
+        344.0,
+        1505.0,
+        2083.0
+      ],
+      "bbox_normalized": [
+        0.1311971,
+        0.1471343,
+        0.90991536,
+        0.89093242
+      ]
+    },
+    {
+      "block_id": "candidate.block.p13.0006",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        443,
+        538,
+        844,
+        900
+      ],
+      "source_refs": [],
+      "reading_order": 5,
+      "bbox_pdf_pt": [
+        443.0,
+        538.0,
+        844.0,
+        900.0
+      ],
+      "bbox_normalized": [
+        0.26783555,
+        0.23011121,
+        0.51027811,
+        0.3849444
+      ]
+    },
+    {
+      "block_id": "candidate.block.p13.0007",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        443,
+        1094,
+        844,
+        1450
+      ],
+      "source_refs": [],
+      "reading_order": 6,
+      "bbox_pdf_pt": [
+        443.0,
+        1094.0,
+        844.0,
+        1450.0
+      ],
+      "bbox_normalized": [
+        0.26783555,
+        0.4679213,
+        0.51027811,
+        0.6201882
+      ]
+    },
+    {
+      "block_id": "candidate.block.p13.0008",
+      "type": "image",
+      "text": "",
+      "bbox_image_px": [
+        443,
+        1632,
+        835,
+        1987
+      ],
+      "source_refs": [],
+      "reading_order": 7,
+      "bbox_pdf_pt": [
+        443.0,
+        1632.0,
+        835.0,
+        1987.0
+      ],
+      "bbox_normalized": [
+        0.26783555,
+        0.69803251,
+        0.50483676,
+        0.84987169
+      ]
+    },
+    {
+      "block_id": "candidate.block.p13.0009",
+      "type": "page_number",
+      "text": "125",
+      "bbox_image_px": [
+        1447,
+        2177,
+        1489,
+        2205
+      ],
+      "source_refs": [],
+      "reading_order": 8,
+      "bbox_pdf_pt": [
+        1447.0,
+        2177.0,
+        1489.0,
+        2205.0
+      ],
+      "bbox_normalized": [
+        0.87484885,
+        0.93113772,
+        0.90024184,
+        0.94311377
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p13.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p13.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p13.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p13.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p13.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p13.0006": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p13.0007": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p13.0008": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p13.0009": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}

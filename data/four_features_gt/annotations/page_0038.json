@@ -1,0 +1,284 @@
+{
+  "schema_version": "ocr-agent.page-annotations.v1",
+  "batch": "badcase",
+  "sample_id": "rd_567fbc16",
+  "page": 38,
+  "annotator": "anonymous",
+  "revision": 3,
+  "updated_at": "2026-10-24T07:20:53+00:00",
+  "base_signature_at_write": "f4d58a95805bd0df",
+  "signature": "7f7002b249eb36e3",
+  "chain_blocks": 5,
+  "annotated_blocks": 5,
+  "operations": [
+    {
+      "op_id": "op.00001",
+      "kind": "move",
+      "block_id": "candidate.block.p38.0005",
+      "at": "2026-10-24T07:20:38+00:00",
+      "fields": [
+        "order 5→2"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "retype",
+      "block_id": "candidate.block.p38.0002",
+      "at": "2026-10-24T07:20:42+00:00",
+      "fields": [
+        "type",
+        "table_caption→text"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    },
+    {
+      "op_id": "op.00001",
+      "kind": "update",
+      "block_id": "candidate.block.p38.0003",
+      "at": "2026-10-24T07:20:53+00:00",
+      "fields": [
+        "html"
+      ],
+      "note": "",
+      "annotator": "anonymous"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "candidate.block.p38.0001",
+      "type": "header",
+      "text": "INNER MONGOLIA YILI INDUSTRIAL GROUP CO.,LTD.",
+      "bbox_image_px": [
+        78,
+        29,
+        794,
+        62
+      ],
+      "source_refs": [],
+      "reading_order": 0,
+      "bbox_pdf_pt": [
+        78.0,
+        29.0,
+        794.0,
+        62.0
+      ],
+      "bbox_normalized": [
+        0.04588235,
+        0.01318182,
+        0.46705882,
+        0.02818182
+      ]
+    },
+    {
+      "block_id": "candidate.block.p38.0005",
+      "type": "table_caption",
+      "text": "现金流量表",
+      "bbox_image_px": [
+        634,
+        90,
+        879,
+        145
+      ],
+      "source_refs": [],
+      "reading_order": 1,
+      "parent_id": "candidate.block.p38.0003",
+      "bbox_pdf_pt": [
+        634.0,
+        90.0,
+        879.0,
+        145.0
+      ],
+      "bbox_normalized": [
+        0.37294118,
+        0.04090909,
+        0.51705882,
+        0.06590909
+      ]
+    },
+    {
+      "block_id": "candidate.block.p38.0002",
+      "type": "text",
+      "text": "单位：（人民币）元",
+      "bbox_image_px": [
+        1192,
+        189,
+        1501,
+        229
+      ],
+      "source_refs": [],
+      "reading_order": 2,
+      "bbox_pdf_pt": [
+        1192.0,
+        189.0,
+        1501.0,
+        229.0
+      ],
+      "bbox_normalized": [
+        0.70117647,
+        0.08590909,
+        0.88294118,
+        0.10409091
+      ]
+    },
+    {
+      "block_id": "candidate.block.p38.0003",
+      "type": "table",
+      "text": "<table border=\"1\"><tr><td>项目</td><td>合并</td><td>母公司</td></tr><tr><td>八、现金及现金等价物净增加情况:</td><td></td><td></td></tr><tr><td>货币资金的期末余额</td><td>242,305,909.74</td><td>235,456,376.07</td></tr><tr><td>减:货币资金的期初余额</td><td>403,505,947.67</td><td>396,183,937.19</td></tr><tr><td>现金等价物的期末余额</td><td></td><td></td></tr><tr><td>减:现金等价物的期初余额</td><td></td><td></td></tr><tr><td>现金及现金等价物净增加额</td><td>-161,200,037.93</td><td>-160,727,561.12</td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td colspan=\"3\"></td></tr><tr><td colspan=\"3\">备注:</td></tr></table>",
+      "bbox_image_px": [
+        26,
+        244,
+        1673,
+        2090
+      ],
+      "source_refs": [],
+      "reading_order": 3,
+      "html": "<!-- rd_567fbc16 p38 -->\n<!-- 表: 现金流量表 单位:人民币元 -->\n<table border=\"1\">\n<tr><td>项　目</td><td>合并</td><td>母公司</td></tr>\n<tr><td>八、现金及现金等价物净增加情况：</td><td></td><td></td></tr>\n<tr><td>货币资金的期末余额</td><td>242,305,909.74</td><td>235,456,376.07</td></tr>\n<tr><td>减：货币资金的期初余额</td><td>403,505,947.67</td><td>396,183,937.19</td></tr>\n<tr><td>现金等价物的期末余额</td><td></td><td></td></tr>\n<tr><td>减：现金等价物的期初余额</td><td></td><td></td></tr>\n<tr><td>现金及现金等价物净增加额</td><td>-161,200,037.93</td><td>-160,727,561.12</td></tr>\n<tr><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td></tr>\n<tr><td></td><td></td><td></td></tr>\n<tr><td colspan=\"3\"></td></tr>\n<tr><td colspan=\"3\">备　注：</td></tr>\n</table>\n",
+      "bbox_pdf_pt": [
+        26.0,
+        244.0,
+        1673.0,
+        2090.0
+      ],
+      "bbox_normalized": [
+        0.01529412,
+        0.11090909,
+        0.98411765,
+        0.95
+      ]
+    },
+    {
+      "block_id": "candidate.block.p38.0004",
+      "type": "page_number",
+      "text": "[38]",
+      "bbox_image_px": [
+        819,
+        2147,
+        870,
+        2180
+      ],
+      "source_refs": [],
+      "reading_order": 4,
+      "bbox_pdf_pt": [
+        819.0,
+        2147.0,
+        870.0,
+        2180.0
+      ],
+      "bbox_normalized": [
+        0.48176471,
+        0.97590909,
+        0.51176471,
+        0.99090909
+      ]
+    }
+  ],
+  "field_reviews": {
+    "blocks": {
+      "candidate.block.p38.0001": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p38.0005": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "parent_id": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p38.0002": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p38.0003": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "html": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      },
+      "candidate.block.p38.0004": {
+        "type": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "bbox": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        },
+        "text": {
+          "status": "PASS",
+          "method": "manual_annotation",
+          "evidence_refs": []
+        }
+      }
+    }
+  },
+  "revision_validation": {
+    "checked": true,
+    "error_count": 0,
+    "review_count": 0,
+    "unresolved_field_count": 0,
+    "errors": []
+  }
+}
