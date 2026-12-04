@@ -228,7 +228,33 @@ def test_merged_seals_receive_only_their_own_numbered_text():
     assert all(row["status"] == "missing" for row in rows.values())
 
 
-def test_shared_image_without_a_table_is_a_missing_chart_delivery():
+def test_rendered_table_still_delivers_text_when_its_qr_asset_changes():
+    case = {
+        "id": "label",
+        "page": 1,
+        "feature": "image",
+        "sub_type": "text_image",
+        "bbox": [0.1, 0.1, 0.9, 0.5],
+        "text_anchors": [{"text": "A001018635"}],
+    }
+    html = '<table><tr><td>A001018635</td><td><img src="qr.jpg"></td></tr></table>'
+    block = Block(
+        "label-table",
+        "table",
+        bbox=case["bbox"],
+        metadata={"nested_blocks": [{"type": "table_body", "spans": [{"html": html}]}]},
+    )
+    variant = {
+        "markdown": html.replace("qr.jpg", "data:image/png;base64,YQ=="),
+        "pages": {1: Page(1, [block])},
+        "meta": {"assets": [], "source": {"capture_sha256": "capture"}},
+    }
+    assert _observe_visual([case], variant)["label"]["status"] == "usable"
+    variant["markdown"] = html.replace("A001018635", "A001018636")
+    assert _observe_visual([case], variant)["label"]["reason"] == "final_content_attribution"
+
+
+def test_merged_image_verifies_preservation_but_does_not_deliver_a_chart_table():
     left = {
         "id": "left",
         "page": 1,
@@ -260,6 +286,13 @@ def test_shared_image_without_a_table_is_a_missing_chart_delivery():
     }
     rows = _observe_visual([left, right], variant)
     assert all(row["status"] == "missing" and row["printed"]["fn"] == 1 for row in rows.values())
+    assert _observe_visual([left], variant)["left"]["status"] == "missing"
+
+    photo = left | {"feature": "image", "sub_type": "natural_image"}
+    assert _observe_visual([photo], variant)["left"]["status"] == "usable"
+    photo["text_anchors"] = [{"text": "Printed"}]
+    assert _observe_visual([photo], variant)["left"]["status"] == "pending"
+
     span["content"] = "| Category | Count |\n| --- | --- |\n| Yes | 1 |"
     variant["markdown"] += f"\n\n{span['content']}"
     assert all(

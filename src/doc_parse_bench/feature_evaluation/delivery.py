@@ -7,6 +7,8 @@ from hashlib import sha256 as digest
 from math import isclose
 from zipfile import ZipFile
 
+from bs4 import BeautifulSoup
+
 from ..io import fresh_directory, read_json, sha256, write_json
 from ..mineru_middle import pdf_info_to_document
 from .delivery_charts import chart_label_matches, observe_chart, summarize_chart
@@ -164,6 +166,16 @@ def _best_owner(block, cases, fragments, merged_sources):
     return case_id
 
 
+def _table_signature(table):
+    return tuple(
+        tuple(
+            visual.visible_text(cell.get_text())
+            for cell in row.find_all(["td", "th"], recursive=False)
+        )
+        for row in table.find_all("tr")
+    )
+
+
 def _observe_visual(cases, variant):
     decoded = variant["markdown"]
     assets = {asset["key"]: asset["sha256"] for asset in variant["meta"]["assets"]}
@@ -171,7 +183,9 @@ def _observe_visual(cases, variant):
         digest(base64.b64decode(match.group().partition(",")[2])).hexdigest()
         for match in IMAGE_DATA.finditer(decoded)
     }
-    normalized = visual.visible_text(IMAGE_DATA.sub("", decoded))
+    markdown = IMAGE_DATA.sub("", decoded)
+    normalized = visual.visible_text(markdown)
+    delivered_tables = None
     candidates = {}
     source_blocks = {}
     possible_owners = defaultdict(list)
@@ -196,6 +210,18 @@ def _observe_visual(cases, variant):
             for text in fragments
             if (visible := visual.visible_text(text)) and visible in normalized
         ]
+        if block.type == "table" and not verified:
+            for fragment in fragments:
+                table = BeautifulSoup(fragment, "html.parser").find("table")
+                if table is None:
+                    continue
+                if delivered_tables is None:
+                    delivered_tables = defaultdict(list)
+                    for delivered in BeautifulSoup(markdown, "html.parser").find_all("table"):
+                        delivered_tables[_table_signature(delivered)].append(delivered)
+                matching = delivered_tables.get(_table_signature(table), [])
+                if len(matching) == 1:
+                    verified.append(str(matching[0]))
         owners = possible_owners[block.id]
         enclosed = {
             case["id"]
@@ -236,25 +262,32 @@ def _observe_visual(cases, variant):
                 payloads.extend(verified)
             elif verified:
                 payloads.append("\n".join(verified))
-        shared_image_only = (
-            case["feature"] == "chart"
-            and not assigned
+        merged_image_only = (
+            not assigned
             and len(blocks) == 1
-            and len(possible_owners[blocks[0].id]) > 1
             and blocks[0].type == "image"
             and _inside(case["bbox"], blocks[0].bbox)
             and not has_body[blocks[0].id]
             and image_available[blocks[0].id]
         )
-        if blocks and not assigned and not shared_image_only:
+        photo_preserved = (
+            merged_image_only
+            and case.get("sub_type") == "natural_image"
+            and not case.get("text_anchors", case.get("fields", []))
+            and not case.get("relations")
+        )
+        chart_without_table = merged_image_only and case["feature"] == "chart"
+        if blocks and not assigned and not (photo_preserved or chart_without_table):
             row = {"status": "pending", "reason": "source_attribution"}
         elif assigned and not payloads and not available:
             row = {"status": "pending", "reason": "final_content_attribution"}
         elif case["feature"] == "image":
-            row = observe_image(case, payloads, available, subtypes)
+            row = observe_image(case, payloads, available or photo_preserved, subtypes)
+            if photo_preserved:
+                row["reason"] = "embedded_merged_image"
         else:
             row = observe_chart(case, list(dict.fromkeys(payloads)))
-            if shared_image_only:
+            if chart_without_table:
                 row["reason"] = "merged_image_without_table"
         if case["feature"] == "image":
             row["expected_subtype"] = case["sub_type"]
