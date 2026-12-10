@@ -21,6 +21,8 @@ docbench run configs/standard.yaml
 
 `run` 仍生成含历史页面 title 的 AgentBuilder 榜；完整文档 TitleTree-v2 通过 `docbench rescore-agentbuilder --inputs /path/to/frozen-inputs.json --output /path/to/new-output` 单独计算，输入契约见 [v2 使用说明](docs/agentbuilder-v2.md)。
 
+正式 AgentBuilder-v2 评测中，P2T / MinerU 3.x 推理要保留同批原始 `middle_json`（含 `preproc_blocks`）；评分入口自动恢复原页续表。其他模型从原生分页结果导出，不依赖 P2T。没有可校验原页清单的 Markdown 不进入新评测。
+
 ## 三个榜与图表专项
 
 | 榜单 | 定义 |

@@ -11,6 +11,7 @@ from doc_parse_bench.heading import (
 )
 from doc_parse_bench.io import read_json, write_json
 from doc_parse_bench.metrics import agentbuilder_v2_score
+from doc_parse_bench.provenance import page_projection_manifest
 
 
 def test_commonmark_headings_ignore_code_html_and_display_math():
@@ -105,6 +106,39 @@ def test_real_heading_named_root_is_not_an_anchor_and_unicode_is_normalized():
     assert compute_title_tree_score("# café", "# cafe\u0301")["title_tree_v2"] == 1
 
 
+def test_gt_retains_an_empty_title_and_its_child():
+    sample = {
+        "layout_dets": [
+            {"anno_id": "blank", "category_type": "title", "text": "", "order": 1},
+            {"anno_id": "child", "category_type": "title", "text": "Child", "order": 2},
+        ],
+        "extra": {
+            "relation": [
+                {
+                    "relation_type": "parent_son",
+                    "source_anno_id": "root",
+                    "target_anno_id": "blank",
+                },
+                {
+                    "relation_type": "parent_son",
+                    "source_anno_id": "blank",
+                    "target_anno_id": "child",
+                },
+            ]
+        },
+    }
+    gold = gt_heading_tree(sample)
+    match = compare_heading_trees(gold, markdown_heading_tree("#\n## Child"))
+    assert match["title_tree_v2"] == 1
+    missing = compare_heading_trees(gold, markdown_heading_tree("# Child"))
+    assert missing["tree_distance"] == 1
+    assert missing["title_tree_v2"] == 0.5
+
+    del sample["layout_dets"][0]["text"]
+    with pytest.raises(ValueError, match="GT 标题缺少字符串 text：blank"):
+        gt_heading_tree(sample)
+
+
 def test_agentbuilder_v2_requires_fixed_components_and_correct_source():
     metrics = {
         "text_accuracy": 0.9,
@@ -143,7 +177,13 @@ def test_rescore_evaluates_prepared_predictions_with_optional_mineru_raw(
             {
                 "page_info": {"image_path": "doc.pdf"},
                 "layout_dets": [
-                    {"anno_id": "title", "category_type": "title", "text": "Full title", "order": 1}
+                    {
+                        "anno_id": "title",
+                        "category_type": "title",
+                        "text": "Full title",
+                        "order": 1,
+                    },
+                    {"anno_id": "blank", "category_type": "title", "text": "", "order": 2},
                 ],
                 "extra": {
                     "relation": [
@@ -151,7 +191,12 @@ def test_rescore_evaluates_prepared_predictions_with_optional_mineru_raw(
                             "source_anno_id": "root",
                             "target_anno_id": "title",
                             "relation_type": "parent_son",
-                        }
+                        },
+                        {
+                            "relation_type": "parent_son",
+                            "source_anno_id": "title",
+                            "target_anno_id": "blank",
+                        },
                     ]
                 },
             }
@@ -167,9 +212,16 @@ def test_rescore_evaluates_prepared_predictions_with_optional_mineru_raw(
         (omni / "doc__p0001.md").write_text(text, encoding="utf-8")
         mp = directory / "MPDocBench"
         mp.mkdir()
-        (mp / "doc.md").write_text("# Full title", encoding="utf-8")
+        (mp / "doc.md").write_text("# Full title\n##", encoding="utf-8")
 
     make_predictions(tmp_path / "ovis", "Original page")
+    write_json(
+        tmp_path / "ovis/manifest.json",
+        {
+            "kind": "prediction",
+            **page_projection_manifest(tmp_path / "ovis", "native source pages"),
+        },
+    )
     inputs = tmp_path / "inputs.json"
     settings = {
         "base_directory": ".",
@@ -183,10 +235,12 @@ def test_rescore_evaluates_prepared_predictions_with_optional_mineru_raw(
 
     exported = []
 
-    def export(raw, config, directory, *, include_documents):
+    def export(raw, config, directory, *, gt, include_documents, allow_missing):
         assert raw == tmp_path / "raw"
         assert config == tmp_path / "p2t.json"
+        assert gt == tmp_path / "gt"
         assert include_documents
+        assert allow_missing is False
         exported.append(raw)
         make_predictions(directory, "Restored page")
         return {"restored_tables": 2}
@@ -205,7 +259,12 @@ def test_rescore_evaluates_prepared_predictions_with_optional_mineru_raw(
     result = agentbuilder_v2.rescore_agentbuilder(inputs, tmp_path / "output")
 
     rows = {row["model"]: row for row in read_json(tmp_path / "output/summary.json")}
+    checks = read_json(tmp_path / "output/gt_self_check.json")
+    verification = read_json(tmp_path / "output/verification.json")
     assert result["models"] == len(settings["models"])
+    assert result["gt_markdown_mismatches"] == verification["gt_markdown_mismatches"] == 1
+    assert checks[0]["gt_headings"] == 2 and checks[0]["pred_headings"] == 1
+    assert checks[0]["title_tree_v2"] == 0.5
     assert len(exported) == int(include_raw_model)
     assert rows["OvisOCR2"]["restored_tables"] is None
     if include_raw_model:
@@ -213,3 +272,16 @@ def test_rescore_evaluates_prepared_predictions_with_optional_mineru_raw(
     for row in rows.values():
         assert row["title_tree_v2"] == 1
         assert row["agentbuilder_v2_overall"] == pytest.approx(0.82)
+
+    if not include_raw_model:
+        (tmp_path / "ovis/OmniDocBench/doc__p0001.md").write_text("Merged output", encoding="utf-8")
+        with pytest.raises(ValueError, match="SHA256.*middle_json"):
+            agentbuilder_v2.rescore_agentbuilder(inputs, tmp_path / "changed")
+        (tmp_path / "ovis/manifest.json").unlink()
+        with pytest.raises(ValueError, match="缺少可验证的原页导出清单.*middle_json"):
+            agentbuilder_v2.rescore_agentbuilder(inputs, tmp_path / "unverified")
+        assert not (tmp_path / "changed").exists()
+        assert not (tmp_path / "unverified").exists()
+        write_json(inputs, {**settings, "scores": "archive.json"})
+        with pytest.raises(ValueError, match="GT 标题适配自比较不满分：doc"):
+            agentbuilder_v2.rescore_agentbuilder(inputs, tmp_path / "archive")

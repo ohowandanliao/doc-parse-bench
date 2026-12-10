@@ -12,6 +12,8 @@ from doc_parse_bench.metrics import (
     normalize_report_metrics,
     summarize,
 )
+from doc_parse_bench.predictions import import_predictions
+from doc_parse_bench.provenance import PAGE_PROJECTION_VERSION, prediction_file_hashes
 from doc_parse_bench.schema import Block, Document, Page
 
 
@@ -62,6 +64,35 @@ def test_gt_relations_cannot_enter_prediction_export(tmp_path):
     Document("gt", [], metadata={"origin": "annotations"}).dump(tmp_path / "ir/gt.json")
     with pytest.raises(ValueError, match="禁止将 GT"):
         export_predictions(tmp_path / "ir", tmp_path / "out")
+
+
+@pytest.mark.parametrize(
+    "model, structured, verified",
+    [
+        ("OvisOCR2", True, True),
+        ("MinerU-4.x", True, True),
+        ("MinerU-3.x", True, False),
+        ("OvisOCR2", False, False),
+        ("Markdown", True, False),
+    ],
+)
+def test_prediction_export_only_certifies_supported_native_page_inputs(
+    tmp_path, model, structured, verified
+):
+    if structured:
+        source = tmp_path / "doc.json"
+        write_json(source, {"pages": [{"page": 1, "blocks": [{"type": "text", "text": "Body"}]}]})
+    else:
+        source = tmp_path / "doc.md"
+        source.write_text("<PAGE>\nMerged table\n<PAGE>\n", encoding="utf-8")
+    import_predictions(source, tmp_path / "ir", model)
+    output = tmp_path / "out"
+    report = export_predictions(tmp_path / "ir/documents", output)
+    if verified:
+        assert report["page_projection_version"] == PAGE_PROJECTION_VERSION
+        assert report["prediction_sha256"] == prediction_file_hashes(output)
+    else:
+        assert "page_projection_version" not in report
 
 
 def test_formula_edit_is_never_reported_as_cdm_or_official_overall():

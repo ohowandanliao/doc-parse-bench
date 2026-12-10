@@ -155,6 +155,11 @@ def build_parser() -> argparse.ArgumentParser:
     mineru_pages.add_argument(
         "--pdf2text-config", type=Path, required=True, help="原评测的后处理配置 JSON"
     )
+    mineru_pages.add_argument("--gt", type=Path, help="冻结 GT 导出目录，用于核对文档和页码")
+    mineru_pages.add_argument("--include-documents", action="store_true", help="同时导出全文预测")
+    mineru_pages.add_argument(
+        "--allow-missing", action="store_true", help="提供 GT 时允许缺少预测，仍拒绝多出的预测"
+    )
     for command, historical_default, help_text in (
         ("prepare-markdown", False, "独立处理 Markdown；图片替换与 details 清洗分别选择"),
         ("prepare-legacy", True, "历史 fix 预设；默认同时替换图片和清洗 details"),
@@ -348,7 +353,14 @@ def main(argv=None):
         elif args.command == "export-mineru-omni":
             from .mineru_page_export import export_mineru_predictions
 
-            result = export_mineru_predictions(args.raw, args.pdf2text_config, args.output)
+            result = export_mineru_predictions(
+                args.raw,
+                args.pdf2text_config,
+                args.output,
+                gt=args.gt,
+                include_documents=args.include_documents,
+                allow_missing=args.allow_missing,
+            )
         elif args.command in {"prepare-markdown", "prepare-legacy"}:
             result = prepare_legacy(
                 args.source,

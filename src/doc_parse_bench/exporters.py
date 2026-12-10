@@ -5,7 +5,7 @@ from pathlib import Path
 from .context import infer_context, relation_groups, render_document
 from .io import fresh_directory, read_json, sha256, write_json
 from .markdown import merge_tables, render_page, table_html
-from .provenance import conversion_provenance, fingerprint
+from .provenance import conversion_provenance, fingerprint, page_projection_manifest
 from .schema import VISUAL_TYPES, Block, Document, load_documents
 
 CATEGORIES = {
@@ -234,5 +234,7 @@ def export_predictions(
             {**r, "action": "skip_native_source_gap"}
             for r in merged.metadata.get("blocked_native_source_gap_relations", [])
         )
+    if all(doc.metadata.get("native_source_pages") is True for doc in documents):
+        report.update(page_projection_manifest(output, "native source pages"))
     write_json(output / "manifest.json", report)
     return report

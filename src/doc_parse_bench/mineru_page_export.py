@@ -7,6 +7,7 @@ from tempfile import TemporaryDirectory
 
 from .io import read_json, safe_name, sha256, write_json
 from .mineru_middle import _type_name, extract_pdf_info
+from .provenance import check_gt_coverage, page_projection_manifest
 
 
 def project_source_tables(pdf_info: list[dict]) -> tuple[list[dict], list[dict]]:
@@ -111,7 +112,6 @@ async def _render_predictions(
         }
     return {
         "kind": "prediction",
-        "page_table_source": "MinerU 3.x preproc_blocks",
         "pdf2text_config": post.model_dump(),
         "pdf2text_source_sha256": {
             module.__name__: sha256(Path(module.__file__))
@@ -122,16 +122,26 @@ async def _render_predictions(
 
 
 def export_mineru_predictions(
-    raw: Path, config: Path, output: Path, *, include_documents: bool = False
+    raw: Path,
+    config: Path,
+    output: Path,
+    *,
+    gt: Path | None = None,
+    include_documents: bool = False,
+    allow_missing: bool = False,
 ) -> dict:
-    """Replay PDF2Text and export original-page predictions and optional full Markdown."""
+    """Replay PDF2Text and optionally validate exported filenames against frozen GT."""
+    if allow_missing and gt is None:
+        raise ValueError("--allow-missing 需要同时提供 --gt")
     files = (
         [raw]
         if raw.is_file()
         else sorted(path for path in raw.glob("*.json") if path.stem != "manifest")
     )
     if not files:
-        raise ValueError(f"没有 MinerU 原始响应：{raw}")
+        raise ValueError(
+            f"没有 MinerU 原始响应：{raw}。请保留同批推理中含 preproc_blocks 的 middle_json"
+        )
     output = output.resolve()
     if output.exists() and (not output.is_dir() or any(output.iterdir())):
         raise ValueError(f"输出目录非空，请选用新目录：{output}")
@@ -144,6 +154,11 @@ def export_mineru_predictions(
             )
         except ImportError as error:
             raise ValueError(f"请在原评测的 PDF2Text 渲染环境中执行导出（{error}）") from error
+        if gt is not None:
+            manifest["gt_coverage"] = check_gt_coverage(
+                staged, gt, include_documents=include_documents, allow_missing=allow_missing
+            )
+        manifest.update(page_projection_manifest(staged, "MinerU 3.x preproc_blocks"))
         write_json(staged / "manifest.json", manifest)
         staged.rename(output)
     return {

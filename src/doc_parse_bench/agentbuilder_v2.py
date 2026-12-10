@@ -23,6 +23,7 @@ from .metrics import (
     normalize_report_metrics,
 )
 from .mineru_page_export import export_mineru_predictions
+from .provenance import verify_page_predictions
 
 
 def _checked_predictions(directory, provenance, expected, gt_hash):
@@ -123,9 +124,22 @@ def _evaluate_models(
     ):
         raise ValueError("OmniDocBench 页面和 MPDocBench 标题的 GT 文档范围不一致")
 
+    allow_missing = settings.get("allow_missing", False)
+    for model, config in models.items():
+        if config.get("predictions"):
+            try:
+                verify_page_predictions(
+                    root / config["predictions"], gt, allow_missing=allow_missing
+                )
+            except ValueError as error:
+                raise ValueError(
+                    f"{model}：{error}。如果是 P2T / MinerU 3.x，请保留同批推理的原始 "
+                    "middle_json（含 preproc_blocks），使用 raw 或 export-mineru-omni 重新导出；"
+                    "最终 Markdown 无法还原原页续表。"
+                ) from error
+
     output = fresh_directory(output)
     write_json(output / "gt_self_check.json", gt_self)
-    allow_missing = settings.get("allow_missing", False)
     rows = []
     for model, config in models.items():
         directory = output / model
@@ -136,15 +150,13 @@ def _evaluate_models(
                 root / config["raw"],
                 root / settings["pdf2text_config"],
                 prepared,
+                gt=gt,
                 include_documents=True,
+                allow_missing=allow_missing,
             )
             restored_tables = export["restored_tables"]
         else:
             prepared = root / config["predictions"]
-        if any(not (prepared / backend).is_dir() for backend in ("OmniDocBench", "MPDocBench")):
-            raise ValueError(
-                f"{model} 的预测目录需要 OmniDocBench 和 MPDocBench 子目录：{prepared}"
-            )
         report = directory / "OmniDocBench"
         metrics = evaluate(
             "OmniDocBench",
@@ -204,12 +216,14 @@ def _evaluate_models(
     )
     write_json(output / "summary.json", rows)
     _write_csv(output / "summary.csv", rows)
+    gt_markdown_mismatches = sum(item["title_tree_v2"] != 1 for item in gt_self)
     write_json(
         output / "verification.json",
         {
             "agentbuilder_version": "AgentBuilder-v2",
             "metric_version": TITLE_TREE_VERSION,
             "weights": AGENTBUILDER_V2_WEIGHTS,
+            "gt_markdown_mismatches": gt_markdown_mismatches,
             "inputs_sha256": sha256(inputs),
             "gt_sha256": {
                 backend: sha256(gt / backend / "gt.json")
@@ -220,6 +234,7 @@ def _evaluate_models(
     return {
         "models": len(rows),
         "documents_per_model": len(gold_trees),
+        "gt_markdown_mismatches": gt_markdown_mismatches,
         "summary": str(output / "summary.json"),
     }
 
@@ -235,14 +250,15 @@ def rescore_agentbuilder(inputs: Path, output: Path) -> dict:
     if len(gold) != len(gold_samples):
         raise ValueError("MPDocBench GT 含重复文档")
     gold_trees = {name: gt_heading_tree(sample) for name, sample in gold.items()}
+    historical_retest = "scores" in settings
     gt_self = []
     for name in sorted(gold):
-        markdown = (gt / "MPDocBench/markdown" / f"{name}.md").read_text()
+        markdown = (gt / "MPDocBench/markdown" / f"{name}.md").read_text(encoding="utf-8")
         result = compare_heading_trees(gold_trees[name], markdown_heading_tree(markdown))
         gt_self.append({"document": name, **result})
-        if result["title_tree_v2"] != 1:
+        if historical_retest and result["title_tree_v2"] != 1:
             raise ValueError(f"GT 标题适配自比较不满分：{name}")
-    if "scores" not in settings:
+    if not historical_retest:
         return _evaluate_models(inputs, settings, root, gt, gold_trees, gt_self, output)
     if any("raw" in config for config in settings["models"]):
         raise ValueError("原始响应评测清单中的 raw 与归档复测的 scores 不能同时设置")

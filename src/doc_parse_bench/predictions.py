@@ -16,6 +16,7 @@ MODELS = (
     "Unlimited-OCR-2",
     "Markdown",
 )
+NATIVE_PAGE_ADAPTERS = {"MinerU-4.x", "NaviDC-OCR", "OvisOCR2", "Unlimited-OCR-2"}
 TYPE_ALIASES = {
     "equation": "formula",
     "equation_isolated": "formula",
@@ -147,8 +148,14 @@ def import_predictions(
         if doc_id in seen:
             raise ValueError(f"重复的文档输出：{doc_id}")
         seen.add(doc_id)
+        native_source_pages = (
+            model in NATIVE_PAGE_ADAPTERS
+            and isinstance(obj, dict)
+            and isinstance(obj.get("pages"), list)
+        )
         if model == "Unlimited-OCR-2" and isinstance(obj, dict) and isinstance(obj.get("raw"), str):
             doc = parse_unlimited_ocr2(obj["raw"], doc_id)
+            native_source_pages = "<PAGE>" in obj["raw"]
             expected = obj.get("n_pages", len(obj.get("pages", [])))
             if expected and len(doc.pages) != expected:
                 report["issues"].append(
@@ -163,6 +170,7 @@ def import_predictions(
             text = path.read_text(encoding="utf-8")
             if model == "Unlimited-OCR-2" and "<PAGE>" in text:
                 doc = parse_unlimited_ocr2(text, doc_id)
+                native_source_pages = True
             else:
                 # Multi-page plain Markdown needs explicit <PAGE> or form-feed boundaries.
                 texts = re.split(r"<PAGE>|\f", text)
@@ -211,6 +219,7 @@ def import_predictions(
                 "native_meta": obj.get("meta", {}) if isinstance(obj, dict) else {},
                 "declared_pages": obj.get("n_pages") if isinstance(obj, dict) else None,
                 **mapping.get(doc_id, {}),
+                "native_source_pages": native_source_pages,
             }
         )
         original = doc.metadata.get("original_page_numbers")

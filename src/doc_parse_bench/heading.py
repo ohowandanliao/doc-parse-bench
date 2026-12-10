@@ -9,7 +9,7 @@ import Levenshtein
 from bs4 import BeautifulSoup
 from markdown_it import MarkdownIt
 
-TITLE_TREE_VERSION = "TitleTree-v2/commonmark-math-nfc-1"
+TITLE_TREE_VERSION = "TitleTree-v2/commonmark-math-nfc-2"
 
 
 @dataclass
@@ -85,11 +85,12 @@ def gt_heading_tree(sample: dict) -> tuple[HeadingNode, int]:
         key = item["anno_id"]
         if key == "root" or key in nodes:
             raise ValueError(f"重复或保留的 GT 标题 ID：{key}")
+        text = item.get("text")
+        if not isinstance(text, str):
+            raise ValueError(f"GT 标题缺少字符串 text：{key}")
         # Match the GT renderer's removal of an existing ATX marker.
-        label = re.sub(r"^#{1,6}\s+", "", item["text"])
+        label = re.sub(r"^#{1,6}\s+", "", text)
         nodes[key] = HeadingNode(normalize_heading(re.sub(r"\s+", " ", label)))
-        if not nodes[key].text:
-            raise ValueError(f"GT 标题文字为空：{key}")
     parents = {}
     for relation in sample.get("extra", {}).get("relation", []):
         if relation["relation_type"] != "parent_son":
