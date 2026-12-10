@@ -152,8 +152,10 @@ def build_parser() -> argparse.ArgumentParser:
     mineru_pages = sub.add_parser("export-mineru-omni", help="恢复原页表格片段并导出 Omni 逐页预测")
     mineru_pages.add_argument("raw", type=Path, help="MinerU 3.x 原始 JSON 文件或目录")
     mineru_pages.add_argument("output", type=Path)
-    mineru_pages.add_argument(
-        "--pdf2text-config", type=Path, required=True, help="原评测的后处理配置 JSON"
+    mineru_render = mineru_pages.add_mutually_exclusive_group(required=True)
+    mineru_render.add_argument("--pdf2text-config", type=Path, help="回放 PDF2Text 的过滤配置 JSON")
+    mineru_render.add_argument(
+        "--native", action="store_true", help="用 MinerU 原生渲染，不运行 PDF2Text"
     )
     mineru_pages.add_argument("--gt", type=Path, help="冻结 GT 导出目录，用于核对文档和页码")
     mineru_pages.add_argument("--include-documents", action="store_true", help="同时导出全文预测")
@@ -355,7 +357,7 @@ def main(argv=None):
 
             result = export_mineru_predictions(
                 args.raw,
-                args.pdf2text_config,
+                None if args.native else args.pdf2text_config,
                 args.output,
                 gt=args.gt,
                 include_documents=args.include_documents,
