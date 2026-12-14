@@ -9,7 +9,7 @@
 
 ## 原始资料
 
-原 PDF 与源标注不进 Git。独立包 `Full282-四专项合并GT源资料-20261204.tar.gz` 包含 64 份 PDF（`sources/`）、对应的结构化源标注（`gt_ir/documents/`）、`source-index.json`、冻结 GT 和 `SHA256SUMS`。解包后在包根目录运行 `sha256sum -c SHA256SUMS`。重新推理时，只采集正式用例引用的 60 篇 PDF；来源按 `document_id` 和 `pdf_sha256` 核对。用例标签只供评分，不作为推理输入。
+原 PDF 与源标注不进 Git。独立包 `四专项合并GT源资料-20261204.tar.gz` 包含 64 份 PDF（`sources/`）、对应的结构化源标注（`gt_ir/documents/`）、`source-index.json`、冻结 GT 和 `SHA256SUMS`。解包后在包根目录运行 `sha256sum -c SHA256SUMS`。重新推理时，只采集正式用例引用的 60 篇 PDF；来源按 `document_id` 和 `pdf_sha256` 核对。用例标签只供评分，不作为推理输入。
 
 ## 评测
 
