@@ -7,6 +7,7 @@
 | 从标注 Agent v2 给新文档补图表、图片和印章 GT | [补标流程](annotation.md) |
 | 查评分公式、清单格式和命令 | [评分口径](scoring.md) |
 | 用独立样本清单评测四项成品交付 | [新版专项评测](delivery.md) |
+| 复用 r144 上线汇报的 60 篇四专项评测口径 | [r144 四专项回归集](r144-four-features.md) |
 | 给新模型采集推理与过滤证据 | [评测输入与推理配置](inputs.md) |
 | 复核 11 月 25 日 FT 与 Origin 的正式评测 | [Legacy 129 实测和复算](legacy129.md) |
 | 重建既有 129 结构视图或回放旧开关矩阵 | [GT 版本登记](legacy129-gt-versions.md) · [结构回放](legacy129-structure.md) |
