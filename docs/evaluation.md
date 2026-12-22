@@ -71,3 +71,10 @@ Omni、MP 的默认端到端流程不以 figure 内部文字或数据表作为�
 MP 官方 CDM 使用的旧式 RANSAC 模型接口与 scikit-image 0.26 不兼容，评测依赖固定为 0.24.0；补评入口同时适配随机种子参数改名。中英文相同公式与不同公式的渲染自检记录在补评批次的 `environment-checks.json`。
 
 `run` 默认开启已验证的大表格精确 TEDS 加速；代价定义与上游一致，不裁剪表格、不近似。分步 `evaluate` 默认使用上游求解器。求解设置留在 provenance，细节见 [架构](architecture.md)。
+
+## OmniDocBench vendor 版本（2026-12-22）
+
+两版并存，**默认 f133a71（官方 main）**，`--omni-vendor 0f468af` 选 1123 版 fork（Accelerated TEDS）。
+两版的 TEDS/CDM 数值逐位相同；以前流传的 “94.08 → 95.49 差 1.4 分” 其实是 sample-level 与 page-level 两种聚合口径的差，不是版本差（真·版本差 +0.03）。
+官方 notebook 口径是 page-level：`omnidocbench_overall_page` = (1 − text_edit + formula_cdm_page + table_teds_page)/3；旧 `omnidocbench_overall`（sample-level TEDS/CDM）保留。
+详见 [OmniDocBench vendor 版本说明](omnidocbench-vendor-version.md)。

@@ -19,6 +19,43 @@ from ..metrics import (
 )
 
 
+def _match_workers() -> int:
+    """Page-match concurrency; default 1 (serial) as before.
+
+    Set DOC_PARSE_BENCH_MATCH_WORKERS to raise it for large page-level
+    benchmarks (results are per-page and independent of this value).
+    """
+    try:
+        return max(1, int(os.environ.get("DOC_PARSE_BENCH_MATCH_WORKERS", "1")))
+    except ValueError:
+        return 1
+
+
+OMNI_VENDOR_DIRS = {
+    "0f468af": "OmniDocBench",
+    "1123": "OmniDocBench",
+    "f133a71": "OmniDocBench-f133a71",
+    "official": "OmniDocBench-f133a71",
+}
+DEFAULT_OMNI_VENDOR = "f133a71"
+
+
+def omni_vendor_dir(name: str | None) -> str:
+    """Map an OmniDocBench evaluator revision to its vendored checkout directory.
+
+    Default is ``f133a71`` (2026-09-11, official main) so that callers which do
+    not opt in (``rescore-agentbuilder``, pipeline profiles) keep the official
+    evaluator. ``0f468af`` (2026-11-23, dt-yy fork "Accelerated TEDS") is used
+    explicitly when reporting the 1123 numbers.
+    """
+    key = (name or DEFAULT_OMNI_VENDOR).strip().lower()
+    if key not in OMNI_VENDOR_DIRS:
+        raise ValueError(
+            f"未知 OmniDocBench 评测器版本：{name}（可选：{sorted(OMNI_VENDOR_DIRS)}）"
+        )
+    return OMNI_VENDOR_DIRS[key]
+
+
 def canonical_backend(backend: str) -> str:
     """Accept old commands without confusing historical scoring with preprocessing."""
     backend = "legacy_compat" if backend == "legacy" else backend
@@ -40,8 +77,12 @@ def evaluate(
     exact_teds: bool = False,
     preprocessing: dict | None = None,
     cache_latex_success: bool = False,
+    omni_vendor: str | None = None,
 ) -> dict:
     backend = canonical_backend(backend)
+    omni_vendor_dir_name = (
+        omni_vendor_dir(omni_vendor) if backend == "OmniDocBench" else None
+    )
     gt, predictions = gt.resolve(), predictions.resolve()
     if (figure or relations) and backend != "MPDocBench":
         raise ValueError("--figure 和 --relations 仅适用于 MPDocBench")
@@ -57,13 +98,12 @@ def evaluate(
     if gt_manifest.get("chart_policy") and pred_manifest.get("chart_policy"):
         if gt_manifest["chart_policy"] != pred_manifest["chart_policy"]:
             raise ValueError("GT 和预测的 chart_policy 不一致")
-    root = (
-        PROJECT_ROOT
-        / "vendor"
-        / ("OmniDocBench" if backend == "OmniDocBench" else "Qwen-Doc/MPDocBench")
-        if backend != "legacy_compat"
-        else ENGINE_ROOT
-    )
+    if backend == "legacy_compat":
+        root = ENGINE_ROOT
+    elif backend == "OmniDocBench":
+        root = PROJECT_ROOT / "vendor" / omni_vendor_dir_name
+    else:
+        root = PROJECT_ROOT / "vendor" / "Qwen-Doc/MPDocBench"
     if not root.is_dir():
         raise ValueError("缺少评测子模块，请运行 git submodule update --init --recursive")
     if backend == "legacy_compat":
@@ -128,7 +168,11 @@ def evaluate(
                 "ground_truth": {"data_path": str(gt)},
                 "prediction": {"data_path": str(staged)},
                 "match_method": "quick_match",
-                "match_workers": 1,
+                "match_workers": _match_workers(),
+                "quick_match_truncated_timeout_sec": 300,
+                "match_timeout_sec": 420,
+                "timeout_fallback_max_chunk_span": 10,
+                "timeout_fallback_order_penalty": 0.10,
             },
         },
     }
@@ -204,6 +248,7 @@ def evaluate(
         "preprocessing": preprocessing,
         "evaluation_unit": "page" if backend == "OmniDocBench" else "document",
         "commit": commit.stdout.strip() if commit.returncode == 0 else "vendored-legacy",
+        "omni_vendor": omni_vendor_dir_name,
         "expected": len(expected),
         "provided": len(expected) - len(missing),
         "missing_as_empty": missing,

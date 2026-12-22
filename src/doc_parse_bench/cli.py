@@ -39,6 +39,8 @@ def build_parser() -> argparse.ArgumentParser:
         ("allow-missing", "allow_missing", "将缺失结果按空预测计分"),
         ("cdm", "formula_cdm", "启用 FormulaCDM，需完整 TeX 环境"),
         ("exact-teds", "exact_teds", "启用大表格精确计算加速"),
+        ("figure", "figure_metric", "启用 MPDocBench FigureF1"),
+        ("relations", "relation_metrics", "启用 MPDocBench 跨页关系 F1"),
     ):
         run.add_argument(
             "--" + flag,
@@ -207,6 +209,15 @@ def build_parser() -> argparse.ArgumentParser:
     run.add_argument("--figure", action="store_true", help="启用 MPDocBench FigureF1")
     run.add_argument("--relations", action="store_true", help="启用 MPDocBench 跨页关系 F1")
     run.add_argument("--exact-teds", action="store_true", help="启用大表格精确计算加速")
+    run.add_argument(
+        "--omni-vendor",
+        choices=["0f468af", "f133a71"],
+        default=None,
+        help=(
+            "OmniDocBench 评测器版本：f133a71（默认，2026-09-11 官方 main）"
+            "或 0f468af（2026-11-23 Accelerated TEDS）"
+        ),
+    )
     prepare = sub.add_parser("prepare", help="按配置准备完整数据集和多模型输入")
     prepare.add_argument("config", type=Path)
     batch = sub.add_parser("benchmark", help="批量评测准备目录内的模型并生成对比表")
@@ -261,6 +272,8 @@ def main(argv=None):
                 "allow_missing",
                 "formula_cdm",
                 "exact_teds",
+                "figure_metric",
+                "relation_metrics",
             )
             result = run_profile(
                 args.config, {key: getattr(args, key) for key in keys}, args.legacy
@@ -387,6 +400,7 @@ def main(argv=None):
                 args.figure,
                 args.relations,
                 exact_teds=args.exact_teds,
+                omni_vendor=args.omni_vendor,
             )
         elif args.command == "benchmark":
             result = benchmark(

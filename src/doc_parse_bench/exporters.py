@@ -108,7 +108,7 @@ def export_gt(source: Path, output: Path, chart_policy: str = "native") -> dict:
                         "width": page.width,
                         "height": page.height,
                         "image_path": name + ".jpg",
-                        "page_attribute": {"data_source": "custom", "language": "mixed"},
+                        "page_attribute": {"data_source": doc.metadata.get("data_source", "custom"), "language": "mixed"},
                     },
                     "extra": {"relation": []},
                 }
@@ -145,7 +145,7 @@ def export_gt(source: Path, output: Path, chart_policy: str = "native") -> dict:
                     "images_list": [f"{doc.id}/page_{p.number}.jpg" for p in doc.pages],
                     "width": [p.width for p in doc.pages],
                     "height": [p.height for p in doc.pages],
-                    "page_attribute": {"data_source": "custom", "language": "mixed"},
+                    "page_attribute": {"data_source": doc.metadata.get("data_source", "custom"), "language": "mixed"},
                 },
                 "extra": {"relation": relations, "continuity": doc.metadata.get("continuity")},
             }

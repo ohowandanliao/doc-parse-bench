@@ -125,7 +125,7 @@ class CDM:
                     min_samples=self.min_samples,
                     residual_threshold=self.residual_threshold,
                     max_trials=self.max_trials,
-                    random_state=42
+                    rng=42
                 )
                 if inliers_1 is not None and inliers_1.any():
                     inliers = self.update_inliers(inliers, inliers_1)

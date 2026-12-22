@@ -72,6 +72,14 @@ def normalize_report_metrics(metrics: dict, backend: str) -> dict:
         if backend == "OmniDocBench" and all(score is not None for score in scores)
         else None
     )
+    omni_page = [finite(result.get(key)) for key in (
+        "text_accuracy", "formula_cdm_page", "table_teds_page",
+    )]
+    result["omnidocbench_overall_page"] = (
+        sum(omni_page) / 3
+        if backend == "OmniDocBench" and all(score is not None for score in omni_page)
+        else None
+    )
     mp_modules = (
         "text_edit",
         "merged_text_edit",
@@ -92,6 +100,11 @@ def normalize_report_metrics(metrics: dict, backend: str) -> dict:
         if backend == "MPDocBench" and all(score is not None for score in mp_scores)
         else None
     )
+    # Official MPDocBench Leaderboard overall (same 8 items / direction rules as
+    # SuperModuleBench-v2 _MPDOC_OFFICIAL_SCORE_KEYS). After the merged-text key
+    # alignment in ``summarize`` this equals ``mpdocbench_overall``; kept as a
+    # separate name so official comparisons stay explicit.
+    result["mpdocbench_official_overall"] = result["mpdocbench_overall"]
     return result
 
 
@@ -181,10 +194,34 @@ def summarize(raw: dict, title: float | None, backend: str = "OmniDocBench") -> 
             ("Relation_F1_same_page", "same_page_f1", "all"),
         ):
             obj = values.get(metric, {})
+            if (
+                backend == "MPDocBench"
+                and name == "merged_text"
+                and metric == "Edit_dist"
+                and isinstance(obj, dict)
+                and finite(obj.get("edit_sample_avg")) is not None
+            ):
+                # Official MPDocBench Leaderboard uses sample-level average for the
+                # truncated-text metric (SuperModuleBench-v2: _MPDOC_OFFICIAL_SCORE_KEYS).
+                key = "edit_sample_avg"
             score = finite(obj.get(key)) if isinstance(obj, dict) else finite(obj)
             if score is not None:
                 metrics[f"{name}_{suffix}"] = score
                 if suffix == "edit":
                     metrics[f"{name}_accuracy"] = 1 - score
+    if backend == "OmniDocBench":
+        for module, name in module_names.items():
+            page_values = raw.get(module, {}).get("page", {})
+            if not isinstance(page_values, dict):
+                continue
+            for metric, suffix in (
+                ("TEDS", "teds"),
+                ("TEDS_structure_only", "teds_s"),
+                ("CDM", "cdm"),
+            ):
+                obj = page_values.get(metric, {})
+                score = finite(obj.get("ALL")) if isinstance(obj, dict) else None
+                if score is not None:
+                    metrics[f"{name}_{suffix}_page"] = score
     metrics["title"] = title
     return normalize_report_metrics(metrics, backend)
